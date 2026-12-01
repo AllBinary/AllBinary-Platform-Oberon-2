@@ -1,0 +1,15 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.media.graphics.geography.map.racetrack*)
+
+(*jinterface MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface extends RaceTrackGeographicMapInterfaceFactoryInterface*)
+(*jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface m_getFirstWaveWithTrack_1__pI_rI*)
+(*jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface m_getTotalTracks_0__p_rI*)
+(*jabstract MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface m_getTotalLevels_0__p_rI*)
+VAR
+  MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface9090sinit: BOOLEAN;
+PROCEDURE MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface9090clinit*();
+BEGIN
+    IF MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface9090sinit THEN RETURN END;
+    MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface9090sinit := TRUE;
+END MultiLevelRaceTrackGeographicMapInterfaceFactoryInterface9090clinit;
+

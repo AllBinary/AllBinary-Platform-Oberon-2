@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMOberon2</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMOberon2</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryOberon2M</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryOberon2M</module>
+
+        <module>../../../physics/MovementJavaLibraryOberon2M</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryOberon2M</module>
+        <module>../../games/PickupGameJavaLibraryOberon2M</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryOberon2M</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryOberon2M</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryOberon2M</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryOberon2M</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryOberon2M</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryOberon2M</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryOberon2M</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryOberon2M</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryOberon2M</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryOberon2M</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryOberon2M</module>
+        <module>../../games/GameScoresBaseHTMLLibraryOberon2M</module>
+        <module>../../games/GameScoresBaseJ2MELibraryOberon2M</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryOberon2M</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryOberon2M</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryOberon2M</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryOberon2M</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryOberon2M</module>
+        <module>../../games/CollisionLibraryOberon2M</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryOberon2M</module>
+
+        <module>../../games/PickupLayerJavaLibraryOberon2M</module>
+
+        <module>../../games/DamageGameJavaLibraryOberon2M</module>
+        <module>../../games/DropJavaLibraryOberon2M</module>
+        <module>../../games/WeaponLayerJavaLibraryOberon2M</module>
+
+        <module>../../games/CombatGameJavaLibraryOberon2M</module>
+        <module>../../games/LifeJavaLibraryOberon2M</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryOberon2M</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryOberon2M</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryOberon2M</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryOberon2M</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryOberon2M</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryOberon2M</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryOberon2M</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryOberon2M</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackOberon2P</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workoberon2/j2me/games/strategy/rts/RTSGameJavaLibraryOberon2P</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryOberon2P</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryOberon2M</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryOberon2M</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryOberon2M</module>
+
+        <module>../../input/TrackingEventJavaLibraryOberon2M</module>
+        <module>../../../game/behavior/BehaviorLibraryOberon2P</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryOberon2P</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryOberon2M</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryOberon2M</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryOberon2M</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryOberon2M</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

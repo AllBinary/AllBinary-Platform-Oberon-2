@@ -1,0 +1,157 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.graphics.j2me.workarea.properties*)
+
+(*jclass PropertiesJPanel extends JPanel*)
+TYPE
+  PropertiesJPanel* = POINTER TO PropertiesJPanelDesc;
+  PropertiesJPanelDesc* = RECORD (JPanelDesc)
+    f90rotateJButton*: Object;
+    f90copyVerticalJButton*: Object;
+    f90leftJButton*: Object;
+    f90rotateJPanel*: Object;
+    f90angleJTextField*: Object;
+    f90workAreaPropertiesJPanel*: Object;
+    f90modifierJPanel*: Object;
+    f90upJButton*: Object;
+    f90jPanel8*: Object;
+    f90downJButton*: Object;
+    f90jPanel7*: Object;
+    f90rightJButton*: Object;
+    f90copyHorizontalJButton*: Object;
+  END;
+VAR
+  PropertiesJPanel9090sinit: BOOLEAN;
+PROCEDURE PropertiesJPanel9090clinit*();
+BEGIN
+    IF PropertiesJPanel9090sinit THEN RETURN END;
+    PropertiesJPanel9090sinit := TRUE;
+    JPanel9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+END PropertiesJPanel9090clinit;
+PROCEDURE PropertiesJPanel9090initFields*(this: PropertiesJPanel);
+BEGIN
+END PropertiesJPanel9090initFields;
+PROCEDURE PropertiesJPanel9090init9009090p*(this: PropertiesJPanel);
+BEGIN
+    JPanel9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    PropertiesJPanel9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+        PropertiesJPanel9090u90initComponents9009090h(this);
+        IF jr90exc # NIL THEN RETURN END;
+END PropertiesJPanel9090init9009090p;
+PROCEDURE PropertiesJPanel9090new9009090p*(): Object;
+  VAR this: PropertiesJPanel;
+BEGIN
+    PropertiesJPanel9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    PropertiesJPanel9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END PropertiesJPanel9090new9009090p;
+PROCEDURE (VAR this: PropertiesJPanelDesc) m90set9019090pO90rV*(l90panel: Object);
+BEGIN
+        jm90add9019090hO9090cJPanel(this.f90workAreaPropertiesJPanel, l90panel);
+        IF jr90exc # NIL THEN RETURN END;
+        PropertiesJPanel9090u90repaint9009090h(this.jself);
+        IF jr90exc # NIL THEN RETURN END;
+END m90set9019090pO90rV;
+PROCEDURE (VAR this: PropertiesJPanelDesc) m90initComponents9009090p90rV*();
+BEGIN
+        this.f90workAreaPropertiesJPanel := JPanel9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90modifierJPanel := JPanel9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90copyVerticalJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90copyHorizontalJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90rotateJPanel := JPanel9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90rotateJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90angleJTextField := JTextField9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90jPanel7 := JPanel9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90upJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90downJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90jPanel8 := JPanel9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90leftJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90rightJButton := JButton9090new9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        PropertiesJPanel9090u90setLayout9019090hO(this.jself, GridLayout9090new9029090hII(2, 1));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setLayout9019090hO9090cJPanel(this.f90workAreaPropertiesJPanel, GridLayout9090new9009090h());
+        IF jr90exc # NIL THEN RETURN END;
+        PropertiesJPanel9090u90add9019090hO(this.jself, this.f90workAreaPropertiesJPanel);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setLayout9019090hO9090cJPanel(this.f90modifierJPanel, GridLayout9090new9029090hII(6, 0));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90copyVerticalJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90copyVerticalJButton, jr90str("Copy Vertical"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90modifierJPanel, this.f90copyVerticalJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90copyHorizontalJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90copyHorizontalJButton, jr90str("Copy Horizontal"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90modifierJPanel, this.f90copyHorizontalJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setLayout9019090hO9090cJPanel(this.f90rotateJPanel, GridLayout9090new9029090hII(1, 2));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90rotateJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90rotateJButton, jr90str("Rotate"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90rotateJPanel, this.f90rotateJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJTextField(this.f90angleJTextField, jr90str("Angle"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90rotateJPanel, this.f90angleJTextField);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90modifierJPanel, this.f90rotateJPanel);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setLayout9019090hO9090cJPanel(this.f90jPanel7, GridLayout9090new9029090hII(1, 2));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90upJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90upJButton, jr90str("Up"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90jPanel7, this.f90upJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90downJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90downJButton, jr90str("Down"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90jPanel7, this.f90downJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90modifierJPanel, this.f90jPanel7);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setLayout9019090hO9090cJPanel(this.f90jPanel8, GridLayout9090new9029090hII(1, 2));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90leftJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90leftJButton, jr90str("Left"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90jPanel8, this.f90leftJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setFont9019090hO9090cJButton(this.f90rightJButton, Font9090new9039090hTII(jr90str("Dialog"), 0, 10));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setText9019090hT9090cJButton(this.f90rightJButton, jr90str("Right"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90jPanel8, this.f90rightJButton);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90add9019090hO9090cJPanel(this.f90modifierJPanel, this.f90jPanel8);
+        IF jr90exc # NIL THEN RETURN END;
+        PropertiesJPanel9090u90add9019090hO(this.jself, this.f90modifierJPanel);
+        IF jr90exc # NIL THEN RETURN END;
+END m90initComponents9009090p90rV;
+

@@ -1,0 +1,84 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.image.opengles*)
+
+(*jclass OpenGLESImage extends Object implements OpenGLSurfaceChangedInterface*)
+TYPE
+  OpenGLESImage* = POINTER TO OpenGLESImageDesc;
+  OpenGLESImageDesc* = RECORD (ObjectDesc)
+    f90commonStrings*: Object;
+    f90textureFactory*: Object;
+    f90openGLBitmap*: Object;
+    f90openGLESImageProperties*: Object;
+  END;
+VAR
+  OpenGLESImage9090sinit: BOOLEAN;
+  OpenGLESImage9090sv90NULL90OPENGL90IMAGE*: Object;
+  OpenGLESImage9090sv90texture2dList*: Object;
+  OpenGLESImage9090sv90TYPE*: INTEGER;
+PROCEDURE OpenGLESImage9090sget90NULL90OPENGL90IMAGE*(): Object; BEGIN OpenGLESImage9090clinit(); RETURN OpenGLESImage9090sv90NULL90OPENGL90IMAGE END OpenGLESImage9090sget90NULL90OPENGL90IMAGE;
+PROCEDURE OpenGLESImage9090sset90NULL90OPENGL90IMAGE*(v: Object): Object; BEGIN OpenGLESImage9090clinit(); OpenGLESImage9090sv90NULL90OPENGL90IMAGE := v; RETURN v END OpenGLESImage9090sset90NULL90OPENGL90IMAGE;
+PROCEDURE OpenGLESImage9090sget90texture2dList*(): Object; BEGIN OpenGLESImage9090clinit(); RETURN OpenGLESImage9090sv90texture2dList END OpenGLESImage9090sget90texture2dList;
+PROCEDURE OpenGLESImage9090sset90texture2dList*(v: Object): Object; BEGIN OpenGLESImage9090clinit(); OpenGLESImage9090sv90texture2dList := v; RETURN v END OpenGLESImage9090sset90texture2dList;
+PROCEDURE OpenGLESImage9090sget90TYPE*(): INTEGER; BEGIN OpenGLESImage9090clinit(); RETURN OpenGLESImage9090sv90TYPE END OpenGLESImage9090sget90TYPE;
+PROCEDURE OpenGLESImage9090sset90TYPE*(v: INTEGER): INTEGER; BEGIN OpenGLESImage9090clinit(); OpenGLESImage9090sv90TYPE := v; RETURN v END OpenGLESImage9090sset90TYPE;
+PROCEDURE OpenGLESImage9090clinit*();
+BEGIN
+    IF OpenGLESImage9090sinit THEN RETURN END;
+    OpenGLESImage9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+    OpenGLESImage9090sv90NULL90OPENGL90IMAGE := OpenGLESImage9090new9039090hOOO(NullImage9090sget90NULL90IMAGE(), PlatformBitmapBaseFactory9090sget90NULL90PLATFORM90BITMAP90BASE90FACTORY(), PlatformTextureBaseFactory9090sget90NULL90PLATFORM90TEXTURE90BASE90FACTORY());
+    IF jr90exc # NIL THEN RETURN END;
+    OpenGLESImage9090sv90texture2dList := BasicArrayListD9090new9009090h();
+    IF jr90exc # NIL THEN RETURN END;
+    OpenGLESImage9090sv90TYPE := 4;
+END OpenGLESImage9090clinit;
+PROCEDURE OpenGLESImage9090initFields*(this: OpenGLESImage);
+BEGIN
+    this.f90commonStrings := CommonStrings9090s90getInstance9009090h();
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90openGLESImageProperties := OpenGLESImageProperties9090new9009090h();
+    IF jr90exc # NIL THEN RETURN END;
+END OpenGLESImage9090initFields;
+PROCEDURE OpenGLESImage9090init9039090pOOO*(this: OpenGLESImage; l90image: Object; l90bitmapFactory: Object; l90textureFactory: Object);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    OpenGLESImage9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+        this.f90openGLBitmap := jm90createBitmap9019090hO9090cPlatformBitmapBaseFactory(l90bitmapFactory, l90image);
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90textureFactory := l90textureFactory;
+END OpenGLESImage9090init9039090pOOO;
+PROCEDURE OpenGLESImage9090new9039090pOOO*(l90image: Object; l90bitmapFactory: Object; l90textureFactory: Object): Object;
+  VAR this: OpenGLESImage;
+BEGIN
+    OpenGLESImage9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    OpenGLESImage9090init9039090pOOO(this, l90image, l90bitmapFactory, l90textureFactory);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END OpenGLESImage9090new9039090pOOO;
+PROCEDURE (VAR this: OpenGLESImageDesc) m90set9019090pO90rV*(l90gl: Object);
+BEGIN
+        jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
+        IF jr90exc # NIL THEN RETURN END;
+END m90set9019090pO90rV;
+PROCEDURE (VAR this: OpenGLESImageDesc) m90initTexture9019090pO90rZ*(l90gl: Object): BOOLEAN;
+BEGIN
+        RETURN FALSE;
+    RETURN FALSE;
+END m90initTexture9019090pO90rZ;
+PROCEDURE (VAR this: OpenGLESImageDesc) m90drawRegion90999090pOIFFFFIII90rV*(l90gl: Object; l90viewHeight: INTEGER; l90x90src: REAL; l90y90src: REAL; l90width: REAL; l90height: REAL; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+BEGIN
+END m90drawRegion90999090pOIFFFFIII90rV;
+PROCEDURE (VAR this: OpenGLESImageDesc) m90draw9049090pOIII90rV*(l90gl: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+BEGIN
+END m90draw9049090pOIII90rV;
+PROCEDURE (VAR this: OpenGLESImageDesc) m90getType9009090p90rI*(): INTEGER;
+BEGIN
+        RETURN OpenGLESImage9090sget90TYPE();
+    RETURN 0;
+END m90getType9009090p90rI;
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPOberon2</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPOberon2</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryOberon2P</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryOberon2M</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryOberon2M</module>        
+
+        <module>../data/DataTableInterfacesOberon2M</module>
+        
+        <module>../QueueJavaLibraryOberon2M</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryOberon2M</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryOberon2M</module>
+
+        <module>../JavaUtilLibraryOberon2M</module>
+        <module>../NullInitInfoJavaLibraryOberon2M</module>        
+        <module>../InitInfoJavaLibraryOberon2M</module>
+        <module>../PreLoaderHttpJavaLibraryOberon2M</module>
+        
+        <module>../TagsBaseJavaLibraryOberon2M</module>
+        <module>../CustomLoaderJavaLibraryOberon2M</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryOberon2M</module>
+        <module>../logic/data/file/FileJavaLibraryOberon2M</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryOberon2M</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryOberon2M</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryOberon2M</module>
+
+        <module>../VisualStyleJavaLibraryOberon2M</module>
+
+        <module>../ConfigurationJavaLibraryOberon2M</module>
+
+        <module>../VisualTransformBaseJavaLibraryOberon2M</module>
+
+        <module>../CategoryBaseJavaLibraryOberon2M</module>
+        <module>../CategoryJavaLibraryOberon2M</module>
+
+        <module>../UserJavaLibraryOberon2M</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryOberon2M</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryOberon2M</module>
+        <module>../PaymentGatewayJavaLibraryOberon2M</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryOberon2M</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryOberon2M</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryOberon2M</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryOberon2M</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryOberon2M</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryOberon2M</module>
+        <module>../data/EntityOrderHistoryJavaLibraryOberon2M</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryOberon2M</module>
+        <module>../data/EntityVisualTransformJavaLibraryOberon2M</module>
+        <module>../data/EntityUserJavaLibraryOberon2M</module>
+        <module>../data/EntityWorkflowJavaLibraryOberon2M</module>
+
+        <module>../SMTPConfigurationJavaLibraryOberon2M</module>
+        <module>../SMTPBaseJavaLibraryOberon2M</module>
+
+        <module>../VisualTransformJavaLibraryOberon2M</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryOberon2M</module>
+        <module>../GatewayJavaLibraryOberon2M</module>
+        
+        <module>../WorkflowBaseJavaLibraryOberon2M</module>
+        <module>../WorkflowJavaLibraryOberon2M</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryOberon2M</module>
+        <module>../BlisketPreVOJavaLibraryOberon2M</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryOberon2M</module>
+
+        <module>../UserCommerceJavaLibraryOberon2M</module>
+
+        <module>../CustomizerValidatorsJavaLibraryOberon2M</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryOberon2M</module>
+        <module>../BlisketBaseJavaLibraryOberon2M</module>
+
+        <module>../logging/LoggingGAEAllOberon2M</module>
+        <module>../BlisketJavaLibraryOberon2M</module>
+        
+    </modules>
+
+</project>
+

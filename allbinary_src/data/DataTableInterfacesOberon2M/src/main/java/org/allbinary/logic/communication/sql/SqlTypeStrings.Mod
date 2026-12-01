@@ -1,0 +1,143 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.sql*)
+
+(*jclass SqlTypeStrings extends Object*)
+TYPE
+  SqlTypeStrings* = POINTER TO SqlTypeStringsDesc;
+  SqlTypeStringsDesc* = RECORD (ObjectDesc)
+    f90CHAR90COLUMN*: Object;
+    f90INT90COLUMN*: Object;
+    f90MAX90SIZE*: Object;
+    f90SIXTY90SIZE*: Object;
+    f90NOT90NULL*: Object;
+    f90ONE90SIZE*: Object;
+    f90TWO90SIZE*: Object;
+    f90THREE90SIZE*: Object;
+    f90SIX90SIZE*: Object;
+    f90ELEVEN90SIZE*: Object;
+    f90TWELVE90SIZE*: Object;
+    f90ONE90KB90CHAR90COLUMN*: Object;
+    f90MAX90CHAR90COLUMN*: Object;
+    f90MAX90CHAR90COLUMN90NOT90NULL*: Object;
+    f90SIXTY90CHAR90COLUMN90NOT90NULL*: Object;
+    f90ONE90CHAR90COLUMN90NOT90NULL*: Object;
+    f90SIX90CHAR90COLUMN90NOT90NULL*: Object;
+    f90TWELVE90CHAR90COLUMN90NOT90NULL*: Object;
+    f90TWO90INT90NOT90NULL*: Object;
+    f90THREE90INT90NOT90NULL*: Object;
+    f90FOUR90INT90NOT90NULL*: Object;
+    f90MAX90INT90NOT90NULL*: Object;
+    f90MAX90INT90UNSIGNED*: Object;
+    f90MAX90INT90UNSIGNED90NOT90NULL*: Object;
+    f90MAX90BIG90INT90NOT90NULL*: Object;
+    f90MAX90BIG90INT90UNSIGNED*: Object;
+    f90MAX90BIG90INT90UNSIGNED90NOT90NULL*: Object;
+    f90MAX90BIG90INT90UNSIGNED90AUTO90INCREMENT90NOT90NULL*: Object;
+    f90LONG90BLOB*: Object;
+    f90BLOB*: Object;
+    f90BLOB90NOT90NULL*: Object;
+  END;
+VAR
+  SqlTypeStrings9090sinit: BOOLEAN;
+  SqlTypeStrings9090sv90instance*: Object;
+PROCEDURE SqlTypeStrings9090sget90instance*(): Object; BEGIN SqlTypeStrings9090clinit(); RETURN SqlTypeStrings9090sv90instance END SqlTypeStrings9090sget90instance;
+PROCEDURE SqlTypeStrings9090sset90instance*(v: Object): Object; BEGIN SqlTypeStrings9090clinit(); SqlTypeStrings9090sv90instance := v; RETURN v END SqlTypeStrings9090sset90instance;
+PROCEDURE SqlTypeStrings9090clinit*();
+BEGIN
+    IF SqlTypeStrings9090sinit THEN RETURN END;
+    SqlTypeStrings9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+    SqlTypeStrings9090sv90instance := SqlTypeStrings9090new9009090h();
+    IF jr90exc # NIL THEN RETURN END;
+END SqlTypeStrings9090clinit;
+PROCEDURE SqlTypeStrings9090initFields*(this: SqlTypeStrings);
+BEGIN
+    this.f90CHAR90COLUMN := jr90str("VARCHAR");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90INT90COLUMN := jr90str("VARCHAR");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90SIZE := jr90str("(255)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90SIXTY90SIZE := jr90str("(60)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90NOT90NULL := jr90str("NOT NULL");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90ONE90SIZE := jr90str("(1)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90TWO90SIZE := jr90str("(2)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90THREE90SIZE := jr90str("(3)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90SIX90SIZE := jr90str("(6)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90ELEVEN90SIZE := jr90str("(11)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90TWELVE90SIZE := jr90str("(12)");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90ONE90KB90CHAR90COLUMN := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), jr90str("(1024)")), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90CHAR90COLUMN := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), SqlTypeStrings9090uget90MAX90SIZE(this)), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90CHAR90COLUMN90NOT90NULL := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), SqlTypeStrings9090uget90MAX90SIZE(this)), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90NOT90NULL(this)), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90SIXTY90CHAR90COLUMN90NOT90NULL := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), SqlTypeStrings9090uget90SIXTY90SIZE(this)), SqlTypeStrings9090uget90NOT90NULL(this)), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90ONE90CHAR90COLUMN90NOT90NULL := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), SqlTypeStrings9090uget90ONE90SIZE(this)), SqlTypeStrings9090uget90NOT90NULL(this)), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90SIX90CHAR90COLUMN90NOT90NULL := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), SqlTypeStrings9090uget90SIX90SIZE(this)), SqlTypeStrings9090uget90NOT90NULL(this)), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90TWELVE90CHAR90COLUMN90NOT90NULL := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), SqlTypeStrings9090uget90CHAR90COLUMN(this)), this.f90TWELVE90SIZE), SqlTypeStrings9090uget90NOT90NULL(this)), jgetf90COMMA90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())));
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90TWO90INT90NOT90NULL := jr90str(" INT(2) NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90THREE90INT90NOT90NULL := jr90str(" INT(3) NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90FOUR90INT90NOT90NULL := jr90str(" INT(4) NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90INT90NOT90NULL := jr90str(" INT(11) NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90INT90UNSIGNED := jr90str(" INT(11) UNSIGNED, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90INT90UNSIGNED90NOT90NULL := jr90str(" INT(11) UNSIGNED NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90BIG90INT90NOT90NULL := jr90str(" BIGINT(19) NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90BIG90INT90UNSIGNED := jr90str(" BIGINT(19) UNSIGNED, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90BIG90INT90UNSIGNED90NOT90NULL := jr90str(" BIGINT(19) UNSIGNED NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90MAX90BIG90INT90UNSIGNED90AUTO90INCREMENT90NOT90NULL := jr90str(" BIGINT(19) UNSIGNED AUTO_INCREMENT NOT NULL,");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90LONG90BLOB := jr90str(" LONGBLOB, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90BLOB := jr90str(" BLOB, ");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90BLOB90NOT90NULL := jr90str(" BLOB NOT NULL, ");
+    IF jr90exc # NIL THEN RETURN END;
+END SqlTypeStrings9090initFields;
+PROCEDURE SqlTypeStrings9090init9009090p*(this: SqlTypeStrings);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    SqlTypeStrings9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+END SqlTypeStrings9090init9009090p;
+PROCEDURE SqlTypeStrings9090new9009090p*(): Object;
+  VAR this: SqlTypeStrings;
+BEGIN
+    SqlTypeStrings9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    SqlTypeStrings9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END SqlTypeStrings9090new9009090p;
+PROCEDURE SqlTypeStrings9090s90getInstance9009090p*(): Object;
+BEGIN
+    SqlTypeStrings9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN SqlTypeStrings9090sget90instance();
+    RETURN NIL;
+END SqlTypeStrings9090s90getInstance9009090p;
+

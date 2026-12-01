@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMOberon2</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMOberon2</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryOberon2M</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryOberon2M</module>
+        <!--
+        <module>../../../../working_thirdpartyoberon2/security/BouncyCastleDESJavaLibraryOberon2M</module>
+        <module>../../../../working_thirdpartyoberon2/communication/XmlRpc/XmlRpcJavaLibraryOberon2M</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryOberon2M</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryOberon2M</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryOberon2M</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryOberon2M</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryOberon2M</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryOberon2M</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryOberon2M</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryOberon2M</module>
+
+        <module>../../DebugJavaLibraryOberon2M</module>             
+        <module>../../ResourceLibraryOberon2M</module>
+        <module>../../ResourceJ2MEJavaLibraryOberon2M</module>
+        <!--<module>../../AndroidResourceLibraryOberon2M</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryOberon2M</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryOberon2M</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryOberon2M</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryOberon2M</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryOberon2M</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryOberon2M</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryOberon2M</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryOberon2M</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryOberon2M</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryOberon2M</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryOberon2M</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryOberon2M</module>
+
+        <module>../../games/GameInputLibraryOberon2M</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryOberon2M</module>
+        <module>../../games/GameScoresBaseJ2MELibraryOberon2M</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryOberon2M</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryOberon2M</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryOberon2M</module>   
+        <module>../../games/GameConfigurationJavaLibraryOberon2M</module>
+
+        <module>../../games/GameIntermissionLibraryOberon2M</module>
+
+        <module>../../GroupLibraryOberon2M</module>
+
+        <module>../../input/NoSensorJavaLibraryOberon2M</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryOberon2M</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryOberon2M</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryOberon2M</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryOberon2M</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryOberon2M</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryOberon2M</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryOberon2M</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryOberon2M</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryOberon2M</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryOberon2M</module>
+        <module>../../input/MotionGestureJavaLibraryOberon2M</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryOberon2M</module>
+
+        <module>../../games/GameInputPersistanceLibraryOberon2M</module>
+        <module>../../games/GameInputNoPersistanceLibraryOberon2M</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryOberon2M</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryOberon2M</module>
+        <module>../../input/NoGyroSensorJavaLibraryOberon2M</module>
+        <module>../../input/JSEGyroSensorJavaLibraryOberon2M</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryOberon2M</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryOberon2M</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryOberon2M</module>
+        <module>../../media/sound/NoPlayerJavaLibraryOberon2M</module>
+        <module>../../media/sound/SoundJ2MELibraryOberon2M</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryOberon2M</module>
+        <module>../../media/motion/NoVibrateJavaLibraryOberon2M</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryOberon2M</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryOberon2M</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryOberon2M</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryOberon2M</module>
+        
+        <module>../../media/graphics/FormJavaLibraryOberon2M</module>
+        <module>../../media/graphics/FormBaseJavaLibraryOberon2M</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryOberon2M</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryOberon2M</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryOberon2M</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryOberon2M</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryOberon2M</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryOberon2M</module>
+        <module>../../games/GameResourceJavaLibraryOberon2M</module>
+        <module>../../games/GameSoundsJavaLibraryOberon2M</module>
+
+        <module>../../input/TouchInputLibraryOberon2P</module>
+
+        <module>../../media/MediaDataOberon2M</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryOberon2M</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryOberon2M</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryOberon2M</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryOberon2M</module>
+
+        <module>../../FullScreenNoneJavaLibraryOberon2M</module>
+        <!--
+        <module>../../FullScreenJavaLibraryOberon2M</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryOberon2M</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryOberon2M</module>
+
+        <module>../../lib/TrigJ2MELibraryOberon2M</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryOberon2M</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryOberon2M</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryOberon2M</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryOberon2M</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryOberon2M</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryOberon2M</module>
+
+        <module>../GameNotificationJavaLibraryOberon2M</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryOberon2M</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryOberon2M</module>
+        <module>../SWTJavaLibraryOberon2M</module>
+        <module>../GameJ2MELibraryOberon2M</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOOberon2M</module>
+        -->
+    
+    </modules>
+
+</project>
+

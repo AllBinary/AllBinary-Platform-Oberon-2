@@ -1,0 +1,77 @@
+(* Generated Code Do Not Modify *)
+(*jpackage admin.taghelpers*)
+
+(*jclass InitHelperFactory extends TagHelperFactory*)
+TYPE
+  InitHelperFactory* = POINTER TO InitHelperFactoryDesc;
+  InitHelperFactoryDesc* = RECORD (TagHelperFactoryDesc)
+    f90logUtil*: Object;
+  END;
+VAR
+  InitHelperFactory9090sinit: BOOLEAN;
+PROCEDURE InitHelperFactory9090clinit*();
+BEGIN
+    IF InitHelperFactory9090sinit THEN RETURN END;
+    InitHelperFactory9090sinit := TRUE;
+    TagHelperFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+END InitHelperFactory9090clinit;
+PROCEDURE InitHelperFactory9090initFields*(this: InitHelperFactory);
+BEGIN
+    this.f90logUtil := LogUtil9090s90getInstance9009090h();
+    IF jr90exc # NIL THEN RETURN END;
+END InitHelperFactory9090initFields;
+PROCEDURE InitHelperFactory9090init9009090p*(this: InitHelperFactory);
+BEGIN
+    TagHelperFactory9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    InitHelperFactory9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+END InitHelperFactory9090init9009090p;
+PROCEDURE InitHelperFactory9090new9009090p*(): Object;
+  VAR this: InitHelperFactory;
+BEGIN
+    InitHelperFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    InitHelperFactory9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END InitHelperFactory9090new9009090p;
+PROCEDURE (VAR this: InitHelperFactoryDesc) m90getInstance9029090pOO90rO*(l90hashMap: Object; l90pageContext: Object): Object;
+  VAR
+    l90e: Object;
+    jres90N699061: Object;
+    jexc90N699061: Object;
+    jtbrk90N699061: BOOLEAN;
+    jtcont90N699061: BOOLEAN;
+    jret: BOOLEAN;
+    jretv: Object;
+  PROCEDURE jtry90N699061();
+  BEGIN
+            jretv := InitHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
+  END jtry90N699061;
+BEGIN
+        jtbrk90N699061 := FALSE; jtcont90N699061 := FALSE;
+        jtry90N699061(); jres90N699061 := jr90takeExc();
+        IF jres90N699061 # NIL THEN
+            jexc90N699061 := jr90excObj(jres90N699061);
+            IF jr90exc # NIL THEN RETURN NIL END;
+            IF jisa90Exception(jexc90N699061) THEN
+                l90e := jexc90N699061;
+            IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERFACTORYERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
+                jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(this.f90commonStrings), l90e);
+                IF jr90exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr90exc # NIL THEN RETURN NIL END;
+            RETURN NIL;
+            ELSE
+                jr90throw(jres90N699061);
+                IF jr90exc # NIL THEN RETURN NIL END;
+            END;
+            IF jr90exc # NIL THEN RETURN NIL END;
+        END;
+        IF jret THEN RETURN jretv END;
+    RETURN NIL;
+END m90getInstance9029090pOO90rO;
+

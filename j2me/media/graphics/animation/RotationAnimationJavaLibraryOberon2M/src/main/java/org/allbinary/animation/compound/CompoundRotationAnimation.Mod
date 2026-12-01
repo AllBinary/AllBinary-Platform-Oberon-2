@@ -1,0 +1,185 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.animation.compound*)
+
+(*jclass CompoundRotationAnimation extends RotationAnimation implements CompoundAnimationInterface*)
+TYPE
+  CompoundRotationAnimation* = POINTER TO CompoundRotationAnimationDesc;
+  CompoundRotationAnimationDesc* = RECORD (RotationAnimationDesc)
+    f90animationInterfaceArray*: JObjArray;
+  END;
+VAR
+  CompoundRotationAnimation9090sinit: BOOLEAN;
+PROCEDURE CompoundRotationAnimation9090clinit*();
+BEGIN
+    IF CompoundRotationAnimation9090sinit THEN RETURN END;
+    CompoundRotationAnimation9090sinit := TRUE;
+    RotationAnimation9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+END CompoundRotationAnimation9090clinit;
+PROCEDURE CompoundRotationAnimation9090initFields*(this: CompoundRotationAnimation);
+BEGIN
+END CompoundRotationAnimation9090initFields;
+PROCEDURE CompoundRotationAnimation9090init9029090pAOO*(this: CompoundRotationAnimation; l90animationInterfaceArray: JObjArray; l90animationBehavior: Object);
+BEGIN
+        RotationAnimation9090init9039090hOOO(this, AngleInfo9090s90getInstance9019090hI(jgetf90QUARTER90TOTAL90ANGLE9090cAngleFactory(AngleFactory9090s90getInstance9009090h())), CircularIndexUtil9090s90createInstance9019090hI(4), l90animationBehavior);
+        IF jr90exc # NIL THEN RETURN END;
+        CompoundRotationAnimation9090initFields(this);
+        IF jr90exc # NIL THEN RETURN END;
+        this.f90animationInterfaceArray := l90animationInterfaceArray;
+        this.f90circularIndexUtil := CircularIndexUtil9090s90createInstance9019090hI(jr90alen(this.f90animationInterfaceArray));
+        IF jr90exc # NIL THEN RETURN END;
+END CompoundRotationAnimation9090init9029090pAOO;
+PROCEDURE CompoundRotationAnimation9090new9029090pAOO*(l90animationInterfaceArray: JObjArray; l90animationBehavior: Object): Object;
+  VAR this: CompoundRotationAnimation;
+BEGIN
+    CompoundRotationAnimation9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    CompoundRotationAnimation9090init9029090pAOO(this, l90animationInterfaceArray, l90animationBehavior);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END CompoundRotationAnimation9090new9029090pAOO;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90setFrame9019090pI90rV*(l90index: INTEGER);
+BEGIN
+        jm90setFrame9019090hI(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90index);
+        IF jr90exc # NIL THEN RETURN END;
+END m90setFrame9019090pI90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getFrame9009090p90rI*(): INTEGER;
+BEGIN
+        RETURN jm90getFrame9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+    RETURN 0;
+END m90getFrame9009090p90rI;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getAnimationSize9009090p90rI*(): INTEGER;
+BEGIN
+        RETURN jm90getAnimationSize9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+    RETURN 0;
+END m90getAnimationSize9009090p90rI;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getSize9009090p90rI*(): INTEGER;
+BEGIN
+        RETURN jm90getSize9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+    RETURN 0;
+END m90getSize9009090p90rI;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90previousFrame9009090p90rV*();
+BEGIN
+        jm90previousFrame9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+        IF jr90exc # NIL THEN RETURN END;
+END m90previousFrame9009090p90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90nextFrame9009090p90rV*();
+BEGIN
+        jm90nextFrame9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+        IF jr90exc # NIL THEN RETURN END;
+END m90nextFrame9009090p90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90previousRotation9009090p90rV*();
+BEGIN
+        jm90previousRotation9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+        IF jr90exc # NIL THEN RETURN END;
+END m90previousRotation9009090p90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90nextRotation9009090p90rV*();
+BEGIN
+        jm90nextRotation9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+        IF jr90exc # NIL THEN RETURN END;
+END m90nextRotation9009090p90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90setSequence9019090pAI90rV*(l90sequence: JIntArray);
+BEGIN
+END m90setSequence9019090pAI90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getSequence9009090p90rAI*(): JIntArray;
+BEGIN
+        RETURN PrimitiveIntUtil9090s90getArrayInstance9009090h();
+    RETURN NIL;
+END m90getSequence9009090p90rAI;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
+BEGIN
+        jm90paintXY9039090hOII(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90graphics, l90x, l90y);
+        IF jr90exc # NIL THEN RETURN END;
+END m90paintXY9039090pOII90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90paintThreedXYZ9049090pOIII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+BEGIN
+        jm90paintThreedXYZ9049090hOIII(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90graphics, l90x, l90y, l90z);
+        IF jr90exc # NIL THEN RETURN END;
+END m90paintThreedXYZ9049090pOIII90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getCurrentAnimation9009090p90rO*(): Object;
+BEGIN
+        RETURN this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)];
+    RETURN NIL;
+END m90getCurrentAnimation9009090p90rO;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90nextAnimation9009090p90rV*();
+  VAR
+    l90frame: INTEGER;
+BEGIN
+        l90frame := CompoundRotationAnimation9090u90getFrame9009090h(this.jself);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90next9009090h9090cCircularIndexUtil(this.f90circularIndexUtil);
+        IF jr90exc # NIL THEN RETURN END;
+        CompoundRotationAnimation9090u90setFrame9019090hI(this.jself, l90frame);
+        IF jr90exc # NIL THEN RETURN END;
+END m90nextAnimation9009090p90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90previousAnimation9009090p90rV*();
+  VAR
+    l90frame: INTEGER;
+BEGIN
+        l90frame := CompoundRotationAnimation9090u90getFrame9009090h(this.jself);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90previous9009090h9090cCircularIndexUtil(this.f90circularIndexUtil);
+        IF jr90exc # NIL THEN RETURN END;
+        CompoundRotationAnimation9090u90setFrame9019090hI(this.jself, l90frame);
+        IF jr90exc # NIL THEN RETURN END;
+END m90previousAnimation9009090p90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90setAnimation9019090pI90rV*(l90index: INTEGER);
+  VAR
+    l90frame: INTEGER;
+BEGIN
+        l90frame := CompoundRotationAnimation9090u90getFrame9009090h(this.jself);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90setIndex9019090hI9090cCircularIndexUtil(this.f90circularIndexUtil, l90index);
+        IF jr90exc # NIL THEN RETURN END;
+        CompoundRotationAnimation9090u90setFrame9019090hI(this.jself, l90frame);
+        IF jr90exc # NIL THEN RETURN END;
+END m90setAnimation9019090pI90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90setFrameByDirection9019090pO90rV*(l90direction: Object);
+BEGIN
+        jm90setFrameByDirection9019090hO(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90direction);
+        IF jr90exc # NIL THEN RETURN END;
+END m90setFrameByDirection9019090pO90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90setFrameToAngle9019090pO90rV*(l90angle: Object);
+BEGIN
+        jm90setFrameToAngle9019090hO(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90angle);
+        IF jr90exc # NIL THEN RETURN END;
+END m90setFrameToAngle9019090pO90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90adjustFrameToAngle9019090pO90rV*(l90newAngle: Object);
+BEGIN
+        CompoundRotationAnimation9090u90adjustFrame9019090hI(this.jself, jm90getValue9009090h9090cAngle(l90newAngle));
+        IF jr90exc # NIL THEN RETURN END;
+END m90adjustFrameToAngle9019090pO90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90adjustFrame9019090pI90rV*(l90angle: INTEGER);
+BEGIN
+        jm90adjustFrame9019090hI(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90angle);
+        IF jr90exc # NIL THEN RETURN END;
+END m90adjustFrame9019090pI90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getAngleInfoP9009090p90rO*(): Object;
+BEGIN
+        RETURN jm90getAngleInfoP9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+    RETURN NIL;
+END m90getAngleInfoP9009090p90rO;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90getAnimationInterfaceArray9009090p90rAO*(): JObjArray;
+BEGIN
+        RETURN this.f90animationInterfaceArray;
+    RETURN NIL;
+END m90getAnimationInterfaceArray9009090p90rAO;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90setAnimationInterfaceArray9019090pAO90rV*(l90animationInterfaceArray: JObjArray);
+BEGIN
+        this.f90animationInterfaceArray := l90animationInterfaceArray;
+END m90setAnimationInterfaceArray9019090pAO90rV;
+PROCEDURE (VAR this: CompoundRotationAnimationDesc) m90set9019090pO90rV*(l90gl: Object);
+  VAR
+    l90index: INTEGER;
+BEGIN
+        l90index := jr90alen(this.f90animationInterfaceArray);
+        IF jr90exc # NIL THEN RETURN END;
+        WHILE (jr90predecI(l90index) >= 0) DO
+            IF jr90exc # NIL THEN RETURN END;
+            jm90set9019090hO(this.f90animationInterfaceArray.a[l90index], l90gl);
+            IF jr90exc # NIL THEN RETURN END;
+        END;
+        IF jr90exc # NIL THEN RETURN END;
+END m90set9019090pO90rV;
+

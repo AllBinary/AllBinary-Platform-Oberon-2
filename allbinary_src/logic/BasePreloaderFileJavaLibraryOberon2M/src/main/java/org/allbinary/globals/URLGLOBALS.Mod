@@ -1,0 +1,78 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.globals*)
+
+(*jclass URLGLOBALS extends Object*)
+TYPE
+  URLGLOBALS* = POINTER TO URLGLOBALSDesc;
+  URLGLOBALSDesc* = RECORD (ObjectDesc)
+  END;
+VAR
+  URLGLOBALS9090sinit: BOOLEAN;
+  URLGLOBALS9090sv90urlGlobalsInterface*: Object;
+PROCEDURE URLGLOBALS9090sget90urlGlobalsInterface*(): Object; BEGIN URLGLOBALS9090clinit(); RETURN URLGLOBALS9090sv90urlGlobalsInterface END URLGLOBALS9090sget90urlGlobalsInterface;
+PROCEDURE URLGLOBALS9090sset90urlGlobalsInterface*(v: Object): Object; BEGIN URLGLOBALS9090clinit(); URLGLOBALS9090sv90urlGlobalsInterface := v; RETURN v END URLGLOBALS9090sset90urlGlobalsInterface;
+PROCEDURE URLGLOBALS9090clinit*();
+BEGIN
+    IF URLGLOBALS9090sinit THEN RETURN END;
+    URLGLOBALS9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+    URLGLOBALS9090sv90urlGlobalsInterface := AppUrlGlobals9090sget90NULL90APP90URL90GLOBALS();
+    IF jr90exc # NIL THEN RETURN END;
+END URLGLOBALS9090clinit;
+PROCEDURE URLGLOBALS9090initFields*(this: URLGLOBALS);
+BEGIN
+END URLGLOBALS9090initFields;
+PROCEDURE URLGLOBALS9090init9009090p*(this: URLGLOBALS);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    URLGLOBALS9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+END URLGLOBALS9090init9009090p;
+PROCEDURE URLGLOBALS9090new9009090p*(): Object;
+  VAR this: URLGLOBALS;
+BEGIN
+    URLGLOBALS9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    URLGLOBALS9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END URLGLOBALS9090new9009090p;
+PROCEDURE URLGLOBALS9090s90init9019090pO*(l90urlGlobalsInterface: Object);
+BEGIN
+    URLGLOBALS9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+        jr90setget(URLGLOBALS9090sget90urlGlobalsInterface(), l90urlGlobalsInterface);
+        IF jr90exc # NIL THEN RETURN END;
+END URLGLOBALS9090s90init9019090pO;
+PROCEDURE URLGLOBALS9090s90isTestingMode9009090p*(): BOOLEAN;
+BEGIN
+    URLGLOBALS9090clinit();
+    IF jr90exc # NIL THEN RETURN FALSE END;
+        RETURN jm90isTestingMode9009090h9090cUrlGlobalsInterface(URLGLOBALS9090sget90urlGlobalsInterface());
+    RETURN FALSE;
+END URLGLOBALS9090s90isTestingMode9009090p;
+PROCEDURE URLGLOBALS9090s90getWebappPath9009090p*(): Object;
+BEGIN
+    URLGLOBALS9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN jm90getWebappPath9009090h9090cUrlGlobalsInterface(URLGLOBALS9090sget90urlGlobalsInterface());
+    RETURN NIL;
+END URLGLOBALS9090s90getWebappPath9009090p;
+PROCEDURE URLGLOBALS9090s90getTestHtmlPath9009090p*(): Object;
+BEGIN
+    URLGLOBALS9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN jm90getTestHtmlPath9009090h9090cUrlGlobalsInterface(URLGLOBALS9090sget90urlGlobalsInterface());
+    RETURN NIL;
+END URLGLOBALS9090s90getTestHtmlPath9009090p;
+PROCEDURE URLGLOBALS9090s90getMainPath9009090p*(): Object;
+BEGIN
+    URLGLOBALS9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN jm90getMainPath9009090h9090cUrlGlobalsInterface(URLGLOBALS9090sget90urlGlobalsInterface());
+    RETURN NIL;
+END URLGLOBALS9090s90getMainPath9009090p;
+

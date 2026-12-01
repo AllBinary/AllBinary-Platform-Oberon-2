@@ -1,0 +1,133 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.business.user.commerce.inventory.item.download*)
+
+(*jclass DownloadItemData extends Object*)
+TYPE
+  DownloadItemData* = POINTER TO DownloadItemDataDesc;
+  DownloadItemDataDesc* = RECORD (ObjectDesc)
+  END;
+VAR
+  DownloadItemData9090sinit: BOOLEAN;
+  DownloadItemData9090sv90NAME*: Object;
+  DownloadItemData9090sv90ID*: Object;
+  DownloadItemData9090sv90SYSTEM*: Object;
+  DownloadItemData9090sv90PLATFORM*: Object;
+  DownloadItemData9090sv90SPECIAL90NAME*: Object;
+  DownloadItemData9090sv90VERSION*: Object;
+  DownloadItemData9090sv90CHANGES*: Object;
+  DownloadItemData9090sv90LICENSE90FILE*: Object;
+  DownloadItemData9090sv90FILE*: Object;
+  DownloadItemData9090sv90EXTRA90FILES*: Object;
+  DownloadItemData9090sv90SIZE*: Object;
+  DownloadItemData9090sv90VALID90TIME*: Object;
+  DownloadItemData9090sv90VALID90TIME90YEARS*: Object;
+  DownloadItemData9090sv90VALID90TIME90MONTHS*: Object;
+  DownloadItemData9090sv90VALID90TIME90DAYS*: Object;
+  DownloadItemData9090sv90VALID90TIME90HOURS*: Object;
+  DownloadItemData9090sv90VALID90TIME90MINUTES*: Object;
+  DownloadItemData9090sv90VALID90TIME90SECONDS*: Object;
+  DownloadItemData9090sv90RETRIES*: Object;
+PROCEDURE DownloadItemData9090sget90NAME*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90NAME END DownloadItemData9090sget90NAME;
+PROCEDURE DownloadItemData9090sset90NAME*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90NAME := v; RETURN v END DownloadItemData9090sset90NAME;
+PROCEDURE DownloadItemData9090sget90ID*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90ID END DownloadItemData9090sget90ID;
+PROCEDURE DownloadItemData9090sset90ID*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90ID := v; RETURN v END DownloadItemData9090sset90ID;
+PROCEDURE DownloadItemData9090sget90SYSTEM*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90SYSTEM END DownloadItemData9090sget90SYSTEM;
+PROCEDURE DownloadItemData9090sset90SYSTEM*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90SYSTEM := v; RETURN v END DownloadItemData9090sset90SYSTEM;
+PROCEDURE DownloadItemData9090sget90PLATFORM*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90PLATFORM END DownloadItemData9090sget90PLATFORM;
+PROCEDURE DownloadItemData9090sset90PLATFORM*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90PLATFORM := v; RETURN v END DownloadItemData9090sset90PLATFORM;
+PROCEDURE DownloadItemData9090sget90SPECIAL90NAME*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90SPECIAL90NAME END DownloadItemData9090sget90SPECIAL90NAME;
+PROCEDURE DownloadItemData9090sset90SPECIAL90NAME*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90SPECIAL90NAME := v; RETURN v END DownloadItemData9090sset90SPECIAL90NAME;
+PROCEDURE DownloadItemData9090sget90VERSION*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VERSION END DownloadItemData9090sget90VERSION;
+PROCEDURE DownloadItemData9090sset90VERSION*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VERSION := v; RETURN v END DownloadItemData9090sset90VERSION;
+PROCEDURE DownloadItemData9090sget90CHANGES*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90CHANGES END DownloadItemData9090sget90CHANGES;
+PROCEDURE DownloadItemData9090sset90CHANGES*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90CHANGES := v; RETURN v END DownloadItemData9090sset90CHANGES;
+PROCEDURE DownloadItemData9090sget90LICENSE90FILE*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90LICENSE90FILE END DownloadItemData9090sget90LICENSE90FILE;
+PROCEDURE DownloadItemData9090sset90LICENSE90FILE*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90LICENSE90FILE := v; RETURN v END DownloadItemData9090sset90LICENSE90FILE;
+PROCEDURE DownloadItemData9090sget90FILE*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90FILE END DownloadItemData9090sget90FILE;
+PROCEDURE DownloadItemData9090sset90FILE*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90FILE := v; RETURN v END DownloadItemData9090sset90FILE;
+PROCEDURE DownloadItemData9090sget90EXTRA90FILES*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90EXTRA90FILES END DownloadItemData9090sget90EXTRA90FILES;
+PROCEDURE DownloadItemData9090sset90EXTRA90FILES*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90EXTRA90FILES := v; RETURN v END DownloadItemData9090sset90EXTRA90FILES;
+PROCEDURE DownloadItemData9090sget90SIZE*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90SIZE END DownloadItemData9090sget90SIZE;
+PROCEDURE DownloadItemData9090sset90SIZE*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90SIZE := v; RETURN v END DownloadItemData9090sset90SIZE;
+PROCEDURE DownloadItemData9090sget90VALID90TIME*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME END DownloadItemData9090sget90VALID90TIME;
+PROCEDURE DownloadItemData9090sset90VALID90TIME*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME := v; RETURN v END DownloadItemData9090sset90VALID90TIME;
+PROCEDURE DownloadItemData9090sget90VALID90TIME90YEARS*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME90YEARS END DownloadItemData9090sget90VALID90TIME90YEARS;
+PROCEDURE DownloadItemData9090sset90VALID90TIME90YEARS*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME90YEARS := v; RETURN v END DownloadItemData9090sset90VALID90TIME90YEARS;
+PROCEDURE DownloadItemData9090sget90VALID90TIME90MONTHS*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME90MONTHS END DownloadItemData9090sget90VALID90TIME90MONTHS;
+PROCEDURE DownloadItemData9090sset90VALID90TIME90MONTHS*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME90MONTHS := v; RETURN v END DownloadItemData9090sset90VALID90TIME90MONTHS;
+PROCEDURE DownloadItemData9090sget90VALID90TIME90DAYS*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME90DAYS END DownloadItemData9090sget90VALID90TIME90DAYS;
+PROCEDURE DownloadItemData9090sset90VALID90TIME90DAYS*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME90DAYS := v; RETURN v END DownloadItemData9090sset90VALID90TIME90DAYS;
+PROCEDURE DownloadItemData9090sget90VALID90TIME90HOURS*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME90HOURS END DownloadItemData9090sget90VALID90TIME90HOURS;
+PROCEDURE DownloadItemData9090sset90VALID90TIME90HOURS*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME90HOURS := v; RETURN v END DownloadItemData9090sset90VALID90TIME90HOURS;
+PROCEDURE DownloadItemData9090sget90VALID90TIME90MINUTES*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME90MINUTES END DownloadItemData9090sget90VALID90TIME90MINUTES;
+PROCEDURE DownloadItemData9090sset90VALID90TIME90MINUTES*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME90MINUTES := v; RETURN v END DownloadItemData9090sset90VALID90TIME90MINUTES;
+PROCEDURE DownloadItemData9090sget90VALID90TIME90SECONDS*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90VALID90TIME90SECONDS END DownloadItemData9090sget90VALID90TIME90SECONDS;
+PROCEDURE DownloadItemData9090sset90VALID90TIME90SECONDS*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90VALID90TIME90SECONDS := v; RETURN v END DownloadItemData9090sset90VALID90TIME90SECONDS;
+PROCEDURE DownloadItemData9090sget90RETRIES*(): Object; BEGIN DownloadItemData9090clinit(); RETURN DownloadItemData9090sv90RETRIES END DownloadItemData9090sget90RETRIES;
+PROCEDURE DownloadItemData9090sset90RETRIES*(v: Object): Object; BEGIN DownloadItemData9090clinit(); DownloadItemData9090sv90RETRIES := v; RETURN v END DownloadItemData9090sset90RETRIES;
+PROCEDURE DownloadItemData9090clinit*();
+BEGIN
+    IF DownloadItemData9090sinit THEN RETURN END;
+    DownloadItemData9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90NAME := jr90str("DOWNLOADITEM_NAME");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90ID := jr90str("DOWNLOADITEM_ID");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90SYSTEM := jr90str("DOWNLOADITEM_SYSTEM");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90PLATFORM := jr90str("DOWNLOADITEM_PLATFORM");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90SPECIAL90NAME := jr90str("DOWNLOADITEM_SPECIAL_NAME");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VERSION := jr90str("DOWNLOADITEM_VERSION");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90CHANGES := jr90str("DOWNLOADITEM_CHANGES");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90LICENSE90FILE := jr90str("DOWNLOADITEM_LICENSE_FILE");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90FILE := jr90str("DOWNLOADITEM_FILE");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90EXTRA90FILES := jr90str("DOWNLOADITEM_EXTRA_FILES");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90SIZE := jr90str("DOWNLOADITEM_SIZE");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME := jr90str("DOWNLOADITEM_VALID_TIME");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME90YEARS := jr90str("DOWNLOADITEM_VALID_TIME_YEAR");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME90MONTHS := jr90str("DOWNLOADITEM_VALID_TIME_MONTH");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME90DAYS := jr90str("DOWNLOADITEM_VALID_TIME_DAY");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME90HOURS := jr90str("DOWNLOADITEM_VALID_TIME_HOUR");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME90MINUTES := jr90str("DOWNLOADITEM_VALID_TIME_MINUTES");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90VALID90TIME90SECONDS := jr90str("DOWNLOADITEM_VALID_TIME_SECONDS");
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090sv90RETRIES := jr90str("DOWNLOADITEM_RETRIES");
+    IF jr90exc # NIL THEN RETURN END;
+END DownloadItemData9090clinit;
+PROCEDURE DownloadItemData9090initFields*(this: DownloadItemData);
+BEGIN
+END DownloadItemData9090initFields;
+PROCEDURE DownloadItemData9090init9009090p*(this: DownloadItemData);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    DownloadItemData9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+END DownloadItemData9090init9009090p;
+PROCEDURE DownloadItemData9090new9009090p*(): Object;
+  VAR this: DownloadItemData;
+BEGIN
+    DownloadItemData9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    DownloadItemData9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END DownloadItemData9090new9009090p;
+

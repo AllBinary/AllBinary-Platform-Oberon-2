@@ -1,0 +1,71 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.log*)
+
+(*jclass LogFactory extends Object*)
+TYPE
+  LogFactory* = POINTER TO LogFactoryDesc;
+  LogFactoryDesc* = RECORD (ObjectDesc)
+  END;
+VAR
+  LogFactory9090sinit: BOOLEAN;
+  LogFactory9090sv90LOG*: Object;
+PROCEDURE LogFactory9090sget90LOG*(): Object; BEGIN LogFactory9090clinit(); RETURN LogFactory9090sv90LOG END LogFactory9090sget90LOG;
+PROCEDURE LogFactory9090sset90LOG*(v: Object): Object; BEGIN LogFactory9090clinit(); LogFactory9090sv90LOG := v; RETURN v END LogFactory9090sset90LOG;
+PROCEDURE LogFactory9090clinit*();
+BEGIN
+    IF LogFactory9090sinit THEN RETURN END;
+    LogFactory9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+    LogFactory9090sv90LOG := Log9090new9049090hTOTO(jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()), jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()));
+    IF jr90exc # NIL THEN RETURN END;
+END LogFactory9090clinit;
+PROCEDURE LogFactory9090initFields*(this: LogFactory);
+BEGIN
+END LogFactory9090initFields;
+PROCEDURE LogFactory9090init9009090p*(this: LogFactory);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    LogFactory9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+END LogFactory9090init9009090p;
+PROCEDURE LogFactory9090new9009090p*(): Object;
+  VAR this: LogFactory;
+BEGIN
+    LogFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    LogFactory9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END LogFactory9090new9009090p;
+PROCEDURE LogFactory9090s90getInstanceD9009090p*(): Object;
+  VAR
+    l90stringUtil: Object;
+    l90nullUtil: Object;
+BEGIN
+    LogFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        l90stringUtil := StringUtil9090s90getInstance9009090h();
+        IF jr90exc # NIL THEN RETURN NIL END;
+        l90nullUtil := NullUtil9090s90getInstance9009090h();
+        IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN Log9090new9049090hTOTO(jgetf90EMPTY90STRING9090cStringUtil(l90stringUtil), jgetf90NULL90OBJECT9090cNullUtil(l90nullUtil), jgetf90EMPTY90STRING9090cStringUtil(l90stringUtil), jgetf90NULL90OBJECT9090cNullUtil(l90nullUtil));
+    RETURN NIL;
+END LogFactory9090s90getInstanceD9009090p;
+PROCEDURE LogFactory9090s90getInstance9049090pTOTO*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object; l90exception: Object): Object;
+BEGIN
+    LogFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN Log9090new9049090hTOTO(l90specialMessage, l90anyType, l90functionName, l90exception);
+    RETURN NIL;
+END LogFactory9090s90getInstance9049090pTOTO;
+PROCEDURE LogFactory9090s90getInstanceF9039090pTOT*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object): Object;
+BEGIN
+    LogFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN LogFactory9090sget90LOG();
+    RETURN NIL;
+END LogFactory9090s90getInstanceF9039090pTOT;
+

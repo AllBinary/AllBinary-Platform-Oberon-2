@@ -1,0 +1,59 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary*)
+
+(*jclass J2MEUtil extends Object*)
+TYPE
+  J2MEUtil* = POINTER TO J2MEUtilDesc;
+  J2MEUtilDesc* = RECORD (ObjectDesc)
+  END;
+VAR
+  J2MEUtil9090sinit: BOOLEAN;
+PROCEDURE J2MEUtil9090clinit*();
+BEGIN
+    IF J2MEUtil9090sinit THEN RETURN END;
+    J2MEUtil9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+END J2MEUtil9090clinit;
+PROCEDURE J2MEUtil9090initFields*(this: J2MEUtil);
+BEGIN
+END J2MEUtil9090initFields;
+PROCEDURE J2MEUtil9090init9009090p*(this: J2MEUtil);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    J2MEUtil9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+END J2MEUtil9090init9009090p;
+PROCEDURE J2MEUtil9090new9009090p*(): Object;
+  VAR this: J2MEUtil;
+BEGIN
+    J2MEUtil9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    J2MEUtil9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END J2MEUtil9090new9009090p;
+PROCEDURE J2MEUtil9090s90isJ2ME9009090p*(): BOOLEAN;
+BEGIN
+    J2MEUtil9090clinit();
+    IF jr90exc # NIL THEN RETURN FALSE END;
+        RETURN TRUE;
+    RETURN FALSE;
+END J2MEUtil9090s90isJ2ME9009090p;
+PROCEDURE J2MEUtil9090s90isJ2SE9009090p*(): BOOLEAN;
+BEGIN
+    J2MEUtil9090clinit();
+    IF jr90exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END J2MEUtil9090s90isJ2SE9009090p;
+PROCEDURE J2MEUtil9090s90isHTML9009090p*(): BOOLEAN;
+BEGIN
+    J2MEUtil9090clinit();
+    IF jr90exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END J2MEUtil9090s90isHTML9009090p;
+

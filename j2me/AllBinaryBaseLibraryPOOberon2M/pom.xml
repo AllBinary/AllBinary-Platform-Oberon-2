@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMOberon2</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMOberon2</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryOberon2M</module>
+        <module>../TempBaseJavaLibraryOberon2M</module>
+        
+        <module>../../allbinary_src/LogOberon2M</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcOberon2M</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryOberon2M</module>
+
+        <module>../ExceptionHTMLJavaLibraryOberon2M</module>
+        <module>../J2MEExceptionLibraryOberon2M</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryOberon2M</module>
+        <module>../J2MEUtilJavaLibraryOberon2M</module>
+        <module>../J2MEColorJavaLibraryOberon2M</module>
+        <module>../EventJ2MELibraryOberon2M</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryOberon2M</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryOberon2M</module>-->
+        <module>../logging/LoggingNoneOberon2M</module>
+        <module>../logging/LoggingJ2MEAllOberon2M</module>
+        <module>../logging/LoggingJ2MEExceptionOberon2M</module>
+        <!--<module>../logging/LoggingAndroidAllOberon2M</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionOberon2M</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryOberon2M</module>
+        
+        <module>../lib/BaseMathLibraryOberon2M</module>
+        <module>../lib/BasicMathLibraryOberon2M</module>
+        
+        <module>../../allbinary_src/ThreadLibraryOberon2M</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryOberon2M</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryOberon2M</module>
+        <module>../time/TimeJavaLibraryOberon2M</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryOberon2M</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryOberon2M</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryOberon2M</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryOberon2M</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryOberon2M</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOOberon2M</module>
+
+        <module>../lib/TrigBaseLibraryOberon2M</module>
+
+    </modules>
+
+</project>
+

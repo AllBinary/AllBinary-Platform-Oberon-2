@@ -1,0 +1,208 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.communication.smtp.event*)
+
+(*jclass UserEmailEventNameData extends Object*)
+TYPE
+  UserEmailEventNameData* = POINTER TO UserEmailEventNameDataDesc;
+  UserEmailEventNameDataDesc* = RECORD (ObjectDesc)
+    f90eventNameId*: INTEGER;
+    f90eventHandlerName*: Object;
+  END;
+VAR
+  UserEmailEventNameData9090sinit: BOOLEAN;
+  UserEmailEventNameData9090sv90userNameEvenNameHashMap*: Object;
+  UserEmailEventNameData9090sv90nextId*: INTEGER;
+  UserEmailEventNameData9090sv90INSTALLER*: Object;
+  UserEmailEventNameData9090sv90EXCEPTION*: Object;
+  UserEmailEventNameData9090sv90LOGGEDEXCEPTION*: Object;
+  UserEmailEventNameData9090sv90ERROR*: Object;
+  UserEmailEventNameData9090sv90OUTOFMEMORY*: Object;
+  UserEmailEventNameData9090sv90ADMINGENERATINGSTATICPAGES*: Object;
+  UserEmailEventNameData9090sv90STOREERROROCCURRED*: Object;
+  UserEmailEventNameData9090sv90STOREOUTOFMEMORY*: Object;
+  UserEmailEventNameData9090sv90STORECREATED*: Object;
+  UserEmailEventNameData9090sv90STOREOPENED*: Object;
+  UserEmailEventNameData9090sv90STORECLOSED*: Object;
+  UserEmailEventNameData9090sv90STOREGENERATINGSTATICPAGES*: Object;
+  UserEmailEventNameData9090sv90PRODUCTISOUT*: Object;
+  UserEmailEventNameData9090sv90PRODUCTISAVAILABLE*: Object;
+  UserEmailEventNameData9090sv90PRODUCTISOLD*: Object;
+  UserEmailEventNameData9090sv90PRODUCTISONSALE*: Object;
+  UserEmailEventNameData9090sv90PRODUCTSALEISOVER*: Object;
+  UserEmailEventNameData9090sv90ORDERPREPROCESSING*: Object;
+  UserEmailEventNameData9090sv90ORDERPROCESSING*: Object;
+  UserEmailEventNameData9090sv90ORDERCANCELLED*: Object;
+  UserEmailEventNameData9090sv90ORDERPARTIALLYSHIPPED*: Object;
+  UserEmailEventNameData9090sv90ORDERSHIPPED*: Object;
+  UserEmailEventNameData9090sv90QUOTEREQUEST*: Object;
+  UserEmailEventNameData9090sv90NEWPASSWORD*: Object;
+PROCEDURE UserEmailEventNameData9090sget90userNameEvenNameHashMap*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90userNameEvenNameHashMap END UserEmailEventNameData9090sget90userNameEvenNameHashMap;
+PROCEDURE UserEmailEventNameData9090sset90userNameEvenNameHashMap*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90userNameEvenNameHashMap := v; RETURN v END UserEmailEventNameData9090sset90userNameEvenNameHashMap;
+PROCEDURE UserEmailEventNameData9090sget90nextId*(): INTEGER; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90nextId END UserEmailEventNameData9090sget90nextId;
+PROCEDURE UserEmailEventNameData9090sset90nextId*(v: INTEGER): INTEGER; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90nextId := v; RETURN v END UserEmailEventNameData9090sset90nextId;
+PROCEDURE UserEmailEventNameData9090sget90INSTALLER*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90INSTALLER END UserEmailEventNameData9090sget90INSTALLER;
+PROCEDURE UserEmailEventNameData9090sset90INSTALLER*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90INSTALLER := v; RETURN v END UserEmailEventNameData9090sset90INSTALLER;
+PROCEDURE UserEmailEventNameData9090sget90EXCEPTION*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90EXCEPTION END UserEmailEventNameData9090sget90EXCEPTION;
+PROCEDURE UserEmailEventNameData9090sset90EXCEPTION*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90EXCEPTION := v; RETURN v END UserEmailEventNameData9090sset90EXCEPTION;
+PROCEDURE UserEmailEventNameData9090sget90LOGGEDEXCEPTION*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90LOGGEDEXCEPTION END UserEmailEventNameData9090sget90LOGGEDEXCEPTION;
+PROCEDURE UserEmailEventNameData9090sset90LOGGEDEXCEPTION*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90LOGGEDEXCEPTION := v; RETURN v END UserEmailEventNameData9090sset90LOGGEDEXCEPTION;
+PROCEDURE UserEmailEventNameData9090sget90ERROR*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ERROR END UserEmailEventNameData9090sget90ERROR;
+PROCEDURE UserEmailEventNameData9090sset90ERROR*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ERROR := v; RETURN v END UserEmailEventNameData9090sset90ERROR;
+PROCEDURE UserEmailEventNameData9090sget90OUTOFMEMORY*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90OUTOFMEMORY END UserEmailEventNameData9090sget90OUTOFMEMORY;
+PROCEDURE UserEmailEventNameData9090sset90OUTOFMEMORY*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90OUTOFMEMORY := v; RETURN v END UserEmailEventNameData9090sset90OUTOFMEMORY;
+PROCEDURE UserEmailEventNameData9090sget90ADMINGENERATINGSTATICPAGES*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ADMINGENERATINGSTATICPAGES END UserEmailEventNameData9090sget90ADMINGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData9090sset90ADMINGENERATINGSTATICPAGES*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ADMINGENERATINGSTATICPAGES := v; RETURN v END UserEmailEventNameData9090sset90ADMINGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData9090sget90STOREERROROCCURRED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90STOREERROROCCURRED END UserEmailEventNameData9090sget90STOREERROROCCURRED;
+PROCEDURE UserEmailEventNameData9090sset90STOREERROROCCURRED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90STOREERROROCCURRED := v; RETURN v END UserEmailEventNameData9090sset90STOREERROROCCURRED;
+PROCEDURE UserEmailEventNameData9090sget90STOREOUTOFMEMORY*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90STOREOUTOFMEMORY END UserEmailEventNameData9090sget90STOREOUTOFMEMORY;
+PROCEDURE UserEmailEventNameData9090sset90STOREOUTOFMEMORY*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90STOREOUTOFMEMORY := v; RETURN v END UserEmailEventNameData9090sset90STOREOUTOFMEMORY;
+PROCEDURE UserEmailEventNameData9090sget90STORECREATED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90STORECREATED END UserEmailEventNameData9090sget90STORECREATED;
+PROCEDURE UserEmailEventNameData9090sset90STORECREATED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90STORECREATED := v; RETURN v END UserEmailEventNameData9090sset90STORECREATED;
+PROCEDURE UserEmailEventNameData9090sget90STOREOPENED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90STOREOPENED END UserEmailEventNameData9090sget90STOREOPENED;
+PROCEDURE UserEmailEventNameData9090sset90STOREOPENED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90STOREOPENED := v; RETURN v END UserEmailEventNameData9090sset90STOREOPENED;
+PROCEDURE UserEmailEventNameData9090sget90STORECLOSED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90STORECLOSED END UserEmailEventNameData9090sget90STORECLOSED;
+PROCEDURE UserEmailEventNameData9090sset90STORECLOSED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90STORECLOSED := v; RETURN v END UserEmailEventNameData9090sset90STORECLOSED;
+PROCEDURE UserEmailEventNameData9090sget90STOREGENERATINGSTATICPAGES*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90STOREGENERATINGSTATICPAGES END UserEmailEventNameData9090sget90STOREGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData9090sset90STOREGENERATINGSTATICPAGES*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90STOREGENERATINGSTATICPAGES := v; RETURN v END UserEmailEventNameData9090sset90STOREGENERATINGSTATICPAGES;
+PROCEDURE UserEmailEventNameData9090sget90PRODUCTISOUT*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90PRODUCTISOUT END UserEmailEventNameData9090sget90PRODUCTISOUT;
+PROCEDURE UserEmailEventNameData9090sset90PRODUCTISOUT*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90PRODUCTISOUT := v; RETURN v END UserEmailEventNameData9090sset90PRODUCTISOUT;
+PROCEDURE UserEmailEventNameData9090sget90PRODUCTISAVAILABLE*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90PRODUCTISAVAILABLE END UserEmailEventNameData9090sget90PRODUCTISAVAILABLE;
+PROCEDURE UserEmailEventNameData9090sset90PRODUCTISAVAILABLE*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90PRODUCTISAVAILABLE := v; RETURN v END UserEmailEventNameData9090sset90PRODUCTISAVAILABLE;
+PROCEDURE UserEmailEventNameData9090sget90PRODUCTISOLD*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90PRODUCTISOLD END UserEmailEventNameData9090sget90PRODUCTISOLD;
+PROCEDURE UserEmailEventNameData9090sset90PRODUCTISOLD*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90PRODUCTISOLD := v; RETURN v END UserEmailEventNameData9090sset90PRODUCTISOLD;
+PROCEDURE UserEmailEventNameData9090sget90PRODUCTISONSALE*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90PRODUCTISONSALE END UserEmailEventNameData9090sget90PRODUCTISONSALE;
+PROCEDURE UserEmailEventNameData9090sset90PRODUCTISONSALE*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90PRODUCTISONSALE := v; RETURN v END UserEmailEventNameData9090sset90PRODUCTISONSALE;
+PROCEDURE UserEmailEventNameData9090sget90PRODUCTSALEISOVER*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90PRODUCTSALEISOVER END UserEmailEventNameData9090sget90PRODUCTSALEISOVER;
+PROCEDURE UserEmailEventNameData9090sset90PRODUCTSALEISOVER*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90PRODUCTSALEISOVER := v; RETURN v END UserEmailEventNameData9090sset90PRODUCTSALEISOVER;
+PROCEDURE UserEmailEventNameData9090sget90ORDERPREPROCESSING*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ORDERPREPROCESSING END UserEmailEventNameData9090sget90ORDERPREPROCESSING;
+PROCEDURE UserEmailEventNameData9090sset90ORDERPREPROCESSING*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ORDERPREPROCESSING := v; RETURN v END UserEmailEventNameData9090sset90ORDERPREPROCESSING;
+PROCEDURE UserEmailEventNameData9090sget90ORDERPROCESSING*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ORDERPROCESSING END UserEmailEventNameData9090sget90ORDERPROCESSING;
+PROCEDURE UserEmailEventNameData9090sset90ORDERPROCESSING*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ORDERPROCESSING := v; RETURN v END UserEmailEventNameData9090sset90ORDERPROCESSING;
+PROCEDURE UserEmailEventNameData9090sget90ORDERCANCELLED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ORDERCANCELLED END UserEmailEventNameData9090sget90ORDERCANCELLED;
+PROCEDURE UserEmailEventNameData9090sset90ORDERCANCELLED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ORDERCANCELLED := v; RETURN v END UserEmailEventNameData9090sset90ORDERCANCELLED;
+PROCEDURE UserEmailEventNameData9090sget90ORDERPARTIALLYSHIPPED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ORDERPARTIALLYSHIPPED END UserEmailEventNameData9090sget90ORDERPARTIALLYSHIPPED;
+PROCEDURE UserEmailEventNameData9090sset90ORDERPARTIALLYSHIPPED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ORDERPARTIALLYSHIPPED := v; RETURN v END UserEmailEventNameData9090sset90ORDERPARTIALLYSHIPPED;
+PROCEDURE UserEmailEventNameData9090sget90ORDERSHIPPED*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90ORDERSHIPPED END UserEmailEventNameData9090sget90ORDERSHIPPED;
+PROCEDURE UserEmailEventNameData9090sset90ORDERSHIPPED*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90ORDERSHIPPED := v; RETURN v END UserEmailEventNameData9090sset90ORDERSHIPPED;
+PROCEDURE UserEmailEventNameData9090sget90QUOTEREQUEST*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90QUOTEREQUEST END UserEmailEventNameData9090sget90QUOTEREQUEST;
+PROCEDURE UserEmailEventNameData9090sset90QUOTEREQUEST*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90QUOTEREQUEST := v; RETURN v END UserEmailEventNameData9090sset90QUOTEREQUEST;
+PROCEDURE UserEmailEventNameData9090sget90NEWPASSWORD*(): Object; BEGIN UserEmailEventNameData9090clinit(); RETURN UserEmailEventNameData9090sv90NEWPASSWORD END UserEmailEventNameData9090sget90NEWPASSWORD;
+PROCEDURE UserEmailEventNameData9090sset90NEWPASSWORD*(v: Object): Object; BEGIN UserEmailEventNameData9090clinit(); UserEmailEventNameData9090sv90NEWPASSWORD := v; RETURN v END UserEmailEventNameData9090sset90NEWPASSWORD;
+PROCEDURE UserEmailEventNameData9090clinit*();
+BEGIN
+    IF UserEmailEventNameData9090sinit THEN RETURN END;
+    UserEmailEventNameData9090sinit := TRUE;
+    Object9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90userNameEvenNameHashMap := jm90createHashMap9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90nextId := 0;
+    UserEmailEventNameData9090sv90INSTALLER := UserEmailEventNameData9090new9019090hT(jr90str("Installer"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90EXCEPTION := UserEmailEventNameData9090new9019090hT(jr90str("Exception"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90LOGGEDEXCEPTION := UserEmailEventNameData9090new9019090hT(jr90str("Logged Exception"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ERROR := UserEmailEventNameData9090new9019090hT(jr90str("Error"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90OUTOFMEMORY := UserEmailEventNameData9090new9019090hT(jr90str("Out Of Memory Error"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ADMINGENERATINGSTATICPAGES := UserEmailEventNameData9090new9019090hT(jr90str("Admin Generating Static Pages"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90STOREERROROCCURRED := UserEmailEventNameData9090new9019090hT(jr90str("Store Error Occurred"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90STOREOUTOFMEMORY := UserEmailEventNameData9090new9019090hT(jr90str("Store Out Of Memory Error"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90STORECREATED := UserEmailEventNameData9090new9019090hT(jr90str("Store Created"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90STOREOPENED := UserEmailEventNameData9090new9019090hT(jr90str("Store Opened"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90STORECLOSED := UserEmailEventNameData9090new9019090hT(jr90str("Store Closed"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90STOREGENERATINGSTATICPAGES := UserEmailEventNameData9090new9019090hT(jr90str("Store Generating Static Pages"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90PRODUCTISOUT := UserEmailEventNameData9090new9019090hT(jr90str("Product Is Out"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90PRODUCTISAVAILABLE := UserEmailEventNameData9090new9019090hT(jr90str("Product Is Available"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90PRODUCTISOLD := UserEmailEventNameData9090new9019090hT(jr90str("Product Is Old"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90PRODUCTISONSALE := UserEmailEventNameData9090new9019090hT(jr90str("Product Is On Sale"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90PRODUCTSALEISOVER := UserEmailEventNameData9090new9019090hT(jr90str("Product Sale Is Over"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ORDERPREPROCESSING := UserEmailEventNameData9090new9019090hT(OrderHistoryData9090sget90PREPROCESSING());
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ORDERPROCESSING := UserEmailEventNameData9090new9019090hT(OrderHistoryData9090sget90PROCESSING());
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ORDERCANCELLED := UserEmailEventNameData9090new9019090hT(OrderHistoryData9090sget90CANCELLED());
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ORDERPARTIALLYSHIPPED := UserEmailEventNameData9090new9019090hT(OrderHistoryData9090sget90PARTIALLYSHIPPED());
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90ORDERSHIPPED := UserEmailEventNameData9090new9019090hT(OrderHistoryData9090sget90SHIPPED());
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90QUOTEREQUEST := UserEmailEventNameData9090new9019090hT(jr90str("Quote Request"));
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090sv90NEWPASSWORD := UserEmailEventNameData9090new9019090hT(jr90str("New Password"));
+    IF jr90exc # NIL THEN RETURN END;
+END UserEmailEventNameData9090clinit;
+PROCEDURE UserEmailEventNameData9090initFields*(this: UserEmailEventNameData);
+BEGIN
+END UserEmailEventNameData9090initFields;
+PROCEDURE UserEmailEventNameData9090init9019090pT*(this: UserEmailEventNameData; l90eventHandlerName: Object);
+BEGIN
+    Object9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    UserEmailEventNameData9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+        this.f90eventHandlerName := l90eventHandlerName;
+        UserEmailEventNameData9090u90initNextId9009090h(this);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90put9029090hTO9090cHashMap(UserEmailEventNameData9090sget90userNameEvenNameHashMap(), this.f90eventHandlerName, this);
+        IF jr90exc # NIL THEN RETURN END;
+END UserEmailEventNameData9090init9019090pT;
+PROCEDURE UserEmailEventNameData9090new9019090pT*(l90eventHandlerName: Object): Object;
+  VAR this: UserEmailEventNameData;
+BEGIN
+    UserEmailEventNameData9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    UserEmailEventNameData9090init9019090pT(this, l90eventHandlerName);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END UserEmailEventNameData9090new9019090pT;
+PROCEDURE (VAR this: UserEmailEventNameDataDesc) m90initNextId9009090p90rV*();
+BEGIN
+        this.f90eventNameId := UserEmailEventNameData9090sget90nextId();
+        IF jr90exc # NIL THEN RETURN END;
+        jr90setget(UserEmailEventNameData9090sget90nextId(), UserEmailEventNameData9090sget90nextId() + 1);
+        IF jr90exc # NIL THEN RETURN END;
+END m90initNextId9009090p90rV;
+PROCEDURE (VAR this: UserEmailEventNameDataDesc) m90isEvent9019090pT90rZ*(l90userEmailEventNameString: Object): BOOLEAN;
+BEGIN
+        RETURN jm90containsKey9019090hT9090cHashMap(UserEmailEventNameData9090sget90userNameEvenNameHashMap(), l90userEmailEventNameString);
+    RETURN FALSE;
+END m90isEvent9019090pT90rZ;
+PROCEDURE UserEmailEventNameData9090s90getInstance9019090pT*(l90userEmailEventNameString: Object): Object;
+  VAR
+    l90userEmailEventNameData: Object;
+BEGIN
+    UserEmailEventNameData9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        l90userEmailEventNameData := jcast90UserEmailEventNameData(jm90get9019090hT9090cHashMap(UserEmailEventNameData9090sget90userNameEvenNameHashMap(), l90userEmailEventNameString));
+        IF jr90exc # NIL THEN RETURN NIL END;
+        IF (l90userEmailEventNameData = NIL) THEN
+            jr90throw(Exception9090new9009090h());
+            IF jr90exc # NIL THEN RETURN NIL END;
+        ELSE
+            RETURN l90userEmailEventNameData;
+        END;
+        IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN NIL;
+END UserEmailEventNameData9090s90getInstance9019090pT;
+PROCEDURE (VAR this: UserEmailEventNameDataDesc) m90toString9009090p90rT*(): Object;
+BEGIN
+        RETURN this.f90eventHandlerName;
+    RETURN NIL;
+END m90toString9009090p90rT;
+

@@ -1,0 +1,227 @@
+(* Generated Code Do Not Modify *)
+(*jpackage org.allbinary.logic.system.os.android*)
+
+(*jclass AndroidOS extends GenericOperatingSystem*)
+TYPE
+  AndroidOS* = POINTER TO AndroidOSDesc;
+  AndroidOSDesc* = RECORD (GenericOperatingSystemDesc)
+    f90stringBuffer*: Object;
+    f90DEVICE90ID*: Object;
+    f90DEVICE90SOFTWARE90VERSION*: Object;
+    f90LINE90190NUMBER*: Object;
+    f90OUYA*: Object;
+  END;
+VAR
+  AndroidOS9090sinit: BOOLEAN;
+PROCEDURE AndroidOS9090clinit*();
+BEGIN
+    IF AndroidOS9090sinit THEN RETURN END;
+    AndroidOS9090sinit := TRUE;
+    GenericOperatingSystem9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+END AndroidOS9090clinit;
+PROCEDURE AndroidOS9090initFields*(this: AndroidOS);
+BEGIN
+    this.f90stringBuffer := StringMaker9090new9009090h();
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90DEVICE90ID := jr90str("DeviceId");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90DEVICE90SOFTWARE90VERSION := jr90str("DeviceSoftwareVersion");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90LINE90190NUMBER := jr90str("Line1Number");
+    IF jr90exc # NIL THEN RETURN END;
+    this.f90OUYA := jr90str("ouya");
+    IF jr90exc # NIL THEN RETURN END;
+END AndroidOS9090initFields;
+PROCEDURE AndroidOS9090init9009090p*(this: AndroidOS);
+  VAR
+    l90SDK90VERSION: INTEGER;
+    l90properties: Object;
+    l90commonStrings: Object;
+BEGIN
+    GenericOperatingSystem9090init9009090h(this);
+    IF jr90exc # NIL THEN RETURN END;
+    AndroidOS9090initFields(this);
+    IF jr90exc # NIL THEN RETURN END;
+        l90SDK90VERSION := jm90getVersion9009090h9090cAndroidInfoFactory(AndroidInfoFactory9090s90getInstance9009090h());
+        IF jr90exc # NIL THEN RETURN END;
+        IF (l90SDK90VERSION > 10) THEN
+            this.f90scalable := TRUE;
+        END;
+        IF jr90exc # NIL THEN RETURN END;
+        l90properties := AndroidSystemProperties9090s90getInstance9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        l90commonStrings := CommonSeps9090s90getInstance9009090h();
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, this.f90DEVICE90ID);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getDeviceId9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, this.f90DEVICE90SOFTWARE90VERSION);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getDeviceSoftwareVersion9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, this.f90LINE90190NUMBER);
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getLine1Number9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("NetworkCountryIso"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getNetworkCountryIso9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("NetworkOperator"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getNetworkOperator9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("NetworkOperatorName"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getNetworkOperatorName9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("NetworkType"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90appendint9019090hI9090cStringMaker(this.f90stringBuffer, jm90getNetworkType9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("PhoneType"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90appendint9019090hI9090cStringMaker(this.f90stringBuffer, jm90getPhoneType9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("SimCountryIso"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getSimCountryIso9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("SimOperator"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getSimOperator9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("SimOperatorName"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getSimOperatorName9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("SimSerialNumber"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getSimSerialNumber9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("SubscriberId"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getSubscriberId9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("VoiceMailAlphaTag"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getVoiceMailAlphaTag9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jr90str("VoiceMailNumber"));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90EQUALS9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jm90getVoiceMailNumber9009090h9090cAndroidSystemProperties(l90properties));
+        IF jr90exc # NIL THEN RETURN END;
+        jm90append9019090hT9090cStringMaker(this.f90stringBuffer, jgetf90SPACE9090cCommonSeps(l90commonStrings));
+        IF jr90exc # NIL THEN RETURN END;
+END AndroidOS9090init9009090p;
+PROCEDURE AndroidOS9090new9009090p*(): Object;
+  VAR this: AndroidOS;
+BEGIN
+    AndroidOS9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+    NEW(this); this.jself := this;
+    AndroidOS9090init9009090p(this);
+    IF jr90exc # NIL THEN RETURN NIL END;
+    RETURN this;
+END AndroidOS9090new9009090p;
+PROCEDURE (VAR this: AndroidOSDesc) m90isOverScan9009090p90rZ*(): BOOLEAN;
+  VAR
+    l90properties: Object;
+BEGIN
+        l90properties := AndroidSystemProperties9090s90getInstance9009090h();
+        IF jr90exc # NIL THEN RETURN FALSE END;
+        IF (jm90indexOf9019090hT9090cString(jm90toLowerCase9009090h9090cString(jm90getDevice9009090h9090cAndroidSystemProperties(l90properties)), this.f90OUYA) >= 0) THEN
+            RETURN TRUE;
+        END;
+        IF jr90exc # NIL THEN RETURN FALSE END;
+        RETURN FALSE;
+    RETURN FALSE;
+END m90isOverScan9009090p90rZ;
+PROCEDURE (VAR this: AndroidOSDesc) m90getOverScanXPercent9009090p90rI*(): INTEGER;
+BEGIN
+        RETURN 90;
+    RETURN 0;
+END m90getOverScanXPercent9009090p90rI;
+PROCEDURE (VAR this: AndroidOSDesc) m90getOverScanYPercent9009090p90rI*(): INTEGER;
+BEGIN
+        RETURN 90;
+    RETURN 0;
+END m90getOverScanYPercent9009090p90rI;
+PROCEDURE (VAR this: AndroidOSDesc) m90toString9009090p90rT*(): Object;
+  VAR
+    l90osBuffer: Object;
+BEGIN
+        l90osBuffer := StringMaker9090new9009090h();
+        IF jr90exc # NIL THEN RETURN NIL END;
+        jm90append9019090hT9090cStringMaker(l90osBuffer, AndroidOS9090super90toString9009090h(this.jself));
+        IF jr90exc # NIL THEN RETURN NIL END;
+        jm90append9019090hT9090cStringMaker(l90osBuffer, jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h()));
+        IF jr90exc # NIL THEN RETURN NIL END;
+        jm90append9019090hT9090cStringMaker(l90osBuffer, jr90strx("Other System Info: \n"));
+        IF jr90exc # NIL THEN RETURN NIL END;
+        jm90append9019090hT9090cStringMaker(l90osBuffer, jm90toString9009090h9090cStringMaker(this.f90stringBuffer));
+        IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN jm90toString9009090h9090cStringMaker(l90osBuffer);
+    RETURN NIL;
+END m90toString9009090p90rT;
+
