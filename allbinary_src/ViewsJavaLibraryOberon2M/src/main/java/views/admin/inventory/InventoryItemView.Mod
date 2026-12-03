@@ -173,7 +173,7 @@ PROCEDURE (VAR this: InventoryItemViewDesc) m90view9009090p90rT*(): Object;
             jretv := InventoryItemView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N78803;
 BEGIN
-        jtbrk90N78803 := FALSE; jtcont90N78803 := FALSE;
+        jtbrk90N78803 := FALSE; jtcont90N78803 := FALSE; jres90N78803 := NIL;
         jtry90N78803(); jres90N78803 := jr90takeExc();
         IF jres90N78803 # NIL THEN
             jexc90N78803 := jr90excObj(jres90N78803);

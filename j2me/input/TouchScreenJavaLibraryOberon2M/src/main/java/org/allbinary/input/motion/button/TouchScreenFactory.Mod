@@ -52,7 +52,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     TouchScreenFactory9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N67848 := FALSE; jtcont90N67848 := FALSE;
+        jtbrk90N67848 := FALSE; jtcont90N67848 := FALSE; jres90N67848 := NIL;
         jtry90N67848(); jres90N67848 := jr90takeExc();
         IF jres90N67848 # NIL THEN
             jexc90N67848 := jr90excObj(jres90N67848);

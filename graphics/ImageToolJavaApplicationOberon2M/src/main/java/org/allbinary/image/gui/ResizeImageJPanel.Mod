@@ -236,11 +236,11 @@ PROCEDURE (VAR this: ResizeImageJPanel901Desc) m90run9009090p90rV*();
     l90imagePersistanceUtil: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N74183: Object;
-    jexc90N74183: Object;
-    jtbrk90N74183: BOOLEAN;
-    jtcont90N74183: BOOLEAN;
-  PROCEDURE jtry90N74183();
+    jres90N741995: Object;
+    jexc90N741995: Object;
+    jtbrk90N741995: BOOLEAN;
+    jtcont90N741995: BOOLEAN;
+  PROCEDURE jtry90N741995();
   BEGIN
                     l90imageUtil := ImageUtil9090s90getInstance9009090h();
                     IF jr90exc # NIL THEN RETURN END;
@@ -290,21 +290,21 @@ PROCEDURE (VAR this: ResizeImageJPanel901Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90repaint9009090h(jm90getParent9009090h(this.f90jouter90ResizeImageJPanel901));
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74183;
+  END jtry90N741995;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N74183 := FALSE; jtcont90N74183 := FALSE;
-                jtry90N74183(); jres90N74183 := jr90takeExc();
-                IF jres90N74183 # NIL THEN
-                    jexc90N74183 := jr90excObj(jres90N74183);
+                jtbrk90N741995 := FALSE; jtcont90N741995 := FALSE; jres90N741995 := NIL;
+                jtry90N741995(); jres90N741995 := jr90takeExc();
+                IF jres90N741995 # NIL THEN
+                    jexc90N741995 := jr90excObj(jres90N741995);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N74183) THEN
-                        l90e := jexc90N74183;
+                    IF jisa90Exception(jexc90N741995) THEN
+                        l90e := jexc90N741995;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(ResizeImageJPanel9019090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(ResizeImageJPanel9019090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N74183);
+                        jr90throw(jres90N741995);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;
@@ -344,11 +344,11 @@ PROCEDURE (VAR this: ResizeImageJPanel902Desc) m90run9009090p90rV*();
     l90bufferedImage: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N75656: Object;
-    jexc90N75656: Object;
-    jtbrk90N75656: BOOLEAN;
-    jtcont90N75656: BOOLEAN;
-  PROCEDURE jtry90N75656();
+    jres90N75668: Object;
+    jexc90N75668: Object;
+    jtbrk90N75668: BOOLEAN;
+    jtcont90N75668: BOOLEAN;
+  PROCEDURE jtry90N75668();
   BEGIN
                     l90imageProcessorInput := jm90getImageProcessorInput9009090h(this.f90jouter90ResizeImageJPanel902);
                     IF jr90exc # NIL THEN RETURN END;
@@ -370,21 +370,21 @@ PROCEDURE (VAR this: ResizeImageJPanel902Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90repaint9009090h(jm90getParent9009090h(this.f90jouter90ResizeImageJPanel902));
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75656;
+  END jtry90N75668;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N75656 := FALSE; jtcont90N75656 := FALSE;
-                jtry90N75656(); jres90N75656 := jr90takeExc();
-                IF jres90N75656 # NIL THEN
-                    jexc90N75656 := jr90excObj(jres90N75656);
+                jtbrk90N75668 := FALSE; jtcont90N75668 := FALSE; jres90N75668 := NIL;
+                jtry90N75668(); jres90N75668 := jr90takeExc();
+                IF jres90N75668 # NIL THEN
+                    jexc90N75668 := jr90excObj(jres90N75668);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N75656) THEN
-                        l90e := jexc90N75656;
+                    IF jisa90Exception(jexc90N75668) THEN
+                        l90e := jexc90N75668;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(ResizeImageJPanel9029090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(ResizeImageJPanel9029090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N75656);
+                        jr90throw(jres90N75668);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;
@@ -424,11 +424,11 @@ PROCEDURE (VAR this: ResizeImageJPanel903Desc) m90run9009090p90rV*();
     l90bufferedImage: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N76355: Object;
-    jexc90N76355: Object;
-    jtbrk90N76355: BOOLEAN;
-    jtcont90N76355: BOOLEAN;
-  PROCEDURE jtry90N76355();
+    jres90N76367: Object;
+    jexc90N76367: Object;
+    jtbrk90N76367: BOOLEAN;
+    jtcont90N76367: BOOLEAN;
+  PROCEDURE jtry90N76367();
   BEGIN
                     l90imageProcessorInput := jm90getImageProcessorInput9009090h(this.f90jouter90ResizeImageJPanel903);
                     IF jr90exc # NIL THEN RETURN END;
@@ -450,21 +450,21 @@ PROCEDURE (VAR this: ResizeImageJPanel903Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90repaint9009090h(jm90getParent9009090h(this.f90jouter90ResizeImageJPanel903));
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N76355;
+  END jtry90N76367;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N76355 := FALSE; jtcont90N76355 := FALSE;
-                jtry90N76355(); jres90N76355 := jr90takeExc();
-                IF jres90N76355 # NIL THEN
-                    jexc90N76355 := jr90excObj(jres90N76355);
+                jtbrk90N76367 := FALSE; jtcont90N76367 := FALSE; jres90N76367 := NIL;
+                jtry90N76367(); jres90N76367 := jr90takeExc();
+                IF jres90N76367 # NIL THEN
+                    jexc90N76367 := jr90excObj(jres90N76367);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N76355) THEN
-                        l90e := jexc90N76355;
+                    IF jisa90Exception(jexc90N76367) THEN
+                        l90e := jexc90N76367;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(ResizeImageJPanel9039090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(ResizeImageJPanel9039090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N76355);
+                        jr90throw(jres90N76367);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;
@@ -504,11 +504,11 @@ PROCEDURE (VAR this: ResizeImageJPanel904Desc) m90run9009090p90rV*();
     l90bufferedImage: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N770990: Object;
-    jexc90N770990: Object;
-    jtbrk90N770990: BOOLEAN;
-    jtcont90N770990: BOOLEAN;
-  PROCEDURE jtry90N770990();
+    jres90N77102: Object;
+    jexc90N77102: Object;
+    jtbrk90N77102: BOOLEAN;
+    jtcont90N77102: BOOLEAN;
+  PROCEDURE jtry90N77102();
   BEGIN
                     l90imageProcessorInput := jm90getImageProcessorInput9009090h(this.f90jouter90ResizeImageJPanel904);
                     IF jr90exc # NIL THEN RETURN END;
@@ -530,21 +530,21 @@ PROCEDURE (VAR this: ResizeImageJPanel904Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90repaint9009090h(jm90getParent9009090h(this.f90jouter90ResizeImageJPanel904));
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N770990;
+  END jtry90N77102;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N770990 := FALSE; jtcont90N770990 := FALSE;
-                jtry90N770990(); jres90N770990 := jr90takeExc();
-                IF jres90N770990 # NIL THEN
-                    jexc90N770990 := jr90excObj(jres90N770990);
+                jtbrk90N77102 := FALSE; jtcont90N77102 := FALSE; jres90N77102 := NIL;
+                jtry90N77102(); jres90N77102 := jr90takeExc();
+                IF jres90N77102 # NIL THEN
+                    jexc90N77102 := jr90excObj(jres90N77102);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N770990) THEN
-                        l90e := jexc90N770990;
+                    IF jisa90Exception(jexc90N77102) THEN
+                        l90e := jexc90N77102;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(ResizeImageJPanel9049090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(ResizeImageJPanel9049090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N770990);
+                        jr90throw(jres90N77102);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;

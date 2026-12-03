@@ -68,7 +68,7 @@ PROCEDURE (VAR this: ShowVirtualKeyboardRunnableDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N677199;
 BEGIN
-        jtbrk90N677199 := FALSE; jtcont90N677199 := FALSE;
+        jtbrk90N677199 := FALSE; jtcont90N677199 := FALSE; jres90N677199 := NIL;
         jtry90N677199(); jres90N677199 := jr90takeExc();
         IF jres90N677199 # NIL THEN
             jexc90N677199 := jr90excObj(jres90N677199);

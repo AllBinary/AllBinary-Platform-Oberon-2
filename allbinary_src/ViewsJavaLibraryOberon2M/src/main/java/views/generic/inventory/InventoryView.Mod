@@ -92,7 +92,7 @@ PROCEDURE (VAR this: InventoryViewDesc) m90toXmlNode9019090pO90rO*(l90document: 
             jretv := l90inventoryNode; jret := TRUE; RETURN;
   END jtry90N77406;
 BEGIN
-        jtbrk90N77406 := FALSE; jtcont90N77406 := FALSE;
+        jtbrk90N77406 := FALSE; jtcont90N77406 := FALSE; jres90N77406 := NIL;
         jtry90N77406(); jres90N77406 := jr90takeExc();
         IF jres90N77406 # NIL THEN
             jexc90N77406 := jr90excObj(jres90N77406);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: InventoryViewDesc) m90view9009090p90rT*(): Object;
             jretv := InventoryView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N78487;
 BEGIN
-        jtbrk90N78487 := FALSE; jtcont90N78487 := FALSE;
+        jtbrk90N78487 := FALSE; jtcont90N78487 := FALSE; jres90N78487 := NIL;
         jtry90N78487(); jres90N78487 := jr90takeExc();
         IF jres90N78487 # NIL THEN
             jexc90N78487 := jr90excObj(jres90N78487);

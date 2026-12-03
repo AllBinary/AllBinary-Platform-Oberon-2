@@ -74,7 +74,7 @@ PROCEDURE (VAR this: PartnerIdentifierFileUtilDesc) m90get9009090p90rT*(): Objec
             jretv := l90partnerString; jret := TRUE; RETURN;
   END jtry90N689907;
 BEGIN
-        jtbrk90N689907 := FALSE; jtcont90N689907 := FALSE;
+        jtbrk90N689907 := FALSE; jtcont90N689907 := FALSE; jres90N689907 := NIL;
         jtry90N689907(); jres90N689907 := jr90takeExc();
         IF jres90N689907 # NIL THEN
             jexc90N689907 := jr90excObj(jres90N689907);

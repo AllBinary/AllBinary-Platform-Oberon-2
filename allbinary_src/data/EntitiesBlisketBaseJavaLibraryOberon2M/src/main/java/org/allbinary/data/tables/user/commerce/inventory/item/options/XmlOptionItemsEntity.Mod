@@ -64,7 +64,7 @@ PROCEDURE (VAR this: XmlOptionItemsEntityDesc) m90insert9019090pO90rV*(l90values
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72654;
 BEGIN
-        jtbrk90N72654 := FALSE; jtcont90N72654 := FALSE;
+        jtbrk90N72654 := FALSE; jtcont90N72654 := FALSE; jres90N72654 := NIL;
         jtry90N72654(); jres90N72654 := jr90takeExc();
         IF jres90N72654 # NIL THEN
             jexc90N72654 := jr90excObj(jres90N72654);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: XmlOptionItemsEntityDesc) m90delete9019090pT90rV*(l90value:
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73011;
 BEGIN
-        jtbrk90N73011 := FALSE; jtcont90N73011 := FALSE;
+        jtbrk90N73011 := FALSE; jtcont90N73011 := FALSE; jres90N73011 := NIL;
         jtry90N73011(); jres90N73011 := jr90takeExc();
         IF jres90N73011 # NIL THEN
             jexc90N73011 := jr90excObj(jres90N73011);

@@ -71,7 +71,7 @@ PROCEDURE (VAR this: NumberStringHudFactoryDesc) m90createHud9009090p90rO*(): Ob
             jretv := NumberStringHud9090new9069090hTIIIIO(jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), 9, jgetf90ABSOLUTE9090cBasicHudFactory(BasicHudFactory9090s90getInstance9009090h()), 1, 0, jgetf90NULL90COLOR9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h())); jret := TRUE; RETURN;
   END jtry90N699566;
 BEGIN
-        jtbrk90N699566 := FALSE; jtcont90N699566 := FALSE;
+        jtbrk90N699566 := FALSE; jtcont90N699566 := FALSE; jres90N699566 := NIL;
         jtry90N699566(); jres90N699566 := jr90takeExc();
         IF jres90N699566 # NIL THEN
             jexc90N699566 := jr90excObj(jres90N699566);

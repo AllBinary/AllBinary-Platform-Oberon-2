@@ -72,7 +72,7 @@ PROCEDURE (VAR this: WorkFlowWrapperDesc) m90getName9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N6997499;
 BEGIN
-        jtbrk90N6997499 := FALSE; jtcont90N6997499 := FALSE;
+        jtbrk90N6997499 := FALSE; jtcont90N6997499 := FALSE; jres90N6997499 := NIL;
         jtry90N6997499(); jres90N6997499 := jr90takeExc();
         IF jres90N6997499 # NIL THEN
             jexc90N6997499 := jr90excObj(jres90N6997499);
@@ -121,7 +121,7 @@ PROCEDURE (VAR this: WorkFlowWrapperDesc) m90getStoreName9009090p90rT*(): Object
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N701995;
 BEGIN
-        jtbrk90N701995 := FALSE; jtcont90N701995 := FALSE;
+        jtbrk90N701995 := FALSE; jtcont90N701995 := FALSE; jres90N701995 := NIL;
         jtry90N701995(); jres90N701995 := jr90takeExc();
         IF jres90N701995 # NIL THEN
             jexc90N701995 := jr90excObj(jres90N701995);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: WorkFlowWrapperDesc) m90process9009090p90rO*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70641;
 BEGIN
-        jtbrk90N70641 := FALSE; jtcont90N70641 := FALSE;
+        jtbrk90N70641 := FALSE; jtcont90N70641 := FALSE; jres90N70641 := NIL;
         jtry90N70641(); jres90N70641 := jr90takeExc();
         IF jres90N70641 # NIL THEN
             jexc90N70641 := jr90excObj(jres90N70641);

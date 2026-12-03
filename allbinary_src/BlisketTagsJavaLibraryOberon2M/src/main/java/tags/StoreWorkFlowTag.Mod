@@ -79,7 +79,7 @@ PROCEDURE (VAR this: StoreWorkFlowTagDesc) m90process9009090p90rI*(): INTEGER;
             jretv := jm90intValue9009090h9090cInteger(l90result); jret := TRUE; RETURN;
   END jtry90N70514;
 BEGIN
-        jtbrk90N70514 := FALSE; jtcont90N70514 := FALSE;
+        jtbrk90N70514 := FALSE; jtcont90N70514 := FALSE; jres90N70514 := NIL;
         jtry90N70514(); jres90N70514 := jr90takeExc();
         IF jres90N70514 # NIL THEN
             jexc90N70514 := jr90excObj(jres90N70514);
@@ -123,7 +123,7 @@ PROCEDURE (VAR this: StoreWorkFlowTagDesc) m90doStartTag9009090p90rI*(): INTEGER
             jretv := StoreWorkFlowTag9090u90process9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N71078;
 BEGIN
-        jtbrk90N71078 := FALSE; jtcont90N71078 := FALSE;
+        jtbrk90N71078 := FALSE; jtcont90N71078 := FALSE; jres90N71078 := NIL;
         jtry90N71078(); jres90N71078 := jr90takeExc();
         IF jres90N71078 # NIL THEN
             jexc90N71078 := jr90excObj(jres90N71078);

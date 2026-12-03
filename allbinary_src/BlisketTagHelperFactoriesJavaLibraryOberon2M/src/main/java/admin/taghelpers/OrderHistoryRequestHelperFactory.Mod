@@ -52,7 +52,7 @@ PROCEDURE (VAR this: OrderHistoryRequestHelperFactoryDesc) m90getInstance9029090
             jretv := OrderHistoryRequestHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699026;
 BEGIN
-        jtbrk90N699026 := FALSE; jtcont90N699026 := FALSE;
+        jtbrk90N699026 := FALSE; jtcont90N699026 := FALSE; jres90N699026 := NIL;
         jtry90N699026(); jres90N699026 := jr90takeExc();
         IF jres90N699026 # NIL THEN
             jexc90N699026 := jr90excObj(jres90N699026);

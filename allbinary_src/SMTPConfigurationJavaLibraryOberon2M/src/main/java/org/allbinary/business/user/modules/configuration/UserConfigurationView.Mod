@@ -69,24 +69,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UserConfigurationView9090new9019090pO;
-PROCEDURE UserConfigurationView9090init9019090pO*(this: UserConfigurationView; l90userConfigurationInterface: Object);
+PROCEDURE UserConfigurationView9090init90b9019090pO*(this: UserConfigurationView; l90userConfigurationInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     UserConfigurationView9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90userConfigurationInterface := l90userConfigurationInterface;
-END UserConfigurationView9090init9019090pO;
-PROCEDURE UserConfigurationView9090new9019090pO*(l90userConfigurationInterface: Object): Object;
+END UserConfigurationView9090init90b9019090pO;
+PROCEDURE UserConfigurationView9090new90b9019090pO*(l90userConfigurationInterface: Object): Object;
   VAR this: UserConfigurationView;
 BEGIN
     UserConfigurationView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UserConfigurationView9090init9019090pO(this, l90userConfigurationInterface);
+    UserConfigurationView9090init90b9019090pO(this, l90userConfigurationInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END UserConfigurationView9090new9019090pO;
+END UserConfigurationView9090new90b9019090pO;
 PROCEDURE (VAR this: UserConfigurationViewDesc) m90getUserConfigurationInterface9009090p90rO*(): Object;
 BEGIN
         RETURN this.f90userConfigurationInterface;

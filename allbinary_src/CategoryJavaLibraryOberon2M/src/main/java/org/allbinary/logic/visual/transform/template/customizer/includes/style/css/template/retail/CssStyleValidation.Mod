@@ -60,7 +60,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CssStyleValidation9090new9019090pO;
-PROCEDURE CssStyleValidation9090init9019090pO*(this: CssStyleValidation; l90hashMap: Object);
+PROCEDURE CssStyleValidation9090init90b9019090pO*(this: CssStyleValidation; l90hashMap: Object);
 BEGIN
     Validation9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -68,17 +68,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90cssStyleElementVector := StylesValidationFactory9090s90getInstance9019090hO(l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
-END CssStyleValidation9090init9019090pO;
-PROCEDURE CssStyleValidation9090new9019090pO*(l90hashMap: Object): Object;
+END CssStyleValidation9090init90b9019090pO;
+PROCEDURE CssStyleValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: CssStyleValidation;
 BEGIN
     CssStyleValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CssStyleValidation9090init9019090pO(this, l90hashMap);
+    CssStyleValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CssStyleValidation9090new9019090pO;
+END CssStyleValidation9090new90b9019090pO;
 PROCEDURE (VAR this: CssStyleValidationDesc) m90isValid9009090p90rO*(): Object;
   VAR
     l90isValid: Object;
@@ -122,7 +122,7 @@ PROCEDURE (VAR this: CssStyleValidationDesc) m90isValid9009090p90rO*(): Object;
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N72576;
 BEGIN
-        jtbrk90N72576 := FALSE; jtcont90N72576 := FALSE;
+        jtbrk90N72576 := FALSE; jtcont90N72576 := FALSE; jres90N72576 := NIL;
         jtry90N72576(); jres90N72576 := jr90takeExc();
         IF jres90N72576 # NIL THEN
             jexc90N72576 := jr90excObj(jres90N72576);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: CssStyleValidationDesc) m90validationInfo9009090p90rT*(): O
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N733599;
 BEGIN
-        jtbrk90N733599 := FALSE; jtcont90N733599 := FALSE;
+        jtbrk90N733599 := FALSE; jtcont90N733599 := FALSE; jres90N733599 := NIL;
         jtry90N733599(); jres90N733599 := jr90takeExc();
         IF jres90N733599 # NIL THEN
             jexc90N733599 := jr90excObj(jres90N733599);

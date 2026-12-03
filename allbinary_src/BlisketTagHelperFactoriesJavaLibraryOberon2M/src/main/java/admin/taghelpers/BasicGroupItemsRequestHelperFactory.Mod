@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BasicGroupItemsRequestHelperFactoryDesc) m90getInstance9029
             jretv := BasicGroupItemsRequestHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699317;
 BEGIN
-        jtbrk90N699317 := FALSE; jtcont90N699317 := FALSE;
+        jtbrk90N699317 := FALSE; jtcont90N699317 := FALSE; jres90N699317 := NIL;
         jtry90N699317(); jres90N699317 := jr90takeExc();
         IF jres90N699317 # NIL THEN
             jexc90N699317 := jr90excObj(jres90N699317);

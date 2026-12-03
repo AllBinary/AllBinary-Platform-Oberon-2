@@ -64,7 +64,7 @@ PROCEDURE (VAR this: LastKeyAIVisitorDesc) m90visit9019090pO90rO*(l90anyType: Ob
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N6991994;
 BEGIN
-        jtbrk90N6991994 := FALSE; jtcont90N6991994 := FALSE;
+        jtbrk90N6991994 := FALSE; jtcont90N6991994 := FALSE; jres90N6991994 := NIL;
         jtry90N6991994(); jres90N6991994 := jr90takeExc();
         IF jres90N6991994 # NIL THEN
             jexc90N6991994 := jr90excObj(jres90N6991994);

@@ -116,7 +116,7 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m90processInputList9009090p90r
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N8399990;
 BEGIN
-        jtbrk90N8399990 := FALSE; jtcont90N8399990 := FALSE;
+        jtbrk90N8399990 := FALSE; jtcont90N8399990 := FALSE; jres90N8399990 := NIL;
         jtry90N8399990(); jres90N8399990 := jr90takeExc();
         IF jres90N8399990 # NIL THEN
             jexc90N8399990 := jr90excObj(jres90N8399990);

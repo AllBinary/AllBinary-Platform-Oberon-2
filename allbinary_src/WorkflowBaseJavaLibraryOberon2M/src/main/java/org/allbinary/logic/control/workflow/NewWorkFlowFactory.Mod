@@ -83,7 +83,7 @@ PROCEDURE (VAR this: NewWorkFlowFactoryDesc) m90getInstance9039090pOOO90rO*(l90a
             jretv := jcast90WorkFlowInterface(WorkFlowWrapper9090new9019090hO(l90anyType)); jret := TRUE; RETURN;
   END jtry90N70541;
 BEGIN
-        jtbrk90N70541 := FALSE; jtcont90N70541 := FALSE;
+        jtbrk90N70541 := FALSE; jtcont90N70541 := FALSE; jres90N70541 := NIL;
         jtry90N70541(); jres90N70541 := jr90takeExc();
         IF jres90N70541 # NIL THEN
             jexc90N70541 := jr90excObj(jres90N70541);
@@ -146,7 +146,7 @@ PROCEDURE (VAR this: NewWorkFlowFactoryDesc) m90getInstance9029090pOT90rO*(l90ab
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N716499;
 BEGIN
-        jtbrk90N716499 := FALSE; jtcont90N716499 := FALSE;
+        jtbrk90N716499 := FALSE; jtcont90N716499 := FALSE; jres90N716499 := NIL;
         jtry90N716499(); jres90N716499 := jr90takeExc();
         IF jres90N716499 # NIL THEN
             jexc90N716499 := jr90excObj(jres90N716499);

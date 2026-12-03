@@ -83,7 +83,7 @@ PROCEDURE (VAR this: PaymentGatewaysViewDesc) m90toXmlNode9019090pO90rO*(l90docu
             jretv := l90paymentGatewaysNode; jret := TRUE; RETURN;
   END jtry90N729963;
 BEGIN
-        jtbrk90N729963 := FALSE; jtcont90N729963 := FALSE;
+        jtbrk90N729963 := FALSE; jtcont90N729963 := FALSE; jres90N729963 := NIL;
         jtry90N729963(); jres90N729963 := jr90takeExc();
         IF jres90N729963 # NIL THEN
             jexc90N729963 := jr90excObj(jres90N729963);
@@ -128,7 +128,7 @@ PROCEDURE (VAR this: PaymentGatewaysViewDesc) m90view9009090p90rT*(): Object;
             jretv := PaymentGatewaysView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N73825;
 BEGIN
-        jtbrk90N73825 := FALSE; jtcont90N73825 := FALSE;
+        jtbrk90N73825 := FALSE; jtcont90N73825 := FALSE; jres90N73825 := NIL;
         jtry90N73825(); jres90N73825 := jr90takeExc();
         IF jres90N73825 # NIL THEN
             jexc90N73825 := jr90excObj(jres90N73825);

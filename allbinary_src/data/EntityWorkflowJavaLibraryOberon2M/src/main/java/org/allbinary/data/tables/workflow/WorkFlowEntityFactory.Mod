@@ -65,7 +65,7 @@ PROCEDURE (VAR this: WorkFlowEntityFactoryDesc) m90create29009090p90rO*(): Objec
             jretv := WorkFlowEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71508;
 BEGIN
-        jtbrk90N71508 := FALSE; jtcont90N71508 := FALSE;
+        jtbrk90N71508 := FALSE; jtcont90N71508 := FALSE; jres90N71508 := NIL;
         jtry90N71508(); jres90N71508 := jr90takeExc();
         IF jres90N71508 # NIL THEN
             jexc90N71508 := jr90excObj(jres90N71508);

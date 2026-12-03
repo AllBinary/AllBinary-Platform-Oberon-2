@@ -43,7 +43,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         GraphicsException9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N67677 := FALSE; jtcont90N67677 := FALSE;
+        jtbrk90N67677 := FALSE; jtcont90N67677 := FALSE; jres90N67677 := NIL;
         jtry90N67677(); jres90N67677 := jr90takeExc();
         IF jres90N67677 # NIL THEN
             jexc90N67677 := jr90excObj(jres90N67677);
@@ -86,7 +86,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         GraphicsException9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N678994 := FALSE; jtcont90N678994 := FALSE;
+        jtbrk90N678994 := FALSE; jtcont90N678994 := FALSE; jres90N678994 := NIL;
         jtry90N678994(); jres90N678994 := jr90takeExc();
         IF jres90N678994 # NIL THEN
             jexc90N678994 := jr90excObj(jres90N678994);

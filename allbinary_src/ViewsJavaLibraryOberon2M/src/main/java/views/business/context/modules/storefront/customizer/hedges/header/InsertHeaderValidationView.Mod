@@ -87,7 +87,7 @@ PROCEDURE (VAR this: InsertHeaderValidationViewDesc) m90isValid9009090p90rO*(): 
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N74473;
 BEGIN
-        jtbrk90N74473 := FALSE; jtcont90N74473 := FALSE;
+        jtbrk90N74473 := FALSE; jtcont90N74473 := FALSE; jres90N74473 := NIL;
         jtry90N74473(); jres90N74473 := jr90takeExc();
         IF jres90N74473 # NIL THEN
             jexc90N74473 := jr90excObj(jres90N74473);
@@ -128,7 +128,7 @@ PROCEDURE (VAR this: InsertHeaderValidationViewDesc) m90validationInfo9009090p90
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N749960;
 BEGIN
-        jtbrk90N749960 := FALSE; jtcont90N749960 := FALSE;
+        jtbrk90N749960 := FALSE; jtcont90N749960 := FALSE; jres90N749960 := NIL;
         jtry90N749960(); jres90N749960 := jr90takeExc();
         IF jres90N749960 # NIL THEN
             jexc90N749960 := jr90excObj(jres90N749960);

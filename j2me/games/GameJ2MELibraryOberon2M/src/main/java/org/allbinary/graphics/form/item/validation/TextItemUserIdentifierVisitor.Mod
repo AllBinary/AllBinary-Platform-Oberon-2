@@ -67,7 +67,7 @@ BEGIN
             ELSIF TextItemUserIdentifierVisitor9090u90isLetter9019090hC(this.jself, l90charValue) THEN
                 RETURN jgetf90TRUE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());
             ELSE
-                jtbrk90N689986 := FALSE; jtcont90N689986 := FALSE;
+                jtbrk90N689986 := FALSE; jtcont90N689986 := FALSE; jres90N689986 := NIL;
                 jtry90N689986(); jres90N689986 := jr90takeExc();
                 IF jres90N689986 # NIL THEN
                     jexc90N689986 := jr90excObj(jres90N689986);

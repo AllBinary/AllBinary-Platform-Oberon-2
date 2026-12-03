@@ -53,7 +53,7 @@ PROCEDURE (VAR this: WorkFlowViewDesc) m90toXmlNode9019090pO90rO*(l90document: O
             jretv := NIL; jret := TRUE; RETURN;
   END jtry90N72074;
 BEGIN
-        jtbrk90N72074 := FALSE; jtcont90N72074 := FALSE;
+        jtbrk90N72074 := FALSE; jtcont90N72074 := FALSE; jres90N72074 := NIL;
         jtry90N72074(); jres90N72074 := jr90takeExc();
         IF jres90N72074 # NIL THEN
             jexc90N72074 := jr90excObj(jres90N72074);
@@ -96,7 +96,7 @@ PROCEDURE (VAR this: WorkFlowViewDesc) m90view9009090p90rT*(): Object;
             jretv := WorkFlowView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N72364;
 BEGIN
-        jtbrk90N72364 := FALSE; jtcont90N72364 := FALSE;
+        jtbrk90N72364 := FALSE; jtcont90N72364 := FALSE; jres90N72364 := NIL;
         jtry90N72364(); jres90N72364 := jr90takeExc();
         IF jres90N72364 # NIL THEN
             jexc90N72364 := jr90excObj(jres90N72364);

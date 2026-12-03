@@ -62,11 +62,11 @@ PROCEDURE (VAR this: InputPersistanceDesc) m90loadAll9019090pO90rV*(l90abeClient
     l90value: INTEGER;
     l90gameActionInputIdAsString: Object;
     l90e: Object;
-    jres90N74722: Object;
-    jexc90N74722: Object;
-    jtbrk90N74722: BOOLEAN;
-    jtcont90N74722: BOOLEAN;
-  PROCEDURE jtry90N74722();
+    jres90N74734: Object;
+    jexc90N74734: Object;
+    jtbrk90N74734: BOOLEAN;
+    jtcont90N74734: BOOLEAN;
+  PROCEDURE jtry90N74734();
   BEGIN
             l90recordStore := RecordStore9090s90openRecordStore9029090hTZ(InputPersistance9090u90getRecordId9019090hO(this.jself, l90abeClientInformation), TRUE);
             IF jr90exc # NIL THEN RETURN END;
@@ -171,17 +171,17 @@ PROCEDURE (VAR this: InputPersistanceDesc) m90loadAll9019090pO90rV*(l90abeClient
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74722;
+  END jtry90N74734;
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N74722 := FALSE; jtcont90N74722 := FALSE;
-        jtry90N74722(); jres90N74722 := jr90takeExc();
-        IF jres90N74722 # NIL THEN
-            jexc90N74722 := jr90excObj(jres90N74722);
+        jtbrk90N74734 := FALSE; jtcont90N74734 := FALSE; jres90N74734 := NIL;
+        jtry90N74734(); jres90N74734 := jr90takeExc();
+        IF jres90N74734 # NIL THEN
+            jexc90N74734 := jr90excObj(jres90N74734);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N74722) THEN
-                l90e := jexc90N74722;
+            IF jisa90Exception(jexc90N74734) THEN
+                l90e := jexc90N74734;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
@@ -192,7 +192,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N74722);
+                jr90throw(jres90N74734);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -224,11 +224,11 @@ PROCEDURE (VAR this: InputPersistanceDesc) m90save9029090pOO90rV*(l90abeClientIn
     l90index2: INTEGER;
     l90index: INTEGER;
     l90e: Object;
-    jres90N77240: Object;
-    jexc90N77240: Object;
-    jtbrk90N77240: BOOLEAN;
-    jtcont90N77240: BOOLEAN;
-  PROCEDURE jtry90N77240();
+    jres90N77252: Object;
+    jexc90N77252: Object;
+    jtbrk90N77252: BOOLEAN;
+    jtcont90N77252: BOOLEAN;
+  PROCEDURE jtry90N77252();
   BEGIN
             l90stringBuffer := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -284,17 +284,17 @@ PROCEDURE (VAR this: InputPersistanceDesc) m90save9029090pOO90rV*(l90abeClientIn
             IF jr90exc # NIL THEN RETURN END;
             jm90addRecord9039090hABII9090cRecordStore(l90recordStore, l90savedGameBytes, 0, jr90alen(l90savedGameBytes));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N77240;
+  END jtry90N77252;
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N77240 := FALSE; jtcont90N77240 := FALSE;
-        jtry90N77240(); jres90N77240 := jr90takeExc();
-        IF jres90N77240 # NIL THEN
-            jexc90N77240 := jr90excObj(jres90N77240);
+        jtbrk90N77252 := FALSE; jtcont90N77252 := FALSE; jres90N77252 := NIL;
+        jtry90N77252(); jres90N77252 := jr90takeExc();
+        IF jres90N77252 # NIL THEN
+            jexc90N77252 := jr90excObj(jres90N77252);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N77240) THEN
-                l90e := jexc90N77240;
+            IF jisa90Exception(jexc90N77252) THEN
+                l90e := jexc90N77252;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
@@ -305,7 +305,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N77240);
+                jr90throw(jres90N77252);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

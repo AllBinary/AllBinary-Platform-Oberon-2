@@ -58,16 +58,16 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m90isNight90returnsTrue90for90hours90less
   VAR
     l90util: Object;
     l90h: INTEGER;
-    jfi90N670997: INTEGER;
-    jfit90N670997: JIntArray;
+    jfi90N67135: INTEGER;
+    jfit90N67135: JIntArray;
 BEGIN
-        jfit90N670997 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(6), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5);
+        jfit90N67135 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(6), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N670997 := 0;
+        jfi90N67135 := 0;
         LOOP
-            IF jfi90N670997 >= LEN(jfit90N670997.a^) THEN EXIT END;
+            IF jfi90N67135 >= LEN(jfit90N67135.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N670997.a[jfi90N670997]; jfi90N670997 := jfi90N670997 + 1;
+            l90h := jfit90N67135.a[jfi90N67135]; jfi90N67135 := jfi90N67135 + 1;
             l90util := TestableTimeTypeUtil9090new9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertTrue9029090hZT(jm90isNight9009090h9090cTimeTypeUtil(l90util), jr90concat(jr90str("Expected night for hour="), jr90strI(l90h)));
@@ -78,16 +78,16 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m90isNight90returnsTrue90for90hours90grea
   VAR
     l90util: Object;
     l90h: INTEGER;
-    jfi90N673199: INTEGER;
-    jfit90N673199: JIntArray;
+    jfi90N67357: INTEGER;
+    jfit90N67357: JIntArray;
 BEGIN
-        jfit90N673199 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(5), 0, 19), 1, 20), 2, 21), 3, 22), 4, 23);
+        jfit90N67357 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(5), 0, 19), 1, 20), 2, 21), 3, 22), 4, 23);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N673199 := 0;
+        jfi90N67357 := 0;
         LOOP
-            IF jfi90N673199 >= LEN(jfit90N673199.a^) THEN EXIT END;
+            IF jfi90N67357 >= LEN(jfit90N67357.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N673199.a[jfi90N673199]; jfi90N673199 := jfi90N673199 + 1;
+            l90h := jfit90N67357.a[jfi90N67357]; jfi90N67357 := jfi90N67357 + 1;
             l90util := TestableTimeTypeUtil9090new9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertTrue9029090hZT(jm90isNight9009090h9090cTimeTypeUtil(l90util), jr90concat(jr90str("Expected night for hour="), jr90strI(l90h)));
@@ -98,16 +98,16 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m90isNight90returnsFalse90for90boundary90
   VAR
     l90util: Object;
     l90h: INTEGER;
-    jfi90N67537: INTEGER;
-    jfit90N67537: JIntArray;
+    jfi90N67575: INTEGER;
+    jfit90N67575: JIntArray;
 BEGIN
-        jfit90N67537 := jr90putInt(jr90putInt(jr90newIntArray(2), 0, 6), 1, 18);
+        jfit90N67575 := jr90putInt(jr90putInt(jr90newIntArray(2), 0, 6), 1, 18);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N67537 := 0;
+        jfi90N67575 := 0;
         LOOP
-            IF jfi90N67537 >= LEN(jfit90N67537.a^) THEN EXIT END;
+            IF jfi90N67575 >= LEN(jfit90N67575.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N67537.a[jfi90N67537]; jfi90N67537 := jfi90N67537 + 1;
+            l90h := jfit90N67575.a[jfi90N67575]; jfi90N67575 := jfi90N67575 + 1;
             l90util := TestableTimeTypeUtil9090new9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertFalse9029090hZT(jm90isNight9009090h9090cTimeTypeUtil(l90util), jr90concat(jr90str("Expected day for boundary hour="), jr90strI(l90h)));
@@ -133,18 +133,18 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m90getHourOfDay90long90converts90epoch90t
     l90util: Object;
     l90millis: LONGINT;
     l90h: INTEGER;
-    jfi90N68025: INTEGER;
-    jfit90N68025: JIntArray;
+    jfi90N68063: INTEGER;
+    jfit90N68063: JIntArray;
 BEGIN
         l90util := TimeTypeUtil9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jfit90N68025 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(5), 0, 0), 1, 6), 2, 12), 3, 18), 4, 23);
+        jfit90N68063 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(5), 0, 0), 1, 6), 2, 12), 3, 18), 4, 23);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N68025 := 0;
+        jfi90N68063 := 0;
         LOOP
-            IF jfi90N68025 >= LEN(jfit90N68025.a^) THEN EXIT END;
+            IF jfi90N68063 >= LEN(jfit90N68063.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N68025.a[jfi90N68025]; jfi90N68025 := jfi90N68025 + 1;
+            l90h := jfit90N68063.a[jfi90N68063]; jfi90N68063 := jfi90N68063 + 1;
             l90millis := TimeTypeTest9090s90millisForHourLocal9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertEquals9039090hIIT(l90h, jm90getHourOfDay9019090hJ9090cTimeTypeUtil(l90util, l90millis), jr90concat(jr90str("Hour mismatch for h="), jr90strI(l90h)));
@@ -156,32 +156,32 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m90isNight90long90expected90ranges9009090
     l90util: Object;
     l90millis: LONGINT;
     l90h: INTEGER;
-    jfi90N68301: INTEGER;
-    jfit90N68301: JIntArray;
-    jfi90N68517: INTEGER;
-    jfit90N68517: JIntArray;
+    jfi90N683399: INTEGER;
+    jfit90N683399: JIntArray;
+    jfi90N68555: INTEGER;
+    jfit90N68555: JIntArray;
 BEGIN
         l90util := TimeTypeUtil9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jfit90N68301 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(11), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5), 6, 19), 7, 20), 8, 21), 9, 22), 10, 23);
+        jfit90N683399 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(11), 0, 0), 1, 1), 2, 2), 3, 3), 4, 4), 5, 5), 6, 19), 7, 20), 8, 21), 9, 22), 10, 23);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N68301 := 0;
+        jfi90N683399 := 0;
         LOOP
-            IF jfi90N68301 >= LEN(jfit90N68301.a^) THEN EXIT END;
+            IF jfi90N683399 >= LEN(jfit90N683399.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N68301.a[jfi90N68301]; jfi90N68301 := jfi90N68301 + 1;
+            l90h := jfit90N683399.a[jfi90N683399]; jfi90N683399 := jfi90N683399 + 1;
             l90millis := TimeTypeTest9090s90millisForHourLocal9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertTrue9029090hZT(jm90isNight9019090hJ9090cTimeTypeUtil(l90util, l90millis), jr90concat(jr90str("Expected night for hour="), jr90strI(l90h)));
             IF jr90exc # NIL THEN RETURN END;
         END;
-        jfit90N68517 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(4), 0, 6), 1, 7), 2, 12), 3, 18);
+        jfit90N68555 := jr90putInt(jr90putInt(jr90putInt(jr90putInt(jr90newIntArray(4), 0, 6), 1, 7), 2, 12), 3, 18);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N68517 := 0;
+        jfi90N68555 := 0;
         LOOP
-            IF jfi90N68517 >= LEN(jfit90N68517.a^) THEN EXIT END;
+            IF jfi90N68555 >= LEN(jfit90N68555.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N68517.a[jfi90N68517]; jfi90N68517 := jfi90N68517 + 1;
+            l90h := jfit90N68555.a[jfi90N68555]; jfi90N68555 := jfi90N68555 + 1;
             l90millis := TimeTypeTest9090s90millisForHourLocal9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertFalse9029090hZT(jm90isNight9019090hJ9090cTimeTypeUtil(l90util, l90millis), jr90concat(jr90str("Expected day for hour="), jr90strI(l90h)));
@@ -210,18 +210,18 @@ PROCEDURE (VAR this: TimeTypeTestDesc) m90boundaries90day90for90long90based90api
     l90util: Object;
     l90millis: LONGINT;
     l90h: INTEGER;
-    jfi90N6990899: INTEGER;
-    jfit90N6990899: JIntArray;
+    jfi90N699127: INTEGER;
+    jfit90N699127: JIntArray;
 BEGIN
         l90util := TimeTypeUtil9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jfit90N6990899 := jr90putInt(jr90putInt(jr90newIntArray(2), 0, 6), 1, 18);
+        jfit90N699127 := jr90putInt(jr90putInt(jr90newIntArray(2), 0, 6), 1, 18);
         IF jr90exc # NIL THEN RETURN END;
-        jfi90N6990899 := 0;
+        jfi90N699127 := 0;
         LOOP
-            IF jfi90N6990899 >= LEN(jfit90N6990899.a^) THEN EXIT END;
+            IF jfi90N699127 >= LEN(jfit90N699127.a^) THEN EXIT END;
             IF jr90exc # NIL THEN RETURN END;
-            l90h := jfit90N6990899.a[jfi90N6990899]; jfi90N6990899 := jfi90N6990899 + 1;
+            l90h := jfit90N699127.a[jfi90N699127]; jfi90N699127 := jfi90N699127 + 1;
             l90millis := TimeTypeTest9090s90millisForHourLocal9019090hI(l90h);
             IF jr90exc # NIL THEN RETURN END;
             Assertions9090s90assertFalse9019090hZ(jm90isNight9019090hJ9090cTimeTypeUtil(l90util, l90millis));

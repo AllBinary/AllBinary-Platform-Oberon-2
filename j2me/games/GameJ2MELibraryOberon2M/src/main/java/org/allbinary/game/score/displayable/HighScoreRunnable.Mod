@@ -94,7 +94,7 @@ BEGIN
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
         l90highScoresCanvas := this.f90highScoresCanvas;
-        jtbrk90N7999977 := FALSE; jtcont90N7999977 := FALSE;
+        jtbrk90N7999977 := FALSE; jtcont90N7999977 := FALSE; jres90N7999977 := NIL;
         jtry90N7999977(); jres90N7999977 := jr90takeExc();
         IF jres90N7999977 # NIL THEN
             jexc90N7999977 := jr90excObj(jres90N7999977);

@@ -64,7 +64,7 @@ PROCEDURE (VAR this: AdvertisementsEntityDesc) m90delete9019090pT90rV*(l90value:
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75315;
 BEGIN
-        jtbrk90N75315 := FALSE; jtcont90N75315 := FALSE;
+        jtbrk90N75315 := FALSE; jtcont90N75315 := FALSE; jres90N75315 := NIL;
         jtry90N75315(); jres90N75315 := jr90takeExc();
         IF jres90N75315 # NIL THEN
             jexc90N75315 := jr90excObj(jres90N75315);

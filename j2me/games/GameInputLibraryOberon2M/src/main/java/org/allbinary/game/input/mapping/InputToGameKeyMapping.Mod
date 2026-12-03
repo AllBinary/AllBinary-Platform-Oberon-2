@@ -278,7 +278,7 @@ PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90init9019090pO90rV*(l90canvas:
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799684;
 BEGIN
-        jtbrk90N799684 := FALSE; jtcont90N799684 := FALSE;
+        jtbrk90N799684 := FALSE; jtcont90N799684 := FALSE; jres90N799684 := NIL;
         jtry90N799684(); jres90N799684 := jr90takeExc();
         IF jres90N799684 # NIL THEN
             jexc90N799684 := jr90excObj(jres90N799684);

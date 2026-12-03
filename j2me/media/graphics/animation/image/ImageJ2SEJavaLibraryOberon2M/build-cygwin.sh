@@ -7,9 +7,13 @@
 # jprogram.Mod by Oberon2ProgramGenerator (OberonProgramGenerator's resolution, then the Oberon-2 declaration order,
 # forward declarations and discarded results). Oberon2LanguageChecker checks the Oberon-2 language (OBXMC accepts all of
 # Oberon+); OBXMC (the Oberon+ compiler, which compiles Oberon-2) type checks it and writes C (-c), which gcc compiles
-# to an object file (no executable is linked). OBXMC exits 0 even on errors and prints its diagnostics only with the Qt
+# and links with the OBX runtime C. OBXMC exits 0 even on errors and prints its diagnostics only with the Qt
 # logging variables set, so its output is checked for "error:" and for the C file. A class, method or field the program
 # does not have fails the module (Oberon missing class / unresolved / ambiguous).
+# The program (generator -clinits -prune: only the files the project classes reach) runs the static initializer of
+# every class of this project: an exception one leaves is printed ("Oberon-2 static initializer X left exception ...")
+# and dropped, and "Oberon-2 static initializers run: N (K left an exception)" must be printed; a crash, a hang (120 s),
+# a runtime part that is not converted (HALT) or a missing count line fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -108,7 +112,9 @@ short_tree="$(mktemp -d /tmp/obXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.Mod)" || { echo "$generated"; exit 1; }
+# The classes of this project: the program runs the static initializer of each (jclinitAll)
+grep -h -o -E '^\(\*j(class|interface) [A-Za-z0-9_]+' -r --include='*.Mod' "$source_dir" | sed 's/^.* //' | sort -u > clinits.txt
+generated="$(java "$generator" . jprogram.Mod -clinits=clinits.txt -prune)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^\(\*j(class|interface) [A-Za-z0-9_]+" -r --include='*.Mod' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -144,9 +150,43 @@ if [ "$compile_errors" != "0" ] || [ ! -f c/jprogram.c ]; then
     errors=$((errors + compile_errors + 1))
 else
     echo "Oberon-2 OBXMC: jprogram.Mod checked, $(wc -l < jprogram.Mod) lines"
-    # The C of the program compiled to an object file (no executable)
+    # The C of the program compiled and linked with the OBX runtime C, then run: it runs the static initializer of every
+    # class of this project; each exception one leaves is reported and dropped (like Java, where the class stays unusable)
+    # and the count line must be printed (a crash, a hang past the timeout or a runtime part that is not converted fails)
     if (cd c && gcc -std=c99 -fwrapv -w -c jprogram.c -o jprogram.o) > gcc.log 2>&1 && cp c/jprogram.o "$object_dir/"; then
         echo "Oberon-2 C compiled: jprogram.o"
+        # The OBX library C files (Out, Input, MathL, OBX.Runtime...) are the same for every program: their objects are
+        # compiled once per content (md5) into a cache folder; OBX.Main.c includes jprogram.h, so it is compiled each time
+        runtime_c="$(cd c && ls *.c | grep -v -E '^(jprogram|OBX\.Main)\.c$' | tr '\n' ' ')"
+        runtime_key="$(cd c && cat $runtime_c $(ls *.h | grep -v '^jprogram\.h$') | md5sum | cut -c1-16)"
+        runtime_cache="$(cygpath -m /tmp)/allbinary_oberon2_runtime_objects/$runtime_key"
+        if [ ! -f "$runtime_cache/done" ]; then
+            runtime_build="$runtime_cache.$$"
+            rm -rf "$runtime_build" && mkdir -p "$runtime_build"
+            if (cd c && for f in $runtime_c; do gcc -std=c99 -fwrapv -w -c "$f" -o "$runtime_build/${f%.c}.o" || exit 1; done) >> link.log 2>&1; then
+                touch "$runtime_build/done"
+                mkdir -p "$(dirname "$runtime_cache")"
+                mv "$runtime_build" "$runtime_cache" 2>/dev/null || rm -rf "$runtime_build"
+            fi
+        fi
+        if [ -f "$runtime_cache/done" ] && (cd c && gcc -std=c99 -fwrapv -w OBX.Main.c "$runtime_cache"/*.o jprogram.o -lm -o allbinary_oberon2_clinits.exe) >> link.log 2>&1; then
+            (cd c && timeout 120 stdbuf -oL ./allbinary_oberon2_clinits.exe < /dev/null) > run.log 2>&1
+            run_status=$?
+            cp run.log "$object_dir/clinits_run.log"
+            grep -E '^Oberon-2 static initializer(s run:)? ' run.log
+            if ! grep -q -E '^Oberon-2 static initializers run: [0-9]+ \([0-9]+ left an exception\)' run.log; then
+                tail -20 run.log
+                echo "Oberon-2 static initializers: no count line (run exit $run_status)"
+                errors=$((errors + 1))
+            elif grep -q -E 'Oberon-2 runtime: not converted|^HALT\(' run.log; then
+                grep -E 'Oberon-2 runtime: not converted|^HALT\(' run.log | sort | uniq -c | head -20
+                echo "Oberon-2 static initializers: a runtime part that is not converted ran"
+                errors=$((errors + 1))
+            fi
+        else
+            head -40 link.log
+            errors=$((errors + 1))
+        fi
     else
         head -40 gcc.log
         errors=$((errors + 1))

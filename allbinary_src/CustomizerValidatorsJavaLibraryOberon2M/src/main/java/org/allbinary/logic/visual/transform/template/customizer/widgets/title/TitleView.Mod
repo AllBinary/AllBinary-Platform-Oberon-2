@@ -85,7 +85,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TitleView9090new9019090pO;
-PROCEDURE TitleView9090init9019090pO*(this: TitleView; l90hashMap: Object);
+PROCEDURE TitleView9090init90b9019090pO*(this: TitleView; l90hashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -98,17 +98,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         TitleView9090u90getFormData9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
-END TitleView9090init9019090pO;
-PROCEDURE TitleView9090new9019090pO*(l90hashMap: Object): Object;
+END TitleView9090init90b9019090pO;
+PROCEDURE TitleView9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: TitleView;
 BEGIN
     TitleView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TitleView9090init9019090pO(this, l90hashMap);
+    TitleView9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TitleView9090new9019090pO;
+END TitleView9090new90b9019090pO;
 PROCEDURE (VAR this: TitleViewDesc) m90getTitle9009090p90rT*(): Object;
 BEGIN
         RETURN this.f90title;

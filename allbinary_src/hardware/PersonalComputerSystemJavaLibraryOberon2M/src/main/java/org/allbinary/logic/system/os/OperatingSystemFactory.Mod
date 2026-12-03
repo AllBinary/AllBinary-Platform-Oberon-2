@@ -129,7 +129,7 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m90getOperatingSystemInstance90
             jretv := this.f90genericOperatingSystem; jret := TRUE; RETURN;
   END jtry90N70280;
 BEGIN
-        jtbrk90N70280 := FALSE; jtcont90N70280 := FALSE;
+        jtbrk90N70280 := FALSE; jtcont90N70280 := FALSE; jres90N70280 := NIL;
         jtry90N70280(); jres90N70280 := jr90takeExc();
         IF jres90N70280 # NIL THEN
             jexc90N70280 := jr90excObj(jres90N70280);

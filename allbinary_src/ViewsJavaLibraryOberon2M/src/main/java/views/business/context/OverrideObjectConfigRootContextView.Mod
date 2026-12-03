@@ -116,7 +116,7 @@ PROCEDURE (VAR this: OverrideObjectConfigRootContextViewDesc) m90view9009090p90r
             jretv := jm90view9009090h9090cTransformInterface(l90componentInterface); jret := TRUE; RETURN;
   END jtry90N728899;
 BEGIN
-        jtbrk90N728899 := FALSE; jtcont90N728899 := FALSE;
+        jtbrk90N728899 := FALSE; jtcont90N728899 := FALSE; jres90N728899 := NIL;
         jtry90N728899(); jres90N728899 := jr90takeExc();
         IF jres90N728899 # NIL THEN
             jexc90N728899 := jr90excObj(jres90N728899);

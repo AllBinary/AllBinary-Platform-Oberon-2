@@ -251,11 +251,11 @@ END m90initComponents9009090p90rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90savedCaptureJRadioButtonActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N78352: Object;
-    jexc90N78352: Object;
-    jtbrk90N78352: BOOLEAN;
-    jtcont90N78352: BOOLEAN;
-  PROCEDURE jtry90N78352();
+    jres90N78364: Object;
+    jexc90N78364: Object;
+    jtbrk90N78364: BOOLEAN;
+    jtcont90N78364: BOOLEAN;
+  PROCEDURE jtry90N78364();
   BEGIN
             IF jm90isSelected9009090h9090cJRadioButton(this.f90savedCaptureJRadioButton) THEN
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Selected"), this.jself, jr90str("savedCaptureJRadioButtonActionPerformed"));
@@ -270,19 +270,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90savedCaptureJRadio
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N78352;
+  END jtry90N78364;
 BEGIN
-        jtbrk90N78352 := FALSE; jtcont90N78352 := FALSE;
-        jtry90N78352(); jres90N78352 := jr90takeExc();
-        IF jres90N78352 # NIL THEN
-            jexc90N78352 := jr90excObj(jres90N78352);
+        jtbrk90N78364 := FALSE; jtcont90N78364 := FALSE; jres90N78364 := NIL;
+        jtry90N78364(); jres90N78364 := jr90takeExc();
+        IF jres90N78364 # NIL THEN
+            jexc90N78364 := jr90excObj(jres90N78364);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N78352) THEN
-                l90e := jexc90N78352;
+            IF jisa90Exception(jexc90N78364) THEN
+                l90e := jexc90N78364;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("savedCaptureJRadioButtonActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N78352);
+                jr90throw(jres90N78364);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -291,11 +291,11 @@ END m90savedCaptureJRadioButtonActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90screenCaptureJRadioButtonActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N78725: Object;
-    jexc90N78725: Object;
-    jtbrk90N78725: BOOLEAN;
-    jtcont90N78725: BOOLEAN;
-  PROCEDURE jtry90N78725();
+    jres90N78737: Object;
+    jexc90N78737: Object;
+    jtbrk90N78737: BOOLEAN;
+    jtcont90N78737: BOOLEAN;
+  PROCEDURE jtry90N78737();
   BEGIN
             IF jm90isSelected9009090h9090cJRadioButton(this.f90screenCaptureJRadioButton) THEN
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Selected"), this.jself, jr90str("screenCaptureJRadioButtonActionPerformed"));
@@ -310,19 +310,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90screenCaptureJRadi
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N78725;
+  END jtry90N78737;
 BEGIN
-        jtbrk90N78725 := FALSE; jtcont90N78725 := FALSE;
-        jtry90N78725(); jres90N78725 := jr90takeExc();
-        IF jres90N78725 # NIL THEN
-            jexc90N78725 := jr90excObj(jres90N78725);
+        jtbrk90N78737 := FALSE; jtcont90N78737 := FALSE; jres90N78737 := NIL;
+        jtry90N78737(); jres90N78737 := jr90takeExc();
+        IF jres90N78737 # NIL THEN
+            jexc90N78737 := jr90excObj(jres90N78737);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N78725) THEN
-                l90e := jexc90N78725;
+            IF jisa90Exception(jexc90N78737) THEN
+                l90e := jexc90N78737;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("screenCaptureJRadioButtonActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N78725);
+                jr90throw(jres90N78737);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -331,11 +331,11 @@ END m90screenCaptureJRadioButtonActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90captureMotionAnalysisJCheckBoxActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N7990998: Object;
-    jexc90N7990998: Object;
-    jtbrk90N7990998: BOOLEAN;
-    jtcont90N7990998: BOOLEAN;
-  PROCEDURE jtry90N7990998();
+    jres90N799110: Object;
+    jexc90N799110: Object;
+    jtbrk90N799110: BOOLEAN;
+    jtcont90N799110: BOOLEAN;
+  PROCEDURE jtry90N799110();
   BEGIN
             IF jm90isSelected9009090h9090cJCheckBox(this.f90captureMotionAnalysisJCheckBox) THEN
                 jm90add9019090hO9090cGenericProfile(GenericModuleConfigurationJPanel9090u90getSelectedGenericProfile9009090h(this.jself), GenericProfileDataWorkerType9090sget90MOTION());
@@ -347,19 +347,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90captureMotionAnaly
             IF jr90exc # NIL THEN RETURN END;
             jm90save9009090h9090cGenericProfiles(GenericModuleConfigurationJPanel9090u90getGenericProfiles9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N7990998;
+  END jtry90N799110;
 BEGIN
-        jtbrk90N7990998 := FALSE; jtcont90N7990998 := FALSE;
-        jtry90N7990998(); jres90N7990998 := jr90takeExc();
-        IF jres90N7990998 # NIL THEN
-            jexc90N7990998 := jr90excObj(jres90N7990998);
+        jtbrk90N799110 := FALSE; jtcont90N799110 := FALSE; jres90N799110 := NIL;
+        jtry90N799110(); jres90N799110 := jr90takeExc();
+        IF jres90N799110 # NIL THEN
+            jexc90N799110 := jr90excObj(jres90N799110);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N7990998) THEN
-                l90e := jexc90N7990998;
+            IF jisa90Exception(jexc90N799110) THEN
+                l90e := jexc90N799110;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("captureComparisonJCheckBoxActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N7990998);
+                jr90throw(jres90N799110);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -368,11 +368,11 @@ END m90captureMotionAnalysisJCheckBoxActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90captureComparisonJCheckBoxActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N799411: Object;
-    jexc90N799411: Object;
-    jtbrk90N799411: BOOLEAN;
-    jtcont90N799411: BOOLEAN;
-  PROCEDURE jtry90N799411();
+    jres90N799423: Object;
+    jexc90N799423: Object;
+    jtbrk90N799423: BOOLEAN;
+    jtcont90N799423: BOOLEAN;
+  PROCEDURE jtry90N799423();
   BEGIN
             IF jm90isSelected9009090h9090cJCheckBox(this.f90captureComparisonJCheckBox) THEN
                 jm90add9019090hO9090cGenericProfile(GenericModuleConfigurationJPanel9090u90getSelectedGenericProfile9009090h(this.jself), GenericProfileDataWorkerType9090sget90COMPARISON());
@@ -384,19 +384,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90captureComparisonJ
             IF jr90exc # NIL THEN RETURN END;
             jm90save9009090h9090cGenericProfiles(GenericModuleConfigurationJPanel9090u90getGenericProfiles9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N799411;
+  END jtry90N799423;
 BEGIN
-        jtbrk90N799411 := FALSE; jtcont90N799411 := FALSE;
-        jtry90N799411(); jres90N799411 := jr90takeExc();
-        IF jres90N799411 # NIL THEN
-            jexc90N799411 := jr90excObj(jres90N799411);
+        jtbrk90N799423 := FALSE; jtcont90N799423 := FALSE; jres90N799423 := NIL;
+        jtry90N799423(); jres90N799423 := jr90takeExc();
+        IF jres90N799423 # NIL THEN
+            jexc90N799423 := jr90excObj(jres90N799423);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N799411) THEN
-                l90e := jexc90N799411;
+            IF jisa90Exception(jexc90N799423) THEN
+                l90e := jexc90N799423;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("captureComparisonJCheckBoxActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N799411);
+                jr90throw(jres90N799423);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -545,29 +545,29 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90genericProfilesJLi
   VAR
     l90profileNameString: Object;
     l90e: Object;
-    jres90N82330: Object;
-    jexc90N82330: Object;
-    jtbrk90N82330: BOOLEAN;
-    jtcont90N82330: BOOLEAN;
-  PROCEDURE jtry90N82330();
+    jres90N82342: Object;
+    jexc90N82342: Object;
+    jtbrk90N82342: BOOLEAN;
+    jtcont90N82342: BOOLEAN;
+  PROCEDURE jtry90N82342();
   BEGIN
             l90profileNameString := jcast90String(jm90getSelectedValue9009090h9090cJList(this.f90genericProfilesJList));
             IF jr90exc # NIL THEN RETURN END;
             GenericModuleConfigurationJPanel9090u90updateProfileUI9019090hT(this.jself, l90profileNameString);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N82330;
+  END jtry90N82342;
 BEGIN
-        jtbrk90N82330 := FALSE; jtcont90N82330 := FALSE;
-        jtry90N82330(); jres90N82330 := jr90takeExc();
-        IF jres90N82330 # NIL THEN
-            jexc90N82330 := jr90excObj(jres90N82330);
+        jtbrk90N82342 := FALSE; jtcont90N82342 := FALSE; jres90N82342 := NIL;
+        jtry90N82342(); jres90N82342 := jr90takeExc();
+        IF jres90N82342 # NIL THEN
+            jexc90N82342 := jr90excObj(jres90N82342);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N82330) THEN
-                l90e := jexc90N82330;
+            IF jisa90Exception(jexc90N82342) THEN
+                l90e := jexc90N82342;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("genericProfilesJListValueChanged"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N82330);
+                jr90throw(jres90N82342);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -579,11 +579,11 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90deleteProfileJButt
     l90nextSelectedValueString: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N825799: Object;
-    jexc90N825799: Object;
-    jtbrk90N825799: BOOLEAN;
-    jtcont90N825799: BOOLEAN;
-  PROCEDURE jtry90N825799();
+    jres90N825991: Object;
+    jexc90N825991: Object;
+    jtbrk90N825991: BOOLEAN;
+    jtcont90N825991: BOOLEAN;
+  PROCEDURE jtry90N825991();
   BEGIN
             l90anyType := jm90getSelectedValues9009090h9090cJList(this.f90genericProfilesJList);
             IF jr90exc # NIL THEN RETURN END;
@@ -599,19 +599,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90deleteProfileJButt
             IF jr90exc # NIL THEN RETURN END;
             GenericModuleConfigurationJPanel9090u90selectFirstElement9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N825799;
+  END jtry90N825991;
 BEGIN
-        jtbrk90N825799 := FALSE; jtcont90N825799 := FALSE;
-        jtry90N825799(); jres90N825799 := jr90takeExc();
-        IF jres90N825799 # NIL THEN
-            jexc90N825799 := jr90excObj(jres90N825799);
+        jtbrk90N825991 := FALSE; jtcont90N825991 := FALSE; jres90N825991 := NIL;
+        jtry90N825991(); jres90N825991 := jr90takeExc();
+        IF jres90N825991 # NIL THEN
+            jexc90N825991 := jr90excObj(jres90N825991);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N825799) THEN
-                l90e := jexc90N825799;
+            IF jisa90Exception(jexc90N825991) THEN
+                l90e := jexc90N825991;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("deleteProfileJButtonActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N825799);
+                jr90throw(jres90N825991);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -621,11 +621,11 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90okNewProfileJButto
   VAR
     l90newProfileName: Object;
     l90e: Object;
-    jres90N8299899: Object;
-    jexc90N8299899: Object;
-    jtbrk90N8299899: BOOLEAN;
-    jtcont90N8299899: BOOLEAN;
-  PROCEDURE jtry90N8299899();
+    jres90N83001: Object;
+    jexc90N83001: Object;
+    jtbrk90N83001: BOOLEAN;
+    jtcont90N83001: BOOLEAN;
+  PROCEDURE jtry90N83001();
   BEGIN
             l90newProfileName := jm90getText9009090h9090cJTextField(this.f90newProfileNameJTextField);
             IF jr90exc # NIL THEN RETURN END;
@@ -639,19 +639,19 @@ PROCEDURE (VAR this: GenericModuleConfigurationJPanelDesc) m90okNewProfileJButto
             IF jr90exc # NIL THEN RETURN END;
             GenericModuleConfigurationJPanel9090u90updateProfileUI9019090hT(this.jself, l90newProfileName);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N8299899;
+  END jtry90N83001;
 BEGIN
-        jtbrk90N8299899 := FALSE; jtcont90N8299899 := FALSE;
-        jtry90N8299899(); jres90N8299899 := jr90takeExc();
-        IF jres90N8299899 # NIL THEN
-            jexc90N8299899 := jr90excObj(jres90N8299899);
+        jtbrk90N83001 := FALSE; jtcont90N83001 := FALSE; jres90N83001 := NIL;
+        jtry90N83001(); jres90N83001 := jr90takeExc();
+        IF jres90N83001 # NIL THEN
+            jexc90N83001 := jr90excObj(jres90N83001);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N8299899) THEN
-                l90e := jexc90N8299899;
+            IF jisa90Exception(jexc90N83001) THEN
+                l90e := jexc90N83001;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("okNewProfileJButtonActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N8299899);
+                jr90throw(jres90N83001);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

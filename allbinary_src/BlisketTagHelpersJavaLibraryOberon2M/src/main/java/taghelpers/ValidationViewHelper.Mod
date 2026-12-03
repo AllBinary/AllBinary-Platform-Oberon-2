@@ -65,7 +65,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m90isValid9009090p90rO*(): Object
             jretv := jm90isValid9009090h9090cValidationComponentInterface(this.f90viewInterface); jret := TRUE; RETURN;
   END jtry90N71477;
 BEGIN
-        jtbrk90N71477 := FALSE; jtcont90N71477 := FALSE;
+        jtbrk90N71477 := FALSE; jtcont90N71477 := FALSE; jres90N71477 := NIL;
         jtry90N71477(); jres90N71477 := jr90takeExc();
         IF jres90N71477 # NIL THEN
             jexc90N71477 := jr90excObj(jres90N71477);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m90validationInfo9009090p90rT*():
             jretv := jm90validationInfo9009090h9090cValidationComponentInterface(this.f90viewInterface); jret := TRUE; RETURN;
   END jtry90N71847;
 BEGIN
-        jtbrk90N71847 := FALSE; jtcont90N71847 := FALSE;
+        jtbrk90N71847 := FALSE; jtcont90N71847 := FALSE; jres90N71847 := NIL;
         jtry90N71847(); jres90N71847 := jr90takeExc();
         IF jres90N71847 # NIL THEN
             jexc90N71847 := jr90excObj(jres90N71847);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m90toValidationInfoDoc9009090p90r
             jretv := jm90toValidationInfoDoc9009090h9090cValidationComponentInterface(this.f90viewInterface); jret := TRUE; RETURN;
   END jtry90N72076;
 BEGIN
-        jtbrk90N72076 := FALSE; jtcont90N72076 := FALSE;
+        jtbrk90N72076 := FALSE; jtcont90N72076 := FALSE; jres90N72076 := NIL;
         jtry90N72076(); jres90N72076 := jr90takeExc();
         IF jres90N72076 # NIL THEN
             jexc90N72076 := jr90excObj(jres90N72076);
@@ -173,7 +173,7 @@ PROCEDURE (VAR this: ValidationViewHelperDesc) m90toValidationInfoNode9019090pO9
             jretv := jm90toValidationInfoNode9019090hO9090cValidationComponentInterface(this.f90viewInterface, l90document); jret := TRUE; RETURN;
   END jtry90N72304;
 BEGIN
-        jtbrk90N72304 := FALSE; jtcont90N72304 := FALSE;
+        jtbrk90N72304 := FALSE; jtcont90N72304 := FALSE; jres90N72304 := NIL;
         jtry90N72304(); jres90N72304 := jr90takeExc();
         IF jres90N72304 # NIL THEN
             jexc90N72304 := jr90excObj(jres90N72304);

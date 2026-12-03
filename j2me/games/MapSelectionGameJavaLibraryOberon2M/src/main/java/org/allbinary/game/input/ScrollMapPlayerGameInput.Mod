@@ -237,7 +237,7 @@ PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m90processInput9019090pO90rV*
             END;
   END jtry90N83122;
 BEGIN
-        jtbrk90N83122 := FALSE; jtcont90N83122 := FALSE;
+        jtbrk90N83122 := FALSE; jtcont90N83122 := FALSE; jres90N83122 := NIL;
         jtry90N83122(); jres90N83122 := jr90takeExc();
         IF jres90N83122 # NIL THEN
             jexc90N83122 := jr90excObj(jres90N83122);

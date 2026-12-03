@@ -65,7 +65,7 @@ PROCEDURE (VAR this: BillingAddressesEntityFactoryDesc) m90getInstance9019090pT9
             jretv := BillingAddressesEntity9090new9019090hT(l90userName); jret := TRUE; RETURN;
   END jtry90N71801;
 BEGIN
-        jtbrk90N71801 := FALSE; jtcont90N71801 := FALSE;
+        jtbrk90N71801 := FALSE; jtcont90N71801 := FALSE; jres90N71801 := NIL;
         jtry90N71801(); jres90N71801 := jr90takeExc();
         IF jres90N71801 # NIL THEN
             jexc90N71801 := jr90excObj(jres90N71801);

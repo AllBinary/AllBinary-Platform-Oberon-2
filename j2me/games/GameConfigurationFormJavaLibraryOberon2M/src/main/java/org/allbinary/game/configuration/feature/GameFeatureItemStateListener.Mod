@@ -109,7 +109,7 @@ PROCEDURE (VAR this: GameFeatureItemStateListenerDesc) m90itemStateChanged901909
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N80845;
 BEGIN
-        jtbrk90N80845 := FALSE; jtcont90N80845 := FALSE;
+        jtbrk90N80845 := FALSE; jtcont90N80845 := FALSE; jres90N80845 := NIL;
         jtry90N80845(); jres90N80845 := jr90takeExc();
         IF jres90N80845 # NIL THEN
             jexc90N80845 := jr90excObj(jres90N80845);

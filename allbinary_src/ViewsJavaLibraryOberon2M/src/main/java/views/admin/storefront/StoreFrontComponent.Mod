@@ -60,7 +60,7 @@ PROCEDURE (VAR this: StoreFrontComponentDesc) m90view9009090p90rT*(): Object;
             jretv := StoreFrontComponent9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N714996;
 BEGIN
-        jtbrk90N714996 := FALSE; jtcont90N714996 := FALSE;
+        jtbrk90N714996 := FALSE; jtcont90N714996 := FALSE; jres90N714996 := NIL;
         jtry90N714996(); jres90N714996 := jr90takeExc();
         IF jres90N714996 # NIL THEN
             jexc90N714996 := jr90excObj(jres90N714996);

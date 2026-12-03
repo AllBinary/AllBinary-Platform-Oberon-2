@@ -170,7 +170,7 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N75117 := FALSE; jtcont90N75117 := FALSE;
+            jtbrk90N75117 := FALSE; jtcont90N75117 := FALSE; jres90N75117 := NIL;
             jtry90N75117(); jres90N75117 := jr90takeExc();
             IF jres90N75117 # NIL THEN
                 jexc90N75117 := jr90excObj(jres90N75117);
@@ -318,7 +318,7 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l
 BEGIN
         l90METHOD90NAME := jr90str("initGLCapabilities");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N74704 := FALSE; jtcont90N74704 := FALSE;
+        jtbrk90N74704 := FALSE; jtcont90N74704 := FALSE; jres90N74704 := NIL;
         jtry90N74704(); jres90N74704 := jr90takeExc();
         IF jres90N74704 # NIL THEN
             jexc90N74704 := jr90excObj(jres90N74704);
@@ -498,7 +498,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str(" GL_EXTENSIONS: "));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N799581 := FALSE; jtcont90N799581 := FALSE;
+        jtbrk90N799581 := FALSE; jtcont90N799581 := FALSE; jres90N799581 := NIL;
         jtry90N799581(); jres90N799581 := jr90takeExc();
         IF jres90N799581 # NIL THEN
             jexc90N799581 := jr90excObj(jres90N799581);

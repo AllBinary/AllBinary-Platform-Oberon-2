@@ -42,7 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AuthenticationHelper9090new9029090pOO;
-PROCEDURE AuthenticationHelper9090init9029090pOO*(this: AuthenticationHelper; l90hashMap: Object; l90httpServletRequest: Object);
+PROCEDURE AuthenticationHelper9090init90b9029090pOO*(this: AuthenticationHelper; l90hashMap: Object; l90httpServletRequest: Object);
 BEGIN
     TagHelper9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -57,17 +57,17 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-END AuthenticationHelper9090init9029090pOO;
-PROCEDURE AuthenticationHelper9090new9029090pOO*(l90hashMap: Object; l90httpServletRequest: Object): Object;
+END AuthenticationHelper9090init90b9029090pOO;
+PROCEDURE AuthenticationHelper9090new90b9029090pOO*(l90hashMap: Object; l90httpServletRequest: Object): Object;
   VAR this: AuthenticationHelper;
 BEGIN
     AuthenticationHelper9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AuthenticationHelper9090init9029090pOO(this, l90hashMap, l90httpServletRequest);
+    AuthenticationHelper9090init90b9029090pOO(this, l90hashMap, l90httpServletRequest);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AuthenticationHelper9090new9029090pOO;
+END AuthenticationHelper9090new90b9029090pOO;
 PROCEDURE (VAR this: AuthenticationHelperDesc) m90getFormData9009090p90rV*();
 BEGIN
         this.f90authenticated := jm90getAuthentication9009090h9090cWeblisketSession(this.f90weblisketSession);
@@ -84,26 +84,26 @@ END m90getFormData9009090p90rV;
 PROCEDURE (VAR this: AuthenticationHelperDesc) m90invalidateSession9009090p90rO*(): Object;
   VAR
     l90e: Object;
-    jres90N74001: Object;
-    jexc90N74001: Object;
-    jtbrk90N74001: BOOLEAN;
-    jtcont90N74001: BOOLEAN;
+    jres90N740399: Object;
+    jexc90N740399: Object;
+    jtbrk90N740399: BOOLEAN;
+    jtcont90N740399: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N74001();
+  PROCEDURE jtry90N740399();
   BEGIN
             jm90clear9009090h9090cWeblisketSession(this.f90weblisketSession);
             IF jr90exc # NIL THEN RETURN END;
             jretv := Integer9090new9019090hU(TagSupport9090sget90EVAL90BODY90INCLUDE()); jret := TRUE; RETURN;
-  END jtry90N74001;
+  END jtry90N740399;
 BEGIN
-        jtbrk90N74001 := FALSE; jtcont90N74001 := FALSE;
-        jtry90N74001(); jres90N74001 := jr90takeExc();
-        IF jres90N74001 # NIL THEN
-            jexc90N74001 := jr90excObj(jres90N74001);
+        jtbrk90N740399 := FALSE; jtcont90N740399 := FALSE; jres90N740399 := NIL;
+        jtry90N740399(); jres90N740399 := jr90takeExc();
+        IF jres90N740399 # NIL THEN
+            jexc90N740399 := jr90excObj(jres90N740399);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N74001) THEN
-                l90e := jexc90N74001;
+            IF jisa90Exception(jexc90N740399) THEN
+                l90e := jexc90N740399;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("invalidateSession()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -111,7 +111,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N74001);
+                jr90throw(jres90N740399);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -225,28 +225,28 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90validRole9009090p90rT*(): Obje
     l90stringBuffer: Object;
     l90error: Object;
     l90e: Object;
-    jres90N75746: Object;
-    jexc90N75746: Object;
-    jtbrk90N75746: BOOLEAN;
-    jtcont90N75746: BOOLEAN;
+    jres90N75784: Object;
+    jexc90N75784: Object;
+    jtbrk90N75784: BOOLEAN;
+    jtcont90N75784: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75746();
+  PROCEDURE jtry90N75784();
   BEGIN
             l90stringBuffer := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str("Trying New login<p/>"));
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N75746;
+  END jtry90N75784;
 BEGIN
-        jtbrk90N75746 := FALSE; jtcont90N75746 := FALSE;
-        jtry90N75746(); jres90N75746 := jr90takeExc();
-        IF jres90N75746 # NIL THEN
-            jexc90N75746 := jr90excObj(jres90N75746);
+        jtbrk90N75784 := FALSE; jtcont90N75784 := FALSE; jres90N75784 := NIL;
+        jtry90N75784(); jres90N75784 := jr90takeExc();
+        IF jres90N75784 # NIL THEN
+            jexc90N75784 := jr90excObj(jres90N75784);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75746) THEN
-                l90e := jexc90N75746;
+            IF jisa90Exception(jexc90N75784) THEN
+                l90e := jexc90N75784;
             l90error := jr90str("Failed to set valid role");
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
@@ -256,7 +256,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90error;
             ELSE
-                jr90throw(jres90N75746);
+                jr90throw(jres90N75784);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -269,13 +269,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90invalidRole9009090p90rT*(): Ob
     l90stringBuffer: Object;
     l90error: Object;
     l90e: Object;
-    jres90N76073: Object;
-    jexc90N76073: Object;
-    jtbrk90N76073: BOOLEAN;
-    jtcont90N76073: BOOLEAN;
+    jres90N76111: Object;
+    jexc90N76111: Object;
+    jtbrk90N76111: BOOLEAN;
+    jtcont90N76111: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N76073();
+  PROCEDURE jtry90N76111();
   BEGIN
             jm90setAuthenticated9019090hZ9090cWeblisketSession(this.f90weblisketSession, FALSE);
             IF jr90exc # NIL THEN RETURN END;
@@ -286,15 +286,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90invalidRole9009090p90rT*(): Ob
             jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str("Trying New login<p/>"));
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N76073;
+  END jtry90N76111;
 BEGIN
-        jtbrk90N76073 := FALSE; jtcont90N76073 := FALSE;
-        jtry90N76073(); jres90N76073 := jr90takeExc();
-        IF jres90N76073 # NIL THEN
-            jexc90N76073 := jr90excObj(jres90N76073);
+        jtbrk90N76111 := FALSE; jtcont90N76111 := FALSE; jres90N76111 := NIL;
+        jtry90N76111(); jres90N76111 := jr90takeExc();
+        IF jres90N76111 # NIL THEN
+            jexc90N76111 := jr90excObj(jres90N76111);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N76073) THEN
-                l90e := jexc90N76073;
+            IF jisa90Exception(jexc90N76111) THEN
+                l90e := jexc90N76111;
             l90error := jr90str("Failed to set role invalid");
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
@@ -304,7 +304,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90error;
             ELSE
-                jr90throw(jres90N76073);
+                jr90throw(jres90N76111);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -332,13 +332,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90isAuthenticationSessionValid90
     l90userInterface: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N76562: Object;
-    jexc90N76562: Object;
-    jtbrk90N76562: BOOLEAN;
-    jtcont90N76562: BOOLEAN;
+    jres90N76600: Object;
+    jexc90N76600: Object;
+    jtbrk90N76600: BOOLEAN;
+    jtcont90N76600: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N76562();
+  PROCEDURE jtry90N76600();
   BEGIN
             IF (this.f90role # NIL) THEN
                 IF AuthenticationHelper9090u90isAuthenticated9009090h(this.jself) THEN
@@ -386,15 +386,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90isAuthenticationSessionValid90
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry90N76562;
+  END jtry90N76600;
 BEGIN
-        jtbrk90N76562 := FALSE; jtcont90N76562 := FALSE;
-        jtry90N76562(); jres90N76562 := jr90takeExc();
-        IF jres90N76562 # NIL THEN
-            jexc90N76562 := jr90excObj(jres90N76562);
+        jtbrk90N76600 := FALSE; jtcont90N76600 := FALSE; jres90N76600 := NIL;
+        jtry90N76600(); jres90N76600 := jr90takeExc();
+        IF jres90N76600 # NIL THEN
+            jexc90N76600 := jr90excObj(jres90N76600);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N76562) THEN
-                l90e := jexc90N76562;
+            IF jisa90Exception(jexc90N76600) THEN
+                l90e := jexc90N76600;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("isAuthenticatedSessionValid()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -402,7 +402,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N76562);
+                jr90throw(jres90N76600);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -427,13 +427,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90processIfNewLogin9029090pTT90r
     l90userEntityInterface: Object;
     l90userInterface: Object;
     l90e: Object;
-    jres90N777899: Object;
-    jexc90N777899: Object;
-    jtbrk90N777899: BOOLEAN;
-    jtcont90N777899: BOOLEAN;
+    jres90N77827: Object;
+    jexc90N77827: Object;
+    jtbrk90N77827: BOOLEAN;
+    jtcont90N77827: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N777899();
+  PROCEDURE jtry90N77827();
   BEGIN
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Starting: "), l90userName), this.jself, jr90str("processIfNewLogin()"));
@@ -465,15 +465,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90processIfNewLogin9029090pTT90r
             AuthenticationHelper9090u90nextAttempt9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry90N777899;
+  END jtry90N77827;
 BEGIN
-        jtbrk90N777899 := FALSE; jtcont90N777899 := FALSE;
-        jtry90N777899(); jres90N777899 := jr90takeExc();
-        IF jres90N777899 # NIL THEN
-            jexc90N777899 := jr90excObj(jres90N777899);
+        jtbrk90N77827 := FALSE; jtcont90N77827 := FALSE; jres90N77827 := NIL;
+        jtry90N77827(); jres90N77827 := jr90takeExc();
+        IF jres90N77827 # NIL THEN
+            jexc90N77827 := jr90excObj(jres90N77827);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N777899) THEN
-                l90e := jexc90N777899;
+            IF jisa90Exception(jexc90N77827) THEN
+                l90e := jexc90N77827;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("processIfNewLogin()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -481,7 +481,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N777899);
+                jr90throw(jres90N77827);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -492,13 +492,13 @@ END m90processIfNewLogin9029090pTT90rO;
 PROCEDURE (VAR this: AuthenticationHelperDesc) m90processInvalidation9009090p90rO*(): Object;
   VAR
     l90e: Object;
-    jres90N78723: Object;
-    jexc90N78723: Object;
-    jtbrk90N78723: BOOLEAN;
-    jtcont90N78723: BOOLEAN;
+    jres90N78761: Object;
+    jexc90N78761: Object;
+    jtbrk90N78761: BOOLEAN;
+    jtcont90N78761: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N78723();
+  PROCEDURE jtry90N78761();
   BEGIN
             IF jm90getFromString9019090hT9090cBooleanUtil(BooleanUtil9090s90getInstance9009090h(), this.f90timeout) THEN
                 AuthenticationHelper9090u90invalidateSession9009090h(this.jself);
@@ -511,15 +511,15 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90processInvalidation9009090p90r
                 IF jr90exc # NIL THEN RETURN END;
                 jretv := FALSE; jret := TRUE; RETURN;
             END;
-  END jtry90N78723;
+  END jtry90N78761;
 BEGIN
-        jtbrk90N78723 := FALSE; jtcont90N78723 := FALSE;
-        jtry90N78723(); jres90N78723 := jr90takeExc();
-        IF jres90N78723 # NIL THEN
-            jexc90N78723 := jr90excObj(jres90N78723);
+        jtbrk90N78761 := FALSE; jtcont90N78761 := FALSE; jres90N78761 := NIL;
+        jtry90N78761(); jres90N78761 := jr90takeExc();
+        IF jres90N78761 # NIL THEN
+            jexc90N78761 := jr90excObj(jres90N78761);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N78723) THEN
-                l90e := jexc90N78723;
+            IF jisa90Exception(jexc90N78761) THEN
+                l90e := jexc90N78761;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90AUTHENTICATIONERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("processInvalidation()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -527,7 +527,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N78723);
+                jr90throw(jres90N78761);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -542,13 +542,13 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90outputSessionInfo9009090p90rT*
     l90stringBuffer: Object;
     l90lastAccess: LONGINT;
     l90e: Object;
-    jres90N7990998: Object;
-    jexc90N7990998: Object;
-    jtbrk90N7990998: BOOLEAN;
-    jtcont90N7990998: BOOLEAN;
+    jres90N799136: Object;
+    jexc90N799136: Object;
+    jtbrk90N799136: BOOLEAN;
+    jtcont90N799136: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N7990998();
+  PROCEDURE jtry90N799136();
   BEGIN
             l90calendar := Calendar9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -599,18 +599,18 @@ PROCEDURE (VAR this: AuthenticationHelperDesc) m90outputSessionInfo9009090p90rT*
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N7990998;
+  END jtry90N799136;
 BEGIN
-        jtbrk90N7990998 := FALSE; jtcont90N7990998 := FALSE;
-        jtry90N7990998(); jres90N7990998 := jr90takeExc();
-        IF jres90N7990998 # NIL THEN
-            jexc90N7990998 := jr90excObj(jres90N7990998);
+        jtbrk90N799136 := FALSE; jtcont90N799136 := FALSE; jres90N799136 := NIL;
+        jtry90N799136(); jres90N799136 := jr90takeExc();
+        IF jres90N799136 # NIL THEN
+            jexc90N799136 := jr90excObj(jres90N799136);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N7990998) THEN
-                l90e := jexc90N7990998;
+            IF jisa90Exception(jexc90N799136) THEN
+                l90e := jexc90N799136;
             RETURN jr90str("Error");
             ELSE
-                jr90throw(jres90N7990998);
+                jr90throw(jres90N799136);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

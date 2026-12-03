@@ -299,7 +299,7 @@ PROCEDURE (VAR this: BasicStoreFrontDesc) m90getSubStores9009090p90rO*(): Object
             jretv := l90subStoreVector; jret := TRUE; RETURN;
   END jtry90N72877;
 BEGIN
-        jtbrk90N72877 := FALSE; jtcont90N72877 := FALSE;
+        jtbrk90N72877 := FALSE; jtcont90N72877 := FALSE; jres90N72877 := NIL;
         jtry90N72877(); jres90N72877 := jr90takeExc();
         IF jres90N72877 # NIL THEN
             jexc90N72877 := jr90excObj(jres90N72877);

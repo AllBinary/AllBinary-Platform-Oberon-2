@@ -34,7 +34,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WeblisketSession9090new9029090pOO;
-PROCEDURE WeblisketSession9090init9029090pOO*(this: WeblisketSession; l90hashMap: Object; l90httpServletRequest: Object);
+PROCEDURE WeblisketSession9090init90b9029090pOO*(this: WeblisketSession; l90hashMap: Object; l90httpServletRequest: Object);
   VAR
     l90propertiesHashMap: Object;
     l90request: Object;
@@ -52,17 +52,17 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-END WeblisketSession9090init9029090pOO;
-PROCEDURE WeblisketSession9090new9029090pOO*(l90hashMap: Object; l90httpServletRequest: Object): Object;
+END WeblisketSession9090init90b9029090pOO;
+PROCEDURE WeblisketSession9090new90b9029090pOO*(l90hashMap: Object; l90httpServletRequest: Object): Object;
   VAR this: WeblisketSession;
 BEGIN
     WeblisketSession9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    WeblisketSession9090init9029090pOO(this, l90hashMap, l90httpServletRequest);
+    WeblisketSession9090init90b9029090pOO(this, l90hashMap, l90httpServletRequest);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END WeblisketSession9090new9029090pOO;
+END WeblisketSession9090new90b9029090pOO;
 PROCEDURE (VAR this: WeblisketSessionDesc) m90getId9009090p90rT*(): Object;
 BEGIN
         RETURN jm90getId9009090h9090cHttpSession(this.f90session);

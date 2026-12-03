@@ -76,7 +76,7 @@ PROCEDURE (VAR this: MultipartRequestParamForwardHelperDesc) m90forward9009090p9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70870;
 BEGIN
-        jtbrk90N70870 := FALSE; jtcont90N70870 := FALSE;
+        jtbrk90N70870 := FALSE; jtcont90N70870 := FALSE; jres90N70870 := NIL;
         jtry90N70870(); jres90N70870 := jr90takeExc();
         IF jres90N70870 # NIL THEN
             jexc90N70870 := jr90excObj(jres90N70870);

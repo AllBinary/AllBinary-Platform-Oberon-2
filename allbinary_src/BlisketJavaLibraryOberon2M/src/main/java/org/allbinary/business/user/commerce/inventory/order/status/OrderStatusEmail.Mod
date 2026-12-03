@@ -109,7 +109,7 @@ PROCEDURE (VAR this: OrderStatusEmailDesc) m90notifyStoreAdmin9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75084;
 BEGIN
-        jtbrk90N75084 := FALSE; jtcont90N75084 := FALSE;
+        jtbrk90N75084 := FALSE; jtcont90N75084 := FALSE; jres90N75084 := NIL;
         jtry90N75084(); jres90N75084 := jr90takeExc();
         IF jres90N75084 # NIL THEN
             jexc90N75084 := jr90excObj(jres90N75084);
@@ -164,7 +164,7 @@ PROCEDURE (VAR this: OrderStatusEmailDesc) m90notifyUser9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N760990;
 BEGIN
-        jtbrk90N760990 := FALSE; jtcont90N760990 := FALSE;
+        jtbrk90N760990 := FALSE; jtcont90N760990 := FALSE; jres90N760990 := NIL;
         jtry90N760990(); jres90N760990 := jr90takeExc();
         IF jres90N760990 # NIL THEN
             jexc90N760990 := jr90excObj(jres90N760990);

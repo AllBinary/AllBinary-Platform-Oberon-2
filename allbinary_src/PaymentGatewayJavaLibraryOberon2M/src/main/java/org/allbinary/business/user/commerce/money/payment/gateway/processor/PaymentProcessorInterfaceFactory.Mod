@@ -82,7 +82,7 @@ PROCEDURE (VAR this: PaymentProcessorInterfaceFactoryDesc) m90getInstance9019090
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71006;
 BEGIN
-        jtbrk90N71006 := FALSE; jtcont90N71006 := FALSE;
+        jtbrk90N71006 := FALSE; jtcont90N71006 := FALSE; jres90N71006 := NIL;
         jtry90N71006(); jres90N71006 := jr90takeExc();
         IF jres90N71006 # NIL THEN
             jexc90N71006 := jr90excObj(jres90N71006);

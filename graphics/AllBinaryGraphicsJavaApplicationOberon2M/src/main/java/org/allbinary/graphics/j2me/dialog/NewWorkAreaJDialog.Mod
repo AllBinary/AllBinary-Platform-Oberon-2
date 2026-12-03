@@ -77,7 +77,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         NewWorkAreaJDialog9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N776699 := FALSE; jtcont90N776699 := FALSE;
+        jtbrk90N776699 := FALSE; jtcont90N776699 := FALSE; jres90N776699 := NIL;
         jtry90N776699(); jres90N776699 := jr90takeExc();
         IF jres90N776699 # NIL THEN
             jexc90N776699 := jr90excObj(jres90N776699);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: NewWorkAreaJDialogDesc) m90disposeNewDialog9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78654;
 BEGIN
-        jtbrk90N78654 := FALSE; jtcont90N78654 := FALSE;
+        jtbrk90N78654 := FALSE; jtcont90N78654 := FALSE; jres90N78654 := NIL;
         jtry90N78654(); jres90N78654 := jr90takeExc();
         IF jres90N78654 # NIL THEN
             jexc90N78654 := jr90excObj(jres90N78654);
@@ -182,7 +182,7 @@ PROCEDURE NewWorkAreaJDialog9090s90main9019090pAT*(l90args: JObjArray);
 BEGIN
     NewWorkAreaJDialog9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N7993991 := FALSE; jtcont90N7993991 := FALSE;
+        jtbrk90N7993991 := FALSE; jtcont90N7993991 := FALSE; jres90N7993991 := NIL;
         jtry90N7993991(); jres90N7993991 := jr90takeExc();
         IF jres90N7993991 # NIL THEN
             jexc90N7993991 := jr90excObj(jres90N7993991);
@@ -234,7 +234,7 @@ PROCEDURE (VAR this: NewWorkAreaJDialog901Desc) m90actionPerformed9019090pO90rV*
                         IF jr90exc # NIL THEN RETURN END;
   END jtry90N779956;
 BEGIN
-                    jtbrk90N779956 := FALSE; jtcont90N779956 := FALSE;
+                    jtbrk90N779956 := FALSE; jtcont90N779956 := FALSE; jres90N779956 := NIL;
                     jtry90N779956(); jres90N779956 := jr90takeExc();
                     IF jres90N779956 # NIL THEN
                         jexc90N779956 := jr90excObj(jres90N779956);

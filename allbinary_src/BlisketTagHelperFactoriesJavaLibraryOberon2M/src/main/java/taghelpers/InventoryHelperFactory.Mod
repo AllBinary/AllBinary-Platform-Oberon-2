@@ -53,7 +53,7 @@ PROCEDURE (VAR this: InventoryHelperFactoryDesc) m90getInstance9029090pOO90rO*(l
             jretv := InventoryHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N6999983;
 BEGIN
-        jtbrk90N6999983 := FALSE; jtcont90N6999983 := FALSE;
+        jtbrk90N6999983 := FALSE; jtcont90N6999983 := FALSE; jres90N6999983 := NIL;
         jtry90N6999983(); jres90N6999983 := jr90takeExc();
         IF jres90N6999983 # NIL THEN
             jexc90N6999983 := jr90excObj(jres90N6999983);

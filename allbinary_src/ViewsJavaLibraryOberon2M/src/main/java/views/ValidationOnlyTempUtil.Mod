@@ -72,7 +72,7 @@ PROCEDURE (VAR this: ValidationOnlyTempUtilDesc) m90view9019090pO90rT*(l90valida
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N699146 := FALSE; jtcont90N699146 := FALSE;
+        jtbrk90N699146 := FALSE; jtcont90N699146 := FALSE; jres90N699146 := NIL;
         jtry90N699146(); jres90N699146 := jr90takeExc();
         IF jres90N699146 # NIL THEN
             jexc90N699146 := jr90excObj(jres90N699146);

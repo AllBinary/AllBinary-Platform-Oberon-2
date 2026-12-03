@@ -68,7 +68,7 @@ PROCEDURE (VAR this: CryptServiceDesc) m90getDecryptedInputStream9039090pOTO90rO
             jretv := ByteArrayInputStream9090new9019090hAB(l90decrypted); jret := TRUE; RETURN;
   END jtry90N70751;
 BEGIN
-        jtbrk90N70751 := FALSE; jtcont90N70751 := FALSE;
+        jtbrk90N70751 := FALSE; jtcont90N70751 := FALSE; jres90N70751 := NIL;
         jtry90N70751(); jres90N70751 := jr90takeExc();
         IF jres90N70751 # NIL THEN
             jexc90N70751 := jr90excObj(jres90N70751);
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: CryptServiceDesc) m90showLicenseDialog9029090pOO90rV*(l90ab
             IF jr90exc # NIL THEN RETURN END;
             l90basicTextJDialog := BasicTextJDialog9090new9019090hT(jm90getMessage9009090h9090cException(l90e));
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N71330 := FALSE; jtcont90N71330 := FALSE;
+            jtbrk90N71330 := FALSE; jtcont90N71330 := FALSE; jres90N71330 := NIL;
             jtry90N71330(); jres90N71330 := jr90takeExc();
             IF jres90N71330 # NIL THEN
                 jexc90N71330 := jr90excObj(jres90N71330);
@@ -147,7 +147,7 @@ PROCEDURE (VAR this: CryptServiceDesc) m90showLicenseDialog9029090pOO90rV*(l90ab
                 IF jr90exc # NIL THEN RETURN END;
   END jtry90N71330;
 BEGIN
-        jtbrk90N71182 := FALSE; jtcont90N71182 := FALSE;
+        jtbrk90N71182 := FALSE; jtcont90N71182 := FALSE; jres90N71182 := NIL;
         jtry90N71182(); jres90N71182 := jr90takeExc();
         IF jres90N71182 # NIL THEN
             jexc90N71182 := jr90excObj(jres90N71182);

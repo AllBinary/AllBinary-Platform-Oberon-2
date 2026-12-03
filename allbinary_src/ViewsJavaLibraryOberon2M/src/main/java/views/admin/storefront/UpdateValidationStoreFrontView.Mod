@@ -62,7 +62,7 @@ PROCEDURE (VAR this: UpdateValidationStoreFrontViewDesc) m90isValid9009090p90rO*
             jretv := l90valid; jret := TRUE; RETURN;
   END jtry90N730499;
 BEGIN
-        jtbrk90N730499 := FALSE; jtcont90N730499 := FALSE;
+        jtbrk90N730499 := FALSE; jtcont90N730499 := FALSE; jres90N730499 := NIL;
         jtry90N730499(); jres90N730499 := jr90takeExc();
         IF jres90N730499 # NIL THEN
             jexc90N730499 := jr90excObj(jres90N730499);
@@ -111,7 +111,7 @@ PROCEDURE (VAR this: UpdateValidationStoreFrontViewDesc) m90validationInfo900909
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N734899;
 BEGIN
-        jtbrk90N734899 := FALSE; jtcont90N734899 := FALSE;
+        jtbrk90N734899 := FALSE; jtcont90N734899 := FALSE; jres90N734899 := NIL;
         jtry90N734899(); jres90N734899 := jr90takeExc();
         IF jres90N734899 # NIL THEN
             jexc90N734899 := jr90excObj(jres90N734899);

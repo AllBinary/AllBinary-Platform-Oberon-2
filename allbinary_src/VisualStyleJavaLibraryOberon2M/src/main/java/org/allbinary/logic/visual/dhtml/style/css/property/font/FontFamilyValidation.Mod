@@ -81,7 +81,7 @@ PROCEDURE (VAR this: FontFamilyValidationDesc) m90isValid9009090p90rO*(): Object
             jretv := l90valid; jret := TRUE; RETURN;
   END jtry90N70811;
 BEGIN
-        jtbrk90N70811 := FALSE; jtcont90N70811 := FALSE;
+        jtbrk90N70811 := FALSE; jtcont90N70811 := FALSE; jres90N70811 := NIL;
         jtry90N70811(); jres90N70811 := jr90takeExc();
         IF jres90N70811 # NIL THEN
             jexc90N70811 := jr90excObj(jres90N70811);
@@ -122,7 +122,7 @@ PROCEDURE (VAR this: FontFamilyValidationDesc) m90validationInfo9009090p90rT*():
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N71340;
 BEGIN
-        jtbrk90N71340 := FALSE; jtcont90N71340 := FALSE;
+        jtbrk90N71340 := FALSE; jtcont90N71340 := FALSE; jres90N71340 := NIL;
         jtry90N71340(); jres90N71340 := jr90takeExc();
         IF jres90N71340 # NIL THEN
             jexc90N71340 := jr90excObj(jres90N71340);

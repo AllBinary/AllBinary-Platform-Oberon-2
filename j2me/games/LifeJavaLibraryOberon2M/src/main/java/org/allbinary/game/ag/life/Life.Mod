@@ -42,7 +42,7 @@ PROCEDURE Life9090s90createLife9009090p*(): Object;
 BEGIN
     Life9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N66183 := FALSE; jtcont90N66183 := FALSE;
+        jtbrk90N66183 := FALSE; jtcont90N66183 := FALSE; jres90N66183 := NIL;
         jtry90N66183(); jres90N66183 := jr90takeExc();
         IF jres90N66183 # NIL THEN
             jexc90N66183 := jr90excObj(jres90N66183);

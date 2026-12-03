@@ -79,7 +79,7 @@ PROCEDURE (VAR this: BasketHelperDesc) m90isBasketEmpty9009090p90rO*(): Object;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71746;
 BEGIN
-        jtbrk90N71746 := FALSE; jtcont90N71746 := FALSE;
+        jtbrk90N71746 := FALSE; jtcont90N71746 := FALSE; jres90N71746 := NIL;
         jtry90N71746(); jres90N71746 := jr90takeExc();
         IF jres90N71746 # NIL THEN
             jexc90N71746 := jr90excObj(jres90N71746);

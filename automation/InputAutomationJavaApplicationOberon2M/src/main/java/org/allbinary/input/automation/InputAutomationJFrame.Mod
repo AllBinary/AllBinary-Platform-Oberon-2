@@ -308,27 +308,27 @@ END m90initComponents9009090p90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90subscriptionJMenuItemActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N991871: Object;
-    jexc90N991871: Object;
-    jtbrk90N991871: BOOLEAN;
-    jtcont90N991871: BOOLEAN;
-  PROCEDURE jtry90N991871();
+    jres90N992117: Object;
+    jexc90N992117: Object;
+    jtbrk90N992117: BOOLEAN;
+    jtcont90N992117: BOOLEAN;
+  PROCEDURE jtry90N992117();
   BEGIN
-            jm90browse9019090hO(Desktop9090s90getDesktop9009090h(), this.f90uri);
+            jm90browse9019090hO9090cDesktop(Desktop9090s90getDesktop9009090h(), this.f90uri);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N991871;
+  END jtry90N992117;
 BEGIN
-        jtbrk90N991871 := FALSE; jtcont90N991871 := FALSE;
-        jtry90N991871(); jres90N991871 := jr90takeExc();
-        IF jres90N991871 # NIL THEN
-            jexc90N991871 := jr90excObj(jres90N991871);
+        jtbrk90N992117 := FALSE; jtcont90N992117 := FALSE; jres90N992117 := NIL;
+        jtry90N992117(); jres90N992117 := jr90takeExc();
+        IF jres90N992117 # NIL THEN
+            jexc90N992117 := jr90excObj(jres90N992117);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N991871) THEN
-                l90e := jexc90N991871;
+            IF jisa90Exception(jexc90N992117) THEN
+                l90e := jexc90N992117;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("subscriptionJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N991871);
+                jr90throw(jres90N992117);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -337,27 +337,27 @@ END m90subscriptionJMenuItemActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90updatesJMenuItemActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N992082: Object;
-    jexc90N992082: Object;
-    jtbrk90N992082: BOOLEAN;
-    jtcont90N992082: BOOLEAN;
-  PROCEDURE jtry90N992082();
+    jres90N992328: Object;
+    jexc90N992328: Object;
+    jtbrk90N992328: BOOLEAN;
+    jtcont90N992328: BOOLEAN;
+  PROCEDURE jtry90N992328();
   BEGIN
-            jm90browse9019090hO(Desktop9090s90getDesktop9009090h(), this.f90uri);
+            jm90browse9019090hO9090cDesktop(Desktop9090s90getDesktop9009090h(), this.f90uri);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N992082;
+  END jtry90N992328;
 BEGIN
-        jtbrk90N992082 := FALSE; jtcont90N992082 := FALSE;
-        jtry90N992082(); jres90N992082 := jr90takeExc();
-        IF jres90N992082 # NIL THEN
-            jexc90N992082 := jr90excObj(jres90N992082);
+        jtbrk90N992328 := FALSE; jtcont90N992328 := FALSE; jres90N992328 := NIL;
+        jtry90N992328(); jres90N992328 := jr90takeExc();
+        IF jres90N992328 # NIL THEN
+            jexc90N992328 := jr90excObj(jres90N992328);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N992082) THEN
-                l90e := jexc90N992082;
+            IF jisa90Exception(jexc90N992328) THEN
+                l90e := jexc90N992328;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("updatesJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N992082);
+                jr90throw(jres90N992328);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -377,27 +377,27 @@ END m90aboutJMenuItemActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90modulesJMenuItemActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N9924599: Object;
-    jexc90N9924599: Object;
-    jtbrk90N9924599: BOOLEAN;
-    jtcont90N9924599: BOOLEAN;
-  PROCEDURE jtry90N9924599();
+    jres90N992705: Object;
+    jexc90N992705: Object;
+    jtbrk90N992705: BOOLEAN;
+    jtcont90N992705: BOOLEAN;
+  PROCEDURE jtry90N992705();
   BEGIN
             jm90start9009090h9090cDesktopBundle(DesktopBundle9090new9009090h());
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N9924599;
+  END jtry90N992705;
 BEGIN
-        jtbrk90N9924599 := FALSE; jtcont90N9924599 := FALSE;
-        jtry90N9924599(); jres90N9924599 := jr90takeExc();
-        IF jres90N9924599 # NIL THEN
-            jexc90N9924599 := jr90excObj(jres90N9924599);
+        jtbrk90N992705 := FALSE; jtcont90N992705 := FALSE; jres90N992705 := NIL;
+        jtry90N992705(); jres90N992705 := jr90takeExc();
+        IF jres90N992705 # NIL THEN
+            jexc90N992705 := jr90excObj(jres90N992705);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9924599) THEN
-                l90e := jexc90N9924599;
+            IF jisa90Exception(jexc90N992705) THEN
+                l90e := jexc90N992705;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("modulesJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9924599);
+                jr90throw(jres90N992705);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -443,11 +443,11 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m90inputAutomationModuleJListVal
     l90gameAutomationRobotModuleNameString: Object;
     l90layout: Object;
     l90e: Object;
-    jres90N9932995: Object;
-    jexc90N9932995: Object;
-    jtbrk90N9932995: BOOLEAN;
-    jtcont90N9932995: BOOLEAN;
-  PROCEDURE jtry90N9932995();
+    jres90N993541: Object;
+    jexc90N993541: Object;
+    jtbrk90N993541: BOOLEAN;
+    jtcont90N993541: BOOLEAN;
+  PROCEDURE jtry90N993541();
   BEGIN
             l90gameAutomationRobotModuleNameString := jcast90String(jm90getSelectedValue9009090h9090cJList(this.f90inputAutomationModuleJList));
             IF jr90exc # NIL THEN RETURN END;
@@ -473,19 +473,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m90inputAutomationModuleJListVal
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N9932995;
+  END jtry90N993541;
 BEGIN
-        jtbrk90N9932995 := FALSE; jtcont90N9932995 := FALSE;
-        jtry90N9932995(); jres90N9932995 := jr90takeExc();
-        IF jres90N9932995 # NIL THEN
-            jexc90N9932995 := jr90excObj(jres90N9932995);
+        jtbrk90N993541 := FALSE; jtcont90N993541 := FALSE; jres90N993541 := NIL;
+        jtry90N993541(); jres90N993541 := jr90takeExc();
+        IF jres90N993541 # NIL THEN
+            jexc90N993541 := jr90excObj(jres90N993541);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9932995) THEN
-                l90e := jexc90N9932995;
+            IF jisa90Exception(jexc90N993541) THEN
+                l90e := jexc90N993541;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("gameAutomationRobotModuleJListValueChanged"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9932995);
+                jr90throw(jres90N993541);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -507,11 +507,11 @@ END m90stopJMenuItemActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90startJMenuItemActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N994402: Object;
-    jexc90N994402: Object;
-    jtbrk90N994402: BOOLEAN;
-    jtcont90N994402: BOOLEAN;
-  PROCEDURE jtry90N994402();
+    jres90N994648: Object;
+    jexc90N994648: Object;
+    jtbrk90N994648: BOOLEAN;
+    jtcont90N994648: BOOLEAN;
+  PROCEDURE jtry90N994648();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("startJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -543,19 +543,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m90startJMenuItemActionPerformed
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N994402;
+  END jtry90N994648;
 BEGIN
-        jtbrk90N994402 := FALSE; jtcont90N994402 := FALSE;
-        jtry90N994402(); jres90N994402 := jr90takeExc();
-        IF jres90N994402 # NIL THEN
-            jexc90N994402 := jr90excObj(jres90N994402);
+        jtbrk90N994648 := FALSE; jtcont90N994648 := FALSE; jres90N994648 := NIL;
+        jtry90N994648(); jres90N994648 := jr90takeExc();
+        IF jres90N994648 # NIL THEN
+            jexc90N994648 := jr90excObj(jres90N994648);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N994402) THEN
-                l90e := jexc90N994402;
+            IF jisa90Exception(jexc90N994648) THEN
+                l90e := jexc90N994648;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("startJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N994402);
+                jr90throw(jres90N994648);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -613,29 +613,29 @@ END m90setAutomationModuleConfigurationJPanel9019090pO90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90onAdd9019090pO90rV*(l90inputAutomationRobotChangeEvent: Object);
   VAR
     l90e: Object;
-    jres90N996126: Object;
-    jexc90N996126: Object;
-    jtbrk90N996126: BOOLEAN;
-    jtcont90N996126: BOOLEAN;
-  PROCEDURE jtry90N996126();
+    jres90N996372: Object;
+    jexc90N996372: Object;
+    jtbrk90N996372: BOOLEAN;
+    jtcont90N996372: BOOLEAN;
+  PROCEDURE jtry90N996372();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onAdd"));
             IF jr90exc # NIL THEN RETURN END;
             jm90add9019090hU9090cInputRobotFactory(InputRobotFactory9090s90getInstance9009090h(), jm90getInputRobotInterface9009090h9090cInputAutomationRobotInterfaceWrapper(jm90getInputAutomationRobotInterfaceWrapper9009090h9090cInputAutomationRobotChangeEvent(l90inputAutomationRobotChangeEvent)));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N996126;
+  END jtry90N996372;
 BEGIN
-        jtbrk90N996126 := FALSE; jtcont90N996126 := FALSE;
-        jtry90N996126(); jres90N996126 := jr90takeExc();
-        IF jres90N996126 # NIL THEN
-            jexc90N996126 := jr90excObj(jres90N996126);
+        jtbrk90N996372 := FALSE; jtcont90N996372 := FALSE; jres90N996372 := NIL;
+        jtry90N996372(); jres90N996372 := jr90takeExc();
+        IF jres90N996372 # NIL THEN
+            jexc90N996372 := jr90excObj(jres90N996372);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N996126) THEN
-                l90e := jexc90N996126;
+            IF jisa90Exception(jexc90N996372) THEN
+                l90e := jexc90N996372;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onAdd"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N996126);
+                jr90throw(jres90N996372);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -644,29 +644,29 @@ END m90onAdd9019090pO90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90onRemove9019090pO90rV*(l90inputAutomationRobotChangeEvent: Object);
   VAR
     l90e: Object;
-    jres90N996387: Object;
-    jexc90N996387: Object;
-    jtbrk90N996387: BOOLEAN;
-    jtcont90N996387: BOOLEAN;
-  PROCEDURE jtry90N996387();
+    jres90N996633: Object;
+    jexc90N996633: Object;
+    jtbrk90N996633: BOOLEAN;
+    jtcont90N996633: BOOLEAN;
+  PROCEDURE jtry90N996633();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onRemove"));
             IF jr90exc # NIL THEN RETURN END;
             jm90add9019090hU9090cInputRobotFactory(InputRobotFactory9090s90getInstance9009090h(), jm90getInputRobotInterface9009090h9090cInputAutomationRobotInterfaceWrapper(jm90getInputAutomationRobotInterfaceWrapper9009090h9090cInputAutomationRobotChangeEvent(l90inputAutomationRobotChangeEvent)));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N996387;
+  END jtry90N996633;
 BEGIN
-        jtbrk90N996387 := FALSE; jtcont90N996387 := FALSE;
-        jtry90N996387(); jres90N996387 := jr90takeExc();
-        IF jres90N996387 # NIL THEN
-            jexc90N996387 := jr90excObj(jres90N996387);
+        jtbrk90N996633 := FALSE; jtcont90N996633 := FALSE; jres90N996633 := NIL;
+        jtry90N996633(); jres90N996633 := jr90takeExc();
+        IF jres90N996633 # NIL THEN
+            jexc90N996633 := jr90excObj(jres90N996633);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N996387) THEN
-                l90e := jexc90N996387;
+            IF jisa90Exception(jexc90N996633) THEN
+                l90e := jexc90N996633;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onRemove"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N996387);
+                jr90throw(jres90N996633);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -675,11 +675,11 @@ END m90onRemove9019090pO90rV;
 PROCEDURE (VAR this: InputAutomationJFrameDesc) m90onAdd9019090pO90rV*(l90inputAutomationConfigurationChangeEvent: Object);
   VAR
     l90e: Object;
-    jres90N996648: Object;
-    jexc90N996648: Object;
-    jtbrk90N996648: BOOLEAN;
-    jtcont90N996648: BOOLEAN;
-  PROCEDURE jtry90N996648();
+    jres90N9968994: Object;
+    jexc90N9968994: Object;
+    jtbrk90N9968994: BOOLEAN;
+    jtcont90N9968994: BOOLEAN;
+  PROCEDURE jtry90N9968994();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onAdd"));
             IF jr90exc # NIL THEN RETURN END;
@@ -687,19 +687,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m90onAdd9019090pO90rV*(l90inputA
             IF jr90exc # NIL THEN RETURN END;
             InputAutomationJFrame9090u90init9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N996648;
+  END jtry90N9968994;
 BEGIN
-        jtbrk90N996648 := FALSE; jtcont90N996648 := FALSE;
-        jtry90N996648(); jres90N996648 := jr90takeExc();
-        IF jres90N996648 # NIL THEN
-            jexc90N996648 := jr90excObj(jres90N996648);
+        jtbrk90N9968994 := FALSE; jtcont90N9968994 := FALSE; jres90N9968994 := NIL;
+        jtry90N9968994(); jres90N9968994 := jr90takeExc();
+        IF jres90N9968994 # NIL THEN
+            jexc90N9968994 := jr90excObj(jres90N9968994);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N996648) THEN
-                l90e := jexc90N996648;
+            IF jisa90Exception(jexc90N9968994) THEN
+                l90e := jexc90N9968994;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onAdd"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N996648);
+                jr90throw(jres90N9968994);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -713,11 +713,11 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m90onRemove9019090pO90rV*(l90inp
     l90commonStrings: Object;
     l90inputAutomationModuleConfigurations: Object;
     l90e: Object;
-    jres90N9969915: Object;
-    jexc90N9969915: Object;
-    jtbrk90N9969915: BOOLEAN;
-    jtcont90N9969915: BOOLEAN;
-  PROCEDURE jtry90N9969915();
+    jres90N997161: Object;
+    jexc90N997161: Object;
+    jtbrk90N997161: BOOLEAN;
+    jtcont90N997161: BOOLEAN;
+  PROCEDURE jtry90N997161();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onRemove"));
             IF jr90exc # NIL THEN RETURN END;
@@ -742,19 +742,19 @@ PROCEDURE (VAR this: InputAutomationJFrameDesc) m90onRemove9019090pO90rV*(l90inp
             IF jr90exc # NIL THEN RETURN END;
             InputAutomationJFrame9090u90init9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N9969915;
+  END jtry90N997161;
 BEGIN
-        jtbrk90N9969915 := FALSE; jtcont90N9969915 := FALSE;
-        jtry90N9969915(); jres90N9969915 := jr90takeExc();
-        IF jres90N9969915 # NIL THEN
-            jexc90N9969915 := jr90excObj(jres90N9969915);
+        jtbrk90N997161 := FALSE; jtcont90N997161 := FALSE; jres90N997161 := NIL;
+        jtry90N997161(); jres90N997161 := jr90takeExc();
+        IF jres90N997161 # NIL THEN
+            jexc90N997161 := jr90excObj(jres90N997161);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9969915) THEN
-                l90e := jexc90N9969915;
+            IF jisa90Exception(jexc90N997161) THEN
+                l90e := jexc90N997161;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onRemove"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9969915);
+                jr90throw(jres90N997161);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -1162,11 +1162,11 @@ PROCEDURE (VAR this: InputAutomationJFrame9013Desc) m90run9009090p90rV*();
     l90logUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N995501: Object;
-    jexc90N995501: Object;
-    jtbrk90N995501: BOOLEAN;
-    jtcont90N995501: BOOLEAN;
-  PROCEDURE jtry90N995501();
+    jres90N995747: Object;
+    jexc90N995747: Object;
+    jtbrk90N995747: BOOLEAN;
+    jtcont90N995747: BOOLEAN;
+  PROCEDURE jtry90N995747();
   BEGIN
                     jm90putF9039090hTOT9090cLogUtil(l90logUtil, jr90str("Running"), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings));
                     IF jr90exc # NIL THEN RETURN END;
@@ -1183,23 +1183,23 @@ PROCEDURE (VAR this: InputAutomationJFrame9013Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90setVisible9019090hZ9090cInputAutomationJFrame(InputAutomationJFrame90139090uget90INPUTAUTOMATION90JFRAME(this.jself), TRUE);
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N995501;
+  END jtry90N995747;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N995501 := FALSE; jtcont90N995501 := FALSE;
-                jtry90N995501(); jres90N995501 := jr90takeExc();
-                IF jres90N995501 # NIL THEN
-                    jexc90N995501 := jr90excObj(jres90N995501);
+                jtbrk90N995747 := FALSE; jtcont90N995747 := FALSE; jres90N995747 := NIL;
+                jtry90N995747(); jres90N995747 := jr90takeExc();
+                IF jres90N995747 # NIL THEN
+                    jexc90N995747 := jr90excObj(jres90N995747);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N995501) THEN
-                        l90e := jexc90N995501;
+                    IF jisa90Exception(jexc90N995747) THEN
+                        l90e := jexc90N995747;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N995501);
+                        jr90throw(jres90N995747);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;

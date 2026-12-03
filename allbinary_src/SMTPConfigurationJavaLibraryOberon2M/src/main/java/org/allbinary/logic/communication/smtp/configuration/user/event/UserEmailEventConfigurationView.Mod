@@ -55,7 +55,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UserEmailEventConfigurationView9090new9019090pO;
-PROCEDURE UserEmailEventConfigurationView9090init9019090pO*(this: UserEmailEventConfigurationView; l90userEmailEventConfigurationInterface: Object);
+PROCEDURE UserEmailEventConfigurationView9090init90b9019090pO*(this: UserEmailEventConfigurationView; l90userEmailEventConfigurationInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -63,17 +63,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         UserEmailEventConfigurationView9090u90setUserEmailEventConfigurationInterface9019090hO(this, l90userEmailEventConfigurationInterface);
         IF jr90exc # NIL THEN RETURN END;
-END UserEmailEventConfigurationView9090init9019090pO;
-PROCEDURE UserEmailEventConfigurationView9090new9019090pO*(l90userEmailEventConfigurationInterface: Object): Object;
+END UserEmailEventConfigurationView9090init90b9019090pO;
+PROCEDURE UserEmailEventConfigurationView9090new90b9019090pO*(l90userEmailEventConfigurationInterface: Object): Object;
   VAR this: UserEmailEventConfigurationView;
 BEGIN
     UserEmailEventConfigurationView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UserEmailEventConfigurationView9090init9019090pO(this, l90userEmailEventConfigurationInterface);
+    UserEmailEventConfigurationView9090init90b9019090pO(this, l90userEmailEventConfigurationInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END UserEmailEventConfigurationView9090new9019090pO;
+END UserEmailEventConfigurationView9090new90b9019090pO;
 PROCEDURE (VAR this: UserEmailEventConfigurationViewDesc) m90toXmlNode9019090pO90rO*(l90document: Object): Object;
   VAR
     l90userEmailEventConfigurationMapping: Object;

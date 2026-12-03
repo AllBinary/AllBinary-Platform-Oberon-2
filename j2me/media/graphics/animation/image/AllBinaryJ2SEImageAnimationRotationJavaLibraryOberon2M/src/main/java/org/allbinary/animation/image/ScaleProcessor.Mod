@@ -69,7 +69,7 @@ PROCEDURE (VAR this: ScaleProcessorDesc) m90update9089090pOAOAOIFFFF90rV*(l90ori
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72587;
 BEGIN
-        jtbrk90N72587 := FALSE; jtcont90N72587 := FALSE;
+        jtbrk90N72587 := FALSE; jtcont90N72587 := FALSE; jres90N72587 := NIL;
         jtry90N72587(); jres90N72587 := jr90takeExc();
         IF jres90N72587 # NIL THEN
             jexc90N72587 := jr90excObj(jres90N72587);

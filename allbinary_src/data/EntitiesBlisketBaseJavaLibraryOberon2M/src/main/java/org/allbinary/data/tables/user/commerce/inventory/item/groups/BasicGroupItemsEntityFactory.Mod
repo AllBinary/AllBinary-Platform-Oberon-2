@@ -65,7 +65,7 @@ PROCEDURE (VAR this: BasicGroupItemsEntityFactoryDesc) m90getBasicGroupItemsEnti
             jretv := BasicGroupItemsEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71646;
 BEGIN
-        jtbrk90N71646 := FALSE; jtcont90N71646 := FALSE;
+        jtbrk90N71646 := FALSE; jtcont90N71646 := FALSE; jres90N71646 := NIL;
         jtry90N71646(); jres90N71646 := jr90takeExc();
         IF jres90N71646 # NIL THEN
             jexc90N71646 := jr90excObj(jres90N71646);

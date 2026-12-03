@@ -67,7 +67,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigAndManipulatorFactoryDesc) m90getI
             jretv := TransformInfoObjectConfigAndManipulatorFactory9090u90getInstance9039090hOOO(this.jself, l90abeClientInformation, l90transformInfoInterface, DomDocumentHelper9090s90create9019090hT(l90data)); jret := TRUE; RETURN;
   END jtry90N731499;
 BEGIN
-        jtbrk90N731499 := FALSE; jtcont90N731499 := FALSE;
+        jtbrk90N731499 := FALSE; jtcont90N731499 := FALSE; jres90N731499 := NIL;
         jtry90N731499(); jres90N731499 := jr90takeExc();
         IF jres90N731499 # NIL THEN
             jexc90N731499 := jr90excObj(jres90N731499);
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigAndManipulatorFactoryDesc) m90getI
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73616;
 BEGIN
-        jtbrk90N73616 := FALSE; jtcont90N73616 := FALSE;
+        jtbrk90N73616 := FALSE; jtcont90N73616 := FALSE; jres90N73616 := NIL;
         jtry90N73616(); jres90N73616 := jr90takeExc();
         IF jres90N73616 # NIL THEN
             jexc90N73616 := jr90excObj(jres90N73616);
@@ -166,7 +166,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigAndManipulatorFactoryDesc) m90getI
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N74211;
 BEGIN
-        jtbrk90N74211 := FALSE; jtcont90N74211 := FALSE;
+        jtbrk90N74211 := FALSE; jtcont90N74211 := FALSE; jres90N74211 := NIL;
         jtry90N74211(); jres90N74211 := jr90takeExc();
         IF jres90N74211 # NIL THEN
             jexc90N74211 := jr90excObj(jres90N74211);

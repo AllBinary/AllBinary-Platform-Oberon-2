@@ -60,7 +60,7 @@ PROCEDURE (VAR this: CamelCaseUtilDesc) m90getAsCamelCase9029090pTO90rT*(l90stri
     l90i: INTEGER;
   PROCEDURE jif90N68510(): Object;
   BEGIN
-    IF jm90isEmpty9019090hT9090cStringValidationUtil(l90stringValidationUtil, l90word) THEN RETURN l90word ELSE RETURN jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendchar9019090hT9090cStringMaker(StringMaker9090new9009090h(), Character9090s90toUpperCase9019090hC(jm90charAt9019090hI9090cString(l90word, 0))), jm90toLowerCase9009090h9090cString(jm90substring9019090hI9090cString(l90word, 1)))) END;
+    IF jm90isEmpty9019090hT9090cStringValidationUtil(l90stringValidationUtil, l90word) THEN RETURN l90word ELSE RETURN jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendchar9019090hC9090cStringMaker(StringMaker9090new9009090h(), Character9090s90toUpperCase9019090hC(jm90charAt9019090hI9090cString(l90word, 0))), jm90toLowerCase9009090h9090cString(jm90substring9019090hI9090cString(l90word, 1)))) END;
   END jif90N68510;
 BEGIN
         l90stringValidationUtil := StringValidationUtil9090s90getInstance9009090h();

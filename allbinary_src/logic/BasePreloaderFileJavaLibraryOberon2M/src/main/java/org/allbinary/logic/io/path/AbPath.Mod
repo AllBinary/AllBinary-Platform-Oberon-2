@@ -64,7 +64,7 @@ PROCEDURE AbPath9090s90createAbPath9009090p*(): Object;
 BEGIN
     AbPath9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N67103 := FALSE; jtcont90N67103 := FALSE;
+        jtbrk90N67103 := FALSE; jtcont90N67103 := FALSE; jres90N67103 := NIL;
         jtry90N67103(); jres90N67103 := jr90takeExc();
         IF jres90N67103 # NIL THEN
             jexc90N67103 := jr90excObj(jres90N67103);

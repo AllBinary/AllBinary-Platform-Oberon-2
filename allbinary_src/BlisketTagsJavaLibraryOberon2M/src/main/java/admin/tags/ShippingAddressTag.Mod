@@ -74,7 +74,7 @@ PROCEDURE (VAR this: ShippingAddressTagDesc) m90set9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70430;
 BEGIN
-        jtbrk90N70430 := FALSE; jtcont90N70430 := FALSE;
+        jtbrk90N70430 := FALSE; jtcont90N70430 := FALSE; jres90N70430 := NIL;
         jtry90N70430(); jres90N70430 := jr90takeExc();
         IF jres90N70430 # NIL THEN
             jexc90N70430 := jr90excObj(jres90N70430);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: ShippingAddressTagDesc) m90setToBillingAddress9009090p90rT*
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N709967;
 BEGIN
-        jtbrk90N709967 := FALSE; jtcont90N709967 := FALSE;
+        jtbrk90N709967 := FALSE; jtcont90N709967 := FALSE; jres90N709967 := NIL;
         jtry90N709967(); jres90N709967 := jr90takeExc();
         IF jres90N709967 # NIL THEN
             jexc90N709967 := jr90excObj(jres90N709967);
@@ -188,7 +188,7 @@ PROCEDURE (VAR this: ShippingAddressTagDesc) m90doStartTag9009090p90rI*(): INTEG
             jretv := ShippingAddressTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N71504;
 BEGIN
-        jtbrk90N71504 := FALSE; jtcont90N71504 := FALSE;
+        jtbrk90N71504 := FALSE; jtcont90N71504 := FALSE; jres90N71504 := NIL;
         jtry90N71504(); jres90N71504 := jr90takeExc();
         IF jres90N71504 # NIL THEN
             jexc90N71504 := jr90excObj(jres90N71504);

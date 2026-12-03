@@ -127,7 +127,7 @@ PROCEDURE (VAR this: CompleteMotionGestureInputToGameMotionGestureInputDesc) m90
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N699772 := FALSE; jtcont90N699772 := FALSE;
+        jtbrk90N699772 := FALSE; jtcont90N699772 := FALSE; jres90N699772 := NIL;
         jtry90N699772(); jres90N699772 := jr90takeExc();
         IF jres90N699772 # NIL THEN
             jexc90N699772 := jr90excObj(jres90N699772);

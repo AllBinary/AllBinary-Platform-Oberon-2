@@ -82,7 +82,7 @@ PROCEDURE (VAR this: UpgradeDowngradeTouchButtonsBuilderDesc) m90getList9009090p
             jretv := l90list; jret := TRUE; RETURN;
   END jtry90N6994599;
 BEGIN
-        jtbrk90N6994599 := FALSE; jtcont90N6994599 := FALSE;
+        jtbrk90N6994599 := FALSE; jtcont90N6994599 := FALSE; jres90N6994599 := NIL;
         jtry90N6994599(); jres90N6994599 := jr90takeExc();
         IF jres90N6994599 # NIL THEN
             jexc90N6994599 := jr90excObj(jres90N6994599);

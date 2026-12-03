@@ -91,7 +91,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m90update9009090p90rT*(): Obj
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N74657;
 BEGIN
-        jtbrk90N74657 := FALSE; jtcont90N74657 := FALSE;
+        jtbrk90N74657 := FALSE; jtcont90N74657 := FALSE; jres90N74657 := NIL;
         jtry90N74657(); jres90N74657 := jr90takeExc();
         IF jres90N74657 # NIL THEN
             jexc90N74657 := jr90excObj(jres90N74657);
@@ -215,7 +215,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m90install9009090p90rT*(): Ob
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N763099;
 BEGIN
-        jtbrk90N763099 := FALSE; jtcont90N763099 := FALSE;
+        jtbrk90N763099 := FALSE; jtcont90N763099 := FALSE; jres90N763099 := NIL;
         jtry90N763099(); jres90N763099 := jr90takeExc();
         IF jres90N763099 # NIL THEN
             jexc90N763099 := jr90excObj(jres90N763099);
@@ -267,7 +267,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m90insert9009090p90rT*(): Obj
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N769981;
 BEGIN
-        jtbrk90N769981 := FALSE; jtcont90N769981 := FALSE;
+        jtbrk90N769981 := FALSE; jtcont90N769981 := FALSE; jres90N769981 := NIL;
         jtry90N769981(); jres90N769981 := jr90takeExc();
         IF jres90N769981 # NIL THEN
             jexc90N769981 := jr90excObj(jres90N769981);
@@ -316,7 +316,7 @@ PROCEDURE (VAR this: StoreFrontsRequestHelperDesc) m90delete9009090p90rT*(): Obj
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N77461;
 BEGIN
-        jtbrk90N77461 := FALSE; jtcont90N77461 := FALSE;
+        jtbrk90N77461 := FALSE; jtcont90N77461 := FALSE; jres90N77461 := NIL;
         jtry90N77461(); jres90N77461 := jr90takeExc();
         IF jres90N77461 # NIL THEN
             jexc90N77461 := jr90excObj(jres90N77461);

@@ -95,7 +95,7 @@ PROCEDURE (VAR this: ShippingAddressTagDesc) m90doStartTag9009090p90rI*(): INTEG
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68317;
 BEGIN
-        jtbrk90N68317 := FALSE; jtcont90N68317 := FALSE;
+        jtbrk90N68317 := FALSE; jtcont90N68317 := FALSE; jres90N68317 := NIL;
         jtry90N68317(); jres90N68317 := jr90takeExc();
         IF jres90N68317 # NIL THEN
             jexc90N68317 := jr90excObj(jres90N68317);

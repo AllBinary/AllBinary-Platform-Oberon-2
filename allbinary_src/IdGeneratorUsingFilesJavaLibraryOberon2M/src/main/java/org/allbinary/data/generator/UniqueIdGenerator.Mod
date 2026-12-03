@@ -51,11 +51,11 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90initialize9019090pI90rV*(l90value
     l90idData: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N74730: Object;
-    jexc90N74730: Object;
-    jtbrk90N74730: BOOLEAN;
-    jtcont90N74730: BOOLEAN;
-  PROCEDURE jtry90N74730();
+    jres90N749913: Object;
+    jexc90N749913: Object;
+    jtbrk90N749913: BOOLEAN;
+    jtcont90N749913: BOOLEAN;
+  PROCEDURE jtry90N749913();
   BEGIN
             jm90createNewFile9009090h9090cAbFile(this.f90newFile);
             IF jr90exc # NIL THEN RETURN END;
@@ -63,15 +63,15 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90initialize9019090pI90rV*(l90value
             IF jr90exc # NIL THEN RETURN END;
             jm90writeLong9019090hI9090cAbDataOutputStream(l90idData, l90value);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74730;
+  END jtry90N749913;
 BEGIN
-        jtbrk90N74730 := FALSE; jtcont90N74730 := FALSE;
-        jtry90N74730(); jres90N74730 := jr90takeExc();
-        IF jres90N74730 # NIL THEN
-            jexc90N74730 := jr90excObj(jres90N74730);
+        jtbrk90N749913 := FALSE; jtcont90N749913 := FALSE; jres90N749913 := NIL;
+        jtry90N749913(); jres90N749913 := jr90takeExc();
+        IF jres90N749913 # NIL THEN
+            jexc90N749913 := jr90excObj(jres90N749913);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N74730) THEN
-                l90e := jexc90N74730;
+            IF jisa90Exception(jexc90N749913) THEN
+                l90e := jexc90N749913;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90IDLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
@@ -80,7 +80,7 @@ BEGIN
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N74730);
+                jr90throw(jres90N749913);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -100,13 +100,13 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90getNext9009090p90rT*(): Object;
     l90idLong: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N75317: Object;
-    jexc90N75317: Object;
-    jtbrk90N75317: BOOLEAN;
-    jtcont90N75317: BOOLEAN;
+    jres90N75500: Object;
+    jexc90N75500: Object;
+    jtbrk90N75500: BOOLEAN;
+    jtcont90N75500: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75317();
+  PROCEDURE jtry90N75500();
   BEGIN
             l90idFile := AbFileInputStream9090s90createFromAbFile9019090hO(this.f90newFile);
             IF jr90exc # NIL THEN RETURN END;
@@ -123,17 +123,17 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90getNext9009090p90rT*(): Object;
             l90idLong := Long9090new9019090hJ(this.f90id);
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cLong(l90idLong); jret := TRUE; RETURN;
-  END jtry90N75317;
+  END jtry90N75500;
 BEGIN
         l90idData := NIL;
         l90idOutData := NIL;
-        jtbrk90N75317 := FALSE; jtcont90N75317 := FALSE;
-        jtry90N75317(); jres90N75317 := jr90takeExc();
-        IF jres90N75317 # NIL THEN
-            jexc90N75317 := jr90excObj(jres90N75317);
+        jtbrk90N75500 := FALSE; jtcont90N75500 := FALSE; jres90N75500 := NIL;
+        jtry90N75500(); jres90N75500 := jr90takeExc();
+        IF jres90N75500 # NIL THEN
+            jexc90N75500 := jr90excObj(jres90N75500);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75317) THEN
-                l90e := jexc90N75317;
+            IF jisa90Exception(jexc90N75500) THEN
+                l90e := jexc90N75500;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90IDLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -153,7 +153,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90idOutData);
             IF jr90exc # NIL THEN RETURN NIL END;
-                jr90throw(jres90N75317);
+                jr90throw(jres90N75500);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

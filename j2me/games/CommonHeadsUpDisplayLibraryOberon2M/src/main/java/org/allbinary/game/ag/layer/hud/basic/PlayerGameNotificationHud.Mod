@@ -109,7 +109,7 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90updateMeasurement9019090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N743499;
 BEGIN
-        jtbrk90N743499 := FALSE; jtcont90N743499 := FALSE;
+        jtbrk90N743499 := FALSE; jtcont90N743499 := FALSE; jres90N743499 := NIL;
         jtry90N743499(); jres90N743499 := jr90takeExc();
         IF jres90N743499 # NIL THEN
             jexc90N743499 := jr90excObj(jres90N743499);

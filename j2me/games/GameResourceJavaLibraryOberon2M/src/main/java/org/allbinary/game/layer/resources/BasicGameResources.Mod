@@ -72,7 +72,7 @@ PROCEDURE (VAR this: BasicGameResourcesDesc) m90init9029090pTAT90rV*(l90ROOT: Ob
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N681599;
 BEGIN
-        jtbrk90N681599 := FALSE; jtcont90N681599 := FALSE;
+        jtbrk90N681599 := FALSE; jtcont90N681599 := FALSE; jres90N681599 := NIL;
         jtry90N681599(); jres90N681599 := jr90takeExc();
         IF jres90N681599 # NIL THEN
             jexc90N681599 := jr90excObj(jres90N681599);

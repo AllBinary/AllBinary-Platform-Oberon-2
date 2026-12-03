@@ -52,7 +52,7 @@ PROCEDURE (VAR this: PermissionItemsRequestHelperFactoryDesc) m90getInstance9029
             jretv := PermissionItemsRequestHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699312;
 BEGIN
-        jtbrk90N699312 := FALSE; jtcont90N699312 := FALSE;
+        jtbrk90N699312 := FALSE; jtcont90N699312 := FALSE; jres90N699312 := NIL;
         jtry90N699312(); jres90N699312 := jr90takeExc();
         IF jres90N699312 # NIL THEN
             jexc90N699312 := jr90excObj(jres90N699312);

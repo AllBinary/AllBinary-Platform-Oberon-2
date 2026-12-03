@@ -258,7 +258,7 @@ PROCEDURE (VAR this: RTSLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLaye
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N9911991;
 BEGIN
-        jtbrk90N9911991 := FALSE; jtcont90N9911991 := FALSE;
+        jtbrk90N9911991 := FALSE; jtcont90N9911991 := FALSE; jres90N9911991 := NIL;
         jtry90N9911991(); jres90N9911991 := jr90takeExc();
         IF jres90N9911991 # NIL THEN
             jexc90N9911991 := jr90excObj(jres90N9911991);

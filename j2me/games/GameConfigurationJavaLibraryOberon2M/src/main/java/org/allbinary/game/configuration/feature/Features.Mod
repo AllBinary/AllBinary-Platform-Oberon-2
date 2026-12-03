@@ -169,7 +169,7 @@ PROCEDURE (VAR this: FeaturesDesc) m90init9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N712995;
 BEGIN
-        jtbrk90N712995 := FALSE; jtcont90N712995 := FALSE;
+        jtbrk90N712995 := FALSE; jtcont90N712995 := FALSE; jres90N712995 := NIL;
         jtry90N712995(); jres90N712995 := jr90takeExc();
         IF jres90N712995 # NIL THEN
             jexc90N712995 := jr90excObj(jres90N712995);

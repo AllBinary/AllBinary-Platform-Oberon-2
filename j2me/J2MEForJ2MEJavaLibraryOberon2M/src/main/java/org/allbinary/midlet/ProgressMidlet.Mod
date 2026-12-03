@@ -77,7 +77,7 @@ PROCEDURE (VAR this: ProgressMidletDesc) m90exitProgress9019090pZ90rV*(l90isProg
 BEGIN
         l90processor := jm90getExitInstance9019090hO9090cMidletExitProcessorFactory(MidletExitProcessorFactory9090s90getInstance9009090h(), this.jself);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N72132 := FALSE; jtcont90N72132 := FALSE;
+        jtbrk90N72132 := FALSE; jtcont90N72132 := FALSE; jres90N72132 := NIL;
         jtry90N72132(); jres90N72132 := jr90takeExc();
         IF jres90N72132 # NIL THEN
             jexc90N72132 := jr90excObj(jres90N72132);
@@ -86,7 +86,7 @@ BEGIN
                 l90e := jexc90N72132;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("exit"), l90e);
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N72347 := FALSE; jtcont90N72347 := FALSE;
+            jtbrk90N72347 := FALSE; jtcont90N72347 := FALSE; jres90N72347 := NIL;
             jtry90N72347(); jres90N72347 := jr90takeExc();
             IF jres90N72347 # NIL THEN
                 jexc90N72347 := jr90excObj(jres90N72347);

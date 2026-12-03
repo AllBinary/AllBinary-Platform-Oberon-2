@@ -63,7 +63,7 @@ PROCEDURE (VAR this: TouchJ2MEDesc) m90pointerDragged9029090pII90rV*(l90x: INTEG
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68702;
 BEGIN
-        jtbrk90N68702 := FALSE; jtcont90N68702 := FALSE;
+        jtbrk90N68702 := FALSE; jtcont90N68702 := FALSE; jres90N68702 := NIL;
         jtry90N68702(); jres90N68702 := jr90takeExc();
         IF jres90N68702 # NIL THEN
             jexc90N68702 := jr90excObj(jres90N68702);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: TouchJ2MEDesc) m90pointerPressed9029090pII90rV*(l90x: INTEG
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N6899599;
 BEGIN
-        jtbrk90N6899599 := FALSE; jtcont90N6899599 := FALSE;
+        jtbrk90N6899599 := FALSE; jtcont90N6899599 := FALSE; jres90N6899599 := NIL;
         jtry90N6899599(); jres90N6899599 := jr90takeExc();
         IF jres90N6899599 # NIL THEN
             jexc90N6899599 := jr90excObj(jres90N6899599);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: TouchJ2MEDesc) m90pointerReleased9029090pII90rV*(l90x: INTE
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699216;
 BEGIN
-        jtbrk90N699216 := FALSE; jtcont90N699216 := FALSE;
+        jtbrk90N699216 := FALSE; jtcont90N699216 := FALSE; jres90N699216 := NIL;
         jtry90N699216(); jres90N699216 := jr90takeExc();
         IF jres90N699216 # NIL THEN
             jexc90N699216 := jr90excObj(jres90N699216);

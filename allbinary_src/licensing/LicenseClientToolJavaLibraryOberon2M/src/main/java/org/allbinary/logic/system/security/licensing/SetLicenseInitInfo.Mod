@@ -76,11 +76,11 @@ PROCEDURE (VAR this: SetLicenseInitInfoDesc) m90createNewLicenseInitInfo9019090p
     l90reader: Object;
     l90lineNumberReader: Object;
     l90e: Object;
-    jres90N709962: Object;
-    jexc90N709962: Object;
-    jtbrk90N709962: BOOLEAN;
-    jtcont90N709962: BOOLEAN;
-  PROCEDURE jtry90N709962();
+    jres90N71337: Object;
+    jexc90N71337: Object;
+    jtbrk90N71337: BOOLEAN;
+    jtcont90N71337: BOOLEAN;
+  PROCEDURE jtry90N71337();
   BEGIN
             IF (l90licenceServerVector = NIL) THEN
                 jr90throw(Exception9090new9019090hT(jr90str("null BasicArrayList Passed - Just Make Empty if you want")));
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: SetLicenseInitInfoDesc) m90createNewLicenseInitInfo9019090p
             IF jr90exc # NIL THEN RETURN END;
             WHILE jm90ready9009090h9090cLineNumberReader(l90lineNumberReader) DO
                 IF jr90exc # NIL THEN RETURN END;
-                jm90addServer9019090hU9090cLicenseInitInfo(l90licenseInitInfo, jm90readLine9009090h9090cLineNumberReader(l90lineNumberReader));
+                jm90addServer9019090hT9090cLicenseInitInfo(l90licenseInitInfo, jm90readLine9009090h9090cLineNumberReader(l90lineNumberReader));
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -109,21 +109,21 @@ PROCEDURE (VAR this: SetLicenseInitInfoDesc) m90createNewLicenseInitInfo9019090p
             IF jr90exc # NIL THEN RETURN END;
             jm90read9009090h9090cLicenseInitInfoUtil(LicenseInitInfoUtil9090s90getInstance9009090h());
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N709962;
+  END jtry90N71337;
 BEGIN
-        jtbrk90N709962 := FALSE; jtcont90N709962 := FALSE;
-        jtry90N709962(); jres90N709962 := jr90takeExc();
-        IF jres90N709962 # NIL THEN
-            jexc90N709962 := jr90excObj(jres90N709962);
+        jtbrk90N71337 := FALSE; jtcont90N71337 := FALSE; jres90N71337 := NIL;
+        jtry90N71337(); jres90N71337 := jr90takeExc();
+        IF jres90N71337 # NIL THEN
+            jexc90N71337 := jr90excObj(jres90N71337);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N709962) THEN
-                l90e := jexc90N709962;
+            IF jisa90Exception(jexc90N71337) THEN
+                l90e := jexc90N71337;
             jm90print9019090hT9090cPrintStream(System9090sget90out(), jr90concat(jr90str("Error: "), jr90strO(l90e)));
             IF jr90exc # NIL THEN RETURN END;
             jm90printStackTrace9009090h(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N709962);
+                jr90throw(jres90N71337);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

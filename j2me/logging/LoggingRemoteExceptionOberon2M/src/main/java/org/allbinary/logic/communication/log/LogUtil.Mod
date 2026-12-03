@@ -142,7 +142,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
                 l90message := jm90get9049090hTTTO9090cLogFormatUtil(LogFormatUtil9090s90getInstance9009090h(), l90className, l90functionName, l90specialMessage, l90exception);
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N71331 := FALSE; jtcont90N71331 := FALSE;
+                jtbrk90N71331 := FALSE; jtcont90N71331 := FALSE; jres90N71331 := NIL;
                 jtry90N71331(); jres90N71331 := jr90takeExc();
                 IF jres90N71331 # NIL THEN
                     jexc90N71331 := jr90excObj(jres90N71331);

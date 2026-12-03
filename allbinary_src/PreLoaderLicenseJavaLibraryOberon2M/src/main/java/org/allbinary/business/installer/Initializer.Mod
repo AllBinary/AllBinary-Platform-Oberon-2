@@ -134,7 +134,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Initializer9090new9019090pO;
-PROCEDURE Initializer9090init9019090pO*(this: Initializer; l90initHashMap: Object);
+PROCEDURE Initializer9090init90b9019090pO*(this: Initializer; l90initHashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -142,17 +142,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         Initializer9090u90getFormData9019090hO(this, l90initHashMap);
         IF jr90exc # NIL THEN RETURN END;
-END Initializer9090init9019090pO;
-PROCEDURE Initializer9090new9019090pO*(l90initHashMap: Object): Object;
+END Initializer9090init90b9019090pO;
+PROCEDURE Initializer9090new90b9019090pO*(l90initHashMap: Object): Object;
   VAR this: Initializer;
 BEGIN
     Initializer9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    Initializer9090init9019090pO(this, l90initHashMap);
+    Initializer9090init90b9019090pO(this, l90initHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END Initializer9090new9019090pO;
+END Initializer9090new90b9019090pO;
 PROCEDURE (VAR this: InitializerDesc) m90getFormData9019090pO90rV*(l90hashMap: Object);
   VAR
     l90initializerData: Object;
@@ -237,7 +237,7 @@ PROCEDURE (VAR this: InitializerDesc) m90getFormData9019090pO90rV*(l90hashMap: O
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75246;
 BEGIN
-        jtbrk90N75246 := FALSE; jtcont90N75246 := FALSE;
+        jtbrk90N75246 := FALSE; jtcont90N75246 := FALSE; jres90N75246 := NIL;
         jtry90N75246(); jres90N75246 := jr90takeExc();
         IF jres90N75246 # NIL THEN
             jexc90N75246 := jr90excObj(jres90N75246);
@@ -270,7 +270,7 @@ PROCEDURE (VAR this: InitializerDesc) m90isJdbcDriverValid9019090pT90rZ*(l90jdbc
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N77766;
 BEGIN
-        jtbrk90N77766 := FALSE; jtcont90N77766 := FALSE;
+        jtbrk90N77766 := FALSE; jtcont90N77766 := FALSE; jres90N77766 := NIL;
         jtry90N77766(); jres90N77766 := jr90takeExc();
         IF jres90N77766 # NIL THEN
             jexc90N77766 := jr90excObj(jres90N77766);

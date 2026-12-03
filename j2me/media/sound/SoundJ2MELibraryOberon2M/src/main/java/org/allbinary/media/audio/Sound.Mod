@@ -76,7 +76,7 @@ PROCEDURE (VAR this: SoundDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N720099;
 BEGIN
-        jtbrk90N720099 := FALSE; jtcont90N720099 := FALSE;
+        jtbrk90N720099 := FALSE; jtcont90N720099 := FALSE; jres90N720099 := NIL;
         jtry90N720099(); jres90N720099 := jr90takeExc();
         IF jres90N720099 # NIL THEN
             jexc90N720099 := jr90excObj(jres90N720099);

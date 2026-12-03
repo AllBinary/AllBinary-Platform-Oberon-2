@@ -90,7 +90,7 @@ PROCEDURE (VAR this: CategoryEntityDesc) m90insert9019090pO90rV*(l90category: Ob
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N759973;
 BEGIN
-        jtbrk90N759973 := FALSE; jtcont90N759973 := FALSE;
+        jtbrk90N759973 := FALSE; jtcont90N759973 := FALSE; jres90N759973 := NIL;
         jtry90N759973(); jres90N759973 := jr90takeExc();
         IF jres90N759973 # NIL THEN
             jexc90N759973 := jr90excObj(jres90N759973);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: CategoryEntityDesc) m90delete9019090pT90rV*(l90value: Objec
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76508;
 BEGIN
-        jtbrk90N76508 := FALSE; jtcont90N76508 := FALSE;
+        jtbrk90N76508 := FALSE; jtcont90N76508 := FALSE; jres90N76508 := NIL;
         jtry90N76508(); jres90N76508 := jr90takeExc();
         IF jres90N76508 # NIL THEN
             jexc90N76508 := jr90excObj(jres90N76508);

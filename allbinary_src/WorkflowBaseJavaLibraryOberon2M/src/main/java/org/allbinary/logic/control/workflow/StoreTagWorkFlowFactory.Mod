@@ -98,7 +98,7 @@ PROCEDURE (VAR this: StoreTagWorkFlowFactoryDesc) m90getInstance9039090pOOO90rO*
             jretv := jcast90StoreWorkFlowInterface(jm90getInstance9049090hOTAOAO9090cAbeFactory(AbeFactory9090s90getInstance9009090h(), l90abeClientInformation, l90workFlowClassName, l90classes, l90params)); jret := TRUE; RETURN;
   END jtry90N70423;
 BEGIN
-        jtbrk90N70423 := FALSE; jtcont90N70423 := FALSE;
+        jtbrk90N70423 := FALSE; jtcont90N70423 := FALSE; jres90N70423 := NIL;
         jtry90N70423(); jres90N70423 := jr90takeExc();
         IF jres90N70423 # NIL THEN
             jexc90N70423 := jr90excObj(jres90N70423);

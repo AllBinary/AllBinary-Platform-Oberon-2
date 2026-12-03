@@ -81,7 +81,7 @@ PROCEDURE (VAR this: PreGameScrollSelectionTouchButtonsBuilderDesc) m90getList90
             jretv := l90list; jret := TRUE; RETURN;
   END jtry90N6993099;
 BEGIN
-        jtbrk90N6993099 := FALSE; jtcont90N6993099 := FALSE;
+        jtbrk90N6993099 := FALSE; jtcont90N6993099 := FALSE; jres90N6993099 := NIL;
         jtry90N6993099(); jres90N6993099 := jr90takeExc();
         IF jres90N6993099 # NIL THEN
             jexc90N6993099 := jr90excObj(jres90N6993099);

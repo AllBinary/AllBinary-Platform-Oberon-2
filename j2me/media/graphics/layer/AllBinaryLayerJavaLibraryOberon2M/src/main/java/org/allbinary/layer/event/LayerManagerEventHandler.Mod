@@ -99,7 +99,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N68482 := FALSE; jtcont90N68482 := FALSE;
+            jtbrk90N68482 := FALSE; jtcont90N68482 := FALSE; jres90N68482 := NIL;
             jtry90N68482(); jres90N68482 := jr90takeExc();
             IF jres90N68482 # NIL THEN
                 jexc90N68482 := jr90excObj(jres90N68482);
@@ -159,7 +159,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N689974 := FALSE; jtcont90N689974 := FALSE;
+            jtbrk90N689974 := FALSE; jtcont90N689974 := FALSE; jres90N689974 := NIL;
             jtry90N689974(); jres90N689974 := jr90takeExc();
             IF jres90N689974 # NIL THEN
                 jexc90N689974 := jr90excObj(jres90N689974);
@@ -182,7 +182,7 @@ BEGIN
         l90listenerIndex := 0;
         WHILE (l90listenerIndex < jm90size9009090h9090cBasicArrayList(l90eventListenerInterfaceList)) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N699416 := FALSE; jtcont90N699416 := FALSE;
+            jtbrk90N699416 := FALSE; jtcont90N699416 := FALSE; jres90N699416 := NIL;
             jtry90N699416(); jres90N699416 := jr90takeExc();
             IF jres90N699416 # NIL THEN
                 jexc90N699416 := jr90excObj(jres90N699416);

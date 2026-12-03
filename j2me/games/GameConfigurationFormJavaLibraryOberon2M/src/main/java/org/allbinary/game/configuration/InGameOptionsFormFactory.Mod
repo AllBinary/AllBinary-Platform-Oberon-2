@@ -77,7 +77,7 @@ PROCEDURE (VAR this: InGameOptionsFormFactoryDesc) m90init9059090pOOTOO90rV*(l90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76828;
 BEGIN
-        jtbrk90N76828 := FALSE; jtcont90N76828 := FALSE;
+        jtbrk90N76828 := FALSE; jtcont90N76828 := FALSE; jres90N76828 := NIL;
         jtry90N76828(); jres90N76828 := jr90takeExc();
         IF jres90N76828 # NIL THEN
             jexc90N76828 := jr90excObj(jres90N76828);

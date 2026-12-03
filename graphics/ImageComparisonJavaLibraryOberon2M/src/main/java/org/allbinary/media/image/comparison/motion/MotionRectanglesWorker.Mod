@@ -125,7 +125,7 @@ PROCEDURE (VAR this: MotionRectanglesWorkerDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72506;
 BEGIN
-        jtbrk90N72506 := FALSE; jtcont90N72506 := FALSE;
+        jtbrk90N72506 := FALSE; jtcont90N72506 := FALSE; jres90N72506 := NIL;
         jtry90N72506(); jres90N72506 := jr90takeExc();
         IF jres90N72506 # NIL THEN
             jexc90N72506 := jr90excObj(jres90N72506);

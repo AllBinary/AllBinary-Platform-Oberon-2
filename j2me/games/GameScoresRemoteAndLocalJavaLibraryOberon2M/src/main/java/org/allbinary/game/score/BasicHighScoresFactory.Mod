@@ -161,7 +161,7 @@ PROCEDURE (VAR this: BasicHighScoresFactory901Desc) m90run9009090p90rV*();
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N71154 := FALSE; jtcont90N71154 := FALSE;
+                jtbrk90N71154 := FALSE; jtcont90N71154 := FALSE; jres90N71154 := NIL;
                 jtry90N71154(); jres90N71154 := jr90takeExc();
                 IF jres90N71154 # NIL THEN
                     jexc90N71154 := jr90excObj(jres90N71154);

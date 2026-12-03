@@ -93,7 +93,7 @@ PROCEDURE (VAR this: EmailsNotUsedDesc) m90toXmlNode9019090pO90rO*(l90document: 
             jretv := l90node; jret := TRUE; RETURN;
   END jtry90N72368;
 BEGIN
-        jtbrk90N72368 := FALSE; jtcont90N72368 := FALSE;
+        jtbrk90N72368 := FALSE; jtcont90N72368 := FALSE; jres90N72368 := NIL;
         jtry90N72368(); jres90N72368 := jr90takeExc();
         IF jres90N72368 # NIL THEN
             jexc90N72368 := jr90excObj(jres90N72368);

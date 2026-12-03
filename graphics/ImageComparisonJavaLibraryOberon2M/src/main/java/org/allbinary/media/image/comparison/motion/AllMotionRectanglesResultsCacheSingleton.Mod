@@ -46,7 +46,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90instance := jr90str("MotionRectanglesResultsCacheSingleton");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68006 := FALSE; jtcont90N68006 := FALSE;
+        jtbrk90N68006 := FALSE; jtcont90N68006 := FALSE; jres90N68006 := NIL;
         jtry90N68006(); jres90N68006 := jr90takeExc();
         IF jres90N68006 # NIL THEN
             jexc90N68006 := jr90excObj(jres90N68006);

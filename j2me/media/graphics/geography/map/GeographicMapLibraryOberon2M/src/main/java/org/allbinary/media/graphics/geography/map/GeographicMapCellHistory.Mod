@@ -410,7 +410,7 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisited9029090pOO9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78461;
 BEGIN
-        jtbrk90N78461 := FALSE; jtcont90N78461 := FALSE;
+        jtbrk90N78461 := FALSE; jtcont90N78461 := FALSE; jres90N78461 := NIL;
         jtry90N78461(); jres90N78461 := jr90takeExc();
         IF jres90N78461 # NIL THEN
             jexc90N78461 := jr90excObj(jres90N78461);

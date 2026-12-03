@@ -519,7 +519,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigDesc) m90toString9009090p90rT*(): 
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799706;
 BEGIN
-        jtbrk90N799706 := FALSE; jtcont90N799706 := FALSE;
+        jtbrk90N799706 := FALSE; jtcont90N799706 := FALSE; jres90N799706 := NIL;
         jtry90N799706(); jres90N799706 := jr90takeExc();
         IF jres90N799706 # NIL THEN
             jexc90N799706 := jr90excObj(jres90N799706);

@@ -79,7 +79,7 @@ PROCEDURE (VAR this: InputAutomationRobotOSGIServiceVisitorDesc) m90visit9019090
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N699202;
 BEGIN
-        jtbrk90N699202 := FALSE; jtcont90N699202 := FALSE;
+        jtbrk90N699202 := FALSE; jtcont90N699202 := FALSE; jres90N699202 := NIL;
         jtry90N699202(); jres90N699202 := jr90takeExc();
         IF jres90N699202 # NIL THEN
             jexc90N699202 := jr90excObj(jres90N699202);

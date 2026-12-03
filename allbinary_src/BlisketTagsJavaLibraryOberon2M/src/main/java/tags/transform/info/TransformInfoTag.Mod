@@ -161,7 +161,7 @@ PROCEDURE (VAR this: TransformInfoTagDesc) m90doStartTag9009090p90rI*(): INTEGER
             jretv := TransformInfoTag9090super90doStartTag9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N71620;
 BEGIN
-        jtbrk90N71620 := FALSE; jtcont90N71620 := FALSE;
+        jtbrk90N71620 := FALSE; jtcont90N71620 := FALSE; jres90N71620 := NIL;
         jtry90N71620(); jres90N71620 := jr90takeExc();
         IF jres90N71620 # NIL THEN
             jexc90N71620 := jr90excObj(jres90N71620);

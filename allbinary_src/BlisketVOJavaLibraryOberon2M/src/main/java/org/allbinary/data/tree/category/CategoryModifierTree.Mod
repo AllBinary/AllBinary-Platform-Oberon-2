@@ -87,7 +87,7 @@ PROCEDURE (VAR this: CategoryModifierTreeDesc) m90insert9029090pOO90rV*(l90paren
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70126;
 BEGIN
-        jtbrk90N70126 := FALSE; jtcont90N70126 := FALSE;
+        jtbrk90N70126 := FALSE; jtcont90N70126 := FALSE; jres90N70126 := NIL;
         jtry90N70126(); jres90N70126 := jr90takeExc();
         IF jres90N70126 # NIL THEN
             jexc90N70126 := jr90excObj(jres90N70126);
@@ -136,7 +136,7 @@ PROCEDURE (VAR this: CategoryModifierTreeDesc) m90delete9029090pOO90rV*(l90paren
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70856;
 BEGIN
-        jtbrk90N70856 := FALSE; jtcont90N70856 := FALSE;
+        jtbrk90N70856 := FALSE; jtcont90N70856 := FALSE; jres90N70856 := NIL;
         jtry90N70856(); jres90N70856 := jr90takeExc();
         IF jres90N70856 # NIL THEN
             jexc90N70856 := jr90excObj(jres90N70856);

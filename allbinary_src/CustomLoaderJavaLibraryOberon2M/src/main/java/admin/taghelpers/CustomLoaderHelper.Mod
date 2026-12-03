@@ -72,7 +72,7 @@ PROCEDURE (VAR this: CustomLoaderHelperDesc) m90getWebappPath9009090p90rT*(): Ob
             jretv := URLGLOBALS9090s90getWebappPath9009090h(); jret := TRUE; RETURN;
   END jtry90N699065;
 BEGIN
-        jtbrk90N699065 := FALSE; jtcont90N699065 := FALSE;
+        jtbrk90N699065 := FALSE; jtcont90N699065 := FALSE; jres90N699065 := NIL;
         jtry90N699065(); jres90N699065 := jr90takeExc();
         IF jres90N699065 # NIL THEN
             jexc90N699065 := jr90excObj(jres90N699065);
@@ -107,7 +107,7 @@ PROCEDURE (VAR this: CustomLoaderHelperDesc) m90setWebappPath9019090pT90rV*(l90p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N6991799;
 BEGIN
-        jtbrk90N6991799 := FALSE; jtcont90N6991799 := FALSE;
+        jtbrk90N6991799 := FALSE; jtcont90N6991799 := FALSE; jres90N6991799 := NIL;
         jtry90N6991799(); jres90N6991799 := jr90takeExc();
         IF jres90N6991799 # NIL THEN
             jexc90N6991799 := jr90excObj(jres90N6991799);

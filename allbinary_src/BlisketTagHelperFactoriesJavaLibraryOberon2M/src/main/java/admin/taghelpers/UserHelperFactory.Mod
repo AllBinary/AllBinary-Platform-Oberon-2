@@ -52,7 +52,7 @@ PROCEDURE (VAR this: UserHelperFactoryDesc) m90getInstance9029090pOO90rO*(l90has
             jretv := UserHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N85785;
 BEGIN
-        jtbrk90N85785 := FALSE; jtcont90N85785 := FALSE;
+        jtbrk90N85785 := FALSE; jtcont90N85785 := FALSE; jres90N85785 := NIL;
         jtry90N85785(); jres90N85785 := jr90takeExc();
         IF jres90N85785 # NIL THEN
             jexc90N85785 := jr90excObj(jres90N85785);

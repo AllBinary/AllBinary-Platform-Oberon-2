@@ -61,24 +61,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UserEmailConfigurationView9090new9019090pO;
-PROCEDURE UserEmailConfigurationView9090init9019090pO*(this: UserEmailConfigurationView; l90userEmailConfigurationInterface: Object);
+PROCEDURE UserEmailConfigurationView9090init90b9019090pO*(this: UserEmailConfigurationView; l90userEmailConfigurationInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     UserEmailConfigurationView9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90userEmailConfigurationInterface := l90userEmailConfigurationInterface;
-END UserEmailConfigurationView9090init9019090pO;
-PROCEDURE UserEmailConfigurationView9090new9019090pO*(l90userEmailConfigurationInterface: Object): Object;
+END UserEmailConfigurationView9090init90b9019090pO;
+PROCEDURE UserEmailConfigurationView9090new90b9019090pO*(l90userEmailConfigurationInterface: Object): Object;
   VAR this: UserEmailConfigurationView;
 BEGIN
     UserEmailConfigurationView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UserEmailConfigurationView9090init9019090pO(this, l90userEmailConfigurationInterface);
+    UserEmailConfigurationView9090init90b9019090pO(this, l90userEmailConfigurationInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END UserEmailConfigurationView9090new9019090pO;
+END UserEmailConfigurationView9090new90b9019090pO;
 PROCEDURE (VAR this: UserEmailConfigurationViewDesc) m90getEmailConfigurationInterface9009090p90rO*(): Object;
 BEGIN
         RETURN this.f90userEmailConfigurationInterface;

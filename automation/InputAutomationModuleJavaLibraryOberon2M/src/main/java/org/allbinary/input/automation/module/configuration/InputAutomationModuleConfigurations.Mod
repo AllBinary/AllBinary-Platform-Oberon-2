@@ -83,7 +83,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InputAutomationModuleConfigurations9090new9029090pOO;
-PROCEDURE InputAutomationModuleConfigurations9090init9029090pOO*(this: InputAutomationModuleConfigurations; l90abeClientInformation: Object; l90document: Object);
+PROCEDURE InputAutomationModuleConfigurations9090init90b9029090pOO*(this: InputAutomationModuleConfigurations; l90abeClientInformation: Object; l90document: Object);
   VAR
     l90nameNodeList: Object;
     l90node: Object;
@@ -109,17 +109,17 @@ BEGIN
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
-END InputAutomationModuleConfigurations9090init9029090pOO;
-PROCEDURE InputAutomationModuleConfigurations9090new9029090pOO*(l90abeClientInformation: Object; l90document: Object): Object;
+END InputAutomationModuleConfigurations9090init90b9029090pOO;
+PROCEDURE InputAutomationModuleConfigurations9090new90b9029090pOO*(l90abeClientInformation: Object; l90document: Object): Object;
   VAR this: InputAutomationModuleConfigurations;
 BEGIN
     InputAutomationModuleConfigurations9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    InputAutomationModuleConfigurations9090init9029090pOO(this, l90abeClientInformation, l90document);
+    InputAutomationModuleConfigurations9090init90b9029090pOO(this, l90abeClientInformation, l90document);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END InputAutomationModuleConfigurations9090new9029090pOO;
+END InputAutomationModuleConfigurations9090new90b9029090pOO;
 PROCEDURE InputAutomationModuleConfigurations9090init9019090pO*(this: InputAutomationModuleConfigurations; l90inputAutomationModuleConfigurationList: Object);
   VAR
     l90size: INTEGER;

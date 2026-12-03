@@ -78,7 +78,7 @@ PROCEDURE LogConfigTypes9090s90init9009090p*();
 BEGIN
     LogConfigTypes9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N699854 := FALSE; jtcont90N699854 := FALSE;
+        jtbrk90N699854 := FALSE; jtcont90N699854 := FALSE; jres90N699854 := NIL;
         jtry90N699854(); jres90N699854 := jr90takeExc();
         IF jres90N699854 # NIL THEN
             jexc90N699854 := jr90excObj(jres90N699854);

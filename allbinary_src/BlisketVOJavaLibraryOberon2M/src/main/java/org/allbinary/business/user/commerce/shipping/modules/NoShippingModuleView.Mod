@@ -79,7 +79,7 @@ PROCEDURE (VAR this: NoShippingModuleViewDesc) m90toXmlNode9019090pO90rO*(l90doc
             jretv := l90shippingMethodNode; jret := TRUE; RETURN;
   END jtry90N710993;
 BEGIN
-        jtbrk90N710993 := FALSE; jtcont90N710993 := FALSE;
+        jtbrk90N710993 := FALSE; jtcont90N710993 := FALSE; jres90N710993 := NIL;
         jtry90N710993(); jres90N710993 := jr90takeExc();
         IF jres90N710993 # NIL THEN
             jexc90N710993 := jr90excObj(jres90N710993);

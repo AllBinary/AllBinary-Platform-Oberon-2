@@ -60,32 +60,32 @@ PROCEDURE (VAR this: WebCommandProcessorDesc) m90process9039090pOOO90rV*(l90midl
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N77531: Object;
-    jexc90N77531: Object;
-    jtbrk90N77531: BOOLEAN;
-    jtcont90N77531: BOOLEAN;
-  PROCEDURE jtry90N77531();
+    jres90N779952: Object;
+    jexc90N779952: Object;
+    jtbrk90N779952: BOOLEAN;
+    jtcont90N779952: BOOLEAN;
+  PROCEDURE jtry90N779952();
   BEGIN
-            IF (Desktop9090s90isDesktopSupported9009090h() & jm90isSupported9019090hU(Desktop9090s90getDesktop9009090h(), jgetf90BROWSE(Desktop9090sget90Action()))) THEN
-                jm90browse9019090hO(Desktop9090s90getDesktop9009090h(), URI9090new9019090hT(jcast90String(jm90removeAt9019090hI9090cBasicArrayList(this.f90list, 0))));
+            IF (Desktop9090s90isDesktopSupported9009090h() & jm90isSupported9019090hT9090cDesktop(Desktop9090s90getDesktop9009090h(), jgetf90BROWSE9090cDesktopAction(Desktop9090sget90Action()))) THEN
+                jm90browse9019090hO9090cDesktop(Desktop9090s90getDesktop9009090h(), URI9090new9019090hT(jcast90String(jm90removeAt9019090hI9090cBasicArrayList(this.f90list, 0))));
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N77531;
+  END jtry90N779952;
 BEGIN
-        jtbrk90N77531 := FALSE; jtcont90N77531 := FALSE;
-        jtry90N77531(); jres90N77531 := jr90takeExc();
-        IF jres90N77531 # NIL THEN
-            jexc90N77531 := jr90excObj(jres90N77531);
+        jtbrk90N779952 := FALSE; jtcont90N779952 := FALSE; jres90N779952 := NIL;
+        jtry90N779952(); jres90N779952 := jr90takeExc();
+        IF jres90N779952 # NIL THEN
+            jexc90N779952 := jr90excObj(jres90N779952);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N77531) THEN
-                l90e := jexc90N77531;
+            IF jisa90Exception(jexc90N779952) THEN
+                l90e := jexc90N779952;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("process"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N77531);
+                jr90throw(jres90N779952);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

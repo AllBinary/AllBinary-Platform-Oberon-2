@@ -70,7 +70,7 @@ PROCEDURE (VAR this: DownloadItemsTagDesc) m90doStartTag9009090p90rI*(): INTEGER
             jretv := DownloadItemsTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N70246;
 BEGIN
-        jtbrk90N70246 := FALSE; jtcont90N70246 := FALSE;
+        jtbrk90N70246 := FALSE; jtcont90N70246 := FALSE; jres90N70246 := NIL;
         jtry90N70246(); jres90N70246 := jr90takeExc();
         IF jres90N70246 # NIL THEN
             jexc90N70246 := jr90excObj(jres90N70246);

@@ -65,7 +65,7 @@ PROCEDURE (VAR this: GameOptionsFormFactoryDesc) m90init9049090pOTOO90rO*(l90com
             jretv := GameOptionsForm9090new9049090hOTOO(l90commandListener, l90title, l90backgrounBasicColor, l90foregroundBasicColor); jret := TRUE; RETURN;
   END jtry90N76317;
 BEGIN
-        jtbrk90N76317 := FALSE; jtcont90N76317 := FALSE;
+        jtbrk90N76317 := FALSE; jtcont90N76317 := FALSE; jres90N76317 := NIL;
         jtry90N76317(); jres90N76317 := jr90takeExc();
         IF jres90N76317 # NIL THEN
             jexc90N76317 := jr90excObj(jres90N76317);

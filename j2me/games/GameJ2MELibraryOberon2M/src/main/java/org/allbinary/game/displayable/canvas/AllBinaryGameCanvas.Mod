@@ -320,7 +320,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateMeasurement9019090pO90rV*
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N108853;
 BEGIN
-        jtbrk90N108853 := FALSE; jtcont90N108853 := FALSE;
+        jtbrk90N108853 := FALSE; jtcont90N108853 := FALSE; jres90N108853 := NIL;
         jtry90N108853(); jres90N108853 := jr90takeExc();
         IF jres90N108853 # NIL THEN
             jexc90N108853 := jr90excObj(jres90N108853);
@@ -373,7 +373,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90onDisplayChangeEvent9019090pO90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N109999599;
 BEGIN
-        jtbrk90N109999599 := FALSE; jtcont90N109999599 := FALSE;
+        jtbrk90N109999599 := FALSE; jtcont90N109999599 := FALSE; jres90N109999599 := NIL;
         jtry90N109999599(); jres90N109999599 := jr90takeExc();
         IF jres90N109999599 # NIL THEN
             jexc90N109999599 := jr90excObj(jres90N109999599);
@@ -459,7 +459,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90initMenu9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N111314;
 BEGIN
-        jtbrk90N111314 := FALSE; jtcont90N111314 := FALSE;
+        jtbrk90N111314 := FALSE; jtcont90N111314 := FALSE; jres90N111314 := NIL;
         jtry90N111314(); jres90N111314 := jr90takeExc();
         IF jres90N111314 # NIL THEN
             jexc90N111314 := jr90excObj(jres90N111314);
@@ -533,7 +533,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateMenu9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N112355;
 BEGIN
-        jtbrk90N112355 := FALSE; jtcont90N112355 := FALSE;
+        jtbrk90N112355 := FALSE; jtcont90N112355 := FALSE; jres90N112355 := NIL;
         jtry90N112355(); jres90N112355 := jr90takeExc();
         IF jres90N112355 # NIL THEN
             jexc90N112355 := jr90excObj(jres90N112355);
@@ -990,7 +990,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90itemStateChanged9019090pO90rV*(
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N1189968;
 BEGIN
-        jtbrk90N1189968 := FALSE; jtcont90N1189968 := FALSE;
+        jtbrk90N1189968 := FALSE; jtcont90N1189968 := FALSE; jres90N1189968 := NIL;
         jtry90N1189968(); jres90N1189968 := jr90takeExc();
         IF jres90N1189968 # NIL THEN
             jexc90N1189968 := jr90excObj(jres90N1189968);
@@ -1604,7 +1604,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N1299051;
 BEGIN
-        jtbrk90N1299051 := FALSE; jtcont90N1299051 := FALSE;
+        jtbrk90N1299051 := FALSE; jtcont90N1299051 := FALSE; jres90N1299051 := NIL;
         jtry90N1299051(); jres90N1299051 := jr90takeExc();
         IF jres90N1299051 # NIL THEN
             jexc90N1299051 := jr90excObj(jres90N1299051);
@@ -1716,7 +1716,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setRunning9019090pZ90rV*(l90run
 BEGIN
         AllBinaryGameCanvas9090super90setRunning9019090hZ(this.jself, l90running);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N130780 := FALSE; jtcont90N130780 := FALSE;
+        jtbrk90N130780 := FALSE; jtcont90N130780 := FALSE; jres90N130780 := NIL;
         jtry90N130780(); jres90N130780 := jr90takeExc();
         IF jres90N130780 # NIL THEN
             jexc90N130780 := jr90excObj(jres90N130780);

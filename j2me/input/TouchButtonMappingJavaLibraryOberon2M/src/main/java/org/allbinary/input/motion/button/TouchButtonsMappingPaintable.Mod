@@ -63,7 +63,7 @@ PROCEDURE (VAR this: TouchButtonsMappingPaintableDesc) m90init9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70030;
 BEGIN
-        jtbrk90N70030 := FALSE; jtcont90N70030 := FALSE;
+        jtbrk90N70030 := FALSE; jtcont90N70030 := FALSE; jres90N70030 := NIL;
         jtry90N70030(); jres90N70030 := jr90takeExc();
         IF jres90N70030 # NIL THEN
             jexc90N70030 := jr90excObj(jres90N70030);

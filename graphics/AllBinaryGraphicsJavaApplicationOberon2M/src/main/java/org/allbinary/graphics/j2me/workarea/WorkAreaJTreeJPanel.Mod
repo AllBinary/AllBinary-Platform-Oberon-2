@@ -314,7 +314,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m90rotateJMenuItemMousePressed9019
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N77848;
 BEGIN
-        jtbrk90N77848 := FALSE; jtcont90N77848 := FALSE;
+        jtbrk90N77848 := FALSE; jtcont90N77848 := FALSE; jres90N77848 := NIL;
         jtry90N77848(); jres90N77848 := jr90takeExc();
         IF jres90N77848 # NIL THEN
             jexc90N77848 := jr90excObj(jres90N77848);
@@ -392,7 +392,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m90workAreaJTreeMousePressed901909
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78138;
 BEGIN
-        jtbrk90N78138 := FALSE; jtcont90N78138 := FALSE;
+        jtbrk90N78138 := FALSE; jtcont90N78138 := FALSE; jres90N78138 := NIL;
         jtry90N78138(); jres90N78138 := jr90takeExc();
         IF jres90N78138 # NIL THEN
             jexc90N78138 := jr90excObj(jres90N78138);
@@ -427,7 +427,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m90copyJMenuItemMousePressed901909
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799347;
 BEGIN
-        jtbrk90N799347 := FALSE; jtcont90N799347 := FALSE;
+        jtbrk90N799347 := FALSE; jtcont90N799347 := FALSE; jres90N799347 := NIL;
         jtry90N799347(); jres90N799347 := jr90takeExc();
         IF jres90N799347 # NIL THEN
             jexc90N799347 := jr90excObj(jres90N799347);
@@ -474,7 +474,7 @@ PROCEDURE (VAR this: WorkAreaJTreeJPanelDesc) m90deleteJMenuItemMousePressed9019
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799531;
 BEGIN
-        jtbrk90N799531 := FALSE; jtcont90N799531 := FALSE;
+        jtbrk90N799531 := FALSE; jtcont90N799531 := FALSE; jres90N799531 := NIL;
         jtry90N799531(); jres90N799531 := jr90takeExc();
         IF jres90N799531 # NIL THEN
             jexc90N799531 := jr90excObj(jres90N799531);

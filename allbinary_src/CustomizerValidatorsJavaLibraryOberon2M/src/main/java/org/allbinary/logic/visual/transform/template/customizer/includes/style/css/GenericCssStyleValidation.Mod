@@ -59,7 +59,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GenericCssStyleValidation9090new9019090pO;
-PROCEDURE GenericCssStyleValidation9090init9019090pO*(this: GenericCssStyleValidation; l90hashMap: Object);
+PROCEDURE GenericCssStyleValidation9090init90b9019090pO*(this: GenericCssStyleValidation; l90hashMap: Object);
 BEGIN
     Validation9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -67,17 +67,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         GenericCssStyleValidation9090u90getFormData9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
-END GenericCssStyleValidation9090init9019090pO;
-PROCEDURE GenericCssStyleValidation9090new9019090pO*(l90hashMap: Object): Object;
+END GenericCssStyleValidation9090init90b9019090pO;
+PROCEDURE GenericCssStyleValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: GenericCssStyleValidation;
 BEGIN
     GenericCssStyleValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GenericCssStyleValidation9090init9019090pO(this, l90hashMap);
+    GenericCssStyleValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END GenericCssStyleValidation9090new9019090pO;
+END GenericCssStyleValidation9090new90b9019090pO;
 PROCEDURE (VAR this: GenericCssStyleValidationDesc) m90getFormData9019090pO90rV*(l90hashMap: Object);
 BEGIN
 END m90getFormData9019090pO90rV;
@@ -107,7 +107,7 @@ PROCEDURE (VAR this: GenericCssStyleValidationDesc) m90isValid9009090p90rO*(): O
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N716899;
 BEGIN
-        jtbrk90N716899 := FALSE; jtcont90N716899 := FALSE;
+        jtbrk90N716899 := FALSE; jtcont90N716899 := FALSE; jres90N716899 := NIL;
         jtry90N716899(); jres90N716899 := jr90takeExc();
         IF jres90N716899 # NIL THEN
             jexc90N716899 := jr90excObj(jres90N716899);
@@ -146,7 +146,7 @@ PROCEDURE (VAR this: GenericCssStyleValidationDesc) m90validationInfo9009090p90r
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N72218;
 BEGIN
-        jtbrk90N72218 := FALSE; jtcont90N72218 := FALSE;
+        jtbrk90N72218 := FALSE; jtcont90N72218 := FALSE; jres90N72218 := NIL;
         jtry90N72218(); jres90N72218 := jr90takeExc();
         IF jres90N72218 # NIL THEN
             jexc90N72218 := jr90excObj(jres90N72218);

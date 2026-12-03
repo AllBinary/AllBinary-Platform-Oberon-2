@@ -110,30 +110,30 @@ END m90getAllOrNone9019090pO90rO;
 PROCEDURE (VAR this: FileLockUtilDesc) m90getLock9019090pO90rO*(l90file: Object): Object;
   VAR
     l90e: Object;
-    jres90N72351: Object;
-    jexc90N72351: Object;
-    jtbrk90N72351: BOOLEAN;
-    jtcont90N72351: BOOLEAN;
+    jres90N72502: Object;
+    jexc90N72502: Object;
+    jtbrk90N72502: BOOLEAN;
+    jtcont90N72502: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72351();
+  PROCEDURE jtry90N72502();
   BEGIN
             jretv := FileLockUtil9090u90getLock9019090hO(this.jself, AbFileOutputStream9090s90createFromAbFileAppend9029090hOZ(l90file, TRUE)); jret := TRUE; RETURN;
-  END jtry90N72351;
+  END jtry90N72502;
 BEGIN
-        jtbrk90N72351 := FALSE; jtcont90N72351 := FALSE;
-        jtry90N72351(); jres90N72351 := jr90takeExc();
-        IF jres90N72351 # NIL THEN
-            jexc90N72351 := jr90excObj(jres90N72351);
+        jtbrk90N72502 := FALSE; jtcont90N72502 := FALSE; jres90N72502 := NIL;
+        jtry90N72502(); jres90N72502 := jr90takeExc();
+        IF jres90N72502 # NIL THEN
+            jexc90N72502 := jr90excObj(jres90N72502);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72351) THEN
-                l90e := jexc90N72351;
+            IF jisa90Exception(jexc90N72502) THEN
+                l90e := jexc90N72502;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Exception returns null"), this.jself, jr90str("getLock"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             jretv := NIL;
             RETURN jretv;
             ELSE
-                jr90throw(jres90N72351);
+                jr90throw(jres90N72502);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -145,26 +145,26 @@ PROCEDURE (VAR this: FileLockUtilDesc) m90getLock9019090pO90rO*(l90fileOutputStr
   VAR
     l90fileLock: Object;
     l90e: Object;
-    jres90N72558: Object;
-    jexc90N72558: Object;
-    jtbrk90N72558: BOOLEAN;
-    jtcont90N72558: BOOLEAN;
+    jres90N727099: Object;
+    jexc90N727099: Object;
+    jtbrk90N727099: BOOLEAN;
+    jtcont90N727099: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72558();
+  PROCEDURE jtry90N727099();
   BEGIN
             l90fileLock := FileLockUtil9090u90getLock9019090hO(this.jself, jm90getChannel9009090h9090cAbFileOutputStream(l90fileOutputStream));
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90fileLock; jret := TRUE; RETURN;
-  END jtry90N72558;
+  END jtry90N727099;
 BEGIN
-        jtbrk90N72558 := FALSE; jtcont90N72558 := FALSE;
-        jtry90N72558(); jres90N72558 := jr90takeExc();
-        IF jres90N72558 # NIL THEN
-            jexc90N72558 := jr90excObj(jres90N72558);
+        jtbrk90N727099 := FALSE; jtcont90N727099 := FALSE; jres90N727099 := NIL;
+        jtry90N727099(); jres90N727099 := jr90takeExc();
+        IF jres90N727099 # NIL THEN
+            jexc90N727099 := jr90excObj(jres90N727099);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72558) THEN
-                l90e := jexc90N72558;
+            IF jisa90Exception(jexc90N727099) THEN
+                l90e := jexc90N727099;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Exception returns null"), this.jself, jr90str("getLock"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             jretv := NIL;
@@ -178,7 +178,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90fileOutputStream);
             IF jr90exc # NIL THEN RETURN NIL END;
-                jr90throw(jres90N72558);
+                jr90throw(jres90N727099);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -194,26 +194,26 @@ PROCEDURE (VAR this: FileLockUtilDesc) m90getLock9019090pO90rO*(l90fileChannel: 
   VAR
     l90fileLock: Object;
     l90e: Object;
-    jres90N72865: Object;
-    jexc90N72865: Object;
-    jtbrk90N72865: BOOLEAN;
-    jtcont90N72865: BOOLEAN;
+    jres90N73016: Object;
+    jexc90N73016: Object;
+    jtbrk90N73016: BOOLEAN;
+    jtcont90N73016: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72865();
+  PROCEDURE jtry90N73016();
   BEGIN
             l90fileLock := jm90tryLock9009090h9090cFileChannel(l90fileChannel);
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90fileLock; jret := TRUE; RETURN;
-  END jtry90N72865;
+  END jtry90N73016;
 BEGIN
-        jtbrk90N72865 := FALSE; jtcont90N72865 := FALSE;
-        jtry90N72865(); jres90N72865 := jr90takeExc();
-        IF jres90N72865 # NIL THEN
-            jexc90N72865 := jr90excObj(jres90N72865);
+        jtbrk90N73016 := FALSE; jtcont90N73016 := FALSE; jres90N73016 := NIL;
+        jtry90N73016(); jres90N73016 := jr90takeExc();
+        IF jres90N73016 # NIL THEN
+            jexc90N73016 := jr90excObj(jres90N73016);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72865) THEN
-                l90e := jexc90N72865;
+            IF jisa90Exception(jexc90N73016) THEN
+                l90e := jexc90N73016;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Exception returns null"), this.jself, jr90str("getLock"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             jretv := NIL;
@@ -227,7 +227,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90close9009090h9090cFileChannel(l90fileChannel);
             IF jr90exc # NIL THEN RETURN NIL END;
-                jr90throw(jres90N72865);
+                jr90throw(jres90N73016);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

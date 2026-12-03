@@ -97,7 +97,7 @@ PROCEDURE (VAR this: InventorySearchDesc) m90searchSingleStaticPage9009090p90rT*
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N754997;
 BEGIN
-        jtbrk90N754997 := FALSE; jtcont90N754997 := FALSE;
+        jtbrk90N754997 := FALSE; jtcont90N754997 := FALSE; jres90N754997 := NIL;
         jtry90N754997(); jres90N754997 := jr90takeExc();
         IF jres90N754997 # NIL THEN
             jexc90N754997 := jr90excObj(jres90N754997);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: InventorySearchDesc) m90searchSingleDynamicPage9009090p90rT
             jretv := l90str.a[jm90intValue9009090h9090cInteger(jm90getStartPageInt9009090h9090cSearchParams(jm90getParams9009090h9090cSearchRequest(this.f90searchRequest)))]; jret := TRUE; RETURN;
   END jtry90N76531;
 BEGIN
-        jtbrk90N76531 := FALSE; jtcont90N76531 := FALSE;
+        jtbrk90N76531 := FALSE; jtcont90N76531 := FALSE; jres90N76531 := NIL;
         jtry90N76531(); jres90N76531 := jr90takeExc();
         IF jres90N76531 # NIL THEN
             jexc90N76531 := jr90excObj(jres90N76531);

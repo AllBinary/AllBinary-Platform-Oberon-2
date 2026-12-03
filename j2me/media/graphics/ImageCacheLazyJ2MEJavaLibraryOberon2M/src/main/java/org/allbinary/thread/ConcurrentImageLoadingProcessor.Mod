@@ -122,7 +122,7 @@ PROCEDURE (VAR this: ImageCacheRunnableDesc) m90run9009090p90rV*();
 BEGIN
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N82862 := FALSE; jtcont90N82862 := FALSE;
+            jtbrk90N82862 := FALSE; jtcont90N82862 := FALSE; jres90N82862 := NIL;
             jtry90N82862(); jres90N82862 := jr90takeExc();
             IF jres90N82862 # NIL THEN
                 jexc90N82862 := jr90excObj(jres90N82862);

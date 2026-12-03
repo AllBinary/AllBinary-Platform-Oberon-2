@@ -62,7 +62,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FtpConfigurationView9090new9019090pO;
-PROCEDURE FtpConfigurationView9090init9019090pO*(this: FtpConfigurationView; l90ftpConfigurationInterface: Object);
+PROCEDURE FtpConfigurationView9090init90b9019090pO*(this: FtpConfigurationView; l90ftpConfigurationInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -70,17 +70,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         FtpConfigurationView9090u90setFtpConfigurationInterface9019090hO(this, l90ftpConfigurationInterface);
         IF jr90exc # NIL THEN RETURN END;
-END FtpConfigurationView9090init9019090pO;
-PROCEDURE FtpConfigurationView9090new9019090pO*(l90ftpConfigurationInterface: Object): Object;
+END FtpConfigurationView9090init90b9019090pO;
+PROCEDURE FtpConfigurationView9090new90b9019090pO*(l90ftpConfigurationInterface: Object): Object;
   VAR this: FtpConfigurationView;
 BEGIN
     FtpConfigurationView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    FtpConfigurationView9090init9019090pO(this, l90ftpConfigurationInterface);
+    FtpConfigurationView9090init90b9019090pO(this, l90ftpConfigurationInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END FtpConfigurationView9090new9019090pO;
+END FtpConfigurationView9090new90b9019090pO;
 PROCEDURE (VAR this: FtpConfigurationViewDesc) m90toXmlNode9019090pO90rO*(l90document: Object): Object;
   VAR
     l90ftpConfigurationMapping: Object;

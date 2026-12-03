@@ -78,11 +78,11 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m90write9019090pO90rV*(l90initData
     l90licenseServerCrypted: JIntArray;
     l90index: INTEGER;
     l90e: Object;
-    jres90N71268: Object;
-    jexc90N71268: Object;
-    jtbrk90N71268: BOOLEAN;
-    jtcont90N71268: BOOLEAN;
-  PROCEDURE jtry90N71268();
+    jres90N71300: Object;
+    jexc90N71300: Object;
+    jtbrk90N71300: BOOLEAN;
+    jtcont90N71300: BOOLEAN;
+  PROCEDURE jtry90N71300();
   BEGIN
             l90tsUtil := TsUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -107,20 +107,20 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m90write9019090pO90rV*(l90initData
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71268;
+  END jtry90N71300;
 BEGIN
         IF (this.f90filePath = jgetf90EMPTY90STRING9090cStringUtil(this.f90stringUtil)) THEN
             this.f90filePath := jr90concat(URLGLOBALS9090s90getMainPath9009090h(), jgetf90INIT90PATH9090cPATH90GLOBALS(PATH90GLOBALS9090s90getInstance9009090h()));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71268 := FALSE; jtcont90N71268 := FALSE;
-        jtry90N71268(); jres90N71268 := jr90takeExc();
-        IF jres90N71268 # NIL THEN
-            jexc90N71268 := jr90excObj(jres90N71268);
+        jtbrk90N71300 := FALSE; jtcont90N71300 := FALSE; jres90N71300 := NIL;
+        jtry90N71300(); jres90N71300 := jr90takeExc();
+        IF jres90N71300 # NIL THEN
+            jexc90N71300 := jr90excObj(jres90N71300);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71268) THEN
-                l90e := jexc90N71268;
+            IF jisa90Exception(jexc90N71300) THEN
+                l90e := jexc90N71300;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Command Failed: "), this.f90INITFILENAME), this.jself, jr90str("write"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             jm90delete9029090hTT9090cFileStreamFactory(FileStreamFactory9090s90getInstance9009090h(), this.f90filePath, this.f90INITFILENAME);
@@ -128,7 +128,7 @@ BEGIN
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71268);
+                jr90throw(jres90N71300);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -154,19 +154,19 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m90readAgain9019090pI90rO*(l90init
     l90index: INTEGER;
     l90e2: Object;
     l90e: Object;
-    jres90N72325: Object;
-    jexc90N72325: Object;
-    jtbrk90N72325: BOOLEAN;
-    jtcont90N72325: BOOLEAN;
-    jres90N733990: Object;
-    jexc90N733990: Object;
-    jtbrk90N733990: BOOLEAN;
-    jtcont90N733990: BOOLEAN;
+    jres90N72357: Object;
+    jexc90N72357: Object;
+    jtbrk90N72357: BOOLEAN;
+    jtcont90N72357: BOOLEAN;
+    jres90N73422: Object;
+    jexc90N73422: Object;
+    jtbrk90N73422: BOOLEAN;
+    jtcont90N73422: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE ^ jtry90N72325();
-  PROCEDURE ^ jtry90N733990();
-  PROCEDURE jtry90N72325();
+  PROCEDURE ^ jtry90N72357();
+  PROCEDURE ^ jtry90N73422();
+  PROCEDURE jtry90N72357();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("LicenseInitInfo File: "), this.f90INITFILENAME), this.jself, l90METHOD90NAME);
             IF jr90exc # NIL THEN RETURN END;
@@ -210,12 +210,12 @@ PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m90readAgain9019090pI90rO*(l90init
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72325;
-  PROCEDURE jtry90N733990();
+  END jtry90N72357;
+  PROCEDURE jtry90N73422();
   BEGIN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Command Failed: "), this.f90INITFILENAME), this.jself, l90METHOD90NAME, l90e);
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N733990;
+  END jtry90N73422;
 BEGIN
         l90METHOD90NAME := jr90str("readAgain");
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -224,24 +224,24 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N72325 := FALSE; jtcont90N72325 := FALSE;
-        jtry90N72325(); jres90N72325 := jr90takeExc();
-        IF jres90N72325 # NIL THEN
-            jexc90N72325 := jr90excObj(jres90N72325);
+        jtbrk90N72357 := FALSE; jtcont90N72357 := FALSE; jres90N72357 := NIL;
+        jtry90N72357(); jres90N72357 := jr90takeExc();
+        IF jres90N72357 # NIL THEN
+            jexc90N72357 := jr90excObj(jres90N72357);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72325) THEN
-                l90e := jexc90N72325;
-            jtbrk90N733990 := FALSE; jtcont90N733990 := FALSE;
-            jtry90N733990(); jres90N733990 := jr90takeExc();
-            IF jres90N733990 # NIL THEN
-                jexc90N733990 := jr90excObj(jres90N733990);
+            IF jisa90Exception(jexc90N72357) THEN
+                l90e := jexc90N72357;
+            jtbrk90N73422 := FALSE; jtcont90N73422 := FALSE; jres90N73422 := NIL;
+            jtry90N73422(); jres90N73422 := jr90takeExc();
+            IF jres90N73422 # NIL THEN
+                jexc90N73422 := jr90excObj(jres90N73422);
                 IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N733990) THEN
-                    l90e2 := jexc90N733990;
+            IF jisa90Exception(jexc90N73422) THEN
+                    l90e2 := jexc90N73422;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("LicenseInitInfo Read Retry: "), this.f90INITFILENAME), this.jself, jr90str("readAgain()"), l90e2);
                 IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                    jr90throw(jres90N733990);
+                    jr90throw(jres90N73422);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -249,7 +249,7 @@ BEGIN
             jr90throw(Exception9090new9019090hT(jr90concat(jr90str("LicenseInitInfo Read Error: "), this.f90INITFILENAME)));
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N72325);
+                jr90throw(jres90N72357);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

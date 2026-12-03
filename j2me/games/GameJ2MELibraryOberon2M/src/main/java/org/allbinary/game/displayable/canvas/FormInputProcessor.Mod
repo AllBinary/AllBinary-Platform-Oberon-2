@@ -79,7 +79,7 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m90keyPressedByDevice9029090pII90rV
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N85256;
 BEGIN
-        jtbrk90N85256 := FALSE; jtcont90N85256 := FALSE;
+        jtbrk90N85256 := FALSE; jtcont90N85256 := FALSE; jres90N85256 := NIL;
         jtry90N85256(); jres90N85256 := jr90takeExc();
         IF jres90N85256 # NIL THEN
             jexc90N85256 := jr90excObj(jres90N85256);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m90keyReleasedByDevice9039090pOII90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N85823;
 BEGIN
-        jtbrk90N85823 := FALSE; jtcont90N85823 := FALSE;
+        jtbrk90N85823 := FALSE; jtcont90N85823 := FALSE; jres90N85823 := NIL;
         jtry90N85823(); jres90N85823 := jr90takeExc();
         IF jres90N85823 # NIL THEN
             jexc90N85823 := jr90excObj(jres90N85823);

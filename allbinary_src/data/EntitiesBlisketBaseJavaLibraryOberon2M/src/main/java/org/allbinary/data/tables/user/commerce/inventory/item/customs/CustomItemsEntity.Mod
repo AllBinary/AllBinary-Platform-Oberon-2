@@ -64,7 +64,7 @@ PROCEDURE (VAR this: CustomItemsEntityDesc) m90insert9019090pO90rV*(l90values: O
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N726990;
 BEGIN
-        jtbrk90N726990 := FALSE; jtcont90N726990 := FALSE;
+        jtbrk90N726990 := FALSE; jtcont90N726990 := FALSE; jres90N726990 := NIL;
         jtry90N726990(); jres90N726990 := jr90takeExc();
         IF jres90N726990 # NIL THEN
             jexc90N726990 := jr90excObj(jres90N726990);
@@ -101,7 +101,7 @@ PROCEDURE (VAR this: CustomItemsEntityDesc) m90delete9019090pT90rV*(l90value: Ob
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73047;
 BEGIN
-        jtbrk90N73047 := FALSE; jtcont90N73047 := FALSE;
+        jtbrk90N73047 := FALSE; jtcont90N73047 := FALSE; jres90N73047 := NIL;
         jtry90N73047(); jres90N73047 := jr90takeExc();
         IF jres90N73047 # NIL THEN
             jexc90N73047 := jr90excObj(jres90N73047);

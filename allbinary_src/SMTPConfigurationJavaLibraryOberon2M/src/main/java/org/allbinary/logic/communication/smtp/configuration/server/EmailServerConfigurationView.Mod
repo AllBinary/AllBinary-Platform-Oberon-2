@@ -51,24 +51,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END EmailServerConfigurationView9090new9019090pO;
-PROCEDURE EmailServerConfigurationView9090init9019090pO*(this: EmailServerConfigurationView; l90emailServerConfigurationInterface: Object);
+PROCEDURE EmailServerConfigurationView9090init90b9019090pO*(this: EmailServerConfigurationView; l90emailServerConfigurationInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     EmailServerConfigurationView9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90emailServerConfigurationInterface := l90emailServerConfigurationInterface;
-END EmailServerConfigurationView9090init9019090pO;
-PROCEDURE EmailServerConfigurationView9090new9019090pO*(l90emailServerConfigurationInterface: Object): Object;
+END EmailServerConfigurationView9090init90b9019090pO;
+PROCEDURE EmailServerConfigurationView9090new90b9019090pO*(l90emailServerConfigurationInterface: Object): Object;
   VAR this: EmailServerConfigurationView;
 BEGIN
     EmailServerConfigurationView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    EmailServerConfigurationView9090init9019090pO(this, l90emailServerConfigurationInterface);
+    EmailServerConfigurationView9090init90b9019090pO(this, l90emailServerConfigurationInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END EmailServerConfigurationView9090new9019090pO;
+END EmailServerConfigurationView9090new90b9019090pO;
 PROCEDURE (VAR this: EmailServerConfigurationViewDesc) m90getEmailConfigurationInterface9009090p90rO*(): Object;
 BEGIN
         RETURN this.f90emailServerConfigurationInterface;

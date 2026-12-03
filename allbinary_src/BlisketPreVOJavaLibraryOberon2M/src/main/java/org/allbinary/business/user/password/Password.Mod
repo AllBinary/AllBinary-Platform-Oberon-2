@@ -82,7 +82,7 @@ PROCEDURE (VAR this: PasswordDesc) m90isValid9009090p90rO*(): Object;
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N72708 := FALSE; jtcont90N72708 := FALSE;
+        jtbrk90N72708 := FALSE; jtcont90N72708 := FALSE; jres90N72708 := NIL;
         jtry90N72708(); jres90N72708 := jr90takeExc();
         IF jres90N72708 # NIL THEN
             jexc90N72708 := jr90excObj(jres90N72708);

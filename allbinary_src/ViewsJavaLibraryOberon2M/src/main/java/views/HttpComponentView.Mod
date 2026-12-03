@@ -102,7 +102,7 @@ PROCEDURE (VAR this: HttpComponentViewDesc) m90toXmlDoc9009090p90rO*(): Object;
             jretv := jm90getDoc9009090h9090cTransformDocumentInterface(HttpComponentView9090u90getTransformDocumentInterface9009090h(this.jself)); jret := TRUE; RETURN;
   END jtry90N74206;
 BEGIN
-        jtbrk90N74206 := FALSE; jtcont90N74206 := FALSE;
+        jtbrk90N74206 := FALSE; jtcont90N74206 := FALSE; jres90N74206 := NIL;
         jtry90N74206(); jres90N74206 := jr90takeExc();
         IF jres90N74206 # NIL THEN
             jexc90N74206 := jr90excObj(jres90N74206);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: HttpComponentViewDesc) m90view9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N750399;
 BEGIN
-        jtbrk90N750399 := FALSE; jtcont90N750399 := FALSE;
+        jtbrk90N750399 := FALSE; jtcont90N750399 := FALSE; jres90N750399 := NIL;
         jtry90N750399(); jres90N750399 := jr90takeExc();
         IF jres90N750399 # NIL THEN
             jexc90N750399 := jr90excObj(jres90N750399);

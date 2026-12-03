@@ -57,7 +57,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     NoGameNotificationHudSingleton9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N6991995 := FALSE; jtcont90N6991995 := FALSE;
+        jtbrk90N6991995 := FALSE; jtcont90N6991995 := FALSE; jres90N6991995 := NIL;
         jtry90N6991995(); jres90N6991995 := jr90takeExc();
         IF jres90N6991995 # NIL THEN
             jexc90N6991995 := jr90excObj(jres90N6991995);

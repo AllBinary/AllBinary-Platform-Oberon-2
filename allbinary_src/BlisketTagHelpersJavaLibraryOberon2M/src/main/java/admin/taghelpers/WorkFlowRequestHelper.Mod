@@ -91,14 +91,14 @@ PROCEDURE (VAR this: WorkFlowRequestHelperDesc) m90delete9009090p90rT*(): Object
                 IF jr90exc # NIL THEN RETURN END;
   END jtry90N71554;
 BEGIN
-        jtbrk90N71185 := FALSE; jtcont90N71185 := FALSE;
+        jtbrk90N71185 := FALSE; jtcont90N71185 := FALSE; jres90N71185 := NIL;
         jtry90N71185(); jres90N71185 := jr90takeExc();
         IF jres90N71185 # NIL THEN
             jexc90N71185 := jr90excObj(jres90N71185);
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jisa90Exception(jexc90N71185) THEN
                 l90e := jexc90N71185;
-            jtbrk90N71554 := FALSE; jtcont90N71554 := FALSE;
+            jtbrk90N71554 := FALSE; jtcont90N71554 := FALSE; jres90N71554 := NIL;
             jtry90N71554(); jres90N71554 := jr90takeExc();
             IF jres90N71554 # NIL THEN
                 jexc90N71554 := jr90excObj(jres90N71554);
@@ -151,7 +151,7 @@ PROCEDURE (VAR this: WorkFlowRequestHelperDesc) m90insert9009090p90rT*(): Object
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N720799;
 BEGIN
-        jtbrk90N720799 := FALSE; jtcont90N720799 := FALSE;
+        jtbrk90N720799 := FALSE; jtcont90N720799 := FALSE; jres90N720799 := NIL;
         jtry90N720799(); jres90N720799 := jr90takeExc();
         IF jres90N720799 # NIL THEN
             jexc90N720799 := jr90excObj(jres90N720799);
@@ -198,7 +198,7 @@ PROCEDURE (VAR this: WorkFlowRequestHelperDesc) m90update9009090p90rT*(): Object
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N72466;
 BEGIN
-        jtbrk90N72466 := FALSE; jtcont90N72466 := FALSE;
+        jtbrk90N72466 := FALSE; jtcont90N72466 := FALSE; jres90N72466 := NIL;
         jtry90N72466(); jres90N72466 := jr90takeExc();
         IF jres90N72466 # NIL THEN
             jexc90N72466 := jr90excObj(jres90N72466);

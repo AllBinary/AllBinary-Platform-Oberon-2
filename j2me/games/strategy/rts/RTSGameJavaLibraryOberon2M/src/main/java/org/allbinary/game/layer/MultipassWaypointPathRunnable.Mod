@@ -92,7 +92,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m90run9009090p90rV*();
 BEGIN
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N72453 := FALSE; jtcont90N72453 := FALSE;
+        jtbrk90N72453 := FALSE; jtcont90N72453 := FALSE; jres90N72453 := NIL;
         jtry90N72453(); jres90N72453 := jr90takeExc();
         IF jres90N72453 # NIL THEN
             jexc90N72453 := jr90excObj(jres90N72453);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m90processFirstRunnable9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73114;
 BEGIN
-        jtbrk90N73114 := FALSE; jtcont90N73114 := FALSE;
+        jtbrk90N73114 := FALSE; jtcont90N73114 := FALSE; jres90N73114 := NIL;
         jtry90N73114(); jres90N73114 := jr90takeExc();
         IF jres90N73114 # NIL THEN
             jexc90N73114 := jr90excObj(jres90N73114);
@@ -227,7 +227,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m90processSecondRunnable
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73823;
 BEGIN
-        jtbrk90N73823 := FALSE; jtcont90N73823 := FALSE;
+        jtbrk90N73823 := FALSE; jtcont90N73823 := FALSE; jres90N73823 := NIL;
         jtry90N73823(); jres90N73823 := jr90takeExc();
         IF jres90N73823 # NIL THEN
             jexc90N73823 := jr90excObj(jres90N73823);
@@ -268,7 +268,7 @@ PROCEDURE (VAR this: MultipassWaypointPathRunnableDesc) m90processEndRunnable900
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N74318;
 BEGIN
-        jtbrk90N74318 := FALSE; jtcont90N74318 := FALSE;
+        jtbrk90N74318 := FALSE; jtcont90N74318 := FALSE; jres90N74318 := NIL;
         jtry90N74318(); jres90N74318 := jr90takeExc();
         IF jres90N74318 # NIL THEN
             jexc90N74318 := jr90excObj(jres90N74318);

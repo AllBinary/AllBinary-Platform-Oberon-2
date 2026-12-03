@@ -54,7 +54,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     TransformDocument9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N707699 := FALSE; jtcont90N707699 := FALSE;
+        jtbrk90N707699 := FALSE; jtcont90N707699 := FALSE; jres90N707699 := NIL;
         jtry90N707699(); jres90N707699 := jr90takeExc();
         IF jres90N707699 # NIL THEN
             jexc90N707699 := jr90excObj(jres90N707699);

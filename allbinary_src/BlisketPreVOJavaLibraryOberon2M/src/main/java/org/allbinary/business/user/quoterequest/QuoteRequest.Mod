@@ -115,13 +115,13 @@ PROCEDURE (VAR this: QuoteRequestDesc) m90isValid9009090p90rO*(): Object;
   VAR
     l90valid: Object;
     l90e: Object;
-    jres90N75858: Object;
-    jexc90N75858: Object;
-    jtbrk90N75858: BOOLEAN;
-    jtcont90N75858: BOOLEAN;
+    jres90N759908: Object;
+    jexc90N759908: Object;
+    jtbrk90N759908: BOOLEAN;
+    jtcont90N759908: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75858();
+  PROCEDURE jtry90N759908();
   BEGIN
             l90valid := TRUE;
             IF (((this.f90userName = NIL) OR (jm90length9009090h9090cString(this.f90userName) < 4)) OR (jm90length9009090h9090cString(this.f90userName) > 250)) THEN
@@ -149,15 +149,15 @@ PROCEDURE (VAR this: QuoteRequestDesc) m90isValid9009090p90rO*(): Object;
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90valid; jret := TRUE; RETURN;
-  END jtry90N75858;
+  END jtry90N759908;
 BEGIN
-        jtbrk90N75858 := FALSE; jtcont90N75858 := FALSE;
-        jtry90N75858(); jres90N75858 := jr90takeExc();
-        IF jres90N75858 # NIL THEN
-            jexc90N75858 := jr90excObj(jres90N75858);
+        jtbrk90N759908 := FALSE; jtcont90N759908 := FALSE; jres90N759908 := NIL;
+        jtry90N759908(); jres90N759908 := jr90takeExc();
+        IF jres90N759908 # NIL THEN
+            jexc90N759908 := jr90excObj(jres90N759908);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75858) THEN
-                l90e := jexc90N75858;
+            IF jisa90Exception(jexc90N759908) THEN
+                l90e := jexc90N759908;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Failed to validate form"), this.jself, jgetf90IS90VALID9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -165,7 +165,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N75858);
+                jr90throw(jres90N759908);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -177,13 +177,13 @@ PROCEDURE (VAR this: QuoteRequestDesc) m90validationInfo9009090p90rT*(): Object;
   VAR
     l90stringBuffer: Object;
     l90e: Object;
-    jres90N769961: Object;
-    jexc90N769961: Object;
-    jtbrk90N769961: BOOLEAN;
-    jtcont90N769961: BOOLEAN;
+    jres90N77011: Object;
+    jexc90N77011: Object;
+    jtbrk90N77011: BOOLEAN;
+    jtcont90N77011: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N769961();
+  PROCEDURE jtry90N77011();
   BEGIN
             l90stringBuffer := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -218,15 +218,15 @@ PROCEDURE (VAR this: QuoteRequestDesc) m90validationInfo9009090p90rT*(): Object;
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N769961;
+  END jtry90N77011;
 BEGIN
-        jtbrk90N769961 := FALSE; jtcont90N769961 := FALSE;
-        jtry90N769961(); jres90N769961 := jr90takeExc();
-        IF jres90N769961 # NIL THEN
-            jexc90N769961 := jr90excObj(jres90N769961);
+        jtbrk90N77011 := FALSE; jtcont90N77011 := FALSE; jres90N77011 := NIL;
+        jtry90N77011(); jres90N77011 := jr90takeExc();
+        IF jres90N77011 # NIL THEN
+            jexc90N77011 := jr90excObj(jres90N77011);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N769961) THEN
-                l90e := jexc90N769961;
+            IF jisa90Exception(jexc90N77011) THEN
+                l90e := jexc90N77011;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Failed to generate validation error info"), this.jself, jr90str("validationInfo()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -234,7 +234,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jr90str("Error Validating Form");
             ELSE
-                jr90throw(jres90N769961);
+                jr90throw(jres90N77011);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

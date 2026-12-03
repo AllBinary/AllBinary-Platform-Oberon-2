@@ -412,7 +412,7 @@ PROCEDURE (VAR this: UnitLayerDesc) m90onMovement9019090pO90rV*(l90trackingEvent
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N108765;
 BEGIN
-        jtbrk90N108765 := FALSE; jtcont90N108765 := FALSE;
+        jtbrk90N108765 := FALSE; jtcont90N108765 := FALSE; jres90N108765 := NIL;
         jtry90N108765(); jres90N108765 := jr90takeExc();
         IF jres90N108765 # NIL THEN
             jexc90N108765 := jr90excObj(jres90N108765);
@@ -1018,7 +1018,7 @@ PROCEDURE (VAR this: UnitLayerDesc) m90move9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N118402;
 BEGIN
-        jtbrk90N118402 := FALSE; jtcont90N118402 := FALSE;
+        jtbrk90N118402 := FALSE; jtcont90N118402 := FALSE; jres90N118402 := NIL;
         jtry90N118402(); jres90N118402 := jr90takeExc();
         IF jres90N118402 # NIL THEN
             jexc90N118402 := jr90excObj(jres90N118402);

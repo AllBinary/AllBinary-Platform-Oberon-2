@@ -69,7 +69,7 @@ PROCEDURE LicenseRegistrationUtil9090s90process9029090pOT*(l90abeClientInformati
 BEGIN
     LicenseRegistrationUtil9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68632 := FALSE; jtcont90N68632 := FALSE;
+        jtbrk90N68632 := FALSE; jtcont90N68632 := FALSE; jres90N68632 := NIL;
         jtry90N68632(); jres90N68632 := jr90takeExc();
         IF jres90N68632 # NIL THEN
             jexc90N68632 := jr90excObj(jres90N68632);

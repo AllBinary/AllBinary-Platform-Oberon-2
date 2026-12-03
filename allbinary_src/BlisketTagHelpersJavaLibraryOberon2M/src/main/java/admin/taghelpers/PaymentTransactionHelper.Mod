@@ -64,7 +64,7 @@ PROCEDURE (VAR this: PaymentTransactionHelperDesc) m90drop9009090p90rT*(): Objec
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N72474;
 BEGIN
-        jtbrk90N72474 := FALSE; jtcont90N72474 := FALSE;
+        jtbrk90N72474 := FALSE; jtcont90N72474 := FALSE; jres90N72474 := NIL;
         jtry90N72474(); jres90N72474 := jr90takeExc();
         IF jres90N72474 # NIL THEN
             jexc90N72474 := jr90excObj(jres90N72474);
@@ -111,7 +111,7 @@ PROCEDURE (VAR this: PaymentTransactionHelperDesc) m90create9009090p90rT*(): Obj
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N729903;
 BEGIN
-        jtbrk90N729903 := FALSE; jtcont90N729903 := FALSE;
+        jtbrk90N729903 := FALSE; jtcont90N729903 := FALSE; jres90N729903 := NIL;
         jtry90N729903(); jres90N729903 := jr90takeExc();
         IF jres90N729903 # NIL THEN
             jexc90N729903 := jr90excObj(jres90N729903);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: PaymentTransactionHelperDesc) m90restore9009090p90rT*(): Ob
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N73302;
 BEGIN
-        jtbrk90N73302 := FALSE; jtcont90N73302 := FALSE;
+        jtbrk90N73302 := FALSE; jtcont90N73302 := FALSE; jres90N73302 := NIL;
         jtry90N73302(); jres90N73302 := jr90takeExc();
         IF jres90N73302 # NIL THEN
             jexc90N73302 := jr90excObj(jres90N73302);
@@ -211,7 +211,7 @@ PROCEDURE (VAR this: PaymentTransactionHelperDesc) m90backup9009090p90rT*(): Obj
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N73773;
 BEGIN
-        jtbrk90N73773 := FALSE; jtcont90N73773 := FALSE;
+        jtbrk90N73773 := FALSE; jtcont90N73773 := FALSE; jres90N73773 := NIL;
         jtry90N73773(); jres90N73773 := jr90takeExc();
         IF jres90N73773 # NIL THEN
             jexc90N73773 := jr90excObj(jres90N73773);

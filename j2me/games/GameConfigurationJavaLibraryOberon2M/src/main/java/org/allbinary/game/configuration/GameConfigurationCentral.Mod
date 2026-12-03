@@ -150,7 +150,7 @@ PROCEDURE (VAR this: GameConfigurationCentralDesc) m90load9019090pO90rV*(l90abeC
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N72752 := FALSE; jtcont90N72752 := FALSE;
+        jtbrk90N72752 := FALSE; jtcont90N72752 := FALSE; jres90N72752 := NIL;
         jtry90N72752(); jres90N72752 := jr90takeExc();
         IF jres90N72752 # NIL THEN
             jexc90N72752 := jr90excObj(jres90N72752);

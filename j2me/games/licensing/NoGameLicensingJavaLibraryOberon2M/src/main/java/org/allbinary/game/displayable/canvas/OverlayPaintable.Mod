@@ -50,7 +50,7 @@ PROCEDURE (VAR this: OverlayPaintableDesc) m90update9009090p90rV*();
   BEGIN
   END jtry90N68710;
 BEGIN
-        jtbrk90N68710 := FALSE; jtcont90N68710 := FALSE;
+        jtbrk90N68710 := FALSE; jtcont90N68710 := FALSE; jres90N68710 := NIL;
         jtry90N68710(); jres90N68710 := jr90takeExc();
         IF jres90N68710 # NIL THEN
             jexc90N68710 := jr90excObj(jres90N68710);

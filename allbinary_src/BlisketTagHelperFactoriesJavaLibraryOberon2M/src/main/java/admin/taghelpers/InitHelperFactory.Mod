@@ -52,7 +52,7 @@ PROCEDURE (VAR this: InitHelperFactoryDesc) m90getInstance9029090pOO90rO*(l90has
             jretv := InitHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699061;
 BEGIN
-        jtbrk90N699061 := FALSE; jtcont90N699061 := FALSE;
+        jtbrk90N699061 := FALSE; jtcont90N699061 := FALSE; jres90N699061 := NIL;
         jtry90N699061(); jres90N699061 := jr90takeExc();
         IF jres90N699061 # NIL THEN
             jexc90N699061 := jr90excObj(jres90N699061);

@@ -58,7 +58,7 @@ PROCEDURE (VAR this: TopBarViewDesc) m90toXmlNode9019090pO90rO*(l90document: Obj
             jretv := jm90toXmlNode9019090hO9090cHeadingValidation(this.f90heading, l90document); jret := TRUE; RETURN;
   END jtry90N723499;
 BEGIN
-        jtbrk90N723499 := FALSE; jtcont90N723499 := FALSE;
+        jtbrk90N723499 := FALSE; jtcont90N723499 := FALSE; jres90N723499 := NIL;
         jtry90N723499(); jres90N723499 := jr90takeExc();
         IF jres90N723499 # NIL THEN
             jexc90N723499 := jr90excObj(jres90N723499);
@@ -97,7 +97,7 @@ PROCEDURE (VAR this: TopBarViewDesc) m90view9009090p90rT*(): Object;
             jretv := TopBarView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N72620;
 BEGIN
-        jtbrk90N72620 := FALSE; jtcont90N72620 := FALSE;
+        jtbrk90N72620 := FALSE; jtcont90N72620 := FALSE; jres90N72620 := NIL;
         jtry90N72620(); jres90N72620 := jr90takeExc();
         IF jres90N72620 # NIL THEN
             jexc90N72620 := jr90excObj(jres90N72620);

@@ -58,7 +58,7 @@ PROCEDURE (VAR this: GameInputProcessorCompositeDesc) m90update9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68326;
 BEGIN
-        jtbrk90N68326 := FALSE; jtcont90N68326 := FALSE;
+        jtbrk90N68326 := FALSE; jtcont90N68326 := FALSE; jres90N68326 := NIL;
         jtry90N68326(); jres90N68326 := jr90takeExc();
         IF jres90N68326 # NIL THEN
             jexc90N68326 := jr90excObj(jres90N68326);

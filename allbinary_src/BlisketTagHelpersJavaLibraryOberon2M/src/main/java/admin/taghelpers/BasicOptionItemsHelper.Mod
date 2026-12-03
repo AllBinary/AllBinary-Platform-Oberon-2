@@ -64,7 +64,7 @@ PROCEDURE (VAR this: BasicOptionItemsHelperDesc) m90create9009090p90rT*(): Objec
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N72743;
 BEGIN
-        jtbrk90N72743 := FALSE; jtcont90N72743 := FALSE;
+        jtbrk90N72743 := FALSE; jtcont90N72743 := FALSE; jres90N72743 := NIL;
         jtry90N72743(); jres90N72743 := jr90takeExc();
         IF jres90N72743 # NIL THEN
             jexc90N72743 := jr90excObj(jres90N72743);
@@ -111,7 +111,7 @@ PROCEDURE (VAR this: BasicOptionItemsHelperDesc) m90drop9009090p90rT*(): Object;
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N73154;
 BEGIN
-        jtbrk90N73154 := FALSE; jtcont90N73154 := FALSE;
+        jtbrk90N73154 := FALSE; jtcont90N73154 := FALSE; jres90N73154 := NIL;
         jtry90N73154(); jres90N73154 := jr90takeExc();
         IF jres90N73154 # NIL THEN
             jexc90N73154 := jr90excObj(jres90N73154);
@@ -164,7 +164,7 @@ PROCEDURE (VAR this: BasicOptionItemsHelperDesc) m90restore9009090p90rT*(): Obje
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N735995;
 BEGIN
-        jtbrk90N735995 := FALSE; jtcont90N735995 := FALSE;
+        jtbrk90N735995 := FALSE; jtcont90N735995 := FALSE; jres90N735995 := NIL;
         jtry90N735995(); jres90N735995 := jr90takeExc();
         IF jres90N735995 # NIL THEN
             jexc90N735995 := jr90excObj(jres90N735995);
@@ -214,7 +214,7 @@ PROCEDURE (VAR this: BasicOptionItemsHelperDesc) m90backup9009090p90rT*(): Objec
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N74123;
 BEGIN
-        jtbrk90N74123 := FALSE; jtcont90N74123 := FALSE;
+        jtbrk90N74123 := FALSE; jtcont90N74123 := FALSE; jres90N74123 := NIL;
         jtry90N74123(); jres90N74123 := jr90takeExc();
         IF jres90N74123 # NIL THEN
             jexc90N74123 := jr90excObj(jres90N74123);

@@ -48,7 +48,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         TransformStoreDocument9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N70518 := FALSE; jtcont90N70518 := FALSE;
+        jtbrk90N70518 := FALSE; jtcont90N70518 := FALSE; jres90N70518 := NIL;
         jtry90N70518(); jres90N70518 := jr90takeExc();
         IF jres90N70518 # NIL THEN
             jexc90N70518 := jr90excObj(jres90N70518);
@@ -98,7 +98,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         TransformStoreDocument9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71143 := FALSE; jtcont90N71143 := FALSE;
+        jtbrk90N71143 := FALSE; jtcont90N71143 := FALSE; jres90N71143 := NIL;
         jtry90N71143(); jres90N71143 := jr90takeExc();
         IF jres90N71143 # NIL THEN
             jexc90N71143 := jr90excObj(jres90N71143);

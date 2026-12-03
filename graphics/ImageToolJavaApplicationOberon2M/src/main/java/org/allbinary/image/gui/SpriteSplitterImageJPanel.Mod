@@ -329,11 +329,11 @@ PROCEDURE (VAR this: SpriteSplitterImageJPanel901Desc) m90run9009090p90rV*();
     l90increaseWidth: INTEGER;
     l90increaseHeight: INTEGER;
     l90e: Object;
-    jres90N725996: Object;
-    jexc90N725996: Object;
-    jtbrk90N725996: BOOLEAN;
-    jtcont90N725996: BOOLEAN;
-  PROCEDURE jtry90N725996();
+    jres90N72608: Object;
+    jexc90N72608: Object;
+    jtbrk90N72608: BOOLEAN;
+    jtcont90N72608: BOOLEAN;
+  PROCEDURE jtry90N72608();
   BEGIN
                     l90spriteSplitterUtil := SpriteSplitterUtil9090s90getInstance9009090h();
                     IF jr90exc # NIL THEN RETURN END;
@@ -353,21 +353,21 @@ PROCEDURE (VAR this: SpriteSplitterImageJPanel901Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90process90999090hOOOIIIITO9090cSpriteSplitterUtil(l90spriteSplitterUtil, jm90getImageProcessorInput9009090h(this.f90jouter90SpriteSplitterImageJPanel901), l90totalFrames, l90totalAnimations, l90widthReduction, l90heightReduction, l90increaseWidth, l90increaseHeight, l90spriteType, this.f90jouter90SpriteSplitterImageJPanel901);
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N725996;
+  END jtry90N72608;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N725996 := FALSE; jtcont90N725996 := FALSE;
-                jtry90N725996(); jres90N725996 := jr90takeExc();
-                IF jres90N725996 # NIL THEN
-                    jexc90N725996 := jr90excObj(jres90N725996);
+                jtbrk90N72608 := FALSE; jtcont90N72608 := FALSE; jres90N72608 := NIL;
+                jtry90N72608(); jres90N72608 := jr90takeExc();
+                IF jres90N72608 # NIL THEN
+                    jexc90N72608 := jr90excObj(jres90N72608);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N725996) THEN
-                        l90e := jexc90N725996;
+                    IF jisa90Exception(jexc90N72608) THEN
+                        l90e := jexc90N72608;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(SpriteSplitterImageJPanel9019090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(SpriteSplitterImageJPanel9019090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N725996);
+                        jr90throw(jres90N72608);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;

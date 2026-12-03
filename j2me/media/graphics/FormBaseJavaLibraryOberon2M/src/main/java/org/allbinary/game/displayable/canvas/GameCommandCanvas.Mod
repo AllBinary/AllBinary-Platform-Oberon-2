@@ -97,7 +97,7 @@ BEGIN
         GameCommandCanvas9090u90initCommands9019090hO(this, l90cmdListener);
         IF jr90exc # NIL THEN RETURN END;
         IF (l90cmdListener # NullCommandListener9090sget90NULL90COMMAND90LISTENER()) THEN
-            jtbrk90N88085 := FALSE; jtcont90N88085 := FALSE;
+            jtbrk90N88085 := FALSE; jtcont90N88085 := FALSE; jres90N88085 := NIL;
             jtry90N88085(); jres90N88085 := jr90takeExc();
             IF jres90N88085 # NIL THEN
                 jexc90N88085 := jr90excObj(jres90N88085);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m90updateMeasurement9019090pO90rV*(l
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N88305;
 BEGIN
-        jtbrk90N88305 := FALSE; jtcont90N88305 := FALSE;
+        jtbrk90N88305 := FALSE; jtcont90N88305 := FALSE; jres90N88305 := NIL;
         jtry90N88305(); jres90N88305 := jr90takeExc();
         IF jres90N88305 # NIL THEN
             jexc90N88305 := jr90excObj(jres90N88305);
@@ -328,7 +328,7 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m90addGameKeyEvent9039090pIIZ90rV*(l
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N991772;
 BEGIN
-        jtbrk90N991772 := FALSE; jtcont90N991772 := FALSE;
+        jtbrk90N991772 := FALSE; jtcont90N991772 := FALSE; jres90N991772 := NIL;
         jtry90N991772(); jres90N991772 := jr90takeExc();
         IF jres90N991772 # NIL THEN
             jexc90N991772 := jr90excObj(jres90N991772);
@@ -371,7 +371,7 @@ PROCEDURE (VAR this: GameCommandCanvasDesc) m90removeGameKeyEvent9039090pIIZ90rV
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N992362;
 BEGIN
-        jtbrk90N992362 := FALSE; jtcont90N992362 := FALSE;
+        jtbrk90N992362 := FALSE; jtcont90N992362 := FALSE; jres90N992362 := NIL;
         jtry90N992362(); jres90N992362 := jr90takeExc();
         IF jres90N992362 # NIL THEN
             jexc90N992362 := jr90excObj(jres90N992362);

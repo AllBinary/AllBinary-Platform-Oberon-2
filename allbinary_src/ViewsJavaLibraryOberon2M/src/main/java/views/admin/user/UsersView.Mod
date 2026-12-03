@@ -80,7 +80,7 @@ PROCEDURE (VAR this: UsersViewDesc) m90toXmlNode9019090pO90rO*(l90document: Obje
             jretv := l90usersNode; jret := TRUE; RETURN;
   END jtry90N740990;
 BEGIN
-        jtbrk90N740990 := FALSE; jtcont90N740990 := FALSE;
+        jtbrk90N740990 := FALSE; jtcont90N740990 := FALSE; jres90N740990 := NIL;
         jtry90N740990(); jres90N740990 := jr90takeExc();
         IF jres90N740990 # NIL THEN
             jexc90N740990 := jr90excObj(jres90N740990);
@@ -123,7 +123,7 @@ PROCEDURE (VAR this: UsersViewDesc) m90view9009090p90rT*(): Object;
             jretv := UsersView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N7479999;
 BEGIN
-        jtbrk90N7479999 := FALSE; jtcont90N7479999 := FALSE;
+        jtbrk90N7479999 := FALSE; jtcont90N7479999 := FALSE; jres90N7479999 := NIL;
         jtry90N7479999(); jres90N7479999 := jr90takeExc();
         IF jres90N7479999 # NIL THEN
             jexc90N7479999 := jr90excObj(jres90N7479999);

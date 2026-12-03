@@ -52,7 +52,7 @@ PROCEDURE (VAR this: StaticPagesHelperFactoryDesc) m90getInstance9029090pOO90rO*
             jretv := StaticPagesHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N6990993;
 BEGIN
-        jtbrk90N6990993 := FALSE; jtcont90N6990993 := FALSE;
+        jtbrk90N6990993 := FALSE; jtcont90N6990993 := FALSE; jres90N6990993 := NIL;
         jtry90N6990993(); jres90N6990993 := jr90takeExc();
         IF jres90N6990993 # NIL THEN
             jexc90N6990993 := jr90excObj(jres90N6990993);

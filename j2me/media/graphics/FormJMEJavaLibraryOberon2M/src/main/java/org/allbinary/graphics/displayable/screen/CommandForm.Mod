@@ -64,7 +64,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90commandStack := jm90createStack9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N80032 := FALSE; jtcont90N80032 := FALSE;
+        jtbrk90N80032 := FALSE; jtcont90N80032 := FALSE; jres90N80032 := NIL;
         jtry90N80032(); jres90N80032 := jr90takeExc();
         IF jres90N80032 # NIL THEN
             jexc90N80032 := jr90excObj(jres90N80032);

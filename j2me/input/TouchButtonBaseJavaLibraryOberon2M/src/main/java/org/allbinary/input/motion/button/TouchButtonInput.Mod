@@ -70,7 +70,7 @@ PROCEDURE (VAR this: TouchButtonInputDesc) m90update9019090pO90rV*(l90inputToGam
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699448;
 BEGIN
-        jtbrk90N699448 := FALSE; jtcont90N699448 := FALSE;
+        jtbrk90N699448 := FALSE; jtcont90N699448 := FALSE; jres90N699448 := NIL;
         jtry90N699448(); jres90N699448 := jr90takeExc();
         IF jres90N699448 # NIL THEN
             jexc90N699448 := jr90excObj(jres90N699448);

@@ -90,7 +90,7 @@ PROCEDURE (VAR this: RemoteHighScoresSubmissionProcessorDesc) m90process9039090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71461;
 BEGIN
-        jtbrk90N71461 := FALSE; jtcont90N71461 := FALSE;
+        jtbrk90N71461 := FALSE; jtcont90N71461 := FALSE; jres90N71461 := NIL;
         jtry90N71461(); jres90N71461 := jr90takeExc();
         IF jres90N71461 # NIL THEN
             jexc90N71461 := jr90excObj(jres90N71461);

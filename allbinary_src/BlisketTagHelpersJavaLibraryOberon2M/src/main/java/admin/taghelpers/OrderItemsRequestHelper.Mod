@@ -84,7 +84,7 @@ PROCEDURE (VAR this: OrderItemsRequestHelperDesc) m90setOrderStatus9019090pT90rT
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N70404;
 BEGIN
-        jtbrk90N70404 := FALSE; jtcont90N70404 := FALSE;
+        jtbrk90N70404 := FALSE; jtcont90N70404 := FALSE; jres90N70404 := NIL;
         jtry90N70404(); jres90N70404 := jr90takeExc();
         IF jres90N70404 # NIL THEN
             jexc90N70404 := jr90excObj(jres90N70404);
@@ -133,7 +133,7 @@ PROCEDURE (VAR this: OrderItemsRequestHelperDesc) m90setOrderStatus9009090p90rT*
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N7099299;
 BEGIN
-        jtbrk90N7099299 := FALSE; jtcont90N7099299 := FALSE;
+        jtbrk90N7099299 := FALSE; jtcont90N7099299 := FALSE; jres90N7099299 := NIL;
         jtry90N7099299(); jres90N7099299 := jr90takeExc();
         IF jres90N7099299 # NIL THEN
             jexc90N7099299 := jr90excObj(jres90N7099299);

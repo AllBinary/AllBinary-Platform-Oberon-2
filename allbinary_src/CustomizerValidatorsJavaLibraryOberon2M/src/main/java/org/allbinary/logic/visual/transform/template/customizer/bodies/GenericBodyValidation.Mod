@@ -77,7 +77,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GenericBodyValidation9090new9019090pO;
-PROCEDURE GenericBodyValidation9090init9019090pO*(this: GenericBodyValidation; l90hashMap: Object);
+PROCEDURE GenericBodyValidation9090init90b9019090pO*(this: GenericBodyValidation; l90hashMap: Object);
 BEGIN
     Validation9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -85,17 +85,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         GenericBodyValidation9090u90getFormData9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
-END GenericBodyValidation9090init9019090pO;
-PROCEDURE GenericBodyValidation9090new9019090pO*(l90hashMap: Object): Object;
+END GenericBodyValidation9090init90b9019090pO;
+PROCEDURE GenericBodyValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: GenericBodyValidation;
 BEGIN
     GenericBodyValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GenericBodyValidation9090init9019090pO(this, l90hashMap);
+    GenericBodyValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END GenericBodyValidation9090new9019090pO;
+END GenericBodyValidation9090new90b9019090pO;
 PROCEDURE (VAR this: GenericBodyValidationDesc) m90getFormData9019090pO90rV*(l90hashMap: Object);
 BEGIN
         this.f90body := jcast90String(jm90get9019090hT9090cHashMap(l90hashMap, jgetf90NAME9090cBodyData(BodyData9090s90getInstance9009090h())));
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: GenericBodyValidationDesc) m90isValid9009090p90rO*(): Objec
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N7249999;
 BEGIN
-        jtbrk90N7249999 := FALSE; jtcont90N7249999 := FALSE;
+        jtbrk90N7249999 := FALSE; jtcont90N7249999 := FALSE; jres90N7249999 := NIL;
         jtry90N7249999(); jres90N7249999 := jr90takeExc();
         IF jres90N7249999 # NIL THEN
             jexc90N7249999 := jr90excObj(jres90N7249999);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: GenericBodyValidationDesc) m90validationInfo9009090p90rT*()
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N73151;
 BEGIN
-        jtbrk90N73151 := FALSE; jtcont90N73151 := FALSE;
+        jtbrk90N73151 := FALSE; jtcont90N73151 := FALSE; jres90N73151 := NIL;
         jtry90N73151(); jres90N73151 := jr90takeExc();
         IF jres90N73151 # NIL THEN
             jexc90N73151 := jr90excObj(jres90N73151);

@@ -70,7 +70,7 @@ PROCEDURE (VAR this: HttpContextViewDesc) m90view9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70800;
 BEGIN
-        jtbrk90N70800 := FALSE; jtcont90N70800 := FALSE;
+        jtbrk90N70800 := FALSE; jtcont90N70800 := FALSE; jres90N70800 := NIL;
         jtry90N70800(); jres90N70800 := jr90takeExc();
         IF jres90N70800 # NIL THEN
             jexc90N70800 := jr90excObj(jres90N70800);

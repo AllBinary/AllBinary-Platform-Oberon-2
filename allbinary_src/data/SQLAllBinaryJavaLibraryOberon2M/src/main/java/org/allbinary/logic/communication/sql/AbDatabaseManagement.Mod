@@ -95,23 +95,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbDatabaseManagement9090new9019090pO;
-PROCEDURE AbDatabaseManagement9090init9019090pO*(this: AbDatabaseManagement; l90connectionInfo: Object);
+PROCEDURE AbDatabaseManagement9090init90b9019090pO*(this: AbDatabaseManagement; l90connectionInfo: Object);
 BEGIN
         AbSqlBean9090init9019090hO(this, l90connectionInfo);
         IF jr90exc # NIL THEN RETURN END;
         AbDatabaseManagement9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-END AbDatabaseManagement9090init9019090pO;
-PROCEDURE AbDatabaseManagement9090new9019090pO*(l90connectionInfo: Object): Object;
+END AbDatabaseManagement9090init90b9019090pO;
+PROCEDURE AbDatabaseManagement9090new90b9019090pO*(l90connectionInfo: Object): Object;
   VAR this: AbDatabaseManagement;
 BEGIN
     AbDatabaseManagement9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AbDatabaseManagement9090init9019090pO(this, l90connectionInfo);
+    AbDatabaseManagement9090init90b9019090pO(this, l90connectionInfo);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AbDatabaseManagement9090new9019090pO;
+END AbDatabaseManagement9090new90b9019090pO;
 PROCEDURE (VAR this: AbDatabaseManagementDesc) m90getHostName9009090p90rT*(): Object;
   VAR
     l90addr: Object;
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: AbDatabaseManagementDesc) m90getHostName9009090p90rT*(): Ob
             jretv := jm90getHostName9009090h9090cInetAddress(l90addr); jret := TRUE; RETURN;
   END jtry90N71726;
 BEGIN
-        jtbrk90N71726 := FALSE; jtcont90N71726 := FALSE;
+        jtbrk90N71726 := FALSE; jtcont90N71726 := FALSE; jres90N71726 := NIL;
         jtry90N71726(); jres90N71726 := jr90takeExc();
         IF jres90N71726 # NIL THEN
             jexc90N71726 := jr90excObj(jres90N71726);
@@ -208,7 +208,7 @@ PROCEDURE (VAR this: AbDatabaseManagementDesc) m90addDbUser9039090pTTT90rZ*(l90d
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N72528;
 BEGIN
-        jtbrk90N72528 := FALSE; jtcont90N72528 := FALSE;
+        jtbrk90N72528 := FALSE; jtcont90N72528 := FALSE; jres90N72528 := NIL;
         jtry90N72528(); jres90N72528 := jr90takeExc();
         IF jres90N72528 # NIL THEN
             jexc90N72528 := jr90excObj(jres90N72528);
@@ -250,7 +250,7 @@ PROCEDURE (VAR this: AbDatabaseManagementDesc) m90addDb9019090pT90rO*(l90db: Obj
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N729906;
 BEGIN
-        jtbrk90N729906 := FALSE; jtcont90N729906 := FALSE;
+        jtbrk90N729906 := FALSE; jtcont90N729906 := FALSE; jres90N729906 := NIL;
         jtry90N729906(); jres90N729906 := jr90takeExc();
         IF jres90N729906 # NIL THEN
             jexc90N729906 := jr90excObj(jres90N729906);

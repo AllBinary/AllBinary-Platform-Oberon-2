@@ -184,7 +184,7 @@ PROCEDURE (VAR this: MusicManagerDesc) m90startNewSong9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72106;
 BEGIN
-        jtbrk90N72106 := FALSE; jtcont90N72106 := FALSE;
+        jtbrk90N72106 := FALSE; jtcont90N72106 := FALSE; jres90N72106 := NIL;
         jtry90N72106(); jres90N72106 := jr90takeExc();
         IF jres90N72106 # NIL THEN
             jexc90N72106 := jr90excObj(jres90N72106);

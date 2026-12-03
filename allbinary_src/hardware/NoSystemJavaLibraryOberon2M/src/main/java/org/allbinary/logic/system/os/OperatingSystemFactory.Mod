@@ -74,7 +74,7 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m90getOperatingSystemInstance90
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68255 := FALSE; jtcont90N68255 := FALSE;
+        jtbrk90N68255 := FALSE; jtcont90N68255 := FALSE; jres90N68255 := NIL;
         jtry90N68255(); jres90N68255 := jr90takeExc();
         IF jres90N68255 # NIL THEN
             jexc90N68255 := jr90excObj(jres90N68255);

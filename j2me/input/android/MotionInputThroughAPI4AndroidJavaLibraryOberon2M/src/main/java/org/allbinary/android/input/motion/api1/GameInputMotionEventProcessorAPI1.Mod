@@ -89,7 +89,7 @@ PROCEDURE (VAR this: GameInputMotionEventProcessorAPI1Desc) m90process9019090pO9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68630;
 BEGIN
-        jtbrk90N68630 := FALSE; jtcont90N68630 := FALSE;
+        jtbrk90N68630 := FALSE; jtcont90N68630 := FALSE; jres90N68630 := NIL;
         jtry90N68630(); jres90N68630 := jr90takeExc();
         IF jres90N68630 # NIL THEN
             jexc90N68630 := jr90excObj(jres90N68630);

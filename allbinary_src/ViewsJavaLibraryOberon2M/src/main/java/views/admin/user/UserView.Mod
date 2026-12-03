@@ -60,7 +60,7 @@ PROCEDURE (VAR this: UserViewDesc) m90view9009090p90rT*(): Object;
             jretv := UserView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N70603;
 BEGIN
-        jtbrk90N70603 := FALSE; jtcont90N70603 := FALSE;
+        jtbrk90N70603 := FALSE; jtcont90N70603 := FALSE; jres90N70603 := NIL;
         jtry90N70603(); jres90N70603 := jr90takeExc();
         IF jres90N70603 # NIL THEN
             jexc90N70603 := jr90excObj(jres90N70603);

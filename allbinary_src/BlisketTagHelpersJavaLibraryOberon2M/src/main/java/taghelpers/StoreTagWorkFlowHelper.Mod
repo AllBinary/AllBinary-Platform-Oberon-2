@@ -69,7 +69,7 @@ PROCEDURE (VAR this: StoreTagWorkFlowHelperDesc) m90process9009090p90rO*(): Obje
             jretv := jm90process9009090h9090cStoreWorkFlowInterface(this.f90storeWorkFlowInterface); jret := TRUE; RETURN;
   END jtry90N70350;
 BEGIN
-        jtbrk90N70350 := FALSE; jtcont90N70350 := FALSE;
+        jtbrk90N70350 := FALSE; jtcont90N70350 := FALSE; jres90N70350 := NIL;
         jtry90N70350(); jres90N70350 := jr90takeExc();
         IF jres90N70350 # NIL THEN
             jexc90N70350 := jr90excObj(jres90N70350);

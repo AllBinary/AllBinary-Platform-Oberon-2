@@ -66,17 +66,17 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m90create9029090pTO90rV*(l90outFilename: O
     l90file: Object;
     l90e: Object;
     l90i: INTEGER;
-    jres90N738499: Object;
-    jexc90N738499: Object;
-    jtbrk90N738499: BOOLEAN;
-    jtcont90N738499: BOOLEAN;
-    jres90N74617: Object;
-    jexc90N74617: Object;
-    jtbrk90N74617: BOOLEAN;
-    jtcont90N74617: BOOLEAN;
-  PROCEDURE ^ jtry90N738499();
-  PROCEDURE ^ jtry90N74617();
-  PROCEDURE jtry90N738499();
+    jres90N74026: Object;
+    jexc90N74026: Object;
+    jtbrk90N74026: BOOLEAN;
+    jtcont90N74026: BOOLEAN;
+    jres90N747994: Object;
+    jexc90N747994: Object;
+    jtbrk90N747994: BOOLEAN;
+    jtcont90N747994: BOOLEAN;
+  PROCEDURE ^ jtry90N74026();
+  PROCEDURE ^ jtry90N747994();
+  PROCEDURE jtry90N74026();
   BEGIN
             l90zipFile := AbFile9090s90createAbFile9019090hT(l90outFilename);
             IF jr90exc # NIL THEN RETURN END;
@@ -116,17 +116,17 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m90create9029090pTO90rV*(l90outFilename: O
                     IF jr90exc # NIL THEN RETURN END;
                     jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("create()"));
                     IF jr90exc # NIL THEN RETURN END;
-                    jtbrk90N74617 := FALSE; jtcont90N74617 := FALSE;
-                    jtry90N74617(); jres90N74617 := jr90takeExc();
-                    IF jres90N74617 # NIL THEN
-                        jexc90N74617 := jr90excObj(jres90N74617);
+                    jtbrk90N747994 := FALSE; jtcont90N747994 := FALSE; jres90N747994 := NIL;
+                    jtry90N747994(); jres90N747994 := jr90takeExc();
+                    IF jres90N747994 # NIL THEN
+                        jexc90N747994 := jr90excObj(jres90N747994);
                         IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N74617) THEN
-                            l90e := jexc90N74617;
+            IF jisa90Exception(jexc90N747994) THEN
+                            l90e := jexc90N747994;
                         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Skipping File (Probably Local): "), jm90getPath9009090h9090cAbFile(l90file)), this.jself, jr90str("create()"));
                         IF jr90exc # NIL THEN RETURN END;
             ELSE
-                            jr90throw(jres90N74617);
+                            jr90throw(jres90N747994);
                             IF jr90exc # NIL THEN RETURN END;
                         END;
                         IF jr90exc # NIL THEN RETURN END;
@@ -139,8 +139,8 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m90create9029090pTO90rV*(l90outFilename: O
             IF jr90exc # NIL THEN RETURN END;
             jm90close9019090hO9090cStreamUtil(l90streamUtil, l90outputStream);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N738499;
-  PROCEDURE jtry90N74617();
+  END jtry90N74026;
+  PROCEDURE jtry90N747994();
   BEGIN
                         l90fileInputStream := AbFileInputStream9090s90createFromAbFile9019090hO(l90file);
                         IF jr90exc # NIL THEN RETURN END;
@@ -152,19 +152,19 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m90create9029090pTO90rV*(l90outFilename: O
                         IF jr90exc # NIL THEN RETURN END;
                         jm90close9019090hO9090cStreamUtil(l90streamUtil, l90fileInputStream);
                         IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74617;
+  END jtry90N747994;
 BEGIN
-        jtbrk90N738499 := FALSE; jtcont90N738499 := FALSE;
-        jtry90N738499(); jres90N738499 := jr90takeExc();
-        IF jres90N738499 # NIL THEN
-            jexc90N738499 := jr90excObj(jres90N738499);
+        jtbrk90N74026 := FALSE; jtcont90N74026 := FALSE; jres90N74026 := NIL;
+        jtry90N74026(); jres90N74026 := jr90takeExc();
+        IF jres90N74026 # NIL THEN
+            jexc90N74026 := jr90excObj(jres90N74026);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N738499) THEN
-                l90e := jexc90N738499;
+            IF jisa90Exception(jexc90N74026) THEN
+                l90e := jexc90N74026;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("create"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N738499);
+                jr90throw(jres90N74026);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -180,11 +180,11 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m90unzip9039090pTOT90rV*(l90path: Object; 
     l90entryName: Object;
     l90entryFile: Object;
     l90dataOutputStream: Object;
-    jres90N75267: Object;
-    jexc90N75267: Object;
-    jtbrk90N75267: BOOLEAN;
-    jtcont90N75267: BOOLEAN;
-  PROCEDURE jtry90N75267();
+    jres90N75444: Object;
+    jexc90N75444: Object;
+    jtbrk90N75444: BOOLEAN;
+    jtcont90N75444: BOOLEAN;
+  PROCEDURE jtry90N75444();
   BEGIN
             l90inputStream := ZipInputStream9090new9019090hO(AbFileInputStream9090s90createFromAbFile9019090hO(l90zipFile));
             IF jr90exc # NIL THEN RETURN END;
@@ -231,20 +231,20 @@ PROCEDURE (VAR this: ZipFileUtilDesc) m90unzip9039090pTOT90rV*(l90path: Object; 
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75267;
+  END jtry90N75444;
 BEGIN
         l90buffer := jr90newIntArray(16384);
         IF jr90exc # NIL THEN RETURN END;
         l90inputStream := NIL;
-        jtbrk90N75267 := FALSE; jtcont90N75267 := FALSE;
-        jtry90N75267(); jres90N75267 := jr90takeExc();
-        IF jres90N75267 # NIL THEN
-            jexc90N75267 := jr90excObj(jres90N75267);
+        jtbrk90N75444 := FALSE; jtcont90N75444 := FALSE; jres90N75444 := NIL;
+        jtry90N75444(); jres90N75444 := jr90takeExc();
+        IF jres90N75444 # NIL THEN
+            jexc90N75444 := jr90excObj(jres90N75444);
             IF jr90exc # NIL THEN RETURN END;
             IF TRUE THEN
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90inputStream);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N75267);
+                jr90throw(jres90N75444);
                 IF jr90exc # NIL THEN RETURN END;
             END;
         END;

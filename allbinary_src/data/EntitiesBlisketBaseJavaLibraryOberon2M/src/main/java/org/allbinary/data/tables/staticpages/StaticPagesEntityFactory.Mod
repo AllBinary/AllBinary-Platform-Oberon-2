@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StaticPagesEntityFactoryDesc) m90getStaticPagesEntityInstan
             jretv := StaticPagesEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71638;
 BEGIN
-        jtbrk90N71638 := FALSE; jtcont90N71638 := FALSE;
+        jtbrk90N71638 := FALSE; jtcont90N71638 := FALSE; jres90N71638 := NIL;
         jtry90N71638(); jres90N71638 := jr90takeExc();
         IF jres90N71638 # NIL THEN
             jexc90N71638 := jr90excObj(jres90N71638);

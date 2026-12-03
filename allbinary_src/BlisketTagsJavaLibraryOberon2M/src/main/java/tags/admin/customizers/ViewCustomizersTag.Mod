@@ -53,7 +53,7 @@ PROCEDURE (VAR this: ViewCustomizersTagDesc) m90doStartTag9009090p90rI*(): INTEG
             jretv := ViewCustomizersTag9090super90doStartTag9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N673499;
 BEGIN
-        jtbrk90N673499 := FALSE; jtcont90N673499 := FALSE;
+        jtbrk90N673499 := FALSE; jtcont90N673499 := FALSE; jres90N673499 := NIL;
         jtry90N673499(); jres90N673499 := jr90takeExc();
         IF jres90N673499 # NIL THEN
             jexc90N673499 := jr90excObj(jres90N673499);

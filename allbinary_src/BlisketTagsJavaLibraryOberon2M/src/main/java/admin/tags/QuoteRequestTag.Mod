@@ -74,7 +74,7 @@ PROCEDURE (VAR this: QuoteRequestTagDesc) m90email9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70584;
 BEGIN
-        jtbrk90N70584 := FALSE; jtcont90N70584 := FALSE;
+        jtbrk90N70584 := FALSE; jtcont90N70584 := FALSE; jres90N70584 := NIL;
         jtry90N70584(); jres90N70584 := jr90takeExc();
         IF jres90N70584 # NIL THEN
             jexc90N70584 := jr90excObj(jres90N70584);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: QuoteRequestTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := QuoteRequestTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N71118;
 BEGIN
-        jtbrk90N71118 := FALSE; jtcont90N71118 := FALSE;
+        jtbrk90N71118 := FALSE; jtcont90N71118 := FALSE; jres90N71118 := NIL;
         jtry90N71118(); jres90N71118 := jr90takeExc();
         IF jres90N71118 # NIL THEN
             jexc90N71118 := jr90excObj(jres90N71118);

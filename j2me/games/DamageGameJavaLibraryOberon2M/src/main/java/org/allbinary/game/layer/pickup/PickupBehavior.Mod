@@ -79,7 +79,7 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickup9019090pO90rV*(l90pickupProc
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73135;
 BEGIN
-        jtbrk90N73135 := FALSE; jtcont90N73135 := FALSE;
+        jtbrk90N73135 := FALSE; jtcont90N73135 := FALSE; jres90N73135 := NIL;
         jtry90N73135(); jres90N73135 := jr90takeExc();
         IF jres90N73135 # NIL THEN
             jexc90N73135 := jr90excObj(jres90N73135);
@@ -138,7 +138,7 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickupLayer9019090pO90rV*(l90picku
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N73485;
 BEGIN
-        jtbrk90N73485 := FALSE; jtcont90N73485 := FALSE;
+        jtbrk90N73485 := FALSE; jtcont90N73485 := FALSE; jres90N73485 := NIL;
         jtry90N73485(); jres90N73485 := jr90takeExc();
         IF jres90N73485 # NIL THEN
             jexc90N73485 := jr90excObj(jres90N73485);

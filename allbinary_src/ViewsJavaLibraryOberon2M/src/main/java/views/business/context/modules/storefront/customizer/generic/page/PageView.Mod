@@ -57,7 +57,7 @@ PROCEDURE (VAR this: PageViewDesc) m90view9009090p90rT*(): Object;
             jretv := PageView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N6999975;
 BEGIN
-        jtbrk90N6999975 := FALSE; jtcont90N6999975 := FALSE;
+        jtbrk90N6999975 := FALSE; jtcont90N6999975 := FALSE; jres90N6999975 := NIL;
         jtry90N6999975(); jres90N6999975 := jr90takeExc();
         IF jres90N6999975 # NIL THEN
             jexc90N6999975 := jr90excObj(jres90N6999975);

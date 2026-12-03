@@ -177,7 +177,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StoreFront9090new9019090pO;
-PROCEDURE StoreFront9090init9019090pO*(this: StoreFront; l90hashMap: Object);
+PROCEDURE StoreFront9090init90b9019090pO*(this: StoreFront; l90hashMap: Object);
   VAR
     l90domDocumentString: Object;
     l90document: Object;
@@ -197,17 +197,17 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-END StoreFront9090init9019090pO;
-PROCEDURE StoreFront9090new9019090pO*(l90hashMap: Object): Object;
+END StoreFront9090init90b9019090pO;
+PROCEDURE StoreFront9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: StoreFront;
 BEGIN
     StoreFront9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StoreFront9090init9019090pO(this, l90hashMap);
+    StoreFront9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StoreFront9090new9019090pO;
+END StoreFront9090new90b9019090pO;
 PROCEDURE (VAR this: StoreFrontDesc) m90isColumn9019090pT90rZ*(l90columnName: Object): BOOLEAN;
 BEGIN
         IF ((jm90compareTo9019090hT9090cString(l90columnName, jgetf90NAME9090cStoreFrontData(StoreFrontData9090s90getInstance9009090h())) = 0) OR (jm90compareTo9019090hT9090cString(l90columnName, UserData9090sget90MAINEMAIL()) = 0)) THEN
@@ -493,13 +493,13 @@ PROCEDURE (VAR this: StoreFrontDesc) m90validationInfo9009090p90rT*(): Object;
     l90stringValidationUtil: Object;
     l90stringBuffer: Object;
     l90e: Object;
-    jres90N86282: Object;
-    jexc90N86282: Object;
-    jtbrk90N86282: BOOLEAN;
-    jtcont90N86282: BOOLEAN;
+    jres90N86445: Object;
+    jexc90N86445: Object;
+    jtbrk90N86445: BOOLEAN;
+    jtcont90N86445: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N86282();
+  PROCEDURE jtry90N86445();
   BEGIN
             l90stringValidationUtil := StringValidationUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -648,15 +648,15 @@ PROCEDURE (VAR this: StoreFrontDesc) m90validationInfo9009090p90rT*(): Object;
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N86282;
+  END jtry90N86445;
 BEGIN
-        jtbrk90N86282 := FALSE; jtcont90N86282 := FALSE;
-        jtry90N86282(); jres90N86282 := jr90takeExc();
-        IF jres90N86282 # NIL THEN
-            jexc90N86282 := jr90excObj(jres90N86282);
+        jtbrk90N86445 := FALSE; jtcont90N86445 := FALSE; jres90N86445 := NIL;
+        jtry90N86445(); jres90N86445 := jr90takeExc();
+        IF jres90N86445 # NIL THEN
+            jexc90N86445 := jr90excObj(jres90N86445);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N86282) THEN
-                l90e := jexc90N86282;
+            IF jisa90Exception(jexc90N86445) THEN
+                l90e := jexc90N86445;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Failed to generate validation error info"), this.jself, jr90str("validationInfo()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -664,7 +664,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jr90str("Error Validating Form");
             ELSE
-                jr90throw(jres90N86282);
+                jr90throw(jres90N86445);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -811,32 +811,32 @@ PROCEDURE (VAR this: StoreFrontDesc) m90getSubStores9009090p90rO*(): Object;
     l90tokenizer: Object;
     l90subStoreVector: Object;
     l90e: Object;
-    jres90N991170: Object;
-    jexc90N991170: Object;
-    jtbrk90N991170: BOOLEAN;
-    jtcont90N991170: BOOLEAN;
+    jres90N991333: Object;
+    jexc90N991333: Object;
+    jtbrk90N991333: BOOLEAN;
+    jtcont90N991333: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N991170();
+  PROCEDURE jtry90N991333();
   BEGIN
             l90tokenizer := Tokenizer9090new9019090hT(jgetf90SEMICOLON9090cCommonSeps(CommonSeps9090s90getInstance9009090h()));
             IF jr90exc # NIL THEN RETURN END;
             l90subStoreVector := jm90getTokensFromString9029090hTO9090cTokenizer(l90tokenizer, this.f90subStores, BasicArrayListD9090new9009090h());
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90subStoreVector; jret := TRUE; RETURN;
-  END jtry90N991170;
+  END jtry90N991333;
 BEGIN
-        jtbrk90N991170 := FALSE; jtcont90N991170 := FALSE;
-        jtry90N991170(); jres90N991170 := jr90takeExc();
-        IF jres90N991170 # NIL THEN
-            jexc90N991170 := jr90excObj(jres90N991170);
+        jtbrk90N991333 := FALSE; jtcont90N991333 := FALSE; jres90N991333 := NIL;
+        jtry90N991333(); jres90N991333 := jr90takeExc();
+        IF jres90N991333 # NIL THEN
+            jexc90N991333 := jr90excObj(jres90N991333);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N991170) THEN
-                l90e := jexc90N991170;
+            IF jisa90Exception(jexc90N991333) THEN
+                l90e := jexc90N991333;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N991170);
+                jr90throw(jres90N991333);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -1058,11 +1058,11 @@ PROCEDURE (VAR this: StoreFrontDesc) m90install9029090pII90rV*(l90current: INTEG
     l90file: Object;
     l90halfViewTotal: INTEGER;
     l90e: Object;
-    jres90N9949913: Object;
-    jexc90N9949913: Object;
-    jtbrk90N9949913: BOOLEAN;
-    jtcont90N9949913: BOOLEAN;
-  PROCEDURE jtry90N9949913();
+    jres90N995076: Object;
+    jexc90N995076: Object;
+    jtbrk90N995076: BOOLEAN;
+    jtcont90N995076: BOOLEAN;
+  PROCEDURE jtry90N995076();
   BEGIN
             IF (~StoreFront9090u90createDirectories9009090h(this.jself)) THEN
                 jr90throw(Exception9090new9019090hT(jr90str("Unable to create store directories")));
@@ -1146,15 +1146,15 @@ PROCEDURE (VAR this: StoreFrontDesc) m90install9029090pII90rV*(l90current: INTEG
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N9949913;
+  END jtry90N995076;
 BEGIN
-        jtbrk90N9949913 := FALSE; jtcont90N9949913 := FALSE;
-        jtry90N9949913(); jres90N9949913 := jr90takeExc();
-        IF jres90N9949913 # NIL THEN
-            jexc90N9949913 := jr90excObj(jres90N9949913);
+        jtbrk90N995076 := FALSE; jtcont90N995076 := FALSE; jres90N995076 := NIL;
+        jtry90N995076(); jres90N995076 := jr90takeExc();
+        IF jres90N995076 # NIL THEN
+            jexc90N995076 := jr90excObj(jres90N995076);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9949913) THEN
-                l90e := jexc90N9949913;
+            IF jisa90Exception(jexc90N995076) THEN
+                l90e := jexc90N995076;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("install()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
@@ -1163,7 +1163,7 @@ BEGIN
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9949913);
+                jr90throw(jres90N995076);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

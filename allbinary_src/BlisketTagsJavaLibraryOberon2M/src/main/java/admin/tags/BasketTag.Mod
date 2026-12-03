@@ -72,7 +72,7 @@ PROCEDURE (VAR this: BasketTagDesc) m90isBasketEmpty9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90emptyBoolean); jret := TRUE; RETURN;
   END jtry90N72613;
 BEGIN
-        jtbrk90N72613 := FALSE; jtcont90N72613 := FALSE;
+        jtbrk90N72613 := FALSE; jtcont90N72613 := FALSE; jres90N72613 := NIL;
         jtry90N72613(); jres90N72613 := jr90takeExc();
         IF jres90N72613 # NIL THEN
             jexc90N72613 := jr90excObj(jres90N72613);
@@ -122,7 +122,7 @@ PROCEDURE (VAR this: BasketTagDesc) m90addItemToBasket9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90emptyBoolean); jret := TRUE; RETURN;
   END jtry90N73084;
 BEGIN
-        jtbrk90N73084 := FALSE; jtcont90N73084 := FALSE;
+        jtbrk90N73084 := FALSE; jtcont90N73084 := FALSE; jres90N73084 := NIL;
         jtry90N73084(); jres90N73084 := jr90takeExc();
         IF jres90N73084 # NIL THEN
             jexc90N73084 := jr90excObj(jres90N73084);
@@ -174,7 +174,7 @@ PROCEDURE (VAR this: BasketTagDesc) m90removeItemFromBasket9009090p90rZ*(): BOOL
             jretv := jm90booleanValue9009090h9090cBoolean(l90emptyBoolean); jret := TRUE; RETURN;
   END jtry90N73586;
 BEGIN
-        jtbrk90N73586 := FALSE; jtcont90N73586 := FALSE;
+        jtbrk90N73586 := FALSE; jtcont90N73586 := FALSE; jres90N73586 := NIL;
         jtry90N73586(); jres90N73586 := jr90takeExc();
         IF jres90N73586 # NIL THEN
             jexc90N73586 := jr90excObj(jres90N73586);
@@ -226,7 +226,7 @@ PROCEDURE (VAR this: BasketTagDesc) m90adjustBasket9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90emptyBoolean); jret := TRUE; RETURN;
   END jtry90N74088;
 BEGIN
-        jtbrk90N74088 := FALSE; jtcont90N74088 := FALSE;
+        jtbrk90N74088 := FALSE; jtcont90N74088 := FALSE; jres90N74088 := NIL;
         jtry90N74088(); jres90N74088 := jr90takeExc();
         IF jres90N74088 # NIL THEN
             jexc90N74088 := jr90excObj(jres90N74088);
@@ -296,7 +296,7 @@ PROCEDURE (VAR this: BasketTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := BasketTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N745990;
 BEGIN
-        jtbrk90N745990 := FALSE; jtcont90N745990 := FALSE;
+        jtbrk90N745990 := FALSE; jtcont90N745990 := FALSE; jres90N745990 := NIL;
         jtry90N745990(); jres90N745990 := jr90takeExc();
         IF jres90N745990 # NIL THEN
             jexc90N745990 := jr90excObj(jres90N745990);

@@ -65,7 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     WorkAreaJPanel9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75623 := FALSE; jtcont90N75623 := FALSE;
+        jtbrk90N75623 := FALSE; jtcont90N75623 := FALSE; jres90N75623 := NIL;
         jtry90N75623(); jres90N75623 := jr90takeExc();
         IF jres90N75623 # NIL THEN
             jexc90N75623 := jr90excObj(jres90N75623);
@@ -138,7 +138,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     WorkAreaJPanel9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N761099 := FALSE; jtcont90N761099 := FALSE;
+        jtbrk90N761099 := FALSE; jtcont90N761099 := FALSE; jres90N761099 := NIL;
         jtry90N761099(); jres90N761099 := jr90takeExc();
         IF jres90N761099 # NIL THEN
             jexc90N761099 := jr90excObj(jres90N761099);
@@ -695,7 +695,7 @@ PROCEDURE (VAR this: WorkAreaJPanelDesc) m90run9009090p90rV*();
             END;
   END jtry90N84421;
 BEGIN
-        jtbrk90N84421 := FALSE; jtcont90N84421 := FALSE;
+        jtbrk90N84421 := FALSE; jtcont90N84421 := FALSE; jres90N84421 := NIL;
         jtry90N84421(); jres90N84421 := jr90takeExc();
         IF jres90N84421 # NIL THEN
             jexc90N84421 := jr90excObj(jres90N84421);

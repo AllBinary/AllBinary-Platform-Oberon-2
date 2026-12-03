@@ -58,7 +58,7 @@ PROCEDURE (VAR this: ThrustAIVisitorDesc) m90visit9019090pO90rO*(l90anyType: Obj
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76746;
 BEGIN
-        jtbrk90N76746 := FALSE; jtcont90N76746 := FALSE;
+        jtbrk90N76746 := FALSE; jtcont90N76746 := FALSE; jres90N76746 := NIL;
         jtry90N76746(); jres90N76746 := jr90takeExc();
         IF jres90N76746 # NIL THEN
             jexc90N76746 := jr90excObj(jres90N76746);

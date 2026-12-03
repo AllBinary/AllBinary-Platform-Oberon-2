@@ -165,7 +165,7 @@ PROCEDURE (VAR this: UniqueTokensDesc) m90getWhithoutDashesAndSkipNumberOnlyToke
             jretv := l90hashSet; jret := TRUE; RETURN;
   END jtry90N70731;
 BEGIN
-        jtbrk90N70731 := FALSE; jtcont90N70731 := FALSE;
+        jtbrk90N70731 := FALSE; jtcont90N70731 := FALSE; jres90N70731 := NIL;
         jtry90N70731(); jres90N70731 := jr90takeExc();
         IF jres90N70731 # NIL THEN
             jexc90N70731 := jr90excObj(jres90N70731);
@@ -199,7 +199,7 @@ PROCEDURE (VAR this: UniqueTokensDesc) m90numberOnly9019090pT90rZ*(l90subCleanin
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N719953;
 BEGIN
-        jtbrk90N719953 := FALSE; jtcont90N719953 := FALSE;
+        jtbrk90N719953 := FALSE; jtcont90N719953 := FALSE; jres90N719953 := NIL;
         jtry90N719953(); jres90N719953 := jr90takeExc();
         IF jres90N719953 # NIL THEN
             jexc90N719953 := jr90excObj(jres90N719953);

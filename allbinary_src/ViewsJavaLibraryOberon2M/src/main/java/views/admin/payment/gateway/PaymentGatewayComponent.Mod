@@ -72,7 +72,7 @@ PROCEDURE (VAR this: PaymentGatewayComponentDesc) m90view9009090p90rT*(): Object
             jretv := PaymentGatewayComponent9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N71003;
 BEGIN
-        jtbrk90N71003 := FALSE; jtcont90N71003 := FALSE;
+        jtbrk90N71003 := FALSE; jtcont90N71003 := FALSE; jres90N71003 := NIL;
         jtry90N71003(); jres90N71003 := jr90takeExc();
         IF jres90N71003 # NIL THEN
             jexc90N71003 := jr90excObj(jres90N71003);

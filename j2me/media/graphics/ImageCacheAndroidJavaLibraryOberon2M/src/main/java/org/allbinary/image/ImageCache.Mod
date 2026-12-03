@@ -143,7 +143,7 @@ BEGIN
         IF (l90image = NullImage9090sget90NULL90IMAGE()) THEN
             l90inputStream := jm90getResourceAsStream9019090hT9090cResourceUtil(l90resourceUtil, jcast90String(l90key));
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N77285 := FALSE; jtcont90N77285 := FALSE;
+            jtbrk90N77285 := FALSE; jtcont90N77285 := FALSE; jres90N77285 := NIL;
             jtry90N77285(); jres90N77285 := jr90takeExc();
             IF jres90N77285 # NIL THEN
                 jexc90N77285 := jr90excObj(jres90N77285);

@@ -46,7 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         l90scrollSelectionForm := ScrollSelectionForm9090s90getNullScrollSelectionForm9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N81707 := FALSE; jtcont90N81707 := FALSE;
+        jtbrk90N81707 := FALSE; jtcont90N81707 := FALSE; jres90N81707 := NIL;
         jtry90N81707(); jres90N81707 := jr90takeExc();
         IF jres90N81707 # NIL THEN
             jexc90N81707 := jr90excObj(jres90N81707);

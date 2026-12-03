@@ -95,13 +95,13 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m90insert9009090p90rT*(): Obj
     l90success: Object;
     l90error: Object;
     l90e: Object;
-    jres90N743996: Object;
-    jexc90N743996: Object;
-    jtbrk90N743996: BOOLEAN;
-    jtcont90N743996: BOOLEAN;
+    jres90N74434: Object;
+    jexc90N74434: Object;
+    jtbrk90N74434: BOOLEAN;
+    jtcont90N74434: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N743996();
+  PROCEDURE jtry90N74434();
   BEGIN
             l90calendar := Calendar9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -129,15 +129,15 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m90insert9009090p90rT*(): Obj
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90success; jret := TRUE; RETURN;
-  END jtry90N743996;
+  END jtry90N74434;
 BEGIN
-        jtbrk90N743996 := FALSE; jtcont90N743996 := FALSE;
-        jtry90N743996(); jres90N743996 := jr90takeExc();
-        IF jres90N743996 # NIL THEN
-            jexc90N743996 := jr90excObj(jres90N743996);
+        jtbrk90N74434 := FALSE; jtcont90N74434 := FALSE; jres90N74434 := NIL;
+        jtry90N74434(); jres90N74434 := jr90takeExc();
+        IF jres90N74434 # NIL THEN
+            jexc90N74434 := jr90excObj(jres90N74434);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N743996) THEN
-                l90e := jexc90N743996;
+            IF jisa90Exception(jexc90N74434) THEN
+                l90e := jexc90N74434;
             l90error := jr90concat(jr90concat(jr90str("Failed to insert "), this.f90id), jr90str(" into items table"));
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
@@ -147,7 +147,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90error;
             ELSE
-                jr90throw(jres90N743996);
+                jr90throw(jres90N74434);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -160,13 +160,13 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m90delete9009090p90rT*(): Obj
     l90success: Object;
     l90error: Object;
     l90e: Object;
-    jres90N75203: Object;
-    jexc90N75203: Object;
-    jtbrk90N75203: BOOLEAN;
-    jtcont90N75203: BOOLEAN;
+    jres90N75241: Object;
+    jexc90N75241: Object;
+    jtbrk90N75241: BOOLEAN;
+    jtcont90N75241: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75203();
+  PROCEDURE jtry90N75241();
   BEGIN
             jm90delete9019090hT9090cCustomItemsEntity(jm90getCustomItemsEntityInstance9009090h9090cCustomItemsEntityFactory(CustomItemsEntityFactory9090s90getInstance9009090h()), this.f90id);
             IF jr90exc # NIL THEN RETURN END;
@@ -178,15 +178,15 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m90delete9009090p90rT*(): Obj
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90success; jret := TRUE; RETURN;
-  END jtry90N75203;
+  END jtry90N75241;
 BEGIN
-        jtbrk90N75203 := FALSE; jtcont90N75203 := FALSE;
-        jtry90N75203(); jres90N75203 := jr90takeExc();
-        IF jres90N75203 # NIL THEN
-            jexc90N75203 := jr90excObj(jres90N75203);
+        jtbrk90N75241 := FALSE; jtcont90N75241 := FALSE; jres90N75241 := NIL;
+        jtry90N75241(); jres90N75241 := jr90takeExc();
+        IF jres90N75241 # NIL THEN
+            jexc90N75241 := jr90excObj(jres90N75241);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75203) THEN
-                l90e := jexc90N75203;
+            IF jisa90Exception(jexc90N75241) THEN
+                l90e := jexc90N75241;
             l90error := jr90str("Failed to delete");
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
@@ -196,7 +196,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90error;
             ELSE
-                jr90throw(jres90N75203);
+                jr90throw(jres90N75241);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -210,13 +210,13 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m90update9009090p90rT*(): Obj
     l90values: Object;
     l90error: Object;
     l90e: Object;
-    jres90N75636: Object;
-    jexc90N75636: Object;
-    jtbrk90N75636: BOOLEAN;
-    jtcont90N75636: BOOLEAN;
+    jres90N75674: Object;
+    jexc90N75674: Object;
+    jtbrk90N75674: BOOLEAN;
+    jtcont90N75674: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75636();
+  PROCEDURE jtry90N75674();
   BEGIN
             l90success := jr90str("Update Pricing Successful");
             IF jr90exc # NIL THEN RETURN END;
@@ -230,15 +230,15 @@ PROCEDURE (VAR this: CustomItemsRequestHelperDesc) m90update9009090p90rT*(): Obj
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90success; jret := TRUE; RETURN;
-  END jtry90N75636;
+  END jtry90N75674;
 BEGIN
-        jtbrk90N75636 := FALSE; jtcont90N75636 := FALSE;
-        jtry90N75636(); jres90N75636 := jr90takeExc();
-        IF jres90N75636 # NIL THEN
-            jexc90N75636 := jr90excObj(jres90N75636);
+        jtbrk90N75674 := FALSE; jtcont90N75674 := FALSE; jres90N75674 := NIL;
+        jtry90N75674(); jres90N75674 := jr90takeExc();
+        IF jres90N75674 # NIL THEN
+            jexc90N75674 := jr90excObj(jres90N75674);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75636) THEN
-                l90e := jexc90N75636;
+            IF jisa90Exception(jexc90N75674) THEN
+                l90e := jexc90N75674;
             l90error := jr90concat(jr90str("Failed to update: "), this.f90id);
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLTAGSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
@@ -248,7 +248,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90error;
             ELSE
-                jr90throw(jres90N75636);
+                jr90throw(jres90N75674);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

@@ -74,7 +74,7 @@ PROCEDURE (VAR this: ValidationTransformTagDesc) m90isValid9009090p90rZ*(): BOOL
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N70474;
 BEGIN
-        jtbrk90N70474 := FALSE; jtcont90N70474 := FALSE;
+        jtbrk90N70474 := FALSE; jtcont90N70474 := FALSE; jres90N70474 := NIL;
         jtry90N70474(); jres90N70474 := jr90takeExc();
         IF jres90N70474 # NIL THEN
             jexc90N70474 := jr90excObj(jres90N70474);
@@ -120,7 +120,7 @@ PROCEDURE (VAR this: ValidationTransformTagDesc) m90validationInfo9009090p90rT*(
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N709905;
 BEGIN
-        jtbrk90N709905 := FALSE; jtcont90N709905 := FALSE;
+        jtbrk90N709905 := FALSE; jtcont90N709905 := FALSE; jres90N709905 := NIL;
         jtry90N709905(); jres90N709905 := jr90takeExc();
         IF jres90N709905 # NIL THEN
             jexc90N709905 := jr90excObj(jres90N709905);
@@ -231,7 +231,7 @@ PROCEDURE (VAR this: ValidationTransformTagDesc) m90doStartTag9009090p90rI*(): I
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71305;
 BEGIN
-        jtbrk90N71305 := FALSE; jtcont90N71305 := FALSE;
+        jtbrk90N71305 := FALSE; jtcont90N71305 := FALSE; jres90N71305 := NIL;
         jtry90N71305(); jres90N71305 := jr90takeExc();
         IF jres90N71305 # NIL THEN
             jexc90N71305 := jr90excObj(jres90N71305);

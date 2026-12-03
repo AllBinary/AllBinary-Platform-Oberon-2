@@ -61,13 +61,13 @@ PROCEDURE (VAR this: DirectoryDesc) m90create9019090pT90rZ*(l90directory: Object
   VAR
     l90directoryFile: Object;
     l90e: Object;
-    jres90N704995: Object;
-    jexc90N704995: Object;
-    jtbrk90N704995: BOOLEAN;
-    jtcont90N704995: BOOLEAN;
+    jres90N70634: Object;
+    jexc90N70634: Object;
+    jtbrk90N70634: BOOLEAN;
+    jtcont90N70634: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N704995();
+  PROCEDURE jtry90N70634();
   BEGIN
             l90directoryFile := jm90getInstance9019090hT9090cFileFactory(FileFactory9090s90getInstance9009090h(), l90directory);
             IF jr90exc # NIL THEN RETURN END;
@@ -81,20 +81,20 @@ PROCEDURE (VAR this: DirectoryDesc) m90create9019090pT90rZ*(l90directory: Object
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N704995;
+  END jtry90N70634;
 BEGIN
-        jtbrk90N704995 := FALSE; jtcont90N704995 := FALSE;
-        jtry90N704995(); jres90N704995 := jr90takeExc();
-        IF jres90N704995 # NIL THEN
-            jexc90N704995 := jr90excObj(jres90N704995);
+        jtbrk90N70634 := FALSE; jtcont90N70634 := FALSE; jres90N70634 := NIL;
+        jtry90N70634(); jres90N70634 := jr90takeExc();
+        IF jres90N70634 # NIL THEN
+            jexc90N70634 := jr90excObj(jres90N70634);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N704995) THEN
-                l90e := jexc90N704995;
+            IF jisa90Exception(jexc90N70634) THEN
+                l90e := jexc90N70634;
             PreLogUtil9090s90putOE9049090hTOTU(jr90concat(jr90str("Error Creating Directories: "), l90directory), this.jself, jr90str("create"), l90e);
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N704995);
+                jr90throw(jres90N70634);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;

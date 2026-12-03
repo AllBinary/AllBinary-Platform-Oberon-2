@@ -77,7 +77,7 @@ PROCEDURE (VAR this: BasicHighScoresFactoryDesc) m90fetchHighScoresPreload903909
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N6999960;
 BEGIN
-        jtbrk90N6999960 := FALSE; jtcont90N6999960 := FALSE;
+        jtbrk90N6999960 := FALSE; jtcont90N6999960 := FALSE; jres90N6999960 := NIL;
         jtry90N6999960(); jres90N6999960 := jr90takeExc();
         IF jres90N6999960 # NIL THEN
             jexc90N6999960 := jr90excObj(jres90N6999960);

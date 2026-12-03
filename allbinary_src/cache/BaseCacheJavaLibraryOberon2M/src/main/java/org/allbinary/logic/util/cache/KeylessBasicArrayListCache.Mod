@@ -63,7 +63,7 @@ PROCEDURE (VAR this: KeylessBasicArrayListCacheDesc) m90get9009090p90rO*(): Obje
             jretv := l90list; jret := TRUE; RETURN;
   END jtry90N68157;
 BEGIN
-        jtbrk90N68157 := FALSE; jtcont90N68157 := FALSE;
+        jtbrk90N68157 := FALSE; jtcont90N68157 := FALSE; jres90N68157 := NIL;
         jtry90N68157(); jres90N68157 := jr90takeExc();
         IF jres90N68157 # NIL THEN
             jexc90N68157 := jr90excObj(jres90N68157);

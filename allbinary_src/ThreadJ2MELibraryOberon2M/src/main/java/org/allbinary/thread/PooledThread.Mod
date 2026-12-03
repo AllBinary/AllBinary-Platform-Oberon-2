@@ -93,7 +93,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90task2 := jgetf90NULL90PRIORITY90RUNNABLE9090cThreadObjectUtil(this.f90threadObjectUtil);
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N704993 := FALSE; jtcont90N704993 := FALSE;
+            jtbrk90N704993 := FALSE; jtcont90N704993 := FALSE; jres90N704993 := NIL;
             jtry90N704993(); jres90N704993 := jr90takeExc();
             IF jres90N704993 # NIL THEN
                 jexc90N704993 := jr90excObj(jres90N704993);
@@ -115,7 +115,7 @@ BEGIN
                 EXIT;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N707996 := FALSE; jtcont90N707996 := FALSE;
+            jtbrk90N707996 := FALSE; jtcont90N707996 := FALSE; jres90N707996 := NIL;
             jtry90N707996(); jres90N707996 := jr90takeExc();
             IF jres90N707996 # NIL THEN
                 jexc90N707996 := jr90excObj(jres90N707996);

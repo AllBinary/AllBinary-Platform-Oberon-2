@@ -58,7 +58,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N73008 := FALSE; jtcont90N73008 := FALSE;
+        jtbrk90N73008 := FALSE; jtcont90N73008 := FALSE; jres90N73008 := NIL;
         jtry90N73008(); jres90N73008 := jr90takeExc();
         IF jres90N73008 # NIL THEN
             jexc90N73008 := jr90excObj(jres90N73008);

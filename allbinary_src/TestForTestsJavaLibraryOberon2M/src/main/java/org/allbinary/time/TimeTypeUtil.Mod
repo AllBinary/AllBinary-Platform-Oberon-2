@@ -72,12 +72,12 @@ BEGIN
     RETURN 0;
 END m90getHourOfDay9009090p90rI;
 PROCEDURE (VAR this: TimeTypeUtilDesc) m90getNightOrDay9009090p90rT*(): Object;
-  PROCEDURE jif90N66852(): Object;
+  PROCEDURE jif90N668990(): Object;
   BEGIN
     IF TimeTypeUtil9090u90isNight9009090h(this.jself) THEN RETURN this.f90NIGHT ELSE RETURN this.f90DAY END;
-  END jif90N66852;
+  END jif90N668990;
 BEGIN
-        RETURN jif90N66852();
+        RETURN jif90N668990();
     RETURN NIL;
 END m90getNightOrDay9009090p90rT;
 PROCEDURE (VAR this: TimeTypeUtilDesc) m90getHourOfDay9019090pJ90rI*(l90timeInMillis: LONGINT): INTEGER;
@@ -101,12 +101,12 @@ BEGIN
     RETURN FALSE;
 END m90isNight9019090pJ90rZ;
 PROCEDURE (VAR this: TimeTypeUtilDesc) m90getNightOrDay9019090pJ90rT*(l90timeInMillis: LONGINT): Object;
-  PROCEDURE jif90N67226(): Object;
+  PROCEDURE jif90N67264(): Object;
   BEGIN
     IF TimeTypeUtil9090u90isNight9019090hJ(this.jself, l90timeInMillis) THEN RETURN this.f90NIGHT ELSE RETURN this.f90DAY END;
-  END jif90N67226;
+  END jif90N67264;
 BEGIN
-        RETURN jif90N67226();
+        RETURN jif90N67264();
     RETURN NIL;
 END m90getNightOrDay9019090pJ90rT;
 

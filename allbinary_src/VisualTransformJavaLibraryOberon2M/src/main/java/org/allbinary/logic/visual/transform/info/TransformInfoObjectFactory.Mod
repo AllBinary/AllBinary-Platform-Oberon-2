@@ -107,7 +107,7 @@ PROCEDURE (VAR this: TransformInfoObjectFactoryDesc) m90getInstance9029090pOO90r
             jretv := l90anyType; jret := TRUE; RETURN;
   END jtry90N705899;
 BEGIN
-        jtbrk90N705899 := FALSE; jtcont90N705899 := FALSE;
+        jtbrk90N705899 := FALSE; jtcont90N705899 := FALSE; jres90N705899 := NIL;
         jtry90N705899(); jres90N705899 := jr90takeExc();
         IF jres90N705899 # NIL THEN
             jexc90N705899 := jr90excObj(jres90N705899);

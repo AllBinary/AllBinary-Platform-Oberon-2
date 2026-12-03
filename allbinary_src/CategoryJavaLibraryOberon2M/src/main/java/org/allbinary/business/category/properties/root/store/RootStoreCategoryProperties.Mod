@@ -88,7 +88,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreCategoryProperties9090new9029090pOO;
-PROCEDURE RootStoreCategoryProperties9090init9029090pOO*(this: RootStoreCategoryProperties; l90transformInfoInterface: Object; l90node: Object);
+PROCEDURE RootStoreCategoryProperties9090init90b9029090pOO*(this: RootStoreCategoryProperties; l90transformInfoInterface: Object; l90node: Object);
   VAR
     l90categoryPath: Object;
 BEGIN
@@ -113,18 +113,18 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         RootStoreCategoryProperties9090u90log9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
-END RootStoreCategoryProperties9090init9029090pOO;
-PROCEDURE RootStoreCategoryProperties9090new9029090pOO*(l90transformInfoInterface: Object; l90node: Object): Object;
+END RootStoreCategoryProperties9090init90b9029090pOO;
+PROCEDURE RootStoreCategoryProperties9090new90b9029090pOO*(l90transformInfoInterface: Object; l90node: Object): Object;
   VAR this: RootStoreCategoryProperties;
 BEGIN
     RootStoreCategoryProperties9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreCategoryProperties9090init9029090pOO(this, l90transformInfoInterface, l90node);
+    RootStoreCategoryProperties9090init90b9029090pOO(this, l90transformInfoInterface, l90node);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreCategoryProperties9090new9029090pOO;
-PROCEDURE RootStoreCategoryProperties9090init9029090pOO*(this: RootStoreCategoryProperties; l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object);
+END RootStoreCategoryProperties9090new90b9029090pOO;
+PROCEDURE RootStoreCategoryProperties9090init90c9029090pOO*(this: RootStoreCategoryProperties; l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object);
   VAR
     l90categoryPath: Object;
 BEGIN
@@ -149,17 +149,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         RootStoreCategoryProperties9090u90log9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
-END RootStoreCategoryProperties9090init9029090pOO;
-PROCEDURE RootStoreCategoryProperties9090new9029090pOO*(l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object): Object;
+END RootStoreCategoryProperties9090init90c9029090pOO;
+PROCEDURE RootStoreCategoryProperties9090new90c9029090pOO*(l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreCategoryProperties;
 BEGIN
     RootStoreCategoryProperties9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreCategoryProperties9090init9029090pOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
+    RootStoreCategoryProperties9090init90c9029090pOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreCategoryProperties9090new9029090pOO;
+END RootStoreCategoryProperties9090new90c9029090pOO;
 PROCEDURE (VAR this: RootStoreCategoryPropertiesDesc) m90initPath9009090p90rV*();
   VAR
     l90transformInfoHttpStoreInterface: Object;

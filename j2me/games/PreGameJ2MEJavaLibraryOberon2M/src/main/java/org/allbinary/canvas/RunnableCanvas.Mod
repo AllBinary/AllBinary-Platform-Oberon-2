@@ -211,7 +211,7 @@ PROCEDURE (VAR this: RunnableCanvasDesc) m90showNotify9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N81161;
 BEGIN
-        jtbrk90N81161 := FALSE; jtcont90N81161 := FALSE;
+        jtbrk90N81161 := FALSE; jtcont90N81161 := FALSE; jres90N81161 := NIL;
         jtry90N81161(); jres90N81161 := jr90takeExc();
         IF jres90N81161 # NIL THEN
             jexc90N81161 := jr90excObj(jres90N81161);

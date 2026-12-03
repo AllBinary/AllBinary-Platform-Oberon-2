@@ -348,7 +348,7 @@ PROCEDURE (VAR this: BasicProfileActionScriptConditionDesc) m90actionPerformed90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78016;
 BEGIN
-        jtbrk90N78016 := FALSE; jtcont90N78016 := FALSE;
+        jtbrk90N78016 := FALSE; jtcont90N78016 := FALSE; jres90N78016 := NIL;
         jtry90N78016(); jres90N78016 := jr90takeExc();
         IF jres90N78016 # NIL THEN
             jexc90N78016 := jr90excObj(jres90N78016);

@@ -70,7 +70,7 @@ PROCEDURE (VAR this: PaymentProcessorComponentDesc) m90view9009090p90rT*(): Obje
             jretv := PaymentProcessorComponent9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N70304;
 BEGIN
-        jtbrk90N70304 := FALSE; jtcont90N70304 := FALSE;
+        jtbrk90N70304 := FALSE; jtcont90N70304 := FALSE; jres90N70304 := NIL;
         jtry90N70304(); jres90N70304 := jr90takeExc();
         IF jres90N70304 # NIL THEN
             jexc90N70304 := jr90excObj(jres90N70304);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: StoreTagWorkFlowHelperFactoryDesc) m90getInstance9029090pOO
             jretv := StoreTagWorkFlowHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699284;
 BEGIN
-        jtbrk90N699284 := FALSE; jtcont90N699284 := FALSE;
+        jtbrk90N699284 := FALSE; jtcont90N699284 := FALSE; jres90N699284 := NIL;
         jtry90N699284(); jres90N699284 := jr90takeExc();
         IF jres90N699284 # NIL THEN
             jexc90N699284 := jr90excObj(jres90N699284);

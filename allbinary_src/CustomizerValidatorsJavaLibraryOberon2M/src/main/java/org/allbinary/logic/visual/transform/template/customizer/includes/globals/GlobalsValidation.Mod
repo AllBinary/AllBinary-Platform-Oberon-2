@@ -76,7 +76,7 @@ PROCEDURE (VAR this: GlobalsValidationDesc) m90isValid9009090p90rO*(): Object;
             jretv := l90valid; jret := TRUE; RETURN;
   END jtry90N724799;
 BEGIN
-        jtbrk90N724799 := FALSE; jtcont90N724799 := FALSE;
+        jtbrk90N724799 := FALSE; jtcont90N724799 := FALSE; jres90N724799 := NIL;
         jtry90N724799(); jres90N724799 := jr90takeExc();
         IF jres90N724799 # NIL THEN
             jexc90N724799 := jr90excObj(jres90N724799);
@@ -115,7 +115,7 @@ PROCEDURE (VAR this: GlobalsValidationDesc) m90validationInfo9009090p90rT*(): Ob
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N72756;
 BEGIN
-        jtbrk90N72756 := FALSE; jtcont90N72756 := FALSE;
+        jtbrk90N72756 := FALSE; jtcont90N72756 := FALSE; jres90N72756 := NIL;
         jtry90N72756(); jres90N72756 := jr90takeExc();
         IF jres90N72756 # NIL THEN
             jexc90N72756 := jr90excObj(jres90N72756);

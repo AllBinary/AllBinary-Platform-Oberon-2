@@ -54,7 +54,7 @@ PROCEDURE (VAR this: EditMetaValidationViewDesc) m90isValid9009090p90rO*(): Obje
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N72067;
 BEGIN
-        jtbrk90N72067 := FALSE; jtcont90N72067 := FALSE;
+        jtbrk90N72067 := FALSE; jtcont90N72067 := FALSE; jres90N72067 := NIL;
         jtry90N72067(); jres90N72067 := jr90takeExc();
         IF jres90N72067 # NIL THEN
             jexc90N72067 := jr90excObj(jres90N72067);
@@ -93,7 +93,7 @@ PROCEDURE (VAR this: EditMetaValidationViewDesc) m90validationInfo9009090p90rT*(
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N72340;
 BEGIN
-        jtbrk90N72340 := FALSE; jtcont90N72340 := FALSE;
+        jtbrk90N72340 := FALSE; jtcont90N72340 := FALSE; jres90N72340 := NIL;
         jtry90N72340(); jres90N72340 := jr90takeExc();
         IF jres90N72340 # NIL THEN
             jexc90N72340 := jr90excObj(jres90N72340);

@@ -66,7 +66,7 @@ PROCEDURE (VAR this: CustomLoaderTagDesc) m90setCustomLoaderWebappPath9009090p90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699451;
 BEGIN
-        jtbrk90N699451 := FALSE; jtcont90N699451 := FALSE;
+        jtbrk90N699451 := FALSE; jtcont90N699451 := FALSE; jres90N699451 := NIL;
         jtry90N699451(); jres90N699451 := jr90takeExc();
         IF jres90N699451 # NIL THEN
             jexc90N699451 := jr90excObj(jres90N699451);
@@ -112,7 +112,7 @@ PROCEDURE (VAR this: CustomLoaderTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := CustomLoaderTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N699755;
 BEGIN
-        jtbrk90N699755 := FALSE; jtcont90N699755 := FALSE;
+        jtbrk90N699755 := FALSE; jtcont90N699755 := FALSE; jres90N699755 := NIL;
         jtry90N699755(); jres90N699755 := jr90takeExc();
         IF jres90N699755 # NIL THEN
             jexc90N699755 := jr90excObj(jres90N699755);

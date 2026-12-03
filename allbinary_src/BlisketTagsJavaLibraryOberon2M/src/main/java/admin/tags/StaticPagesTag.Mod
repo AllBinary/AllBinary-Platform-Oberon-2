@@ -74,7 +74,7 @@ PROCEDURE (VAR this: StaticPagesTagDesc) m90generateStaticPages9009090p90rT*(): 
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70664;
 BEGIN
-        jtbrk90N70664 := FALSE; jtcont90N70664 := FALSE;
+        jtbrk90N70664 := FALSE; jtcont90N70664 := FALSE; jres90N70664 := NIL;
         jtry90N70664(); jres90N70664 := jr90takeExc();
         IF jres90N70664 # NIL THEN
             jexc90N70664 := jr90excObj(jres90N70664);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: StaticPagesTagDesc) m90makePublic9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N71205;
 BEGIN
-        jtbrk90N71205 := FALSE; jtcont90N71205 := FALSE;
+        jtbrk90N71205 := FALSE; jtcont90N71205 := FALSE; jres90N71205 := NIL;
         jtry90N71205(); jres90N71205 := jr90takeExc();
         IF jres90N71205 # NIL THEN
             jexc90N71205 := jr90excObj(jres90N71205);
@@ -200,7 +200,7 @@ PROCEDURE (VAR this: StaticPagesTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := StaticPagesTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N71742;
 BEGIN
-        jtbrk90N71742 := FALSE; jtcont90N71742 := FALSE;
+        jtbrk90N71742 := FALSE; jtcont90N71742 := FALSE; jres90N71742 := NIL;
         jtry90N71742(); jres90N71742 := jr90takeExc();
         IF jres90N71742 # NIL THEN
             jexc90N71742 := jr90excObj(jres90N71742);

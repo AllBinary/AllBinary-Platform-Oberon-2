@@ -85,7 +85,7 @@ PROCEDURE (VAR this: TitleBodyCustomizerViewDesc) m90view9009090p90rT*(): Object
             jretv := StringEscapeUtils9090s90unescapeHtml39019090hT(l90result); jret := TRUE; RETURN;
   END jtry90N7399993;
 BEGIN
-        jtbrk90N7399993 := FALSE; jtcont90N7399993 := FALSE;
+        jtbrk90N7399993 := FALSE; jtcont90N7399993 := FALSE; jres90N7399993 := NIL;
         jtry90N7399993(); jres90N7399993 := jr90takeExc();
         IF jres90N7399993 # NIL THEN
             jexc90N7399993 := jr90excObj(jres90N7399993);

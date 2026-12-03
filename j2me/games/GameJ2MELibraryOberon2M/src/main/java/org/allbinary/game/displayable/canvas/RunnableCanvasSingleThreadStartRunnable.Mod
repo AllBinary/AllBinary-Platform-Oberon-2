@@ -54,7 +54,7 @@ PROCEDURE (VAR this: RunnableCanvasSingleThreadStartRunnableDesc) m90run9009090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N77250;
 BEGIN
-        jtbrk90N77250 := FALSE; jtcont90N77250 := FALSE;
+        jtbrk90N77250 := FALSE; jtcont90N77250 := FALSE; jres90N77250 := NIL;
         jtry90N77250(); jres90N77250 := jr90takeExc();
         IF jres90N77250 # NIL THEN
             jexc90N77250 := jr90excObj(jres90N77250);

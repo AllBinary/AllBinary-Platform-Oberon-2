@@ -95,7 +95,7 @@ PROCEDURE (VAR this: QuoteRequestHelperDesc) m90insert9009090p90rT*(): Object;
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N72840;
 BEGIN
-        jtbrk90N72840 := FALSE; jtcont90N72840 := FALSE;
+        jtbrk90N72840 := FALSE; jtcont90N72840 := FALSE; jres90N72840 := NIL;
         jtry90N72840(); jres90N72840 := jr90takeExc();
         IF jres90N72840 # NIL THEN
             jexc90N72840 := jr90excObj(jres90N72840);
@@ -147,7 +147,7 @@ PROCEDURE (VAR this: QuoteRequestHelperDesc) m90update9009090p90rT*(): Object;
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N73316;
 BEGIN
-        jtbrk90N73316 := FALSE; jtcont90N73316 := FALSE;
+        jtbrk90N73316 := FALSE; jtcont90N73316 := FALSE; jres90N73316 := NIL;
         jtry90N73316(); jres90N73316 := jr90takeExc();
         IF jres90N73316 # NIL THEN
             jexc90N73316 := jr90excObj(jres90N73316);

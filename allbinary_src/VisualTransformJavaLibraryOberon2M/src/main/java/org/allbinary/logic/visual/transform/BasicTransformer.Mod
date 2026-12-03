@@ -53,11 +53,11 @@ PROCEDURE (VAR this: BasicTransformerDesc) m90setEncryptedTemplateFileAsInputStr
     l90decrypted: JIntArray;
     l90stringBuffer: Object;
     l90e: Object;
-    jres90N75407: Object;
-    jexc90N75407: Object;
-    jtbrk90N75407: BOOLEAN;
-    jtcont90N75407: BOOLEAN;
-  PROCEDURE jtry90N75407();
+    jres90N75658: Object;
+    jexc90N75658: Object;
+    jtbrk90N75658: BOOLEAN;
+    jtcont90N75658: BOOLEAN;
+  PROCEDURE jtry90N75658();
   BEGIN
             l90outputStream := ByteArrayOutputStream9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -78,17 +78,17 @@ PROCEDURE (VAR this: BasicTransformerDesc) m90setEncryptedTemplateFileAsInputStr
             IF jr90exc # NIL THEN RETURN END;
             BasicTransformer9090u90setURIResolver9019090hO(this.jself, jcast90URIResolver(BasicUriResolver9090new9019090hT(jgetf90ENCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h()))));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75407;
+  END jtry90N75658;
 BEGIN
         l90outputStream := NIL;
         l90inputStream := NIL;
-        jtbrk90N75407 := FALSE; jtcont90N75407 := FALSE;
-        jtry90N75407(); jres90N75407 := jr90takeExc();
-        IF jres90N75407 # NIL THEN
-            jexc90N75407 := jr90excObj(jres90N75407);
+        jtbrk90N75658 := FALSE; jtcont90N75658 := FALSE; jres90N75658 := NIL;
+        jtry90N75658(); jres90N75658 := jr90takeExc();
+        IF jres90N75658 # NIL THEN
+            jexc90N75658 := jr90excObj(jres90N75658);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N75407) THEN
-                l90e := jexc90N75407;
+            IF jisa90Exception(jexc90N75658) THEN
+                l90e := jexc90N75658;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERFACTORYERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90stringBuffer := StringMaker9090new9009090h();
                 IF jr90exc # NIL THEN RETURN END;
@@ -111,7 +111,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90close9019090hO9090cStreamUtil(this.f90streamUtil, l90inputStream);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N75407);
+                jr90throw(jres90N75658);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -128,11 +128,11 @@ PROCEDURE (VAR this: BasicTransformerDesc) m90setEncryptedTemplateAsInputStream9
     l90abCrypt: Object;
     l90decrypted: JIntArray;
     l90e: Object;
-    jres90N76550: Object;
-    jexc90N76550: Object;
-    jtbrk90N76550: BOOLEAN;
-    jtcont90N76550: BOOLEAN;
-  PROCEDURE jtry90N76550();
+    jres90N76801: Object;
+    jexc90N76801: Object;
+    jtbrk90N76801: BOOLEAN;
+    jtcont90N76801: BOOLEAN;
+  PROCEDURE jtry90N76801();
   BEGIN
             l90outputStream := ByteArrayOutputStream9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -153,17 +153,17 @@ PROCEDURE (VAR this: BasicTransformerDesc) m90setEncryptedTemplateAsInputStream9
             IF jr90exc # NIL THEN RETURN END;
             BasicTransformer9090u90setURIResolver9019090hO(this.jself, jcast90URIResolver(BasicUriResolver9090new9019090hT(jgetf90ENCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h()))));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N76550;
+  END jtry90N76801;
 BEGIN
         l90outputStream := NIL;
         l90inputStream := NIL;
-        jtbrk90N76550 := FALSE; jtcont90N76550 := FALSE;
-        jtry90N76550(); jres90N76550 := jr90takeExc();
-        IF jres90N76550 # NIL THEN
-            jexc90N76550 := jr90excObj(jres90N76550);
+        jtbrk90N76801 := FALSE; jtcont90N76801 := FALSE; jres90N76801 := NIL;
+        jtry90N76801(); jres90N76801 := jr90takeExc();
+        IF jres90N76801 # NIL THEN
+            jexc90N76801 := jr90excObj(jres90N76801);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N76550) THEN
-                l90e := jexc90N76550;
+            IF jisa90Exception(jexc90N76801) THEN
+                l90e := jexc90N76801;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERFACTORYERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Failed to set with template: "), jr90strO(jm90getTemplateFilePath9009090h9090cTransformInfoInterface(BasicTransformer9090u90getTransformInfoInterface9009090h(this.jself)))), this.jself, jr90str("setEncryptedTemplateFileAsInputStream()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
@@ -176,7 +176,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90close9019090hO9090cStreamUtil(this.f90streamUtil, l90inputStream);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N76550);
+                jr90throw(jres90N76801);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -198,12 +198,12 @@ PROCEDURE (VAR this: BasicTransformerDesc) m90setTemplateAsInputStream9009090p90
     l90file: Object;
     l90encFile: Object;
     l90e: Object;
-    jres90N77514: Object;
-    jexc90N77514: Object;
-    jtbrk90N77514: BOOLEAN;
-    jtcont90N77514: BOOLEAN;
+    jres90N77765: Object;
+    jexc90N77765: Object;
+    jtbrk90N77765: BOOLEAN;
+    jtcont90N77765: BOOLEAN;
     jret: BOOLEAN;
-  PROCEDURE jtry90N77514();
+  PROCEDURE jtry90N77765();
   BEGIN
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERFACTORY9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90log9009090h9090cTransformInfoInterface(BasicTransformer9090u90getTransformInfoInterface9009090h(this.jself)), this.jself, jr90str("setTemplateAsInputStream()"));
@@ -319,17 +319,17 @@ PROCEDURE (VAR this: BasicTransformerDesc) m90setTemplateAsInputStream9009090p90
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N77514;
+  END jtry90N77765;
 BEGIN
         l90inputStream := NIL;
         l90outputStream := NIL;
-        jtbrk90N77514 := FALSE; jtcont90N77514 := FALSE;
-        jtry90N77514(); jres90N77514 := jr90takeExc();
-        IF jres90N77514 # NIL THEN
-            jexc90N77514 := jr90excObj(jres90N77514);
+        jtbrk90N77765 := FALSE; jtcont90N77765 := FALSE; jres90N77765 := NIL;
+        jtry90N77765(); jres90N77765 := jr90takeExc();
+        IF jres90N77765 # NIL THEN
+            jexc90N77765 := jr90excObj(jres90N77765);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N77514) THEN
-                l90e := jexc90N77514;
+            IF jisa90Exception(jexc90N77765) THEN
+                l90e := jexc90N77765;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERFACTORYERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Failed to get Template Data"), this.jself, jr90str("setTemplateAsInputStream()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
@@ -342,7 +342,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90close9019090hO9090cStreamUtil(this.f90streamUtil, l90inputStream);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N77514);
+                jr90throw(jres90N77765);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

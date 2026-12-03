@@ -66,7 +66,7 @@ PROCEDURE (VAR this: AbeFactoryDesc) m90getInstance9029090pOT90rO*(l90abeClientI
             jretv := jm90newInstance9009090h9090cClass(AbeFactory9090u90getClass9029090hOT(this.jself, l90abeClientInformation, l90className)); jret := TRUE; RETURN;
   END jtry90N699718;
 BEGIN
-        jtbrk90N699718 := FALSE; jtcont90N699718 := FALSE;
+        jtbrk90N699718 := FALSE; jtcont90N699718 := FALSE; jres90N699718 := NIL;
         jtry90N699718(); jres90N699718 := jr90takeExc();
         IF jres90N699718 # NIL THEN
             jexc90N699718 := jr90excObj(jres90N699718);
@@ -133,7 +133,7 @@ PROCEDURE (VAR this: AbeFactoryDesc) m90getInstance9049090pOTAOAO90rO*(l90abeCli
   END jtry90N702199;
 BEGIN
         l90constructor := NIL;
-        jtbrk90N702199 := FALSE; jtcont90N702199 := FALSE;
+        jtbrk90N702199 := FALSE; jtcont90N702199 := FALSE; jres90N702199 := NIL;
         jtry90N702199(); jres90N702199 := jr90takeExc();
         IF jres90N702199 # NIL THEN
             jexc90N702199 := jr90excObj(jres90N702199);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: AbeFactoryDesc) m90getClass9029090pOT90rO*(l90abeClientInfo
             END;
   END jtry90N71546;
 BEGIN
-        jtbrk90N71546 := FALSE; jtcont90N71546 := FALSE;
+        jtbrk90N71546 := FALSE; jtcont90N71546 := FALSE; jres90N71546 := NIL;
         jtry90N71546(); jres90N71546 := jr90takeExc();
         IF jres90N71546 # NIL THEN
             jexc90N71546 := jr90excObj(jres90N71546);

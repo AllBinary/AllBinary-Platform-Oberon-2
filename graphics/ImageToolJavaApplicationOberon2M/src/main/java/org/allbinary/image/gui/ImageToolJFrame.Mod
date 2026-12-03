@@ -287,11 +287,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90createStripImageJMenuItemActionPerf
   VAR
     l90imageUnifierJPanel: Object;
     l90e: Object;
-    jres90N820993: Object;
-    jexc90N820993: Object;
-    jtbrk90N820993: BOOLEAN;
-    jtcont90N820993: BOOLEAN;
-  PROCEDURE jtry90N820993();
+    jres90N82314: Object;
+    jexc90N82314: Object;
+    jtbrk90N82314: BOOLEAN;
+    jtcont90N82314: BOOLEAN;
+  PROCEDURE jtry90N82314();
   BEGIN
             l90imageUnifierJPanel := ImageUnifierJPanel9090new9019090hO(this.f90imageProcessorInput);
             IF jr90exc # NIL THEN RETURN END;
@@ -303,19 +303,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90createStripImageJMenuItemActionPerf
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90imageUnifierJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N820993;
+  END jtry90N82314;
 BEGIN
-        jtbrk90N820993 := FALSE; jtcont90N820993 := FALSE;
-        jtry90N820993(); jres90N820993 := jr90takeExc();
-        IF jres90N820993 # NIL THEN
-            jexc90N820993 := jr90excObj(jres90N820993);
+        jtbrk90N82314 := FALSE; jtcont90N82314 := FALSE; jres90N82314 := NIL;
+        jtry90N82314(); jres90N82314 := jr90takeExc();
+        IF jres90N82314 # NIL THEN
+            jexc90N82314 := jr90excObj(jres90N82314);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N820993) THEN
-                l90e := jexc90N820993;
+            IF jisa90Exception(jexc90N82314) THEN
+                l90e := jexc90N82314;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("createStripImageJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N820993);
+                jr90throw(jres90N82314);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -325,11 +325,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90okJButtonActionPerformed9019090pO90
   VAR
     l90imageAnalysisResultsArray: JObjArray;
     l90e: Object;
-    jres90N82428: Object;
-    jexc90N82428: Object;
-    jtbrk90N82428: BOOLEAN;
-    jtcont90N82428: BOOLEAN;
-  PROCEDURE jtry90N82428();
+    jres90N826499: Object;
+    jexc90N826499: Object;
+    jtbrk90N826499: BOOLEAN;
+    jtcont90N826499: BOOLEAN;
+  PROCEDURE jtry90N826499();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("okJButtonActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -345,19 +345,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90okJButtonActionPerformed9019090pO90
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), NIL);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N82428;
+  END jtry90N826499;
 BEGIN
-        jtbrk90N82428 := FALSE; jtcont90N82428 := FALSE;
-        jtry90N82428(); jres90N82428 := jr90takeExc();
-        IF jres90N82428 # NIL THEN
-            jexc90N82428 := jr90excObj(jres90N82428);
+        jtbrk90N826499 := FALSE; jtcont90N826499 := FALSE; jres90N826499 := NIL;
+        jtry90N826499(); jres90N826499 := jr90takeExc();
+        IF jres90N826499 # NIL THEN
+            jexc90N826499 := jr90excObj(jres90N826499);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N82428) THEN
-                l90e := jexc90N82428;
+            IF jisa90Exception(jexc90N826499) THEN
+                l90e := jexc90N826499;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("okJButtonActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N82428);
+                jr90throw(jres90N826499);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -369,29 +369,29 @@ END m90processingJMenuActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: ImageToolJFrameDesc) m90openImageJMenuItemActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N829942: Object;
-    jexc90N829942: Object;
-    jtbrk90N829942: BOOLEAN;
-    jtcont90N829942: BOOLEAN;
-  PROCEDURE jtry90N829942();
+    jres90N83163: Object;
+    jexc90N83163: Object;
+    jtbrk90N83163: BOOLEAN;
+    jtcont90N83163: BOOLEAN;
+  PROCEDURE jtry90N83163();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("openImageJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
             jm90setVisible9019090hZ9090cFileJDialog(this.f90fileJDialog, TRUE);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N829942;
+  END jtry90N83163;
 BEGIN
-        jtbrk90N829942 := FALSE; jtcont90N829942 := FALSE;
-        jtry90N829942(); jres90N829942 := jr90takeExc();
-        IF jres90N829942 # NIL THEN
-            jexc90N829942 := jr90excObj(jres90N829942);
+        jtbrk90N83163 := FALSE; jtcont90N83163 := FALSE; jres90N83163 := NIL;
+        jtry90N83163(); jres90N83163 := jr90takeExc();
+        IF jres90N83163 # NIL THEN
+            jexc90N83163 := jr90excObj(jres90N83163);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N829942) THEN
-                l90e := jexc90N829942;
+            IF jisa90Exception(jexc90N83163) THEN
+                l90e := jexc90N83163;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("openImageJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N829942);
+                jr90throw(jres90N83163);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -402,11 +402,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90onFiles9019090pAO90rV*(l90files: JO
     l90bufferedImageArray: JObjArray;
     l90index: INTEGER;
     l90e: Object;
-    jres90N83178: Object;
-    jexc90N83178: Object;
-    jtbrk90N83178: BOOLEAN;
-    jtcont90N83178: BOOLEAN;
-  PROCEDURE jtry90N83178();
+    jres90N8339999: Object;
+    jexc90N8339999: Object;
+    jtbrk90N8339999: BOOLEAN;
+    jtcont90N8339999: BOOLEAN;
+  PROCEDURE jtry90N8339999();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90concat(jr90str("Reading "), jr90strI(jr90alen(l90files))), jr90str(" files.")), this.jself, jr90str("onFiles"));
             IF jr90exc # NIL THEN RETURN END;
@@ -436,19 +436,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90onFiles9019090pAO90rV*(l90files: JO
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N83178;
+  END jtry90N8339999;
 BEGIN
-        jtbrk90N83178 := FALSE; jtcont90N83178 := FALSE;
-        jtry90N83178(); jres90N83178 := jr90takeExc();
-        IF jres90N83178 # NIL THEN
-            jexc90N83178 := jr90excObj(jres90N83178);
+        jtbrk90N8339999 := FALSE; jtcont90N8339999 := FALSE; jres90N8339999 := NIL;
+        jtry90N8339999(); jres90N8339999 := jr90takeExc();
+        IF jres90N8339999 # NIL THEN
+            jexc90N8339999 := jr90excObj(jres90N8339999);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N83178) THEN
-                l90e := jexc90N83178;
+            IF jisa90Exception(jexc90N8339999) THEN
+                l90e := jexc90N8339999;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onFiles"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N83178);
+                jr90throw(jres90N8339999);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -460,29 +460,29 @@ END m90fileJMenuActionPerformed9019090pO90rV;
 PROCEDURE (VAR this: ImageToolJFrameDesc) m90analyzeJMenuItemActionPerformed9019090pO90rV*(l90evt: Object);
   VAR
     l90e: Object;
-    jres90N84600: Object;
-    jexc90N84600: Object;
-    jtbrk90N84600: BOOLEAN;
-    jtcont90N84600: BOOLEAN;
-  PROCEDURE jtry90N84600();
+    jres90N84821: Object;
+    jexc90N84821: Object;
+    jtbrk90N84821: BOOLEAN;
+    jtcont90N84821: BOOLEAN;
+  PROCEDURE jtry90N84821();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("analyzeJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
             jm90setVisible9019090hZ9090cJDialog(this.f90analysisActionJDialog, TRUE);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84600;
+  END jtry90N84821;
 BEGIN
-        jtbrk90N84600 := FALSE; jtcont90N84600 := FALSE;
-        jtry90N84600(); jres90N84600 := jr90takeExc();
-        IF jres90N84600 # NIL THEN
-            jexc90N84600 := jr90excObj(jres90N84600);
+        jtbrk90N84821 := FALSE; jtcont90N84821 := FALSE; jres90N84821 := NIL;
+        jtry90N84821(); jres90N84821 := jr90takeExc();
+        IF jres90N84821 # NIL THEN
+            jexc90N84821 := jr90excObj(jres90N84821);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N84600) THEN
-                l90e := jexc90N84600;
+            IF jisa90Exception(jexc90N84821) THEN
+                l90e := jexc90N84821;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("analyzeJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N84600);
+                jr90throw(jres90N84821);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -492,11 +492,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateRotationSpriteJMenuItemActi
   VAR
     l90spriteImageJPanel: Object;
     l90e: Object;
-    jres90N84836: Object;
-    jexc90N84836: Object;
-    jtbrk90N84836: BOOLEAN;
-    jtcont90N84836: BOOLEAN;
-  PROCEDURE jtry90N84836();
+    jres90N85057: Object;
+    jexc90N85057: Object;
+    jtbrk90N85057: BOOLEAN;
+    jtcont90N85057: BOOLEAN;
+  PROCEDURE jtry90N85057();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("generateRotationSpriteJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -510,19 +510,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateRotationSpriteJMenuItemActi
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90spriteImageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84836;
+  END jtry90N85057;
 BEGIN
-        jtbrk90N84836 := FALSE; jtcont90N84836 := FALSE;
-        jtry90N84836(); jres90N84836 := jr90takeExc();
-        IF jres90N84836 # NIL THEN
-            jexc90N84836 := jr90excObj(jres90N84836);
+        jtbrk90N85057 := FALSE; jtcont90N85057 := FALSE; jres90N85057 := NIL;
+        jtry90N85057(); jres90N85057 := jr90takeExc();
+        IF jres90N85057 # NIL THEN
+            jexc90N85057 := jr90excObj(jres90N85057);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N84836) THEN
-                l90e := jexc90N84836;
+            IF jisa90Exception(jexc90N85057) THEN
+                l90e := jexc90N85057;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("generateRotationSpriteJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N84836);
+                jr90throw(jres90N85057);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -532,11 +532,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateSpriteSplitterMenuItemActio
   VAR
     l90imageJPanel: Object;
     l90e: Object;
-    jres90N85208: Object;
-    jexc90N85208: Object;
-    jtbrk90N85208: BOOLEAN;
-    jtcont90N85208: BOOLEAN;
-  PROCEDURE jtry90N85208();
+    jres90N854299: Object;
+    jexc90N854299: Object;
+    jtbrk90N854299: BOOLEAN;
+    jtcont90N854299: BOOLEAN;
+  PROCEDURE jtry90N854299();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("generateRotationSpriteJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -550,19 +550,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateSpriteSplitterMenuItemActio
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90imageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85208;
+  END jtry90N854299;
 BEGIN
-        jtbrk90N85208 := FALSE; jtcont90N85208 := FALSE;
-        jtry90N85208(); jres90N85208 := jr90takeExc();
-        IF jres90N85208 # NIL THEN
-            jexc90N85208 := jr90excObj(jres90N85208);
+        jtbrk90N854299 := FALSE; jtcont90N854299 := FALSE; jres90N854299 := NIL;
+        jtry90N854299(); jres90N854299 := jr90takeExc();
+        IF jres90N854299 # NIL THEN
+            jexc90N854299 := jr90excObj(jres90N854299);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85208) THEN
-                l90e := jexc90N85208;
+            IF jisa90Exception(jexc90N854299) THEN
+                l90e := jexc90N854299;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("generateRotationMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85208);
+                jr90throw(jres90N854299);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -572,11 +572,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateRotationMenuItemActionPerfo
   VAR
     l90rotationImageJPanel: Object;
     l90e: Object;
-    jres90N85580: Object;
-    jexc90N85580: Object;
-    jtbrk90N85580: BOOLEAN;
-    jtcont90N85580: BOOLEAN;
-  PROCEDURE jtry90N85580();
+    jres90N85801: Object;
+    jexc90N85801: Object;
+    jtbrk90N85801: BOOLEAN;
+    jtcont90N85801: BOOLEAN;
+  PROCEDURE jtry90N85801();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("generateRotationSpriteJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -590,19 +590,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateRotationMenuItemActionPerfo
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90rotationImageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85580;
+  END jtry90N85801;
 BEGIN
-        jtbrk90N85580 := FALSE; jtcont90N85580 := FALSE;
-        jtry90N85580(); jres90N85580 := jr90takeExc();
-        IF jres90N85580 # NIL THEN
-            jexc90N85580 := jr90excObj(jres90N85580);
+        jtbrk90N85801 := FALSE; jtcont90N85801 := FALSE; jres90N85801 := NIL;
+        jtry90N85801(); jres90N85801 := jr90takeExc();
+        IF jres90N85801 # NIL THEN
+            jexc90N85801 := jr90excObj(jres90N85801);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85580) THEN
-                l90e := jexc90N85580;
+            IF jisa90Exception(jexc90N85801) THEN
+                l90e := jexc90N85801;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("generateRotationMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85580);
+                jr90throw(jres90N85801);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -612,11 +612,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90scaleImagesJMenuItemActionPerformed
   VAR
     l90resizeImageJPanel: Object;
     l90e: Object;
-    jres90N859952: Object;
-    jexc90N859952: Object;
-    jtbrk90N859952: BOOLEAN;
-    jtcont90N859952: BOOLEAN;
-  PROCEDURE jtry90N859952();
+    jres90N86173: Object;
+    jexc90N86173: Object;
+    jtbrk90N86173: BOOLEAN;
+    jtcont90N86173: BOOLEAN;
+  PROCEDURE jtry90N86173();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("scaleImagesJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -630,19 +630,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90scaleImagesJMenuItemActionPerformed
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90resizeImageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N859952;
+  END jtry90N86173;
 BEGIN
-        jtbrk90N859952 := FALSE; jtcont90N859952 := FALSE;
-        jtry90N859952(); jres90N859952 := jr90takeExc();
-        IF jres90N859952 # NIL THEN
-            jexc90N859952 := jr90excObj(jres90N859952);
+        jtbrk90N86173 := FALSE; jtcont90N86173 := FALSE; jres90N86173 := NIL;
+        jtry90N86173(); jres90N86173 := jr90takeExc();
+        IF jres90N86173 # NIL THEN
+            jexc90N86173 := jr90excObj(jres90N86173);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N859952) THEN
-                l90e := jexc90N859952;
+            IF jisa90Exception(jexc90N86173) THEN
+                l90e := jexc90N86173;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("scaleImagesJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N859952);
+                jr90throw(jres90N86173);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -652,11 +652,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90createIconsJMenuItemActionPerformed
   VAR
     l90createIconImagesJPanel: Object;
     l90e: Object;
-    jres90N86332: Object;
-    jexc90N86332: Object;
-    jtbrk90N86332: BOOLEAN;
-    jtcont90N86332: BOOLEAN;
-  PROCEDURE jtry90N86332();
+    jres90N86553: Object;
+    jexc90N86553: Object;
+    jtbrk90N86553: BOOLEAN;
+    jtcont90N86553: BOOLEAN;
+  PROCEDURE jtry90N86553();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("createIconsJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -670,19 +670,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90createIconsJMenuItemActionPerformed
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90createIconImagesJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N86332;
+  END jtry90N86553;
 BEGIN
-        jtbrk90N86332 := FALSE; jtcont90N86332 := FALSE;
-        jtry90N86332(); jres90N86332 := jr90takeExc();
-        IF jres90N86332 # NIL THEN
-            jexc90N86332 := jr90excObj(jres90N86332);
+        jtbrk90N86553 := FALSE; jtcont90N86553 := FALSE; jres90N86553 := NIL;
+        jtry90N86553(); jres90N86553 := jr90takeExc();
+        IF jres90N86553 # NIL THEN
+            jexc90N86553 := jr90excObj(jres90N86553);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N86332) THEN
-                l90e := jexc90N86332;
+            IF jisa90Exception(jexc90N86553) THEN
+                l90e := jexc90N86553;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("scaleImagesJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N86332);
+                jr90throw(jres90N86553);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -692,11 +692,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90canvasImagesJMenuItemActionPerforme
   VAR
     l90resizeImageJPanel: Object;
     l90e: Object;
-    jres90N86712: Object;
-    jexc90N86712: Object;
-    jtbrk90N86712: BOOLEAN;
-    jtcont90N86712: BOOLEAN;
-  PROCEDURE jtry90N86712();
+    jres90N869933: Object;
+    jexc90N869933: Object;
+    jtbrk90N869933: BOOLEAN;
+    jtcont90N869933: BOOLEAN;
+  PROCEDURE jtry90N869933();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("canvasImagesJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -710,19 +710,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90canvasImagesJMenuItemActionPerforme
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90resizeImageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N86712;
+  END jtry90N869933;
 BEGIN
-        jtbrk90N86712 := FALSE; jtcont90N86712 := FALSE;
-        jtry90N86712(); jres90N86712 := jr90takeExc();
-        IF jres90N86712 # NIL THEN
-            jexc90N86712 := jr90excObj(jres90N86712);
+        jtbrk90N869933 := FALSE; jtcont90N869933 := FALSE; jres90N869933 := NIL;
+        jtry90N869933(); jres90N869933 := jr90takeExc();
+        IF jres90N869933 # NIL THEN
+            jexc90N869933 := jr90excObj(jres90N869933);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N86712) THEN
-                l90e := jexc90N86712;
+            IF jisa90Exception(jexc90N869933) THEN
+                l90e := jexc90N869933;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("scaleImagesJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N86712);
+                jr90throw(jres90N869933);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -732,11 +732,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateMirrorSpriteMenuItemActionP
   VAR
     l90spriteImageJPanel: Object;
     l90e: Object;
-    jres90N870992: Object;
-    jexc90N870992: Object;
-    jtbrk90N870992: BOOLEAN;
-    jtcont90N870992: BOOLEAN;
-  PROCEDURE jtry90N870992();
+    jres90N87313: Object;
+    jexc90N87313: Object;
+    jtbrk90N87313: BOOLEAN;
+    jtcont90N87313: BOOLEAN;
+  PROCEDURE jtry90N87313();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("generateMirrorSpriteJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -750,19 +750,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90generateMirrorSpriteMenuItemActionP
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90spriteImageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N870992;
+  END jtry90N87313;
 BEGIN
-        jtbrk90N870992 := FALSE; jtcont90N870992 := FALSE;
-        jtry90N870992(); jres90N870992 := jr90takeExc();
-        IF jres90N870992 # NIL THEN
-            jexc90N870992 := jr90excObj(jres90N870992);
+        jtbrk90N87313 := FALSE; jtcont90N87313 := FALSE; jres90N87313 := NIL;
+        jtry90N87313(); jres90N87313 := jr90takeExc();
+        IF jres90N87313 # NIL THEN
+            jexc90N87313 := jr90excObj(jres90N87313);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N870992) THEN
-                l90e := jexc90N870992;
+            IF jisa90Exception(jexc90N87313) THEN
+                l90e := jexc90N87313;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("generateMirrorSpriteJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N870992);
+                jr90throw(jres90N87313);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -772,11 +772,11 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90mirrorJMenuItemActionPerformed90190
   VAR
     l90mirrorImageJPanel: Object;
     l90e: Object;
-    jres90N87446: Object;
-    jexc90N87446: Object;
-    jtbrk90N87446: BOOLEAN;
-    jtcont90N87446: BOOLEAN;
-  PROCEDURE jtry90N87446();
+    jres90N87667: Object;
+    jexc90N87667: Object;
+    jtbrk90N87667: BOOLEAN;
+    jtcont90N87667: BOOLEAN;
+  PROCEDURE jtry90N87667();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Starting"), this.jself, jr90str("generateMirrorJMenuItemActionPerformed"));
             IF jr90exc # NIL THEN RETURN END;
@@ -790,19 +790,19 @@ PROCEDURE (VAR this: ImageToolJFrameDesc) m90mirrorJMenuItemActionPerformed90190
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(ImageToolJFrame9090sget90imageProcessorInputCompositeInterface(), l90mirrorImageJPanel);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N87446;
+  END jtry90N87667;
 BEGIN
-        jtbrk90N87446 := FALSE; jtcont90N87446 := FALSE;
-        jtry90N87446(); jres90N87446 := jr90takeExc();
-        IF jres90N87446 # NIL THEN
-            jexc90N87446 := jr90excObj(jres90N87446);
+        jtbrk90N87667 := FALSE; jtcont90N87667 := FALSE; jres90N87667 := NIL;
+        jtry90N87667(); jres90N87667 := jr90takeExc();
+        IF jres90N87667 # NIL THEN
+            jexc90N87667 := jr90excObj(jres90N87667);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N87446) THEN
-                l90e := jexc90N87446;
+            IF jisa90Exception(jexc90N87667) THEN
+                l90e := jexc90N87667;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("generateMirrorJMenuItemActionPerformed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N87446);
+                jr90throw(jres90N87667);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -1347,11 +1347,11 @@ PROCEDURE (VAR this: ImageToolJFrame9015Desc) m90extractIndexNumberIfAnyFromFile
     l90end: INTEGER;
     l90number: Object;
     l90e: Object;
-    jres90N83567: Object;
-    jexc90N83567: Object;
-    jtbrk90N83567: BOOLEAN;
-    jtcont90N83567: BOOLEAN;
-  PROCEDURE jtry90N83567();
+    jres90N83788: Object;
+    jexc90N83788: Object;
+    jtbrk90N83788: BOOLEAN;
+    jtcont90N83788: BOOLEAN;
+  PROCEDURE jtry90N83788();
   BEGIN
                         l90start := (jm90lastIndexOf9019090hC9090cString(l90name, 95) + 1);
                         IF jr90exc # NIL THEN RETURN END;
@@ -1361,19 +1361,19 @@ PROCEDURE (VAR this: ImageToolJFrame9015Desc) m90extractIndexNumberIfAnyFromFile
                         IF jr90exc # NIL THEN RETURN END;
                         l90i := Integer9090s90parseInt9019090hT(l90number);
                         IF jr90exc # NIL THEN RETURN END;
-  END jtry90N83567;
+  END jtry90N83788;
 BEGIN
                     l90i := 0;
-                    jtbrk90N83567 := FALSE; jtcont90N83567 := FALSE;
-                    jtry90N83567(); jres90N83567 := jr90takeExc();
-                    IF jres90N83567 # NIL THEN
-                        jexc90N83567 := jr90excObj(jres90N83567);
+                    jtbrk90N83788 := FALSE; jtcont90N83788 := FALSE; jres90N83788 := NIL;
+                    jtry90N83788(); jres90N83788 := jr90takeExc();
+                    IF jres90N83788 # NIL THEN
+                        jexc90N83788 := jr90excObj(jres90N83788);
                         IF jr90exc # NIL THEN RETURN 0 END;
-            IF jisa90Exception(jexc90N83567) THEN
-                            l90e := jexc90N83567;
+            IF jisa90Exception(jexc90N83788) THEN
+                            l90e := jexc90N83788;
                         l90i := 0;
             ELSE
-                            jr90throw(jres90N83567);
+                            jr90throw(jres90N83788);
                             IF jr90exc # NIL THEN RETURN 0 END;
                         END;
                         IF jr90exc # NIL THEN RETURN 0 END;

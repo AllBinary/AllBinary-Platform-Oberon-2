@@ -74,7 +74,7 @@ PROCEDURE (VAR this: ToolFactoryDesc) m90setSelectedTool9019090pT90rV*(l90tool: 
             this.f90tool := l90tool;
   END jtry90N68251;
 BEGIN
-        jtbrk90N68251 := FALSE; jtcont90N68251 := FALSE;
+        jtbrk90N68251 := FALSE; jtcont90N68251 := FALSE; jres90N68251 := NIL;
         jtry90N68251(); jres90N68251 := jr90takeExc();
         IF jres90N68251 # NIL THEN
             jexc90N68251 := jr90excObj(jres90N68251);

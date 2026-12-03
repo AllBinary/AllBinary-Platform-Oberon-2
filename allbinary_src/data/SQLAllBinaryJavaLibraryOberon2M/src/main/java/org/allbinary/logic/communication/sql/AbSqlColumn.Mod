@@ -125,7 +125,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90sqlStatement := jm90toString9009090h9090cStringMaker(l90stringBuffer);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N7199998 := FALSE; jtcont90N7199998 := FALSE;
+        jtbrk90N7199998 := FALSE; jtcont90N7199998 := FALSE; jres90N7199998 := NIL;
         jtry90N7199998(); jres90N7199998 := jr90takeExc();
         IF jres90N7199998 # NIL THEN
             jexc90N7199998 := jr90excObj(jres90N7199998);
@@ -205,7 +205,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90sqlStatement := jm90toString9009090h9090cStringMaker(l90stringBuffer);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N73165 := FALSE; jtcont90N73165 := FALSE;
+        jtbrk90N73165 := FALSE; jtcont90N73165 := FALSE; jres90N73165 := NIL;
         jtry90N73165(); jres90N73165 := jr90takeExc();
         IF jres90N73165 # NIL THEN
             jexc90N73165 := jr90excObj(jres90N73165);
@@ -297,7 +297,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         
         
-        jtbrk90N74433 := FALSE; jtcont90N74433 := FALSE;
+        jtbrk90N74433 := FALSE; jtcont90N74433 := FALSE; jres90N74433 := NIL;
         jtry90N74433(); jres90N74433 := jr90takeExc();
         IF jres90N74433 # NIL THEN
             jexc90N74433 := jr90excObj(jres90N74433);

@@ -97,7 +97,7 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90keyPressedByDevice9029090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N85333;
 BEGIN
-        jtbrk90N85333 := FALSE; jtcont90N85333 := FALSE;
+        jtbrk90N85333 := FALSE; jtcont90N85333 := FALSE; jres90N85333 := NIL;
         jtry90N85333(); jres90N85333 := jr90takeExc();
         IF jres90N85333 # NIL THEN
             jexc90N85333 := jr90excObj(jres90N85333);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90removeGameKeyEvent9049090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N86222;
 BEGIN
-        jtbrk90N86222 := FALSE; jtcont90N86222 := FALSE;
+        jtbrk90N86222 := FALSE; jtcont90N86222 := FALSE; jres90N86222 := NIL;
         jtry90N86222(); jres90N86222 := jr90takeExc();
         IF jres90N86222 # NIL THEN
             jexc90N86222 := jr90excObj(jres90N86222);

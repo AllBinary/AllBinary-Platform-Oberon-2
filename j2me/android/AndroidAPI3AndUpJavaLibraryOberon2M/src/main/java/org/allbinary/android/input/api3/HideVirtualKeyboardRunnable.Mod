@@ -80,7 +80,7 @@ PROCEDURE (VAR this: HideVirtualKeyboardRunnableDesc) m90run9009090p90rV*();
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N67785 := FALSE; jtcont90N67785 := FALSE;
+        jtbrk90N67785 := FALSE; jtcont90N67785 := FALSE; jres90N67785 := NIL;
         jtry90N67785(); jres90N67785 := jr90takeExc();
         IF jres90N67785 # NIL THEN
             jexc90N67785 := jr90excObj(jres90N67785);

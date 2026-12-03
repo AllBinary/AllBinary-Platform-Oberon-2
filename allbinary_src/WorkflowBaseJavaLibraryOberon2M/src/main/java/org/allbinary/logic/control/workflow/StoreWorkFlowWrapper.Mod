@@ -63,7 +63,7 @@ PROCEDURE (VAR this: StoreWorkFlowWrapperDesc) m90getStoreName9009090p90rT*(): O
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N699634;
 BEGIN
-        jtbrk90N699634 := FALSE; jtcont90N699634 := FALSE;
+        jtbrk90N699634 := FALSE; jtcont90N699634 := FALSE; jres90N699634 := NIL;
         jtry90N699634(); jres90N699634 := jr90takeExc();
         IF jres90N699634 # NIL THEN
             jexc90N699634 := jr90excObj(jres90N699634);

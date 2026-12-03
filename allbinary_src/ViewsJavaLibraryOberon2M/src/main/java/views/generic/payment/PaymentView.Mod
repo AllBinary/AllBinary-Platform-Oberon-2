@@ -75,7 +75,7 @@ PROCEDURE (VAR this: PaymentViewDesc) m90toXmlNode9019090pO90rO*(l90document: Ob
             jretv := l90paymentNode; jret := TRUE; RETURN;
   END jtry90N733995;
 BEGIN
-        jtbrk90N733995 := FALSE; jtcont90N733995 := FALSE;
+        jtbrk90N733995 := FALSE; jtcont90N733995 := FALSE; jres90N733995 := NIL;
         jtry90N733995(); jres90N733995 := jr90takeExc();
         IF jres90N733995 # NIL THEN
             jexc90N733995 := jr90excObj(jres90N733995);
@@ -120,7 +120,7 @@ PROCEDURE (VAR this: PaymentViewDesc) m90view9009090p90rT*(): Object;
             jretv := PaymentView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N74105;
 BEGIN
-        jtbrk90N74105 := FALSE; jtcont90N74105 := FALSE;
+        jtbrk90N74105 := FALSE; jtcont90N74105 := FALSE; jres90N74105 := NIL;
         jtry90N74105(); jres90N74105 := jr90takeExc();
         IF jres90N74105 # NIL THEN
             jexc90N74105 := jr90excObj(jres90N74105);

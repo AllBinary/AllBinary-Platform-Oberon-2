@@ -88,7 +88,7 @@ PROCEDURE ScrollSelectionForm9090s90createForm9069090pTAOOIOO*(l90title: Object;
 BEGIN
     ScrollSelectionForm9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N81564 := FALSE; jtcont90N81564 := FALSE;
+        jtbrk90N81564 := FALSE; jtcont90N81564 := FALSE; jres90N81564 := NIL;
         jtry90N81564(); jres90N81564 := jr90takeExc();
         IF jres90N81564 # NIL THEN
             jexc90N81564 := jr90excObj(jres90N81564);

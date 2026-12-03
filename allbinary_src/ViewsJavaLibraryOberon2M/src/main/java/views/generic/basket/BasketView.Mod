@@ -151,7 +151,7 @@ PROCEDURE (VAR this: BasketViewDesc) m90toXmlNode9019090pO90rO*(l90document: Obj
             jretv := l90basketNode; jret := TRUE; RETURN;
   END jtry90N769973;
 BEGIN
-        jtbrk90N769973 := FALSE; jtcont90N769973 := FALSE;
+        jtbrk90N769973 := FALSE; jtcont90N769973 := FALSE; jres90N769973 := NIL;
         jtry90N769973(); jres90N769973 := jr90takeExc();
         IF jres90N769973 # NIL THEN
             jexc90N769973 := jr90excObj(jres90N769973);
@@ -195,7 +195,7 @@ PROCEDURE (VAR this: BasketViewDesc) m90view9009090p90rT*(): Object;
             jretv := BasketView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N799066;
 BEGIN
-        jtbrk90N799066 := FALSE; jtcont90N799066 := FALSE;
+        jtbrk90N799066 := FALSE; jtcont90N799066 := FALSE; jres90N799066 := NIL;
         jtry90N799066(); jres90N799066 := jr90takeExc();
         IF jres90N799066 # NIL THEN
             jexc90N799066 := jr90excObj(jres90N799066);

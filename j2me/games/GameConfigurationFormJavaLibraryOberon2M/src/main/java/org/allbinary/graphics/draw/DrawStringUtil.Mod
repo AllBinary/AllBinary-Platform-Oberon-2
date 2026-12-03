@@ -69,7 +69,7 @@ PROCEDURE (VAR this: DrawStringUtilDesc) m90drawCenterString9069090pOTIIII90rV*(
 BEGIN
         l90width := (jr90ishr(jm90substringWidth9039090hTII9090cFont(jm90getFont9009090h9090cGraphics(l90graphics), l90string, l90offset, l90length), 1));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N689941 := FALSE; jtcont90N689941 := FALSE;
+        jtbrk90N689941 := FALSE; jtcont90N689941 := FALSE; jres90N689941 := NIL;
         jtry90N689941(); jres90N689941 := jr90takeExc();
         IF jres90N689941 # NIL THEN
             jexc90N689941 := jr90excObj(jres90N689941);

@@ -59,7 +59,7 @@ PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m90onDisplayChangeEvent9019090pO9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76401;
 BEGIN
-        jtbrk90N76401 := FALSE; jtcont90N76401 := FALSE;
+        jtbrk90N76401 := FALSE; jtcont90N76401 := FALSE; jres90N76401 := NIL;
         jtry90N76401(); jres90N76401 := jr90takeExc();
         IF jres90N76401 # NIL THEN
             jexc90N76401 := jr90excObj(jres90N76401);

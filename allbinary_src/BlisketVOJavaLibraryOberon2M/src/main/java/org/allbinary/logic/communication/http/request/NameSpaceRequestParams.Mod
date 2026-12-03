@@ -65,7 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NameSpaceRequestParams9090new9019090pO;
-PROCEDURE NameSpaceRequestParams9090init9019090pO*(this: NameSpaceRequestParams; l90pageContext: Object);
+PROCEDURE NameSpaceRequestParams9090init90b9019090pO*(this: NameSpaceRequestParams; l90pageContext: Object);
 BEGIN
         RequestParams9090init9019090hO(this, l90pageContext);
         IF jr90exc # NIL THEN RETURN END;
@@ -76,17 +76,17 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-END NameSpaceRequestParams9090init9019090pO;
-PROCEDURE NameSpaceRequestParams9090new9019090pO*(l90pageContext: Object): Object;
+END NameSpaceRequestParams9090init90b9019090pO;
+PROCEDURE NameSpaceRequestParams9090new90b9019090pO*(l90pageContext: Object): Object;
   VAR this: NameSpaceRequestParams;
 BEGIN
     NameSpaceRequestParams9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    NameSpaceRequestParams9090init9019090pO(this, l90pageContext);
+    NameSpaceRequestParams9090init90b9019090pO(this, l90pageContext);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END NameSpaceRequestParams9090new9019090pO;
+END NameSpaceRequestParams9090new90b9019090pO;
 PROCEDURE (VAR this: NameSpaceRequestParamsDesc) m90createPackageNode9039090pOTO90rO*(l90document: Object; l90packageName: Object; l90packagePropertiesHashMap: Object): Object;
   VAR
     l90node: Object;

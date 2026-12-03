@@ -217,7 +217,7 @@ PROCEDURE (VAR this: SimpleStateTaxModuleDesc) m90isValid9029090pOO90rO*(l90stre
             jretv := FALSE; jret := TRUE; RETURN;
   END jtry90N75711;
 BEGIN
-        jtbrk90N75711 := FALSE; jtcont90N75711 := FALSE;
+        jtbrk90N75711 := FALSE; jtcont90N75711 := FALSE; jres90N75711 := NIL;
         jtry90N75711(); jres90N75711 := jr90takeExc();
         IF jres90N75711 # NIL THEN
             jexc90N75711 := jr90excObj(jres90N75711);

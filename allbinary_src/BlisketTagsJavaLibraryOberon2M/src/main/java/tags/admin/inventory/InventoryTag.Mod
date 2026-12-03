@@ -87,7 +87,7 @@ PROCEDURE (VAR this: InventoryTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68156;
 BEGIN
-        jtbrk90N68156 := FALSE; jtcont90N68156 := FALSE;
+        jtbrk90N68156 := FALSE; jtcont90N68156 := FALSE; jres90N68156 := NIL;
         jtry90N68156(); jres90N68156 := jr90takeExc();
         IF jres90N68156 # NIL THEN
             jexc90N68156 := jr90excObj(jres90N68156);

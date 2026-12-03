@@ -48,11 +48,11 @@ PROCEDURE (VAR this: JarUtilDesc) m90show9009090p90rV*();
     l90newcache: JIntArray;
     l90tmp: JIntArray;
     l90ex: Object;
-    jres90N672699: Object;
-    jexc90N672699: Object;
-    jtbrk90N672699: BOOLEAN;
-    jtcont90N672699: BOOLEAN;
-  PROCEDURE jtry90N672699();
+    jres90N672998: Object;
+    jexc90N672998: Object;
+    jtbrk90N672998: BOOLEAN;
+    jtcont90N672998: BOOLEAN;
+  PROCEDURE jtry90N672998();
   BEGIN
             l90conn := jm90openConnection9009090h9090cURL(this.f90jarURL);
             IF jr90exc # NIL THEN RETURN END;
@@ -94,23 +94,23 @@ PROCEDURE (VAR this: JarUtilDesc) m90show9009090p90rV*();
                 END;
                 IF jr90exc # NIL THEN RETURN END;
             END;
-  END jtry90N672699;
+  END jtry90N672998;
 BEGIN
         l90cache := jr90newIntArray(1024);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N672699 := FALSE; jtcont90N672699 := FALSE;
-        jtry90N672699(); jres90N672699 := jr90takeExc();
-        IF jres90N672699 # NIL THEN
-            jexc90N672699 := jr90excObj(jres90N672699);
+        jtbrk90N672998 := FALSE; jtcont90N672998 := FALSE; jres90N672998 := NIL;
+        jtry90N672998(); jres90N672998 := jr90takeExc();
+        IF jres90N672998 # NIL THEN
+            jexc90N672998 := jr90excObj(jres90N672998);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90IOException(jexc90N672699) THEN
-                l90ex := jexc90N672699;
+            IF jisa90IOException(jexc90N672998) THEN
+                l90ex := jexc90N672998;
             jm90println9019090hU9090cPrintStream(System9090sget90err(), l90ex);
             IF jr90exc # NIL THEN RETURN END;
             jm90printStackTrace9009090h(l90ex);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N672699);
+                jr90throw(jres90N672998);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

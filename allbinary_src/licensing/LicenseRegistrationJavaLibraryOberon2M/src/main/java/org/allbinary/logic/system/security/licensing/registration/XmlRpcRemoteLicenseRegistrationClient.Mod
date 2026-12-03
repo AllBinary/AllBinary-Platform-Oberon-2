@@ -54,13 +54,13 @@ PROCEDURE (VAR this: XmlRpcRemoteLicenseRegistrationClientDesc) m90get9029090pOO
     l90hashtable: Object;
     l90result: Object;
     l90e: Object;
-    jres90N72166: Object;
-    jexc90N72166: Object;
-    jtbrk90N72166: BOOLEAN;
-    jtcont90N72166: BOOLEAN;
+    jres90N721995: Object;
+    jexc90N721995: Object;
+    jtbrk90N721995: BOOLEAN;
+    jtcont90N721995: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72166();
+  PROCEDURE jtry90N721995();
   BEGIN
             l90server := jm90getLicenseServer9019090hI9090cAbeClientInformationInterface(XmlRpcRemoteLicenseRegistrationClient9090u90getClientInfo9009090h(this.jself), XmlRpcRemoteLicenseRegistrationClient9090u90getServer9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
@@ -103,15 +103,15 @@ PROCEDURE (VAR this: XmlRpcRemoteLicenseRegistrationClientDesc) m90get9029090pOO
             jr90setget(XmlRpcRemoteLicenseRegistrationClient9090uget90isOnline(this.jself), TRUE);
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90result; jret := TRUE; RETURN;
-  END jtry90N72166;
+  END jtry90N721995;
 BEGIN
-        jtbrk90N72166 := FALSE; jtcont90N72166 := FALSE;
-        jtry90N72166(); jres90N72166 := jr90takeExc();
-        IF jres90N72166 # NIL THEN
-            jexc90N72166 := jr90excObj(jres90N72166);
+        jtbrk90N721995 := FALSE; jtcont90N721995 := FALSE; jres90N721995 := NIL;
+        jtry90N721995(); jres90N721995 := jr90takeExc();
+        IF jres90N721995 # NIL THEN
+            jexc90N721995 := jr90excObj(jres90N721995);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90IOException(jexc90N72166) THEN
-                l90e := jexc90N72166;
+            IF jisa90IOException(jexc90N721995) THEN
+                l90e := jexc90N721995;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90strO(XmlRpcRemoteLicenseRegistrationClient9090uget90TRYING90OTHER90SERVERS(this.jself)), jm90getStackTrace9019090hU9090cExceptionUtil(ExceptionUtil9090s90getInstance9009090h(), l90e)), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (~jm90startsWith9019090hU(jm90getMessage9009090h(l90e), XmlRpcRemoteLicenseRegistrationClient9090uget90HOST90NOT90RESOLVED(this.jself))) THEN
@@ -121,18 +121,18 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            ELSIF jisa90XmlRpcException(jexc90N72166) THEN
-                l90e := jexc90N72166;
+            ELSIF jisa90XmlRpcException(jexc90N721995) THEN
+                l90e := jexc90N721995;
             jm90put9049090hUOTU9090cLogUtil(this.f90logUtil, XmlRpcRemoteLicenseRegistrationClient9090uget90SERVER90REPORTED90ERROR(this.jself), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcRemoteLicenseRegistrationClient9090u90tryAnother9019090hO(this.jself, l90anyType);
-            ELSIF jisa90Exception(jexc90N72166) THEN
-                l90e := jexc90N72166;
+            ELSIF jisa90Exception(jexc90N721995) THEN
+                l90e := jexc90N721995;
             jm90put9049090hUOTU9090cLogUtil(this.f90logUtil, XmlRpcRemoteLicenseRegistrationClient9090uget90UNKNOWN90ERROR(this.jself), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcRemoteLicenseRegistrationClient9090u90tryAnother9019090hO(this.jself, l90anyType);
             ELSE
-                jr90throw(jres90N72166);
+                jr90throw(jres90N721995);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BasketHelperFactoryDesc) m90getInstance9029090pOO90rO*(l90h
             jretv := BasketHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699835;
 BEGIN
-        jtbrk90N699835 := FALSE; jtcont90N699835 := FALSE;
+        jtbrk90N699835 := FALSE; jtcont90N699835 := FALSE; jres90N699835 := NIL;
         jtry90N699835(); jres90N699835 := jr90takeExc();
         IF jres90N699835 # NIL THEN
             jexc90N699835 := jr90excObj(jres90N699835);

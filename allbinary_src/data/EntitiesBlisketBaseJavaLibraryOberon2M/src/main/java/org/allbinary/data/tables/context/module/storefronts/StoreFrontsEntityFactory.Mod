@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StoreFrontsEntityFactoryDesc) m90getStoreFrontsEntityInstan
             jretv := StoreFrontsEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N725899;
 BEGIN
-        jtbrk90N725899 := FALSE; jtcont90N725899 := FALSE;
+        jtbrk90N725899 := FALSE; jtcont90N725899 := FALSE; jres90N725899 := NIL;
         jtry90N725899(); jres90N725899 := jr90takeExc();
         IF jres90N725899 # NIL THEN
             jexc90N725899 := jr90excObj(jres90N725899);

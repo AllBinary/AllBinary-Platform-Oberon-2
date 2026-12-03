@@ -81,7 +81,7 @@ PROCEDURE (VAR this: AbSqlTableDesc) m90createTable9019090pT90rT*(l90data: Objec
             jretv := jr90concat(this.f90tableName, jgetf90CREATE90RETURN9090cSqlStrings(this.f90sqlStrings)); jret := TRUE; RETURN;
   END jtry90N71057;
 BEGIN
-        jtbrk90N71057 := FALSE; jtcont90N71057 := FALSE;
+        jtbrk90N71057 := FALSE; jtcont90N71057 := FALSE; jres90N71057 := NIL;
         jtry90N71057(); jres90N71057 := jr90takeExc();
         IF jres90N71057 # NIL THEN
             jexc90N71057 := jr90excObj(jres90N71057);
@@ -127,7 +127,7 @@ PROCEDURE (VAR this: AbSqlTableDesc) m90dropTable9009090p90rT*(): Object;
 BEGIN
         l90sqlStatement := jr90concat(jgetf90DROP90TABLE9090cSqlStrings(this.f90sqlStrings), this.f90tableName);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N71616 := FALSE; jtcont90N71616 := FALSE;
+        jtbrk90N71616 := FALSE; jtcont90N71616 := FALSE; jres90N71616 := NIL;
         jtry90N71616(); jres90N71616 := jr90takeExc();
         IF jres90N71616 # NIL THEN
             jexc90N71616 := jr90excObj(jres90N71616);

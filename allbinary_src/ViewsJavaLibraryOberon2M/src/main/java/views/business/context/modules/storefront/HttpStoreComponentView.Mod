@@ -75,7 +75,7 @@ PROCEDURE (VAR this: HttpStoreComponentViewDesc) m90view9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70816;
 BEGIN
-        jtbrk90N70816 := FALSE; jtcont90N70816 := FALSE;
+        jtbrk90N70816 := FALSE; jtcont90N70816 := FALSE; jres90N70816 := NIL;
         jtry90N70816(); jres90N70816 := jr90takeExc();
         IF jres90N70816 # NIL THEN
             jexc90N70816 := jr90excObj(jres90N70816);

@@ -119,7 +119,7 @@ PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90released9019090pO90rV*(l9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N6999934;
 BEGIN
-        jtbrk90N6999934 := FALSE; jtcont90N6999934 := FALSE;
+        jtbrk90N6999934 := FALSE; jtcont90N6999934 := FALSE; jres90N6999934 := NIL;
         jtry90N6999934(); jres90N6999934 := jr90takeExc();
         IF jres90N6999934 # NIL THEN
             jexc90N6999934 := jr90excObj(jres90N6999934);
@@ -176,7 +176,7 @@ PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onMotionGestureEvent90190
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70401;
 BEGIN
-        jtbrk90N70401 := FALSE; jtcont90N70401 := FALSE;
+        jtbrk90N70401 := FALSE; jtcont90N70401 := FALSE; jres90N70401 := NIL;
         jtry90N70401(); jres90N70401 := jr90takeExc();
         IF jres90N70401 # NIL THEN
             jexc90N70401 := jr90excObj(jres90N70401);

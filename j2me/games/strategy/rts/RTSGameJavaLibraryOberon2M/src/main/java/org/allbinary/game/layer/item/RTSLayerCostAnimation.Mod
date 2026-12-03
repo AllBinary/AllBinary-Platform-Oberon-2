@@ -92,7 +92,7 @@ PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m90onTechEvent9019090pO90rV*(l90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N752899;
 BEGIN
-        jtbrk90N752899 := FALSE; jtcont90N752899 := FALSE;
+        jtbrk90N752899 := FALSE; jtcont90N752899 := FALSE; jres90N752899 := NIL;
         jtry90N752899(); jres90N752899 := jr90takeExc();
         IF jres90N752899 # NIL THEN
             jexc90N752899 := jr90excObj(jres90N752899);

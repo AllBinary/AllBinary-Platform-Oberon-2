@@ -260,7 +260,7 @@ PROCEDURE (VAR this: UpdateOrderHelperDesc) m90update9009090p90rT*(): Object;
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N767799;
 BEGIN
-        jtbrk90N767799 := FALSE; jtcont90N767799 := FALSE;
+        jtbrk90N767799 := FALSE; jtcont90N767799 := FALSE; jres90N767799 := NIL;
         jtry90N767799(); jres90N767799 := jr90takeExc();
         IF jres90N767799 # NIL THEN
             jexc90N767799 := jr90excObj(jres90N767799);

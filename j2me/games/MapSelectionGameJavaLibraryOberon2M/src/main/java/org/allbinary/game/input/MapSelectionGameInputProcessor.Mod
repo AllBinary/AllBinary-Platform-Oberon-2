@@ -198,7 +198,7 @@ PROCEDURE (VAR this: MapSelectionRunnableDesc) m90run9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
   END jtry90N8629999;
 BEGIN
-            jtbrk90N8629999 := FALSE; jtcont90N8629999 := FALSE;
+            jtbrk90N8629999 := FALSE; jtcont90N8629999 := FALSE; jres90N8629999 := NIL;
             jtry90N8629999(); jres90N8629999 := jr90takeExc();
             IF jres90N8629999 # NIL THEN
                 jexc90N8629999 := jr90excObj(jres90N8629999);

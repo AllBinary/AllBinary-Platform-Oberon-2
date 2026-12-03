@@ -58,7 +58,7 @@ PROCEDURE (VAR this: InitHelperDesc) m90drop9009090p90rT*(): Object;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71317;
 BEGIN
-        jtbrk90N71317 := FALSE; jtcont90N71317 := FALSE;
+        jtbrk90N71317 := FALSE; jtcont90N71317 := FALSE; jres90N71317 := NIL;
         jtry90N71317(); jres90N71317 := jr90takeExc();
         IF jres90N71317 # NIL THEN
             jexc90N71317 := jr90excObj(jres90N71317);
@@ -97,7 +97,7 @@ PROCEDURE (VAR this: InitHelperDesc) m90create9009090p90rT*(): Object;
             jretv := jm90createTable9009090h9090cInitInfoEntity(InitInfoEntity9090new9009090h()); jret := TRUE; RETURN;
   END jtry90N716099;
 BEGIN
-        jtbrk90N716099 := FALSE; jtcont90N716099 := FALSE;
+        jtbrk90N716099 := FALSE; jtcont90N716099 := FALSE; jres90N716099 := NIL;
         jtry90N716099(); jres90N716099 := jr90takeExc();
         IF jres90N716099 # NIL THEN
             jexc90N716099 := jr90excObj(jres90N716099);
@@ -144,7 +144,7 @@ PROCEDURE (VAR this: InitHelperDesc) m90view9009090p90rT*(): Object;
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N71870;
 BEGIN
-        jtbrk90N71870 := FALSE; jtcont90N71870 := FALSE;
+        jtbrk90N71870 := FALSE; jtcont90N71870 := FALSE; jres90N71870 := NIL;
         jtry90N71870(); jres90N71870 := jr90takeExc();
         IF jres90N71870 # NIL THEN
             jexc90N71870 := jr90excObj(jres90N71870);
@@ -194,7 +194,7 @@ PROCEDURE (VAR this: InitHelperDesc) m90restore9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N72257;
 BEGIN
-        jtbrk90N72257 := FALSE; jtcont90N72257 := FALSE;
+        jtbrk90N72257 := FALSE; jtcont90N72257 := FALSE; jres90N72257 := NIL;
         jtry90N72257(); jres90N72257 := jr90takeExc();
         IF jres90N72257 # NIL THEN
             jexc90N72257 := jr90excObj(jres90N72257);
@@ -244,7 +244,7 @@ PROCEDURE (VAR this: InitHelperDesc) m90backup9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N72675;
 BEGIN
-        jtbrk90N72675 := FALSE; jtcont90N72675 := FALSE;
+        jtbrk90N72675 := FALSE; jtcont90N72675 := FALSE; jres90N72675 := NIL;
         jtry90N72675(); jres90N72675 := jr90takeExc();
         IF jres90N72675 # NIL THEN
             jexc90N72675 := jr90excObj(jres90N72675);

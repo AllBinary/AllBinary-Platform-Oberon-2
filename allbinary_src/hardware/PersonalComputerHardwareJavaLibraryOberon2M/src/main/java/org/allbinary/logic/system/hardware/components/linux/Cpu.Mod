@@ -70,24 +70,24 @@ PROCEDURE (VAR this: CpuDesc) m90init9019090pT90rV*(l90filePath: Object);
   VAR
     l90lineNumberReader: Object;
     l90e: Object;
-    jres90N991113: Object;
-    jexc90N991113: Object;
-    jtbrk90N991113: BOOLEAN;
-    jtcont90N991113: BOOLEAN;
-  PROCEDURE jtry90N991113();
+    jres90N991710: Object;
+    jexc90N991710: Object;
+    jtbrk90N991710: BOOLEAN;
+    jtcont90N991710: BOOLEAN;
+  PROCEDURE jtry90N991710();
   BEGIN
             Cpu9090u90init9029090hOT(this.jself, l90lineNumberReader, l90filePath);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N991113;
+  END jtry90N991710;
 BEGIN
         l90lineNumberReader := NIL;
-        jtbrk90N991113 := FALSE; jtcont90N991113 := FALSE;
-        jtry90N991113(); jres90N991113 := jr90takeExc();
-        IF jres90N991113 # NIL THEN
-            jexc90N991113 := jr90excObj(jres90N991113);
+        jtbrk90N991710 := FALSE; jtcont90N991710 := FALSE; jres90N991710 := NIL;
+        jtry90N991710(); jres90N991710 := jr90takeExc();
+        IF jres90N991710 # NIL THEN
+            jexc90N991710 := jr90excObj(jres90N991710);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N991113) THEN
-                l90e := jexc90N991113;
+            IF jisa90Exception(jexc90N991710) THEN
+                l90e := jexc90N991710;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OS9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Cpu Data: ")), Cpu9090u90toString9009090h(this.jself))), this.jself, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
@@ -96,7 +96,7 @@ BEGIN
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N991113);
+                jr90throw(jres90N991710);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -112,11 +112,11 @@ PROCEDURE (VAR this: CpuDesc) m90init9029090pOT90rV*(l90lineNumberReader: Object
     l90key: Object;
     l90valueIndex: INTEGER;
     l90value: Object;
-    jres90N991432: Object;
-    jexc90N991432: Object;
-    jtbrk90N991432: BOOLEAN;
-    jtcont90N991432: BOOLEAN;
-  PROCEDURE jtry90N991432();
+    jres90N9920299: Object;
+    jexc90N9920299: Object;
+    jtbrk90N9920299: BOOLEAN;
+    jtcont90N9920299: BOOLEAN;
+  PROCEDURE jtry90N9920299();
   BEGIN
             l90fileReader := FileReader9090new9019090hT(l90filePath);
             IF jr90exc # NIL THEN RETURN END;
@@ -203,12 +203,12 @@ PROCEDURE (VAR this: CpuDesc) m90init9029090pOT90rV*(l90lineNumberReader: Object
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N991432;
+  END jtry90N9920299;
 BEGIN
-        jtbrk90N991432 := FALSE; jtcont90N991432 := FALSE;
-        jtry90N991432(); jres90N991432 := jr90takeExc();
-        IF jres90N991432 # NIL THEN
-            jexc90N991432 := jr90excObj(jres90N991432);
+        jtbrk90N9920299 := FALSE; jtcont90N9920299 := FALSE; jres90N9920299 := NIL;
+        jtry90N9920299(); jres90N9920299 := jr90takeExc();
+        IF jres90N9920299 # NIL THEN
+            jexc90N9920299 := jr90excObj(jres90N9920299);
             IF jr90exc # NIL THEN RETURN END;
             IF TRUE THEN
             IF (l90lineNumberReader # NIL) THEN
@@ -216,7 +216,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N991432);
+                jr90throw(jres90N9920299);
                 IF jr90exc # NIL THEN RETURN END;
             END;
         END;

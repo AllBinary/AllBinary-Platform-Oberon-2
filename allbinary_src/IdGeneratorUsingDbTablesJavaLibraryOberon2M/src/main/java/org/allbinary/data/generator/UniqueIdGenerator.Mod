@@ -52,11 +52,11 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90initialize9019090pI90rV*(l90value
     l90vector: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N753099: Object;
-    jexc90N753099: Object;
-    jtbrk90N753099: BOOLEAN;
-    jtcont90N753099: BOOLEAN;
-  PROCEDURE jtry90N753099();
+    jres90N75321: Object;
+    jexc90N75321: Object;
+    jtbrk90N75321: BOOLEAN;
+    jtcont90N75321: BOOLEAN;
+  PROCEDURE jtry90N75321();
   BEGIN
             l90vector := BasicArrayListD9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -66,15 +66,15 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90initialize9019090pI90rV*(l90value
             IF jr90exc # NIL THEN RETURN END;
             jm90insert9019090hO9090cIdGeneratorEntity(this.f90idGeneratorEntity, l90vector);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N753099;
+  END jtry90N75321;
 BEGIN
-        jtbrk90N753099 := FALSE; jtcont90N753099 := FALSE;
-        jtry90N753099(); jres90N753099 := jr90takeExc();
-        IF jres90N753099 # NIL THEN
-            jexc90N753099 := jr90excObj(jres90N753099);
+        jtbrk90N75321 := FALSE; jtcont90N75321 := FALSE; jres90N75321 := NIL;
+        jtry90N75321(); jres90N75321 := jr90takeExc();
+        IF jres90N75321 # NIL THEN
+            jexc90N75321 := jr90excObj(jres90N75321);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N753099) THEN
-                l90e := jexc90N753099;
+            IF jisa90Exception(jexc90N75321) THEN
+                l90e := jexc90N75321;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90IDLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
@@ -83,7 +83,7 @@ BEGIN
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N753099);
+                jr90throw(jres90N75321);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -99,13 +99,13 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90getNext9009090p90rT*(): Object;
     l90newValue: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N75831: Object;
-    jexc90N75831: Object;
-    jtbrk90N75831: BOOLEAN;
-    jtcont90N75831: BOOLEAN;
+    jres90N75843: Object;
+    jexc90N75843: Object;
+    jtbrk90N75843: BOOLEAN;
+    jtcont90N75843: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75831();
+  PROCEDURE jtry90N75843();
   BEGIN
             l90idLong := jm90get9019090hT9090cIdGeneratorEntity(this.f90idGeneratorEntity, this.f90name);
             IF jr90exc # NIL THEN RETURN END;
@@ -114,15 +114,15 @@ PROCEDURE (VAR this: UniqueIdGeneratorDesc) m90getNext9009090p90rT*(): Object;
             jm90update9029090hTO9090cIdGeneratorEntity(this.f90idGeneratorEntity, this.f90name, l90newValue);
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cLong(l90idLong); jret := TRUE; RETURN;
-  END jtry90N75831;
+  END jtry90N75843;
 BEGIN
-        jtbrk90N75831 := FALSE; jtcont90N75831 := FALSE;
-        jtry90N75831(); jres90N75831 := jr90takeExc();
-        IF jres90N75831 # NIL THEN
-            jexc90N75831 := jr90excObj(jres90N75831);
+        jtbrk90N75843 := FALSE; jtcont90N75843 := FALSE; jres90N75843 := NIL;
+        jtry90N75843(); jres90N75843 := jr90takeExc();
+        IF jres90N75843 # NIL THEN
+            jexc90N75843 := jr90excObj(jres90N75843);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75831) THEN
-                l90e := jexc90N75831;
+            IF jisa90Exception(jexc90N75843) THEN
+                l90e := jexc90N75843;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90IDLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -132,7 +132,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jr90str("Error");
             ELSE
-                jr90throw(jres90N75831);
+                jr90throw(jres90N75843);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

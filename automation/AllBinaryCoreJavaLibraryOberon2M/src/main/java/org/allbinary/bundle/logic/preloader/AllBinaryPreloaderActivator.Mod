@@ -73,7 +73,7 @@ PROCEDURE (VAR this: AllBinaryPreloaderActivatorDesc) m90start9019090pO90rV*(l90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71016;
 BEGIN
-        jtbrk90N71016 := FALSE; jtcont90N71016 := FALSE;
+        jtbrk90N71016 := FALSE; jtcont90N71016 := FALSE; jres90N71016 := NIL;
         jtry90N71016(); jres90N71016 := jr90takeExc();
         IF jres90N71016 # NIL THEN
             jexc90N71016 := jr90excObj(jres90N71016);

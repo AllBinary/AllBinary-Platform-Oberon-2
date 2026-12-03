@@ -62,7 +62,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     ApplicationConfiguration9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N6899996 := FALSE; jtcont90N6899996 := FALSE;
+        jtbrk90N6899996 := FALSE; jtcont90N6899996 := FALSE; jres90N6899996 := NIL;
         jtry90N6899996(); jres90N6899996 := jr90takeExc();
         IF jres90N6899996 # NIL THEN
             jexc90N6899996 := jr90excObj(jres90N6899996);

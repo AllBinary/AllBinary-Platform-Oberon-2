@@ -119,7 +119,7 @@ PROCEDURE (VAR this: RotateJDialogDesc) m90jButton1ActionPerformed9019090pO90rV*
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N81148;
 BEGIN
-        jtbrk90N81148 := FALSE; jtcont90N81148 := FALSE;
+        jtbrk90N81148 := FALSE; jtcont90N81148 := FALSE; jres90N81148 := NIL;
         jtry90N81148(); jres90N81148 := jr90takeExc();
         IF jres90N81148 # NIL THEN
             jexc90N81148 := jr90excObj(jres90N81148);

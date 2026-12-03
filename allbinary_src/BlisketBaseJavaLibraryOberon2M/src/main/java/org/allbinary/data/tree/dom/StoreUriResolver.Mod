@@ -99,7 +99,7 @@ PROCEDURE (VAR this: StoreUriResolverDesc) m90resolve9029090pTT90rO*(l90href: Ob
             jretv := StreamSource9090new9019090hO(jm90getInputStream9019090hO9090cCryptFileReader(CryptFileReader9090new9029090hTT(jgetf90UNCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h()), jgetf90ENCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h())), l90fileAbPath)); jret := TRUE; RETURN;
   END jtry90N709934;
 BEGIN
-        jtbrk90N709934 := FALSE; jtcont90N709934 := FALSE;
+        jtbrk90N709934 := FALSE; jtcont90N709934 := FALSE; jres90N709934 := NIL;
         jtry90N709934(); jres90N709934 := jr90takeExc();
         IF jres90N709934 # NIL THEN
             jexc90N709934 := jr90excObj(jres90N709934);
@@ -135,7 +135,7 @@ PROCEDURE (VAR this: StoreUriResolverDesc) m90toString9009090p90rT*(): Object;
             jretv := jr90concat(jr90concat(URLGLOBALS9090s90getMainPath9009090h(), jgetf90XSLPATH9090cFREEBLISKET90PATH90GLOBALS(FREEBLISKET90PATH90GLOBALS9090s90getInstance9009090h())), jr90str("{Store Name if Any}/{import url}")); jret := TRUE; RETURN;
   END jtry90N72168;
 BEGIN
-        jtbrk90N72168 := FALSE; jtcont90N72168 := FALSE;
+        jtbrk90N72168 := FALSE; jtcont90N72168 := FALSE; jres90N72168 := NIL;
         jtry90N72168(); jres90N72168 := jr90takeExc();
         IF jres90N72168 # NIL THEN
             jexc90N72168 := jr90excObj(jres90N72168);

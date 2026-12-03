@@ -57,7 +57,7 @@ PROCEDURE (VAR this: PreviewGeneratorStoreFrontContextViewDesc) m90view9009090p9
             jretv := PreviewGeneratorStoreFrontContextView9090u90view9019090hT(this.jself, jgetf90PREVIEW9090cTransformInfosData(TransformInfosData9090s90getInstance9009090h())); jret := TRUE; RETURN;
   END jtry90N70131;
 BEGIN
-        jtbrk90N70131 := FALSE; jtcont90N70131 := FALSE;
+        jtbrk90N70131 := FALSE; jtcont90N70131 := FALSE; jres90N70131 := NIL;
         jtry90N70131(); jres90N70131 := jr90takeExc();
         IF jres90N70131 # NIL THEN
             jexc90N70131 := jr90excObj(jres90N70131);

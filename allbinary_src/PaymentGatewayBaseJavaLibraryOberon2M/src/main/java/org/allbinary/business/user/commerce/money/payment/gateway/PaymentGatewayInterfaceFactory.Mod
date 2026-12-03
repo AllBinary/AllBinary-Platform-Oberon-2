@@ -60,7 +60,7 @@ PROCEDURE (VAR this: PaymentGatewayInterfaceFactoryDesc) m90getInstance9019090pO
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N72333 := FALSE; jtcont90N72333 := FALSE;
+        jtbrk90N72333 := FALSE; jtcont90N72333 := FALSE; jres90N72333 := NIL;
         jtry90N72333(); jres90N72333 := jr90takeExc();
         IF jres90N72333 # NIL THEN
             jexc90N72333 := jr90excObj(jres90N72333);
@@ -125,7 +125,7 @@ PROCEDURE (VAR this: PaymentGatewayInterfaceFactoryDesc) m90getInstance9019090pO
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N729978 := FALSE; jtcont90N729978 := FALSE;
+        jtbrk90N729978 := FALSE; jtcont90N729978 := FALSE; jres90N729978 := NIL;
         jtry90N729978(); jres90N729978 := jr90takeExc();
         IF jres90N729978 # NIL THEN
             jexc90N729978 := jr90excObj(jres90N729978);

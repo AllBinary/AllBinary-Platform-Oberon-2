@@ -68,7 +68,7 @@ PROCEDURE (VAR this: WaypointLayerDesc) m90processTick9019090pO90rV*(l90allBinar
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N81652;
 BEGIN
-        jtbrk90N81652 := FALSE; jtcont90N81652 := FALSE;
+        jtbrk90N81652 := FALSE; jtcont90N81652 := FALSE; jres90N81652 := NIL;
         jtry90N81652(); jres90N81652 := jr90takeExc();
         IF jres90N81652 # NIL THEN
             jexc90N81652 := jr90excObj(jres90N81652);

@@ -112,7 +112,7 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m90paint9019090pO90rV*(l90grap
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72206;
 BEGIN
-        jtbrk90N72206 := FALSE; jtcont90N72206 := FALSE;
+        jtbrk90N72206 := FALSE; jtcont90N72206 := FALSE; jres90N72206 := NIL;
         jtry90N72206(); jres90N72206 := jr90takeExc();
         IF jres90N72206 # NIL THEN
             jexc90N72206 := jr90excObj(jres90N72206);

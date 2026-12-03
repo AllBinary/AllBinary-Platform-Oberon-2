@@ -66,7 +66,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbeHttpRequestInfo9090new9019090pO;
-PROCEDURE AbeHttpRequestInfo9090init9019090pO*(this: AbeHttpRequestInfo; l90httpServletRequest: Object);
+PROCEDURE AbeHttpRequestInfo9090init90b9019090pO*(this: AbeHttpRequestInfo; l90httpServletRequest: Object);
   VAR
     l90stringUtil: Object;
     l90enumuration: Object;
@@ -106,17 +106,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90remotePort := Integer9090s90toString9019090hU(jm90getRemotePort9009090h9090cHttpServletRequest(l90httpServletRequest));
         IF jr90exc # NIL THEN RETURN END;
-END AbeHttpRequestInfo9090init9019090pO;
-PROCEDURE AbeHttpRequestInfo9090new9019090pO*(l90httpServletRequest: Object): Object;
+END AbeHttpRequestInfo9090init90b9019090pO;
+PROCEDURE AbeHttpRequestInfo9090new90b9019090pO*(l90httpServletRequest: Object): Object;
   VAR this: AbeHttpRequestInfo;
 BEGIN
     AbeHttpRequestInfo9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AbeHttpRequestInfo9090init9019090pO(this, l90httpServletRequest);
+    AbeHttpRequestInfo9090init90b9019090pO(this, l90httpServletRequest);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AbeHttpRequestInfo9090new9019090pO;
+END AbeHttpRequestInfo9090new90b9019090pO;
 PROCEDURE (VAR this: AbeHttpRequestInfoDesc) m90toHashMap9009090p90rO*(): Object;
   VAR
     l90hashMap: Object;

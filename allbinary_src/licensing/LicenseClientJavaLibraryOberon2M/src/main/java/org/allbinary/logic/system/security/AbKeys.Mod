@@ -70,7 +70,7 @@ PROCEDURE (VAR this: AbKeysDesc) m90getKey9029090pOT90rT*(l90abeClientInformatio
             jretv := jm90getKey9019090hT9090cAbeLicenseInterface(jm90getLicenseInstance9019090hO9090cAbeLicenseInterfaceFactory(AbeLicenseInterfaceFactory9090s90getInstance9009090h(), l90abeClientInformation), l90keyName); jret := TRUE; RETURN;
   END jtry90N68572;
 BEGIN
-        jtbrk90N68572 := FALSE; jtcont90N68572 := FALSE;
+        jtbrk90N68572 := FALSE; jtcont90N68572 := FALSE; jres90N68572 := NIL;
         jtry90N68572(); jres90N68572 := jr90takeExc();
         IF jres90N68572 # NIL THEN
             jexc90N68572 := jr90excObj(jres90N68572);

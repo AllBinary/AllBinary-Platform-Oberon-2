@@ -77,7 +77,7 @@ PROCEDURE (VAR this: DateRangeOrderHistoryTagDesc) m90doStartTag9009090p90rI*():
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699620;
 BEGIN
-        jtbrk90N699620 := FALSE; jtcont90N699620 := FALSE;
+        jtbrk90N699620 := FALSE; jtcont90N699620 := FALSE; jres90N699620 := NIL;
         jtry90N699620(); jres90N699620 := jr90takeExc();
         IF jres90N699620 # NIL THEN
             jexc90N699620 := jr90excObj(jres90N699620);

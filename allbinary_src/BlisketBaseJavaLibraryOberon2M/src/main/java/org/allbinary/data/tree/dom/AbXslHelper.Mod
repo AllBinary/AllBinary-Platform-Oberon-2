@@ -61,30 +61,30 @@ PROCEDURE (VAR this: AbXslHelperDesc) m90translate9029090pTT90rT*(l90xsltFilePat
   VAR
     l90outputStream: Object;
     l90e: Object;
-    jres90N70204: Object;
-    jexc90N70204: Object;
-    jtbrk90N70204: BOOLEAN;
-    jtcont90N70204: BOOLEAN;
+    jres90N703299: Object;
+    jexc90N703299: Object;
+    jtbrk90N703299: BOOLEAN;
+    jtcont90N703299: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N70204();
+  PROCEDURE jtry90N703299();
   BEGIN
             l90outputStream := ByteArrayOutputStream9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h(jm90translate9039090hOOO9090cXslHelper(XslHelper9090s90getInstance9009090h(), StreamSource9090new9019090hT(l90xsltFilePath), StreamSource9090new9019090hT(l90xmlFilePath), StreamResult9090new9019090hO(l90outputStream))); jret := TRUE; RETURN;
-  END jtry90N70204;
+  END jtry90N703299;
 BEGIN
-        jtbrk90N70204 := FALSE; jtcont90N70204 := FALSE;
-        jtry90N70204(); jres90N70204 := jr90takeExc();
-        IF jres90N70204 # NIL THEN
-            jexc90N70204 := jr90excObj(jres90N70204);
+        jtbrk90N703299 := FALSE; jtcont90N703299 := FALSE; jres90N703299 := NIL;
+        jtry90N703299(); jres90N703299 := jr90takeExc();
+        IF jres90N703299 # NIL THEN
+            jexc90N703299 := jr90excObj(jres90N703299);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70204) THEN
-                l90e := jexc90N70204;
+            IF jisa90Exception(jexc90N703299) THEN
+                l90e := jexc90N703299;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N70204);
+                jr90throw(jres90N703299);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

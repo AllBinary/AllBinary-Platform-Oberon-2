@@ -56,7 +56,7 @@ PROCEDURE BasicErrorNodeUtil9090s90get9029090pOT*(l90document: Object; l90errorT
 BEGIN
     BasicErrorNodeUtil9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68427 := FALSE; jtcont90N68427 := FALSE;
+        jtbrk90N68427 := FALSE; jtcont90N68427 := FALSE; jres90N68427 := NIL;
         jtry90N68427(); jres90N68427 := jr90takeExc();
         IF jres90N68427 # NIL THEN
             jexc90N68427 := jr90excObj(jres90N68427);

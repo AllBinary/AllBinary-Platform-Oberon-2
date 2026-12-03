@@ -68,7 +68,7 @@ PROCEDURE (VAR this: CommandRunnableDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799430;
 BEGIN
-        jtbrk90N799430 := FALSE; jtcont90N799430 := FALSE;
+        jtbrk90N799430 := FALSE; jtcont90N799430 := FALSE; jres90N799430 := NIL;
         jtry90N799430(); jres90N799430 := jr90takeExc();
         IF jres90N799430 # NIL THEN
             jexc90N799430 := jr90excObj(jres90N799430);

@@ -68,7 +68,7 @@ PROCEDURE (VAR this: RootContextViewDesc) m90view9009090p90rT*(): Object;
             jretv := jm90view9009090h9090cTransformInterface(l90componentInterface); jret := TRUE; RETURN;
   END jtry90N71214;
 BEGIN
-        jtbrk90N71214 := FALSE; jtcont90N71214 := FALSE;
+        jtbrk90N71214 := FALSE; jtcont90N71214 := FALSE; jres90N71214 := NIL;
         jtry90N71214(); jres90N71214 := jr90takeExc();
         IF jres90N71214 # NIL THEN
             jexc90N71214 := jr90excObj(jres90N71214);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: RootContextViewDesc) m90getName9009090p90rT*(): Object;
             jretv := l90viewName; jret := TRUE; RETURN;
   END jtry90N71700;
 BEGIN
-        jtbrk90N71700 := FALSE; jtcont90N71700 := FALSE;
+        jtbrk90N71700 := FALSE; jtcont90N71700 := FALSE; jres90N71700 := NIL;
         jtry90N71700(); jres90N71700 := jr90takeExc();
         IF jres90N71700 # NIL THEN
             jexc90N71700 := jr90excObj(jres90N71700);

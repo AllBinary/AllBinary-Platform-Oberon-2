@@ -82,7 +82,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     WindowsHardware9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N713199 := FALSE; jtcont90N713199 := FALSE;
+        jtbrk90N713199 := FALSE; jtcont90N713199 := FALSE; jres90N713199 := NIL;
         jtry90N713199(); jres90N713199 := jr90takeExc();
         IF jres90N713199 # NIL THEN
             jexc90N713199 := jr90excObj(jres90N713199);

@@ -67,7 +67,7 @@ PROCEDURE (VAR this: DynamicRaceTracksPathPrinterDesc) m90printAllPaths9039090pO
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70856;
 BEGIN
-        jtbrk90N70856 := FALSE; jtcont90N70856 := FALSE;
+        jtbrk90N70856 := FALSE; jtcont90N70856 := FALSE; jres90N70856 := NIL;
         jtry90N70856(); jres90N70856 := jr90takeExc();
         IF jres90N70856 # NIL THEN
             jexc90N70856 := jr90excObj(jres90N70856);

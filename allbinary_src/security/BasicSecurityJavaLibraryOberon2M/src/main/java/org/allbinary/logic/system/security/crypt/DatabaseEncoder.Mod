@@ -71,7 +71,7 @@ PROCEDURE DatabaseEncoder9090s90encode9019090pAB*(l90value: JIntArray): Object;
 BEGIN
     DatabaseEncoder9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68231 := FALSE; jtcont90N68231 := FALSE;
+        jtbrk90N68231 := FALSE; jtcont90N68231 := FALSE; jres90N68231 := NIL;
         jtry90N68231(); jres90N68231 := jr90takeExc();
         IF jres90N68231 # NIL THEN
             jexc90N68231 := jr90excObj(jres90N68231);
@@ -134,7 +134,7 @@ PROCEDURE DatabaseEncoder9090s90decode9019090pT*(l90value: Object): JIntArray;
 BEGIN
     DatabaseEncoder9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68815 := FALSE; jtcont90N68815 := FALSE;
+        jtbrk90N68815 := FALSE; jtcont90N68815 := FALSE; jres90N68815 := NIL;
         jtry90N68815(); jres90N68815 := jr90takeExc();
         IF jres90N68815 # NIL THEN
             jexc90N68815 := jr90excObj(jres90N68815);

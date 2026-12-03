@@ -143,7 +143,7 @@ PROCEDURE (VAR this: EmailDesc) m90init9079090pTTTTTTT90rV*(l90from: Object; l90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N74717;
 BEGIN
-        jtbrk90N74717 := FALSE; jtcont90N74717 := FALSE;
+        jtbrk90N74717 := FALSE; jtcont90N74717 := FALSE; jres90N74717 := NIL;
         jtry90N74717(); jres90N74717 := jr90takeExc();
         IF jres90N74717 # NIL THEN
             jexc90N74717 := jr90excObj(jres90N74717);
@@ -198,7 +198,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90put9029090hTT9090cProperties(this.f90properties, Email9090sget90SMTP90HOST(), l90server);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75842 := FALSE; jtcont90N75842 := FALSE;
+        jtbrk90N75842 := FALSE; jtcont90N75842 := FALSE; jres90N75842 := NIL;
         jtry90N75842(); jres90N75842 := jr90takeExc();
         IF jres90N75842 # NIL THEN
             jexc90N75842 := jr90excObj(jres90N75842);
@@ -370,7 +370,7 @@ PROCEDURE (VAR this: EmailDesc) m90toHashMap9009090p90rO*(): Object;
             jretv := l90hashMap; jret := TRUE; RETURN;
   END jtry90N77500;
 BEGIN
-        jtbrk90N77500 := FALSE; jtcont90N77500 := FALSE;
+        jtbrk90N77500 := FALSE; jtcont90N77500 := FALSE; jres90N77500 := NIL;
         jtry90N77500(); jres90N77500 := jr90takeExc();
         IF jres90N77500 # NIL THEN
             jexc90N77500 := jr90excObj(jres90N77500);

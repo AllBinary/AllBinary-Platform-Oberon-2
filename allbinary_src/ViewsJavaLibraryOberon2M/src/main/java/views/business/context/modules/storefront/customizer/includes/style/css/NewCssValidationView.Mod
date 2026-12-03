@@ -63,7 +63,7 @@ PROCEDURE (VAR this: NewCssValidationViewDesc) m90isValid9009090p90rO*(): Object
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N724099;
 BEGIN
-        jtbrk90N724099 := FALSE; jtcont90N724099 := FALSE;
+        jtbrk90N724099 := FALSE; jtcont90N724099 := FALSE; jres90N724099 := NIL;
         jtry90N724099(); jres90N724099 := jr90takeExc();
         IF jres90N724099 # NIL THEN
             jexc90N724099 := jr90excObj(jres90N724099);
@@ -104,7 +104,7 @@ PROCEDURE (VAR this: NewCssValidationViewDesc) m90validationInfo9009090p90rT*():
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N72727;
 BEGIN
-        jtbrk90N72727 := FALSE; jtcont90N72727 := FALSE;
+        jtbrk90N72727 := FALSE; jtcont90N72727 := FALSE; jres90N72727 := NIL;
         jtry90N72727(); jres90N72727 := jr90takeExc();
         IF jres90N72727 # NIL THEN
             jexc90N72727 := jr90excObj(jres90N72727);

@@ -81,7 +81,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m90getInstance9019090pT90rO*(l
             jretv := jcast90CategoryInterface(Category9090new9019090hO(l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N723599;
 BEGIN
-        jtbrk90N723599 := FALSE; jtcont90N723599 := FALSE;
+        jtbrk90N723599 := FALSE; jtcont90N723599 := FALSE; jres90N723599 := NIL;
         jtry90N723599(); jres90N723599 := jr90takeExc();
         IF jres90N723599 # NIL THEN
             jexc90N723599 := jr90excObj(jres90N723599);
@@ -125,7 +125,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m90getInstance9039090pOOT90rO*
             jretv := jcast90CategoryInterface(Category9090new9039090hOOO(l90rootCategoryInterface, l90parentCategoryInterface, l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N7279999;
 BEGIN
-        jtbrk90N7279999 := FALSE; jtcont90N7279999 := FALSE;
+        jtbrk90N7279999 := FALSE; jtcont90N7279999 := FALSE; jres90N7279999 := NIL;
         jtry90N7279999(); jres90N7279999 := jr90takeExc();
         IF jres90N7279999 # NIL THEN
             jexc90N7279999 := jr90excObj(jres90N7279999);
@@ -169,7 +169,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m90getInstance9019090pO90rO*(l
             jretv := jcast90CategoryInterface(Category9090new9019090hO(l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N732899;
 BEGIN
-        jtbrk90N732899 := FALSE; jtcont90N732899 := FALSE;
+        jtbrk90N732899 := FALSE; jtcont90N732899 := FALSE; jres90N732899 := NIL;
         jtry90N732899(); jres90N732899 := jr90takeExc();
         IF jres90N732899 # NIL THEN
             jexc90N732899 := jr90excObj(jres90N732899);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m90getInstance9039090pOOO90rO*
             jretv := jcast90CategoryInterface(Category9090new9039090hOOO(l90rootCategoryInterface, l90parentCategoryInterface, l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N73725;
 BEGIN
-        jtbrk90N73725 := FALSE; jtcont90N73725 := FALSE;
+        jtbrk90N73725 := FALSE; jtcont90N73725 := FALSE; jres90N73725 := NIL;
         jtry90N73725(); jres90N73725 := jr90takeExc();
         IF jres90N73725 # NIL THEN
             jexc90N73725 := jr90excObj(jres90N73725);
@@ -257,7 +257,7 @@ PROCEDURE (VAR this: CategoryAbstractFactoryDesc) m90getInstance9039090pOOO90rO*
             jretv := jcast90CategoryInterface(Category9090new9039090hOOO(l90rootCategoryInterface, l90parentCategoryInterface, l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N74212;
 BEGIN
-        jtbrk90N74212 := FALSE; jtcont90N74212 := FALSE;
+        jtbrk90N74212 := FALSE; jtcont90N74212 := FALSE; jres90N74212 := NIL;
         jtry90N74212(); jres90N74212 := jr90takeExc();
         IF jres90N74212 # NIL THEN
             jexc90N74212 := jr90excObj(jres90N74212);

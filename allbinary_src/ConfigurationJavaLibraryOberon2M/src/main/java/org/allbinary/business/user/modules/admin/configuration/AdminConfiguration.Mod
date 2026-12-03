@@ -67,7 +67,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AdminConfiguration9090new9019090pO;
-PROCEDURE AdminConfiguration9090init9019090pO*(this: AdminConfiguration; l90storeHashMap: Object);
+PROCEDURE AdminConfiguration9090init90b9019090pO*(this: AdminConfiguration; l90storeHashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -77,17 +77,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         AdminConfiguration9090u90getFormData9019090hO(this, l90storeHashMap);
         IF jr90exc # NIL THEN RETURN END;
-END AdminConfiguration9090init9019090pO;
-PROCEDURE AdminConfiguration9090new9019090pO*(l90storeHashMap: Object): Object;
+END AdminConfiguration9090init90b9019090pO;
+PROCEDURE AdminConfiguration9090new90b9019090pO*(l90storeHashMap: Object): Object;
   VAR this: AdminConfiguration;
 BEGIN
     AdminConfiguration9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AdminConfiguration9090init9019090pO(this, l90storeHashMap);
+    AdminConfiguration9090init90b9019090pO(this, l90storeHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AdminConfiguration9090new9019090pO;
+END AdminConfiguration9090new90b9019090pO;
 PROCEDURE (VAR this: AdminConfigurationDesc) m90getFormData9019090pO90rV*(l90storeHashMap: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getFormData"));

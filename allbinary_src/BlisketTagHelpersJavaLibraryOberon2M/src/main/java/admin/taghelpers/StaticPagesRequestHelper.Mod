@@ -105,7 +105,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperDesc) m90email9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N747997;
 BEGIN
-        jtbrk90N747997 := FALSE; jtcont90N747997 := FALSE;
+        jtbrk90N747997 := FALSE; jtcont90N747997 := FALSE; jres90N747997 := NIL;
         jtry90N747997(); jres90N747997 := jr90takeExc();
         IF jres90N747997 # NIL THEN
             jexc90N747997 := jr90excObj(jres90N747997);
@@ -155,7 +155,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperDesc) m90generateStaticPages9009090
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N75747;
 BEGIN
-        jtbrk90N75747 := FALSE; jtcont90N75747 := FALSE;
+        jtbrk90N75747 := FALSE; jtcont90N75747 := FALSE; jres90N75747 := NIL;
         jtry90N75747(); jres90N75747 := jr90takeExc();
         IF jres90N75747 # NIL THEN
             jexc90N75747 := jr90excObj(jres90N75747);
@@ -213,7 +213,7 @@ PROCEDURE (VAR this: StaticPagesRequestHelperDesc) m90makePublic9009090p90rT*():
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N76356;
 BEGIN
-        jtbrk90N76356 := FALSE; jtcont90N76356 := FALSE;
+        jtbrk90N76356 := FALSE; jtcont90N76356 := FALSE; jres90N76356 := NIL;
         jtry90N76356(); jres90N76356 := jr90takeExc();
         IF jres90N76356 # NIL THEN
             jexc90N76356 := jr90excObj(jres90N76356);

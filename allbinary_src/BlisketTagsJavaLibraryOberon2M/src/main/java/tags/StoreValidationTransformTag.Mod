@@ -64,7 +64,7 @@ PROCEDURE (VAR this: StoreValidationTransformTagDesc) m90doStartTag9009090p90rI*
             jretv := StoreValidationTransformTag9090super90doStartTag9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N699487;
 BEGIN
-        jtbrk90N699487 := FALSE; jtcont90N699487 := FALSE;
+        jtbrk90N699487 := FALSE; jtcont90N699487 := FALSE; jres90N699487 := NIL;
         jtry90N699487(); jres90N699487 := jr90takeExc();
         IF jres90N699487 # NIL THEN
             jexc90N699487 := jr90excObj(jres90N699487);

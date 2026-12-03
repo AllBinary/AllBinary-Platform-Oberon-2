@@ -94,7 +94,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90maxHealthHud := jgetf90NULL90NUMBER90STRING90HUD9090cNumberStringHudFactory(l90numberStringHudFactory);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N80168 := FALSE; jtcont90N80168 := FALSE;
+        jtbrk90N80168 := FALSE; jtcont90N80168 := FALSE; jres90N80168 := NIL;
         jtry90N80168(); jres90N80168 := jr90takeExc();
         IF jres90N80168 # NIL THEN
             jexc90N80168 := jr90excObj(jres90N80168);

@@ -65,7 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     GameGraphicsResourceUtil9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N699345 := FALSE; jtcont90N699345 := FALSE;
+        jtbrk90N699345 := FALSE; jtcont90N699345 := FALSE; jres90N699345 := NIL;
         jtry90N699345(); jres90N699345 := jr90takeExc();
         IF jres90N699345 # NIL THEN
             jexc90N699345 := jr90excObj(jres90N699345);

@@ -66,7 +66,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m90generateSelect9009090p90rT*(): Objec
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70180;
 BEGIN
-        jtbrk90N70180 := FALSE; jtcont90N70180 := FALSE;
+        jtbrk90N70180 := FALSE; jtcont90N70180 := FALSE; jres90N70180 := NIL;
         jtry90N70180(); jres90N70180 := jr90takeExc();
         IF jres90N70180 # NIL THEN
             jexc90N70180 := jr90excObj(jres90N70180);
@@ -118,7 +118,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m90install9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70678;
 BEGIN
-        jtbrk90N70678 := FALSE; jtcont90N70678 := FALSE;
+        jtbrk90N70678 := FALSE; jtcont90N70678 := FALSE; jres90N70678 := NIL;
         jtry90N70678(); jres90N70678 := jr90takeExc();
         IF jres90N70678 # NIL THEN
             jexc90N70678 := jr90excObj(jres90N70678);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m90sendStoreCreatedEmails9009090p90rT*(
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N71176;
 BEGIN
-        jtbrk90N71176 := FALSE; jtcont90N71176 := FALSE;
+        jtbrk90N71176 := FALSE; jtcont90N71176 := FALSE; jres90N71176 := NIL;
         jtry90N71176(); jres90N71176 := jr90takeExc();
         IF jres90N71176 # NIL THEN
             jexc90N71176 := jr90excObj(jres90N71176);
@@ -242,7 +242,7 @@ PROCEDURE (VAR this: StoreFrontsTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := StoreFrontsTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N71674;
 BEGIN
-        jtbrk90N71674 := FALSE; jtcont90N71674 := FALSE;
+        jtbrk90N71674 := FALSE; jtcont90N71674 := FALSE; jres90N71674 := NIL;
         jtry90N71674(); jres90N71674 := jr90takeExc();
         IF jres90N71674 # NIL THEN
             jexc90N71674 := jr90excObj(jres90N71674);

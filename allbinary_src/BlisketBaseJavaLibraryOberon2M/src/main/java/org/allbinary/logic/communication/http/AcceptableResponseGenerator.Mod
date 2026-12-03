@@ -104,7 +104,7 @@ PROCEDURE (VAR this: AcceptableResponseGeneratorDesc) m90get9019090pO90rT*(l90ht
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68500 := FALSE; jtcont90N68500 := FALSE;
+        jtbrk90N68500 := FALSE; jtcont90N68500 := FALSE; jres90N68500 := NIL;
         jtry90N68500(); jres90N68500 := jr90takeExc();
         IF jres90N68500 # NIL THEN
             jexc90N68500 := jr90excObj(jres90N68500);

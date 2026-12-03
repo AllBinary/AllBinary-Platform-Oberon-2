@@ -73,7 +73,7 @@ PROCEDURE HardwareFactory9090s90getInstance9019090pO*(l90os: Object): Object;
 BEGIN
     HardwareFactory9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68440 := FALSE; jtcont90N68440 := FALSE;
+        jtbrk90N68440 := FALSE; jtcont90N68440 := FALSE; jres90N68440 := NIL;
         jtry90N68440(); jres90N68440 := jr90takeExc();
         IF jres90N68440 # NIL THEN
             jexc90N68440 := jr90excObj(jres90N68440);

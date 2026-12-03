@@ -61,7 +61,7 @@ PROCEDURE (VAR this: LazyProgressCanvasDesc) m90end9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N80256;
 BEGIN
-        jtbrk90N80256 := FALSE; jtcont90N80256 := FALSE;
+        jtbrk90N80256 := FALSE; jtcont90N80256 := FALSE; jres90N80256 := NIL;
         jtry90N80256(); jres90N80256 := jr90takeExc();
         IF jres90N80256 # NIL THEN
             jexc90N80256 := jr90excObj(jres90N80256);

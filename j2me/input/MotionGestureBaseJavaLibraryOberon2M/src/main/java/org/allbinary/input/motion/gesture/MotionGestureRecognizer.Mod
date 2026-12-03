@@ -69,7 +69,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90movedMotionGesturesHandler := l90motionGesturesHandler;
         l90scrolledMotionGesturesHandler := l90motionGesturesHandler;
-        jtbrk90N70350 := FALSE; jtcont90N70350 := FALSE;
+        jtbrk90N70350 := FALSE; jtcont90N70350 := FALSE; jres90N70350 := NIL;
         jtry90N70350(); jres90N70350 := jr90takeExc();
         IF jres90N70350 # NIL THEN
             jexc90N70350 := jr90excObj(jres90N70350);

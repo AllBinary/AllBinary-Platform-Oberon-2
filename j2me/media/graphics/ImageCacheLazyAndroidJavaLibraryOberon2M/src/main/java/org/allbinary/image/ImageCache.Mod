@@ -113,7 +113,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         IF (l90image = NullImage9090sget90NULL90IMAGE()) THEN
             l90inputStream := NIL;
-            jtbrk90N773997 := FALSE; jtcont90N773997 := FALSE;
+            jtbrk90N773997 := FALSE; jtcont90N773997 := FALSE; jres90N773997 := NIL;
             jtry90N773997(); jres90N773997 := jr90takeExc();
             IF jres90N773997 # NIL THEN
                 jexc90N773997 := jr90excObj(jres90N773997);

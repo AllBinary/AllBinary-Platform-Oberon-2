@@ -65,7 +65,7 @@ PROCEDURE (VAR this: CategoryEntityFactoryDesc) m90getCategoryEntityInstance9009
             jretv := CategoryEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71466;
 BEGIN
-        jtbrk90N71466 := FALSE; jtcont90N71466 := FALSE;
+        jtbrk90N71466 := FALSE; jtcont90N71466 := FALSE; jres90N71466 := NIL;
         jtry90N71466(); jres90N71466 := jr90takeExc();
         IF jres90N71466 # NIL THEN
             jexc90N71466 := jr90excObj(jres90N71466);

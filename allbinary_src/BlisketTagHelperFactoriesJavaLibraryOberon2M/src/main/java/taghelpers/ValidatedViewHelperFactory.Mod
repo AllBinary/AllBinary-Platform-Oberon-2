@@ -52,7 +52,7 @@ PROCEDURE (VAR this: ValidatedViewHelperFactoryDesc) m90getInstance9029090pOO90r
             jretv := ValidationViewHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699677;
 BEGIN
-        jtbrk90N699677 := FALSE; jtcont90N699677 := FALSE;
+        jtbrk90N699677 := FALSE; jtcont90N699677 := FALSE; jres90N699677 := NIL;
         jtry90N699677(); jres90N699677 := jr90takeExc();
         IF jres90N699677 # NIL THEN
             jexc90N699677 := jr90excObj(jres90N699677);

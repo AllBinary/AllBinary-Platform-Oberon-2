@@ -52,7 +52,7 @@ PROCEDURE (VAR this: AdminConfigurationRequestHelperFactoryDesc) m90getInstance9
             jretv := AdminConfigurationRequestHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699071;
 BEGIN
-        jtbrk90N699071 := FALSE; jtcont90N699071 := FALSE;
+        jtbrk90N699071 := FALSE; jtcont90N699071 := FALSE; jres90N699071 := NIL;
         jtry90N699071(); jres90N699071 := jr90takeExc();
         IF jres90N699071 # NIL THEN
             jexc90N699071 := jr90excObj(jres90N699071);

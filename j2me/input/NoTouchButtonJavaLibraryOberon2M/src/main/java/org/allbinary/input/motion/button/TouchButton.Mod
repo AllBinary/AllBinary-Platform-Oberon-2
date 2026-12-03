@@ -97,7 +97,7 @@ PROCEDURE (VAR this: TouchButtonDesc) m90updateRectangle9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N707995;
 BEGIN
-        jtbrk90N707995 := FALSE; jtcont90N707995 := FALSE;
+        jtbrk90N707995 := FALSE; jtcont90N707995 := FALSE; jres90N707995 := NIL;
         jtry90N707995(); jres90N707995 := jr90takeExc();
         IF jres90N707995 # NIL THEN
             jexc90N707995 := jr90excObj(jres90N707995);

@@ -145,7 +145,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N77441 := FALSE; jtcont90N77441 := FALSE;
+            jtbrk90N77441 := FALSE; jtcont90N77441 := FALSE; jres90N77441 := NIL;
             jtry90N77441(); jres90N77441 := jr90takeExc();
             IF jres90N77441 # NIL THEN
                 jexc90N77441 := jr90excObj(jres90N77441);

@@ -140,7 +140,7 @@ PROCEDURE (VAR this: StaticPathGeneratorDesc) m90createList9049090pOOOI90rO*(l90
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N72372 := FALSE; jtcont90N72372 := FALSE;
+        jtbrk90N72372 := FALSE; jtcont90N72372 := FALSE; jres90N72372 := NIL;
         jtry90N72372(); jres90N72372 := jr90takeExc();
         IF jres90N72372 # NIL THEN
             jexc90N72372 := jr90excObj(jres90N72372);

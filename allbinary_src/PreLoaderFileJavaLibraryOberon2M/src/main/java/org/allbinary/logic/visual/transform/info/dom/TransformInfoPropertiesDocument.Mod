@@ -57,13 +57,13 @@ PROCEDURE (VAR this: TransformInfoPropertiesDocumentDesc) m90toTransformInfoProp
     l90index: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N73318: Object;
-    jexc90N73318: Object;
-    jtbrk90N73318: BOOLEAN;
-    jtcont90N73318: BOOLEAN;
+    jres90N73443: Object;
+    jexc90N73443: Object;
+    jtbrk90N73443: BOOLEAN;
+    jtcont90N73443: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N73318();
+  PROCEDURE jtry90N73443();
   BEGIN
             l90transformInfoPropertiesHashMap := jm90createHashMap9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
             IF jr90exc # NIL THEN RETURN END;
@@ -95,15 +95,15 @@ PROCEDURE (VAR this: TransformInfoPropertiesDocumentDesc) m90toTransformInfoProp
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90transformInfoPropertiesHashMap; jret := TRUE; RETURN;
-  END jtry90N73318;
+  END jtry90N73443;
 BEGIN
-        jtbrk90N73318 := FALSE; jtcont90N73318 := FALSE;
-        jtry90N73318(); jres90N73318 := jr90takeExc();
-        IF jres90N73318 # NIL THEN
-            jexc90N73318 := jr90excObj(jres90N73318);
+        jtbrk90N73443 := FALSE; jtcont90N73443 := FALSE; jres90N73443 := NIL;
+        jtry90N73443(); jres90N73443 := jr90takeExc();
+        IF jres90N73443 # NIL THEN
+            jexc90N73443 := jr90excObj(jres90N73443);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N73318) THEN
-                l90e := jexc90N73318;
+            IF jisa90Exception(jexc90N73443) THEN
+                l90e := jexc90N73443;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90VIEWERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -113,7 +113,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N73318);
+                jr90throw(jres90N73443);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

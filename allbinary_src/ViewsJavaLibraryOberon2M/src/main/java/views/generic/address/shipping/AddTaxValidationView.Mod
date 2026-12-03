@@ -95,7 +95,7 @@ PROCEDURE (VAR this: AddTaxValidationViewDesc) m90isValid9009090p90rO*(): Object
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N77033;
 BEGIN
-        jtbrk90N77033 := FALSE; jtcont90N77033 := FALSE;
+        jtbrk90N77033 := FALSE; jtcont90N77033 := FALSE; jres90N77033 := NIL;
         jtry90N77033(); jres90N77033 := jr90takeExc();
         IF jres90N77033 # NIL THEN
             jexc90N77033 := jr90excObj(jres90N77033);
@@ -175,7 +175,7 @@ PROCEDURE (VAR this: AddTaxValidationViewDesc) m90validationInfo9009090p90rT*():
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N78023;
 BEGIN
-        jtbrk90N78023 := FALSE; jtcont90N78023 := FALSE;
+        jtbrk90N78023 := FALSE; jtcont90N78023 := FALSE; jres90N78023 := NIL;
         jtry90N78023(); jres90N78023 := jr90takeExc();
         IF jres90N78023 # NIL THEN
             jexc90N78023 := jr90excObj(jres90N78023);

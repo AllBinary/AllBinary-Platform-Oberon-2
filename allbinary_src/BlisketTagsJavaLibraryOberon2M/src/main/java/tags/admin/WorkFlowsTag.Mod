@@ -101,7 +101,7 @@ PROCEDURE (VAR this: WorkFlowsTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N67702;
 BEGIN
-        jtbrk90N67702 := FALSE; jtcont90N67702 := FALSE;
+        jtbrk90N67702 := FALSE; jtcont90N67702 := FALSE; jres90N67702 := NIL;
         jtry90N67702(); jres90N67702 := jr90takeExc();
         IF jres90N67702 # NIL THEN
             jexc90N67702 := jr90excObj(jres90N67702);

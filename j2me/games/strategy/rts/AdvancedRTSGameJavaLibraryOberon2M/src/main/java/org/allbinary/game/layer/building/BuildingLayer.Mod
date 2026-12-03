@@ -130,7 +130,7 @@ PROCEDURE (VAR this: BuildingLayerDesc) m90onMovement9019090pO90rV*(l90trackingE
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N899223;
 BEGIN
-        jtbrk90N899223 := FALSE; jtcont90N899223 := FALSE;
+        jtbrk90N899223 := FALSE; jtcont90N899223 := FALSE; jres90N899223 := NIL;
         jtry90N899223(); jres90N899223 := jr90takeExc();
         IF jres90N899223 # NIL THEN
             jexc90N899223 := jr90excObj(jres90N899223);

@@ -71,7 +71,7 @@ PROCEDURE (VAR this: UserTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := UserTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N679976;
 BEGIN
-        jtbrk90N679976 := FALSE; jtcont90N679976 := FALSE;
+        jtbrk90N679976 := FALSE; jtcont90N679976 := FALSE; jres90N679976 := NIL;
         jtry90N679976(); jres90N679976 := jr90takeExc();
         IF jres90N679976 # NIL THEN
             jexc90N679976 := jr90excObj(jres90N679976);

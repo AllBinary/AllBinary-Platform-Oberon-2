@@ -120,7 +120,7 @@ BEGIN
         IF jm90startsWith9019090hT9090cString(l90resource, Manager9090sget90TONE90DEVICE90LOCATOR()) THEN
             RETURN AllBinaryMediaManager9090s90createPlayerFromInputStream9029090hOT(ByteArrayInputStream9090new9019090hAB(jgetf90NULL90BYTE90ARRAY9090cNullUtil(NullUtil9090s90getInstance9009090h())), jm90getName9009090h9090cAudioContentTypeData(jgetf90MIME90AUDIO90TONE9090cAudioContentTypeDataFactory(AudioContentTypeDataFactory9090s90getInstance9009090h())));
         ELSIF jm90isFeature9019090hO9090cFeatures(Features9090s90getInstance9009090h(), jgetf90SOUND9090cGameFeatureFactory(GameFeatureFactory9090s90getInstance9009090h())) THEN
-            jtbrk90N78355 := FALSE; jtcont90N78355 := FALSE;
+            jtbrk90N78355 := FALSE; jtcont90N78355 := FALSE; jres90N78355 := NIL;
             jtry90N78355(); jres90N78355 := jr90takeExc();
             IF jres90N78355 # NIL THEN
                 jexc90N78355 := jr90excObj(jres90N78355);

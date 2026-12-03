@@ -114,7 +114,7 @@ PROCEDURE (VAR this: GuiLogDesc) m90put9049090pTOTO90rT*(l90specialMessage: Obje
             jretv := l90data; jret := TRUE; RETURN;
   END jtry90N699086;
 BEGIN
-        jtbrk90N699086 := FALSE; jtcont90N699086 := FALSE;
+        jtbrk90N699086 := FALSE; jtcont90N699086 := FALSE; jres90N699086 := NIL;
         jtry90N699086(); jres90N699086 := jr90takeExc();
         IF jres90N699086 # NIL THEN
             jexc90N699086 := jr90excObj(jres90N699086);
@@ -159,7 +159,7 @@ PROCEDURE (VAR this: GuiLogDesc) m90put9049090pTTTO90rT*(l90specialMessage: Obje
             jretv := l90data; jret := TRUE; RETURN;
   END jtry90N699605;
 BEGIN
-        jtbrk90N699605 := FALSE; jtcont90N699605 := FALSE;
+        jtbrk90N699605 := FALSE; jtcont90N699605 := FALSE; jres90N699605 := NIL;
         jtry90N699605(); jres90N699605 := jr90takeExc();
         IF jres90N699605 # NIL THEN
             jexc90N699605 := jr90excObj(jres90N699605);

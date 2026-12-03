@@ -122,7 +122,7 @@ PROCEDURE (VAR this: CustomUriTransformViewDesc) m90view9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N738699;
 BEGIN
-        jtbrk90N738699 := FALSE; jtcont90N738699 := FALSE;
+        jtbrk90N738699 := FALSE; jtcont90N738699 := FALSE; jres90N738699 := NIL;
         jtry90N738699(); jres90N738699 := jr90takeExc();
         IF jres90N738699 # NIL THEN
             jexc90N738699 := jr90excObj(jres90N738699);

@@ -84,7 +84,7 @@ PROCEDURE (VAR this: PaymentGatewayViewDesc) m90toXmlNode9019090pO90rO*(l90docum
             jretv := l90paymentGatewayNode; jret := TRUE; RETURN;
   END jtry90N72714;
 BEGIN
-        jtbrk90N72714 := FALSE; jtcont90N72714 := FALSE;
+        jtbrk90N72714 := FALSE; jtcont90N72714 := FALSE; jres90N72714 := NIL;
         jtry90N72714(); jres90N72714 := jr90takeExc();
         IF jres90N72714 # NIL THEN
             jexc90N72714 := jr90excObj(jres90N72714);

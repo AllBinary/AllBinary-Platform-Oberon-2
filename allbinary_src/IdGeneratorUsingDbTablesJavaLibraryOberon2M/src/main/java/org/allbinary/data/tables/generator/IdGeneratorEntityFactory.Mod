@@ -53,7 +53,7 @@ PROCEDURE IdGeneratorEntityFactory9090s90getInstance9009090p*(): Object;
 BEGIN
     IdGeneratorEntityFactory9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70827 := FALSE; jtcont90N70827 := FALSE;
+        jtbrk90N70827 := FALSE; jtcont90N70827 := FALSE; jres90N70827 := NIL;
         jtry90N70827(); jres90N70827 := jr90takeExc();
         IF jres90N70827 # NIL THEN
             jexc90N70827 := jr90excObj(jres90N70827);

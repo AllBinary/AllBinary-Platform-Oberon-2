@@ -93,7 +93,7 @@ PROCEDURE (VAR this: ShippingHelperDesc) m90setShippingType9009090p90rT*(): Obje
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N719907;
 BEGIN
-        jtbrk90N719907 := FALSE; jtcont90N719907 := FALSE;
+        jtbrk90N719907 := FALSE; jtcont90N719907 := FALSE; jres90N719907 := NIL;
         jtry90N719907(); jres90N719907 := jr90takeExc();
         IF jres90N719907 # NIL THEN
             jexc90N719907 := jr90excObj(jres90N719907);

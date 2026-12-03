@@ -139,7 +139,7 @@ PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90getPathsList9039090pOOO90r
             jretv := jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h()); jret := TRUE; RETURN;
   END jtry90N82700;
 BEGIN
-        jtbrk90N82700 := FALSE; jtcont90N82700 := FALSE;
+        jtbrk90N82700 := FALSE; jtcont90N82700 := FALSE; jres90N82700 := NIL;
         jtry90N82700(); jres90N82700 := jr90takeExc();
         IF jres90N82700 # NIL THEN
             jexc90N82700 := jr90excObj(jres90N82700);

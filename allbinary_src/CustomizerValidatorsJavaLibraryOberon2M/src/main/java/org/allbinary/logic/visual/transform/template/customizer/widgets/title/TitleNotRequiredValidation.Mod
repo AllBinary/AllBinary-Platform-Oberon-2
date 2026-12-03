@@ -55,23 +55,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TitleNotRequiredValidation9090new9019090pO;
-PROCEDURE TitleNotRequiredValidation9090init9019090pO*(this: TitleNotRequiredValidation; l90hashMap: Object);
+PROCEDURE TitleNotRequiredValidation9090init90b9019090pO*(this: TitleNotRequiredValidation; l90hashMap: Object);
 BEGIN
         TitleView9090init9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
         TitleNotRequiredValidation9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-END TitleNotRequiredValidation9090init9019090pO;
-PROCEDURE TitleNotRequiredValidation9090new9019090pO*(l90hashMap: Object): Object;
+END TitleNotRequiredValidation9090init90b9019090pO;
+PROCEDURE TitleNotRequiredValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: TitleNotRequiredValidation;
 BEGIN
     TitleNotRequiredValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TitleNotRequiredValidation9090init9019090pO(this, l90hashMap);
+    TitleNotRequiredValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TitleNotRequiredValidation9090new9019090pO;
+END TitleNotRequiredValidation9090new90b9019090pO;
 PROCEDURE (VAR this: TitleNotRequiredValidationDesc) m90isValid9009090p90rO*(): Object;
   VAR
     l90valid: Object;
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: TitleNotRequiredValidationDesc) m90isValid9009090p90rO*(): 
             jretv := l90valid; jret := TRUE; RETURN;
   END jtry90N71472;
 BEGIN
-        jtbrk90N71472 := FALSE; jtcont90N71472 := FALSE;
+        jtbrk90N71472 := FALSE; jtcont90N71472 := FALSE; jres90N71472 := NIL;
         jtry90N71472(); jres90N71472 := jr90takeExc();
         IF jres90N71472 # NIL THEN
             jexc90N71472 := jr90excObj(jres90N71472);
@@ -154,7 +154,7 @@ PROCEDURE (VAR this: TitleNotRequiredValidationDesc) m90validationInfo9009090p90
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N722699;
 BEGIN
-        jtbrk90N722699 := FALSE; jtcont90N722699 := FALSE;
+        jtbrk90N722699 := FALSE; jtcont90N722699 := FALSE; jres90N722699 := NIL;
         jtry90N722699(); jres90N722699 := jr90takeExc();
         IF jres90N722699 # NIL THEN
             jexc90N722699 := jr90excObj(jres90N722699);

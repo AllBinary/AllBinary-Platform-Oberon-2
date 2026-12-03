@@ -64,7 +64,7 @@ PROCEDURE (VAR this: HardwareFactoryDesc) m90getInstance9019090pO90rO*(l90os: Ob
             jretv := this.f90SINGLETON; jret := TRUE; RETURN;
   END jtry90N67171;
 BEGIN
-        jtbrk90N67171 := FALSE; jtcont90N67171 := FALSE;
+        jtbrk90N67171 := FALSE; jtcont90N67171 := FALSE; jres90N67171 := NIL;
         jtry90N67171(); jres90N67171 := jr90takeExc();
         IF jres90N67171 # NIL THEN
             jexc90N67171 := jr90excObj(jres90N67171);

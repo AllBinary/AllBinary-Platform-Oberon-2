@@ -255,7 +255,7 @@ PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90processInput901909
             END;
   END jtry90N9939961;
 BEGIN
-        jtbrk90N9939961 := FALSE; jtcont90N9939961 := FALSE;
+        jtbrk90N9939961 := FALSE; jtcont90N9939961 := FALSE; jres90N9939961 := NIL;
         jtry90N9939961(); jres90N9939961 := jr90takeExc();
         IF jres90N9939961 # NIL THEN
             jexc90N9939961 := jr90excObj(jres90N9939961);

@@ -75,7 +75,7 @@ PROCEDURE (VAR this: AbeClientInformationDesc) m90init9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699277;
 BEGIN
-        jtbrk90N699277 := FALSE; jtcont90N699277 := FALSE;
+        jtbrk90N699277 := FALSE; jtcont90N699277 := FALSE; jres90N699277 := NIL;
         jtry90N699277(); jres90N699277 := jr90takeExc();
         IF jres90N699277 # NIL THEN
             jexc90N699277 := jr90excObj(jres90N699277);

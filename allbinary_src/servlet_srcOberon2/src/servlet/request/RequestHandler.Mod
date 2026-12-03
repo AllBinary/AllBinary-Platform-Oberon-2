@@ -74,7 +74,7 @@ PROCEDURE (VAR this: RequestHandlerDesc) m90processRequest9029090pOO90rV*(l90req
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68622;
 BEGIN
-        jtbrk90N68622 := FALSE; jtcont90N68622 := FALSE;
+        jtbrk90N68622 := FALSE; jtcont90N68622 := FALSE; jres90N68622 := NIL;
         jtry90N68622(); jres90N68622 := jr90takeExc();
         IF jres90N68622 # NIL THEN
             jexc90N68622 := jr90excObj(jres90N68622);

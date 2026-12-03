@@ -802,7 +802,7 @@ PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyT
 BEGIN
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N995173 := FALSE; jtcont90N995173 := FALSE;
+            jtbrk90N995173 := FALSE; jtcont90N995173 := FALSE; jres90N995173 := NIL;
             jtry90N995173(); jres90N995173 := jr90takeExc();
             IF jres90N995173 # NIL THEN
                 jexc90N995173 := jr90excObj(jres90N995173);

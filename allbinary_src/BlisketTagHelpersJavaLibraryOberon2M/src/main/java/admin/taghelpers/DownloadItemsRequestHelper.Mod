@@ -79,7 +79,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperDesc) m90insert9009090p90rT*(): O
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N72476;
 BEGIN
-        jtbrk90N72476 := FALSE; jtcont90N72476 := FALSE;
+        jtbrk90N72476 := FALSE; jtcont90N72476 := FALSE; jres90N72476 := NIL;
         jtry90N72476(); jres90N72476 := jr90takeExc();
         IF jres90N72476 # NIL THEN
             jexc90N72476 := jr90excObj(jres90N72476);
@@ -128,7 +128,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperDesc) m90delete9009090p90rT*(): O
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N73018;
 BEGIN
-        jtbrk90N73018 := FALSE; jtcont90N73018 := FALSE;
+        jtbrk90N73018 := FALSE; jtcont90N73018 := FALSE; jres90N73018 := NIL;
         jtry90N73018(); jres90N73018 := jr90takeExc();
         IF jres90N73018 # NIL THEN
             jexc90N73018 := jr90excObj(jres90N73018);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: DownloadItemsRequestHelperDesc) m90update9009090p90rT*(): O
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N734599;
 BEGIN
-        jtbrk90N734599 := FALSE; jtcont90N734599 := FALSE;
+        jtbrk90N734599 := FALSE; jtcont90N734599 := FALSE; jres90N734599 := NIL;
         jtry90N734599(); jres90N734599 := jr90takeExc();
         IF jres90N734599 # NIL THEN
             jexc90N734599 := jr90excObj(jres90N734599);

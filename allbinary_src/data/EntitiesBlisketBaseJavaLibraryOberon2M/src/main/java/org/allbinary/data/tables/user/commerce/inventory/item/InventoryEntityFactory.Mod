@@ -65,7 +65,7 @@ PROCEDURE (VAR this: InventoryEntityFactoryDesc) m90getInventoryEntityInstance90
             jretv := InventoryEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N72071;
 BEGIN
-        jtbrk90N72071 := FALSE; jtcont90N72071 := FALSE;
+        jtbrk90N72071 := FALSE; jtcont90N72071 := FALSE; jres90N72071 := NIL;
         jtry90N72071(); jres90N72071 := jr90takeExc();
         IF jres90N72071 # NIL THEN
             jexc90N72071 := jr90excObj(jres90N72071);

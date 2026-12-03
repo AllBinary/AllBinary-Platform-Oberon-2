@@ -114,7 +114,7 @@ PROCEDURE (VAR this: MakeToastDesc) m90run9009090p90rV*();
 BEGIN
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N68113 := FALSE; jtcont90N68113 := FALSE;
+            jtbrk90N68113 := FALSE; jtcont90N68113 := FALSE; jres90N68113 := NIL;
             jtry90N68113(); jres90N68113 := jr90takeExc();
             IF jres90N68113 # NIL THEN
                 jexc90N68113 := jr90excObj(jres90N68113);

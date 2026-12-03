@@ -65,7 +65,7 @@ PROCEDURE (VAR this: DownloadItemsEntityFactoryDesc) m90getDownloadItemsEntityIn
             jretv := DownloadItemsEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71658;
 BEGIN
-        jtbrk90N71658 := FALSE; jtcont90N71658 := FALSE;
+        jtbrk90N71658 := FALSE; jtcont90N71658 := FALSE; jres90N71658 := NIL;
         jtry90N71658(); jres90N71658 := jr90takeExc();
         IF jres90N71658 # NIL THEN
             jexc90N71658 := jr90excObj(jres90N71658);

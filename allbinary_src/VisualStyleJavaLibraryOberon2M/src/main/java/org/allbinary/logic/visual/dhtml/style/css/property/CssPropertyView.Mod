@@ -60,24 +60,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CssPropertyView9090new9019090pO;
-PROCEDURE CssPropertyView9090init9019090pO*(this: CssPropertyView; l90cssProperty: Object);
+PROCEDURE CssPropertyView9090init90b9019090pO*(this: CssPropertyView; l90cssProperty: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     CssPropertyView9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90cssProperty := l90cssProperty;
-END CssPropertyView9090init9019090pO;
-PROCEDURE CssPropertyView9090new9019090pO*(l90cssProperty: Object): Object;
+END CssPropertyView9090init90b9019090pO;
+PROCEDURE CssPropertyView9090new90b9019090pO*(l90cssProperty: Object): Object;
   VAR this: CssPropertyView;
 BEGIN
     CssPropertyView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CssPropertyView9090init9019090pO(this, l90cssProperty);
+    CssPropertyView9090init90b9019090pO(this, l90cssProperty);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CssPropertyView9090new9019090pO;
+END CssPropertyView9090new90b9019090pO;
 PROCEDURE (VAR this: CssPropertyViewDesc) m90getProperty9009090p90rO*(): Object;
 BEGIN
         RETURN this.f90cssProperty;

@@ -87,17 +87,17 @@ PROCEDURE (VAR this: LicenseClientAndServerTestDesc) m90test9009090p90rV*();
     l90abeLicenseInterface: Object;
     l90e: Object;
     l90index: INTEGER;
-    jres90N717998: Object;
-    jexc90N717998: Object;
-    jtbrk90N717998: BOOLEAN;
-    jtcont90N717998: BOOLEAN;
-    jres90N72154: Object;
-    jexc90N72154: Object;
-    jtbrk90N72154: BOOLEAN;
-    jtcont90N72154: BOOLEAN;
-  PROCEDURE ^ jtry90N717998();
-  PROCEDURE ^ jtry90N72154();
-  PROCEDURE jtry90N717998();
+    jres90N72282: Object;
+    jexc90N72282: Object;
+    jtbrk90N72282: BOOLEAN;
+    jtcont90N72282: BOOLEAN;
+    jres90N72638: Object;
+    jexc90N72638: Object;
+    jtbrk90N72638: BOOLEAN;
+    jtcont90N72638: BOOLEAN;
+  PROCEDURE ^ jtry90N72282();
+  PROCEDURE ^ jtry90N72638();
+  PROCEDURE jtry90N72282();
   BEGIN
             l90list := BasicArrayListD9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -118,19 +118,19 @@ PROCEDURE (VAR this: LicenseClientAndServerTestDesc) m90test9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
                 l90serverName := jcast90String(jm90get9019090hI9090cBasicArrayList(this.f90vector, l90index));
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N72154 := FALSE; jtcont90N72154 := FALSE;
-                jtry90N72154(); jres90N72154 := jr90takeExc();
-                IF jres90N72154 # NIL THEN
-                    jexc90N72154 := jr90excObj(jres90N72154);
+                jtbrk90N72638 := FALSE; jtcont90N72638 := FALSE; jres90N72638 := NIL;
+                jtry90N72638(); jres90N72638 := jr90takeExc();
+                IF jres90N72638 # NIL THEN
+                    jexc90N72638 := jr90excObj(jres90N72638);
                     IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N72154) THEN
-                        l90e := jexc90N72154;
+            IF jisa90Exception(jexc90N72638) THEN
+                        l90e := jexc90N72638;
                     jm90add9019090hT9090cBasicArrayList(l90list, l90serverName);
                     IF jr90exc # NIL THEN RETURN END;
                     jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Test Error: "), jm90toString9009090h9090cStringMaker(l90stringBuffer)), this.jself, jr90str("test"), l90e);
                     IF jr90exc # NIL THEN RETURN END;
             ELSE
-                        jr90throw(jres90N72154);
+                        jr90throw(jres90N72638);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;
@@ -140,8 +140,8 @@ PROCEDURE (VAR this: LicenseClientAndServerTestDesc) m90test9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90concat(jr90concat(jr90str("Total Servers Failed: "), jr90strI(jm90size9009090h9090cBasicArrayList(l90list))), jr90str(" Failed Servers: ")), jm90toString9009090h9090cBasicArrayList(l90list)), this.jself, jr90str("test"));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N717998;
-  PROCEDURE jtry90N72154();
+  END jtry90N72282;
+  PROCEDURE jtry90N72638();
   BEGIN
                     l90licenseInitInfo := LicenseInitInfo9090new9009090h();
                     IF jr90exc # NIL THEN RETURN END;
@@ -168,21 +168,21 @@ PROCEDURE (VAR this: LicenseClientAndServerTestDesc) m90test9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90delete9029090hII9090cStringMaker(l90stringBuffer, 0, jm90length9009090h9090cStringMaker(l90stringBuffer));
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72154;
+  END jtry90N72638;
 BEGIN
         l90stringBuffer := StringMaker9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N717998 := FALSE; jtcont90N717998 := FALSE;
-        jtry90N717998(); jres90N717998 := jr90takeExc();
-        IF jres90N717998 # NIL THEN
-            jexc90N717998 := jr90excObj(jres90N717998);
+        jtbrk90N72282 := FALSE; jtcont90N72282 := FALSE; jres90N72282 := NIL;
+        jtry90N72282(); jres90N72282 := jr90takeExc();
+        IF jres90N72282 # NIL THEN
+            jexc90N72282 := jr90excObj(jres90N72282);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N717998) THEN
-                l90e := jexc90N717998;
+            IF jisa90Exception(jexc90N72282) THEN
+                l90e := jexc90N72282;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Test Error: "), jm90toString9009090h9090cStringMaker(l90stringBuffer)), this.jself, jr90str("test"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N717998);
+                jr90throw(jres90N72282);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -193,33 +193,33 @@ PROCEDURE LicenseClientAndServerTest9090s90main9019090pAT*(l90args: JObjArray);
     l90licensingTest: Object;
     l90logUtil: Object;
     l90e: Object;
-    jres90N73076: Object;
-    jexc90N73076: Object;
-    jtbrk90N73076: BOOLEAN;
-    jtcont90N73076: BOOLEAN;
-  PROCEDURE jtry90N73076();
+    jres90N73560: Object;
+    jexc90N73560: Object;
+    jtbrk90N73560: BOOLEAN;
+    jtcont90N73560: BOOLEAN;
+  PROCEDURE jtry90N73560();
   BEGIN
             l90licensingTest := LicenseClientAndServerTest9090new9019090hAT(l90args);
             IF jr90exc # NIL THEN RETURN END;
             jm90test9009090h9090cLicenseClientAndServerTest(l90licensingTest);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73076;
+  END jtry90N73560;
 BEGIN
     LicenseClientAndServerTest9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73076 := FALSE; jtcont90N73076 := FALSE;
-        jtry90N73076(); jres90N73076 := jr90takeExc();
-        IF jres90N73076 # NIL THEN
-            jexc90N73076 := jr90excObj(jres90N73076);
+        jtbrk90N73560 := FALSE; jtcont90N73560 := FALSE; jres90N73560 := NIL;
+        jtry90N73560(); jres90N73560 := jr90takeExc();
+        IF jres90N73560 # NIL THEN
+            jexc90N73560 := jr90excObj(jres90N73560);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73076) THEN
-                l90e := jexc90N73076;
+            IF jisa90Exception(jexc90N73560) THEN
+                l90e := jexc90N73560;
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTTTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(CommonStrings9090s90getInstance9009090h()), jr90str("main()"), jr90str("main()"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73076);
+                jr90throw(jres90N73560);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

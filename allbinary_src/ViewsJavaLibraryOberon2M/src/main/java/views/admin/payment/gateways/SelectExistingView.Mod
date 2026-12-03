@@ -58,7 +58,7 @@ PROCEDURE (VAR this: SelectExistingViewDesc) m90view9009090p90rT*(): Object;
             jretv := jm90view9009090h9090cPaymentGatewaysView(PaymentGatewaysView9090new9029090hOO(SelectExistingView9090u90getTransformInfoInterface9009090h(this.jself), l90existingGateways)); jret := TRUE; RETURN;
   END jtry90N71312;
 BEGIN
-        jtbrk90N71312 := FALSE; jtcont90N71312 := FALSE;
+        jtbrk90N71312 := FALSE; jtcont90N71312 := FALSE; jres90N71312 := NIL;
         jtry90N71312(); jres90N71312 := jr90takeExc();
         IF jres90N71312 # NIL THEN
             jexc90N71312 := jr90excObj(jres90N71312);

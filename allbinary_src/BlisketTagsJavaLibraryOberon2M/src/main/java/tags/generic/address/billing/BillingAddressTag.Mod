@@ -94,7 +94,7 @@ PROCEDURE (VAR this: BillingAddressTagDesc) m90doStartTag9009090p90rI*(): INTEGE
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N682996;
 BEGIN
-        jtbrk90N682996 := FALSE; jtcont90N682996 := FALSE;
+        jtbrk90N682996 := FALSE; jtcont90N682996 := FALSE; jres90N682996 := NIL;
         jtry90N682996(); jres90N682996 := jr90takeExc();
         IF jres90N682996 # NIL THEN
             jexc90N682996 := jr90excObj(jres90N682996);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: UpdateOrderHelperFactoryDesc) m90getInstance9029090pOO90rO*
             jretv := UpdateOrderHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699185;
 BEGIN
-        jtbrk90N699185 := FALSE; jtcont90N699185 := FALSE;
+        jtbrk90N699185 := FALSE; jtcont90N699185 := FALSE; jres90N699185 := NIL;
         jtry90N699185(); jres90N699185 := jr90takeExc();
         IF jres90N699185 # NIL THEN
             jexc90N699185 := jr90excObj(jres90N699185);

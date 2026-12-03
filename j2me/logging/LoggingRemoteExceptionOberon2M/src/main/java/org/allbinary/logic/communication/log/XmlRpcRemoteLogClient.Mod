@@ -47,13 +47,13 @@ PROCEDURE (VAR this: XmlRpcRemoteLogClientDesc) m90get9019090pO90rO*(l90anyType:
     l90hashtable: Object;
     l90result: Object;
     l90e: Object;
-    jres90N71815: Object;
-    jexc90N71815: Object;
-    jtbrk90N71815: BOOLEAN;
-    jtcont90N71815: BOOLEAN;
+    jres90N71844: Object;
+    jexc90N71844: Object;
+    jtbrk90N71844: BOOLEAN;
+    jtcont90N71844: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N71815();
+  PROCEDURE jtry90N71844();
   BEGIN
             l90param := BasicArrayListD9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -78,15 +78,15 @@ PROCEDURE (VAR this: XmlRpcRemoteLogClientDesc) m90get9019090pO90rO*(l90anyType:
             jm90println9019090hT9090cPrintStream(System9090sget90out(), jr90concat(jr90concat(jgetf90RESULT909090cCommonLabels(CommonLabels9090s90getInstance9009090h()), jgetf90NEW90LINE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jm90toString9009090h9090cObject(l90result)));
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90result; jret := TRUE; RETURN;
-  END jtry90N71815;
+  END jtry90N71844;
 BEGIN
-        jtbrk90N71815 := FALSE; jtcont90N71815 := FALSE;
-        jtry90N71815(); jres90N71815 := jr90takeExc();
-        IF jres90N71815 # NIL THEN
-            jexc90N71815 := jr90excObj(jres90N71815);
+        jtbrk90N71844 := FALSE; jtcont90N71844 := FALSE; jres90N71844 := NIL;
+        jtry90N71844(); jres90N71844 := jr90takeExc();
+        IF jres90N71844 # NIL THEN
+            jexc90N71844 := jr90excObj(jres90N71844);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90IOException(jexc90N71815) THEN
-                l90e := jexc90N71815;
+            IF jisa90IOException(jexc90N71844) THEN
+                l90e := jexc90N71844;
             jm90println9019090hT9090cPrintStream(System9090sget90out(), jr90str("IOException Trying Other Servers"));
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (~jm90startsWith9019090hU(jm90getMessage9009090h(l90e), XmlRpcRemoteLogClient9090uget90HOST90NOT90RESOLVED(this.jself))) THEN
@@ -96,14 +96,14 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            ELSIF jisa90XmlRpcException(jexc90N71815) THEN
-                l90e := jexc90N71815;
+            ELSIF jisa90XmlRpcException(jexc90N71844) THEN
+                l90e := jexc90N71844;
             RETURN XmlRpcRemoteLogClient9090u90tryAnother9019090hO(this.jself, l90anyType);
-            ELSIF jisa90Exception(jexc90N71815) THEN
-                l90e := jexc90N71815;
+            ELSIF jisa90Exception(jexc90N71844) THEN
+                l90e := jexc90N71844;
             RETURN XmlRpcRemoteLogClient9090u90tryAnother9019090hO(this.jself, l90anyType);
             ELSE
-                jr90throw(jres90N71815);
+                jr90throw(jres90N71844);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

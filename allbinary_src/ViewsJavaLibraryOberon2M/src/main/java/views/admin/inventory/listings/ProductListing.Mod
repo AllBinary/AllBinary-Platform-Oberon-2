@@ -270,13 +270,13 @@ PROCEDURE (VAR this: ProductListingDesc) m90generateAll9009090p90rT*(): Object;
     l90keywordData: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N849951: Object;
-    jexc90N849951: Object;
-    jtbrk90N849951: BOOLEAN;
-    jtcont90N849951: BOOLEAN;
+    jres90N85082: Object;
+    jexc90N85082: Object;
+    jtbrk90N85082: BOOLEAN;
+    jtcont90N85082: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N849951();
+  PROCEDURE jtry90N85082();
   BEGIN
             l90storeFront := jm90getStoreFront9009090h9090cSearchRequest(this.f90searchRequest);
             IF jr90exc # NIL THEN RETURN END;
@@ -349,19 +349,19 @@ PROCEDURE (VAR this: ProductListingDesc) m90generateAll9009090p90rT*(): Object;
             jm90append9019090hT9090cStringMaker(l90stringBuffer, this.f90INVENTORY);
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N849951;
+  END jtry90N85082;
 BEGIN
-        jtbrk90N849951 := FALSE; jtcont90N849951 := FALSE;
-        jtry90N849951(); jres90N849951 := jr90takeExc();
-        IF jres90N849951 # NIL THEN
-            jexc90N849951 := jr90excObj(jres90N849951);
+        jtbrk90N85082 := FALSE; jtcont90N85082 := FALSE; jres90N85082 := NIL;
+        jtry90N85082(); jres90N85082 := jr90takeExc();
+        IF jres90N85082 # NIL THEN
+            jexc90N85082 := jr90excObj(jres90N85082);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N849951) THEN
-                l90e := jexc90N849951;
+            IF jisa90Exception(jexc90N85082) THEN
+                l90e := jexc90N85082;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N849951);
+                jr90throw(jres90N85082);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -376,13 +376,13 @@ PROCEDURE (VAR this: ProductListingDesc) m90generateAll9019090pT90rT*(l90storeNa
     l90size: INTEGER;
     l90index: INTEGER;
     l90e: Object;
-    jres90N86510: Object;
-    jexc90N86510: Object;
-    jtbrk90N86510: BOOLEAN;
-    jtcont90N86510: BOOLEAN;
+    jres90N86641: Object;
+    jexc90N86641: Object;
+    jtbrk90N86641: BOOLEAN;
+    jtcont90N86641: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N86510();
+  PROCEDURE jtry90N86641();
   BEGIN
             l90stringBuffer := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -422,19 +422,19 @@ PROCEDURE (VAR this: ProductListingDesc) m90generateAll9019090pT90rT*(l90storeNa
             jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str("All Static Pages Generated<br/>"));
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
-  END jtry90N86510;
+  END jtry90N86641;
 BEGIN
-        jtbrk90N86510 := FALSE; jtcont90N86510 := FALSE;
-        jtry90N86510(); jres90N86510 := jr90takeExc();
-        IF jres90N86510 # NIL THEN
-            jexc90N86510 := jr90excObj(jres90N86510);
+        jtbrk90N86641 := FALSE; jtcont90N86641 := FALSE; jres90N86641 := NIL;
+        jtry90N86641(); jres90N86641 := jr90takeExc();
+        IF jres90N86641 # NIL THEN
+            jexc90N86641 := jr90excObj(jres90N86641);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N86510) THEN
-                l90e := jexc90N86510;
+            IF jisa90Exception(jexc90N86641) THEN
+                l90e := jexc90N86641;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N86510);
+                jr90throw(jres90N86641);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

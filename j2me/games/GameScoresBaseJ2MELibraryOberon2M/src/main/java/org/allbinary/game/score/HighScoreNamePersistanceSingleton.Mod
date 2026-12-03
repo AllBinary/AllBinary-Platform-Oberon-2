@@ -103,11 +103,11 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90delete9039090pOOI
   VAR
     l90recordStore: Object;
     l90e: Object;
-    jres90N73630: Object;
-    jexc90N73630: Object;
-    jtbrk90N73630: BOOLEAN;
-    jtcont90N73630: BOOLEAN;
-  PROCEDURE jtry90N73630();
+    jres90N73642: Object;
+    jexc90N73642: Object;
+    jtbrk90N73642: BOOLEAN;
+    jtcont90N73642: BOOLEAN;
+  PROCEDURE jtry90N73642();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Deleting: ")), l90deleteId)), this.jself, jgetf90delete9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -115,17 +115,17 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90delete9039090pOOI
             IF jr90exc # NIL THEN RETURN END;
             jm90deleteRecord9019090hI9090cRecordStore(l90recordStore, l90deleteId);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73630;
+  END jtry90N73642;
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73630 := FALSE; jtcont90N73630 := FALSE;
-        jtry90N73630(); jres90N73630 := jr90takeExc();
-        IF jres90N73630 # NIL THEN
-            jexc90N73630 := jr90excObj(jres90N73630);
+        jtbrk90N73642 := FALSE; jtcont90N73642 := FALSE; jres90N73642 := NIL;
+        jtry90N73642(); jres90N73642 := jr90takeExc();
+        IF jres90N73642 # NIL THEN
+            jexc90N73642 := jr90excObj(jres90N73642);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73630) THEN
-                l90e := jexc90N73630;
+            IF jisa90Exception(jexc90N73642) THEN
+                l90e := jexc90N73642;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
@@ -136,7 +136,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N73630);
+                jr90throw(jres90N73642);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -165,17 +165,17 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90load9029090pOO90r
     l90byteArrayInputStream: Object;
     l90inputStream: Object;
     l90id: INTEGER;
-    jres90N74177: Object;
-    jexc90N74177: Object;
-    jtbrk90N74177: BOOLEAN;
-    jtcont90N74177: BOOLEAN;
-    jres90N74185: Object;
-    jexc90N74185: Object;
-    jtbrk90N74185: BOOLEAN;
-    jtcont90N74185: BOOLEAN;
-  PROCEDURE ^ jtry90N74177();
-  PROCEDURE ^ jtry90N74185();
-  PROCEDURE jtry90N74177();
+    jres90N741899: Object;
+    jexc90N741899: Object;
+    jtbrk90N741899: BOOLEAN;
+    jtcont90N741899: BOOLEAN;
+    jres90N741997: Object;
+    jexc90N741997: Object;
+    jtbrk90N741997: BOOLEAN;
+    jtcont90N741997: BOOLEAN;
+  PROCEDURE ^ jtry90N741899();
+  PROCEDURE ^ jtry90N741997();
+  PROCEDURE jtry90N741899();
   BEGIN
             IF (this.f90name = jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h())) THEN
                 l90LOADING90ID := jr90str("Loading id: ");
@@ -213,8 +213,8 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90load9029090pOO90r
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74177;
-  PROCEDURE jtry90N74185();
+  END jtry90N741899;
+  PROCEDURE jtry90N741997();
   BEGIN
                 IF (l90recordStore # NIL) THEN
                     PreLogUtil9090s90put9039090hTOT(jr90str("Closing RecordStore"), this.jself, jgetf90LOAD9090cCommonStrings(this.f90commonStrings));
@@ -223,53 +223,53 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90load9029090pOO90r
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74185;
+  END jtry90N741997;
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N74177 := FALSE; jtcont90N74177 := FALSE;
-        jtry90N74177(); jres90N74177 := jr90takeExc();
-        IF jres90N74177 # NIL THEN
-            jexc90N74177 := jr90excObj(jres90N74177);
+        jtbrk90N741899 := FALSE; jtcont90N741899 := FALSE; jres90N741899 := NIL;
+        jtry90N741899(); jres90N741899 := jr90takeExc();
+        IF jres90N741899 # NIL THEN
+            jexc90N741899 := jr90excObj(jres90N741899);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N74177) THEN
-                l90e := jexc90N74177;
+            IF jisa90Exception(jexc90N741899) THEN
+                l90e := jexc90N741899;
             HighScoreNamePersistanceSingleton9090u90save9039090hOOT(this.jself, l90abeClientInformation, l90gameInfo, this.f90name);
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90EXCEPTION90LABEL9090cCommonStrings(this.f90commonStrings)), jm90getStackTrace9019090hU9090cExceptionUtil(ExceptionUtil9090s90getInstance9009090h(), l90e))), this.jself, jgetf90LOAD9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-            jtbrk90N74185 := FALSE; jtcont90N74185 := FALSE;
-            jtry90N74185(); jres90N74185 := jr90takeExc();
-            IF jres90N74185 # NIL THEN
-                jexc90N74185 := jr90excObj(jres90N74185);
+            jtbrk90N741997 := FALSE; jtcont90N741997 := FALSE; jres90N741997 := NIL;
+            jtry90N741997(); jres90N741997 := jr90takeExc();
+            IF jres90N741997 # NIL THEN
+                jexc90N741997 := jr90excObj(jres90N741997);
                 IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90RecordStoreException(jexc90N74185) THEN
-                    l90e := jexc90N74185;
+            IF jisa90RecordStoreException(jexc90N741997) THEN
+                    l90e := jexc90N741997;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90LOAD9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                    jr90throw(jres90N74185);
+                    jr90throw(jres90N741997);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
-                jr90throw(jres90N74177);
+                jr90throw(jres90N741899);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
         END;
-            jtbrk90N74185 := FALSE; jtcont90N74185 := FALSE;
-            jtry90N74185(); jres90N74185 := jr90takeExc();
-            IF jres90N74185 # NIL THEN
-                jexc90N74185 := jr90excObj(jres90N74185);
+            jtbrk90N741997 := FALSE; jtcont90N741997 := FALSE; jres90N741997 := NIL;
+            jtry90N741997(); jres90N741997 := jr90takeExc();
+            IF jres90N741997 # NIL THEN
+                jexc90N741997 := jr90excObj(jres90N741997);
                 IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90RecordStoreException(jexc90N74185) THEN
-                    l90e := jexc90N74185;
+            IF jisa90RecordStoreException(jexc90N741997) THEN
+                    l90e := jexc90N741997;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90LOAD9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                    jr90throw(jres90N74185);
+                    jr90throw(jres90N741997);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -284,17 +284,17 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90save9039090pOOT90
     l90byteArrayOutputStream: Object;
     l90outputStream: Object;
     l90savedGameBytes: JIntArray;
-    jres90N75586: Object;
-    jexc90N75586: Object;
-    jtbrk90N75586: BOOLEAN;
-    jtcont90N75586: BOOLEAN;
-    jres90N755994: Object;
-    jexc90N755994: Object;
-    jtbrk90N755994: BOOLEAN;
-    jtcont90N755994: BOOLEAN;
-  PROCEDURE ^ jtry90N75586();
-  PROCEDURE ^ jtry90N755994();
-  PROCEDURE jtry90N75586();
+    jres90N755998: Object;
+    jexc90N755998: Object;
+    jtbrk90N755998: BOOLEAN;
+    jtcont90N755998: BOOLEAN;
+    jres90N75606: Object;
+    jexc90N75606: Object;
+    jtbrk90N75606: BOOLEAN;
+    jtcont90N75606: BOOLEAN;
+  PROCEDURE ^ jtry90N755998();
+  PROCEDURE ^ jtry90N75606();
+  PROCEDURE jtry90N755998();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Saving: ")), l90name)), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -311,8 +311,8 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90save9039090pOOT90
             jm90addRecord9039090hABII9090cRecordStore(l90recordStore, l90savedGameBytes, 0, jr90alen(l90savedGameBytes));
             IF jr90exc # NIL THEN RETURN END;
             this.f90name := l90name;
-  END jtry90N75586;
-  PROCEDURE jtry90N755994();
+  END jtry90N755998;
+  PROCEDURE jtry90N75606();
   BEGIN
                 IF (l90recordStore # NIL) THEN
                     PreLogUtil9090s90put9039090hTOT(jr90str("Closing RecordStore"), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings));
@@ -321,51 +321,51 @@ PROCEDURE (VAR this: HighScoreNamePersistanceSingletonDesc) m90save9039090pOOT90
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N755994;
+  END jtry90N75606;
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75586 := FALSE; jtcont90N75586 := FALSE;
-        jtry90N75586(); jres90N75586 := jr90takeExc();
-        IF jres90N75586 # NIL THEN
-            jexc90N75586 := jr90excObj(jres90N75586);
+        jtbrk90N755998 := FALSE; jtcont90N755998 := FALSE; jres90N755998 := NIL;
+        jtry90N755998(); jres90N755998 := jr90takeExc();
+        IF jres90N755998 # NIL THEN
+            jexc90N755998 := jr90excObj(jres90N755998);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N75586) THEN
-                l90e := jexc90N75586;
+            IF jisa90Exception(jexc90N755998) THEN
+                l90e := jexc90N755998;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-            jtbrk90N755994 := FALSE; jtcont90N755994 := FALSE;
-            jtry90N755994(); jres90N755994 := jr90takeExc();
-            IF jres90N755994 # NIL THEN
-                jexc90N755994 := jr90excObj(jres90N755994);
+            jtbrk90N75606 := FALSE; jtcont90N75606 := FALSE; jres90N75606 := NIL;
+            jtry90N75606(); jres90N75606 := jr90takeExc();
+            IF jres90N75606 # NIL THEN
+                jexc90N75606 := jr90excObj(jres90N75606);
                 IF jr90exc # NIL THEN RETURN END;
-            IF jisa90RecordStoreException(jexc90N755994) THEN
-                    l90e := jexc90N755994;
+            IF jisa90RecordStoreException(jexc90N75606) THEN
+                    l90e := jexc90N75606;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                    jr90throw(jres90N755994);
+                    jr90throw(jres90N75606);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
             END;
-                jr90throw(jres90N75586);
+                jr90throw(jres90N755998);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
-            jtbrk90N755994 := FALSE; jtcont90N755994 := FALSE;
-            jtry90N755994(); jres90N755994 := jr90takeExc();
-            IF jres90N755994 # NIL THEN
-                jexc90N755994 := jr90excObj(jres90N755994);
+            jtbrk90N75606 := FALSE; jtcont90N75606 := FALSE; jres90N75606 := NIL;
+            jtry90N75606(); jres90N75606 := jr90takeExc();
+            IF jres90N75606 # NIL THEN
+                jexc90N75606 := jr90excObj(jres90N75606);
                 IF jr90exc # NIL THEN RETURN END;
-            IF jisa90RecordStoreException(jexc90N755994) THEN
-                    l90e := jexc90N755994;
+            IF jisa90RecordStoreException(jexc90N75606) THEN
+                    l90e := jexc90N75606;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                    jr90throw(jres90N755994);
+                    jr90throw(jres90N75606);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;

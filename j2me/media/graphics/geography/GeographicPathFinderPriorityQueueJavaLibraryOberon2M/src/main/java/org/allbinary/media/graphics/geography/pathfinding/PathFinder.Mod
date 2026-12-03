@@ -116,7 +116,7 @@ PROCEDURE (VAR this: PathFinderDesc) m90searchTotalPath9039090pOOI90rO*(l90start
             jretv := PathFinder9090u90search9029090hOO(this.jself, jcast90PathFindingNode(jm90get9019090hI9090cBasicArrayList(l90startPathFindingNodeList, 0)), jcast90PathFindingNode(jm90get9019090hI9090cBasicArrayList(l90endPathFindingNodeList, 0))); jret := TRUE; RETURN;
   END jtry90N744998;
 BEGIN
-        jtbrk90N744998 := FALSE; jtcont90N744998 := FALSE;
+        jtbrk90N744998 := FALSE; jtcont90N744998 := FALSE; jres90N744998 := NIL;
         jtry90N744998(); jres90N744998 := jr90takeExc();
         IF jres90N744998 # NIL THEN
             jexc90N744998 := jr90excObj(jres90N744998);

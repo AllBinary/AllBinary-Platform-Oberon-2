@@ -47,7 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AuthenticationRequestHelper9090new9029090pOO;
-PROCEDURE AuthenticationRequestHelper9090init9029090pOO*(this: AuthenticationRequestHelper; l90hashMap: Object; l90httpServletRequest: Object);
+PROCEDURE AuthenticationRequestHelper9090init90b9029090pOO*(this: AuthenticationRequestHelper; l90hashMap: Object; l90httpServletRequest: Object);
 BEGIN
     TagHelper9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -56,17 +56,17 @@ BEGIN
         this.f90weblisketSession := WeblisketSession9090new9029090hOO(l90hashMap, l90httpServletRequest);
         IF jr90exc # NIL THEN RETURN END;
         this.f90request := l90httpServletRequest;
-END AuthenticationRequestHelper9090init9029090pOO;
-PROCEDURE AuthenticationRequestHelper9090new9029090pOO*(l90hashMap: Object; l90httpServletRequest: Object): Object;
+END AuthenticationRequestHelper9090init90b9029090pOO;
+PROCEDURE AuthenticationRequestHelper9090new90b9029090pOO*(l90hashMap: Object; l90httpServletRequest: Object): Object;
   VAR this: AuthenticationRequestHelper;
 BEGIN
     AuthenticationRequestHelper9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    AuthenticationRequestHelper9090init9029090pOO(this, l90hashMap, l90httpServletRequest);
+    AuthenticationRequestHelper9090init90b9029090pOO(this, l90hashMap, l90httpServletRequest);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END AuthenticationRequestHelper9090new9029090pOO;
+END AuthenticationRequestHelper9090new90b9029090pOO;
 PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m90generateNewPassword9009090p90rT*(): Object;
   VAR
     l90startIndex: INTEGER;
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m90newPassword9009090p90rO
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N739943;
 BEGIN
-        jtbrk90N739943 := FALSE; jtcont90N739943 := FALSE;
+        jtbrk90N739943 := FALSE; jtcont90N739943 := FALSE; jres90N739943 := NIL;
         jtry90N739943(); jres90N739943 := jr90takeExc();
         IF jres90N739943 # NIL THEN
             jexc90N739943 := jr90excObj(jres90N739943);
@@ -255,7 +255,7 @@ PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m90changePassword9009090p9
             jretv := FALSE; jret := TRUE; RETURN;
   END jtry90N75111;
 BEGIN
-        jtbrk90N75111 := FALSE; jtcont90N75111 := FALSE;
+        jtbrk90N75111 := FALSE; jtcont90N75111 := FALSE; jres90N75111 := NIL;
         jtry90N75111(); jres90N75111 := jr90takeExc();
         IF jres90N75111 # NIL THEN
             jexc90N75111 := jr90excObj(jres90N75111);
@@ -348,7 +348,7 @@ PROCEDURE (VAR this: AuthenticationRequestHelperDesc) m90isRoleValid9039090pTTO9
             jretv := FALSE; jret := TRUE; RETURN;
   END jtry90N76713;
 BEGIN
-        jtbrk90N76713 := FALSE; jtcont90N76713 := FALSE;
+        jtbrk90N76713 := FALSE; jtcont90N76713 := FALSE; jres90N76713 := NIL;
         jtry90N76713(); jres90N76713 := jr90takeExc();
         IF jres90N76713 # NIL THEN
             jexc90N76713 := jr90excObj(jres90N76713);

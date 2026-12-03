@@ -142,7 +142,7 @@ PROCEDURE (VAR this: VectorExplosionGeneratorDesc) m90getInstanceStartFrame90490
             jretv := l90pointsBasicArrayList; jret := TRUE; RETURN;
   END jtry90N68285;
 BEGIN
-        jtbrk90N68285 := FALSE; jtcont90N68285 := FALSE;
+        jtbrk90N68285 := FALSE; jtcont90N68285 := FALSE; jres90N68285 := NIL;
         jtry90N68285(); jres90N68285 := jr90takeExc();
         IF jres90N68285 # NIL THEN
             jexc90N68285 := jr90excObj(jres90N68285);

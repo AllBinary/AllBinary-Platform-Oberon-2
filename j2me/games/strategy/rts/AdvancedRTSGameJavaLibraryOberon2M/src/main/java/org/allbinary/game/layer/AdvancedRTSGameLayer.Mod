@@ -352,7 +352,7 @@ PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90onDestroyed9019090pO90rV*(l90d
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N9999158;
 BEGIN
-        jtbrk90N9999158 := FALSE; jtcont90N9999158 := FALSE;
+        jtbrk90N9999158 := FALSE; jtcont90N9999158 := FALSE; jres90N9999158 := NIL;
         jtry90N9999158(); jres90N9999158 := jr90takeExc();
         IF jres90N9999158 # NIL THEN
             jexc90N9999158 := jr90excObj(jres90N9999158);

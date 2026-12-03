@@ -119,13 +119,13 @@ PROCEDURE (VAR this: GitProcessHelperDesc) m90isTracked9019090pO90rZ*(l90file: O
     l90parentFile: Object;
     l90process: Object;
     l90e: Object;
-    jres90N799171: Object;
-    jexc90N799171: Object;
-    jtbrk90N799171: BOOLEAN;
-    jtcont90N799171: BOOLEAN;
+    jres90N7992996: Object;
+    jexc90N7992996: Object;
+    jtbrk90N7992996: BOOLEAN;
+    jtcont90N7992996: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N799171();
+  PROCEDURE jtry90N7992996();
   BEGIN
             l90nativeFile := AbFileNativeUtil9090s90get9019090hO(l90file);
             IF jr90exc # NIL THEN RETURN END;
@@ -136,18 +136,18 @@ PROCEDURE (VAR this: GitProcessHelperDesc) m90isTracked9019090pO90rZ*(l90file: O
             jm90readAllBytes9009090h(jm90getInputStream9009090h9090cProcess(l90process));
             IF jr90exc # NIL THEN RETURN END;
             jretv := (jm90waitFor9009090h9090cProcess(l90process) = 0); jret := TRUE; RETURN;
-  END jtry90N799171;
+  END jtry90N7992996;
 BEGIN
-        jtbrk90N799171 := FALSE; jtcont90N799171 := FALSE;
-        jtry90N799171(); jres90N799171 := jr90takeExc();
-        IF jres90N799171 # NIL THEN
-            jexc90N799171 := jr90excObj(jres90N799171);
+        jtbrk90N7992996 := FALSE; jtcont90N7992996 := FALSE; jres90N7992996 := NIL;
+        jtry90N7992996(); jres90N7992996 := jr90takeExc();
+        IF jres90N7992996 # NIL THEN
+            jexc90N7992996 := jr90excObj(jres90N7992996);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N799171) THEN
-                l90e := jexc90N799171;
+            IF jisa90Exception(jexc90N7992996) THEN
+                l90e := jexc90N7992996;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N799171);
+                jr90throw(jres90N7992996);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;

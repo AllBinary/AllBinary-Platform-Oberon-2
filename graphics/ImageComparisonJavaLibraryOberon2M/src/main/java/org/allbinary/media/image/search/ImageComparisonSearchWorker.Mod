@@ -106,7 +106,7 @@ PROCEDURE (VAR this: ImageComparisonSearchWorkerDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N720991;
 BEGIN
-        jtbrk90N720991 := FALSE; jtcont90N720991 := FALSE;
+        jtbrk90N720991 := FALSE; jtcont90N720991 := FALSE; jres90N720991 := NIL;
         jtry90N720991(); jres90N720991 := jr90takeExc();
         IF jres90N720991 # NIL THEN
             jexc90N720991 := jr90excObj(jres90N720991);

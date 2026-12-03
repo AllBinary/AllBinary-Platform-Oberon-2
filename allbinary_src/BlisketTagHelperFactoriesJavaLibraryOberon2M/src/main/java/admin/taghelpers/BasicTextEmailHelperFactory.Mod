@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BasicTextEmailHelperFactoryDesc) m90getInstance9029090pOO90
             jretv := BasicTextEmailHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N68999999;
 BEGIN
-        jtbrk90N68999999 := FALSE; jtcont90N68999999 := FALSE;
+        jtbrk90N68999999 := FALSE; jtcont90N68999999 := FALSE; jres90N68999999 := NIL;
         jtry90N68999999(); jres90N68999999 := jr90takeExc();
         IF jres90N68999999 # NIL THEN
             jexc90N68999999 := jr90excObj(jres90N68999999);

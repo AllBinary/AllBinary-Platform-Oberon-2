@@ -71,7 +71,7 @@ PROCEDURE (VAR this: TransformTemplateFactoryDesc) m90getInstance9049090pOTOO90r
             jretv := jcast90TransformTemplateInterface(jm90getInstance9029090hOO9090cTransformInfoObjectFactory(TransformInfoObjectFactory9090s90getInstance9009090h(), l90abeClientInformation, l90transformInfoInterface)); jret := TRUE; RETURN;
   END jtry90N73254;
 BEGIN
-        jtbrk90N73254 := FALSE; jtcont90N73254 := FALSE;
+        jtbrk90N73254 := FALSE; jtcont90N73254 := FALSE; jres90N73254 := NIL;
         jtry90N73254(); jres90N73254 := jr90takeExc();
         IF jres90N73254 # NIL THEN
             jexc90N73254 := jr90excObj(jres90N73254);

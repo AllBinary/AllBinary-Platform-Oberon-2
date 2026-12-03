@@ -65,7 +65,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getRootInstance9009090p90
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9039090hOOI(this.f90transformInfoInterface, l90categoryPropertiesFactoryInterface, 0)); jret := TRUE; RETURN;
   END jtry90N73108;
 BEGIN
-        jtbrk90N73108 := FALSE; jtcont90N73108 := FALSE;
+        jtbrk90N73108 := FALSE; jtcont90N73108 := FALSE; jres90N73108 := NIL;
         jtry90N73108(); jres90N73108 := jr90takeExc();
         IF jres90N73108 # NIL THEN
             jexc90N73108 := jr90excObj(jres90N73108);
@@ -107,7 +107,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getRootInstance9019090pO9
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9039090hOOI(this.f90transformInfoInterface, l90categoryPropertiesFactoryInterface, l90level)); jret := TRUE; RETURN;
   END jtry90N73432;
 BEGIN
-        jtbrk90N73432 := FALSE; jtcont90N73432 := FALSE;
+        jtbrk90N73432 := FALSE; jtcont90N73432 := FALSE; jres90N73432 := NIL;
         jtry90N73432(); jres90N73432 := jr90takeExc();
         IF jres90N73432 # NIL THEN
             jexc90N73432 := jr90excObj(jres90N73432);
@@ -152,7 +152,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getRootInstanceFromNode90
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9049090hOOOI(this.f90transformInfoInterface, l90node, l90categoryPropertiesFactoryInterface, l90level)); jret := TRUE; RETURN;
   END jtry90N73838;
 BEGIN
-        jtbrk90N73838 := FALSE; jtcont90N73838 := FALSE;
+        jtbrk90N73838 := FALSE; jtcont90N73838 := FALSE; jres90N73838 := NIL;
         jtry90N73838(); jres90N73838 := jr90takeExc();
         IF jres90N73838 # NIL THEN
             jexc90N73838 := jr90excObj(jres90N73838);
@@ -191,7 +191,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getInstance9029090pTI90rO
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9039090hOOI(this.f90transformInfoInterface, l90categoryPropertiesFactoryInterface, l90level)); jret := TRUE; RETURN;
   END jtry90N74341;
 BEGIN
-        jtbrk90N74341 := FALSE; jtcont90N74341 := FALSE;
+        jtbrk90N74341 := FALSE; jtcont90N74341 := FALSE; jres90N74341 := NIL;
         jtry90N74341(); jres90N74341 := jr90takeExc();
         IF jres90N74341 # NIL THEN
             jexc90N74341 := jr90excObj(jres90N74341);
@@ -230,7 +230,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getInstance9039090pOOT90r
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9049090hOOOO(this.f90transformInfoInterface, l90rootCategoryInterface, l90parentCategoryInterface, l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N7469999;
 BEGIN
-        jtbrk90N7469999 := FALSE; jtcont90N7469999 := FALSE;
+        jtbrk90N7469999 := FALSE; jtcont90N7469999 := FALSE; jres90N7469999 := NIL;
         jtry90N7469999(); jres90N7469999 := jr90takeExc();
         IF jres90N7469999 # NIL THEN
             jexc90N7469999 := jr90excObj(jres90N7469999);
@@ -269,7 +269,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getInstance9029090pOI90rO
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9039090hOOI(this.f90transformInfoInterface, l90categoryPropertiesFactoryInterface, l90level)); jret := TRUE; RETURN;
   END jtry90N75083;
 BEGIN
-        jtbrk90N75083 := FALSE; jtcont90N75083 := FALSE;
+        jtbrk90N75083 := FALSE; jtcont90N75083 := FALSE; jres90N75083 := NIL;
         jtry90N75083(); jres90N75083 := jr90takeExc();
         IF jres90N75083 # NIL THEN
             jexc90N75083 := jr90excObj(jres90N75083);
@@ -308,7 +308,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getInstance9039090pOOO90r
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9049090hOOOO(this.f90transformInfoInterface, l90rootCategoryInterface, l90parentCategoryInterface, l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N75437;
 BEGIN
-        jtbrk90N75437 := FALSE; jtcont90N75437 := FALSE;
+        jtbrk90N75437 := FALSE; jtcont90N75437 := FALSE; jres90N75437 := NIL;
         jtry90N75437(); jres90N75437 := jr90takeExc();
         IF jres90N75437 # NIL THEN
             jexc90N75437 := jr90excObj(jres90N75437);
@@ -347,7 +347,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getInstance9029090pOI90rO
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9039090hOOI(this.f90transformInfoInterface, l90categoryPropertiesFactoryInterface, l90level)); jret := TRUE; RETURN;
   END jtry90N75817;
 BEGIN
-        jtbrk90N75817 := FALSE; jtcont90N75817 := FALSE;
+        jtbrk90N75817 := FALSE; jtcont90N75817 := FALSE; jres90N75817 := NIL;
         jtry90N75817(); jres90N75817 := jr90takeExc();
         IF jres90N75817 # NIL THEN
             jexc90N75817 := jr90excObj(jres90N75817);
@@ -386,7 +386,7 @@ PROCEDURE (VAR this: StoreThemeCategoryFactoryDesc) m90getInstance9039090pOOO90r
             jretv := jcast90CategoryInterface(StoreThemeCategory9090new9049090hOOOO(this.f90transformInfoInterface, l90rootCategoryInterface, l90parentCategoryInterface, l90categoryPropertiesFactoryInterface)); jret := TRUE; RETURN;
   END jtry90N76175;
 BEGIN
-        jtbrk90N76175 := FALSE; jtcont90N76175 := FALSE;
+        jtbrk90N76175 := FALSE; jtcont90N76175 := FALSE; jres90N76175 := NIL;
         jtry90N76175(); jres90N76175 := jr90takeExc();
         IF jres90N76175 # NIL THEN
             jexc90N76175 := jr90excObj(jres90N76175);

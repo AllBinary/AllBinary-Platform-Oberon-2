@@ -76,7 +76,7 @@ PROCEDURE (VAR this: InsertGenericBodyValidationViewDesc) m90isValid9009090p90rO
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N72681;
 BEGIN
-        jtbrk90N72681 := FALSE; jtcont90N72681 := FALSE;
+        jtbrk90N72681 := FALSE; jtcont90N72681 := FALSE; jres90N72681 := NIL;
         jtry90N72681(); jres90N72681 := jr90takeExc();
         IF jres90N72681 # NIL THEN
             jexc90N72681 := jr90excObj(jres90N72681);
@@ -117,7 +117,7 @@ PROCEDURE (VAR this: InsertGenericBodyValidationViewDesc) m90validationInfo90090
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N73176;
 BEGIN
-        jtbrk90N73176 := FALSE; jtcont90N73176 := FALSE;
+        jtbrk90N73176 := FALSE; jtcont90N73176 := FALSE; jres90N73176 := NIL;
         jtry90N73176(); jres90N73176 := jr90takeExc();
         IF jres90N73176 # NIL THEN
             jexc90N73176 := jr90excObj(jres90N73176);
@@ -163,7 +163,7 @@ PROCEDURE (VAR this: InsertGenericBodyValidationViewDesc) m90view9009090p90rT*()
             jretv := jm90generate9029090hUO9090cStoreCustomizerComponentUtil(StoreCustomizerComponentUtil9090s90getInstance9009090h(), this.f90abeClientInformation, InsertGenericBodyValidationView9090u90getTransformInfoInterface9009090h(this.jself)); jret := TRUE; RETURN;
   END jtry90N73558;
 BEGIN
-        jtbrk90N73558 := FALSE; jtcont90N73558 := FALSE;
+        jtbrk90N73558 := FALSE; jtcont90N73558 := FALSE; jres90N73558 := NIL;
         jtry90N73558(); jres90N73558 := jr90takeExc();
         IF jres90N73558 # NIL THEN
             jexc90N73558 := jr90excObj(jres90N73558);

@@ -150,7 +150,7 @@ PROCEDURE (VAR this: InputAutomationModuleConfigurationDesc) m90init9019090pO90r
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N724399;
 BEGIN
-        jtbrk90N724399 := FALSE; jtcont90N724399 := FALSE;
+        jtbrk90N724399 := FALSE; jtcont90N724399 := FALSE; jres90N724399 := NIL;
         jtry90N724399(); jres90N724399 := jr90takeExc();
         IF jres90N724399 # NIL THEN
             jexc90N724399 := jr90excObj(jres90N724399);

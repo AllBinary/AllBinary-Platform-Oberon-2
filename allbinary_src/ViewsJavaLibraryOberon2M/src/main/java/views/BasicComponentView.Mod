@@ -122,7 +122,7 @@ PROCEDURE (VAR this: BasicComponentViewDesc) m90view9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N73858;
 BEGIN
-        jtbrk90N73858 := FALSE; jtcont90N73858 := FALSE;
+        jtbrk90N73858 := FALSE; jtcont90N73858 := FALSE; jres90N73858 := NIL;
         jtry90N73858(); jres90N73858 := jr90takeExc();
         IF jres90N73858 # NIL THEN
             jexc90N73858 := jr90excObj(jres90N73858);

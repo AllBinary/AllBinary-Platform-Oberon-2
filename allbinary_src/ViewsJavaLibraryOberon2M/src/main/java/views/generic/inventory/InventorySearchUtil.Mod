@@ -358,7 +358,7 @@ PROCEDURE (VAR this: InventorySearchUtilDesc) m90search9039090pOOO90rAT*(l90abeC
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N809952;
 BEGIN
-        jtbrk90N809952 := FALSE; jtcont90N809952 := FALSE;
+        jtbrk90N809952 := FALSE; jtcont90N809952 := FALSE; jres90N809952 := NIL;
         jtry90N809952(); jres90N809952 := jr90takeExc();
         IF jres90N809952 # NIL THEN
             jexc90N809952 := jr90excObj(jres90N809952);

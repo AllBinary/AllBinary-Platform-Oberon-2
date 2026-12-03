@@ -79,7 +79,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GenericProfileActions9090new9039090pOOT;
-PROCEDURE GenericProfileActions9090init9039090pOOT*(this: GenericProfileActions; l90genericProfileActionsJPanel: Object; l90fileInputStream: Object; l90name: Object);
+PROCEDURE GenericProfileActions9090init90b9039090pOOT*(this: GenericProfileActions; l90genericProfileActionsJPanel: Object; l90fileInputStream: Object; l90name: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -91,17 +91,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         GenericProfileActions9090u90fileInit9019090hO(this, l90fileInputStream);
         IF jr90exc # NIL THEN RETURN END;
-END GenericProfileActions9090init9039090pOOT;
-PROCEDURE GenericProfileActions9090new9039090pOOT*(l90genericProfileActionsJPanel: Object; l90fileInputStream: Object; l90name: Object): Object;
+END GenericProfileActions9090init90b9039090pOOT;
+PROCEDURE GenericProfileActions9090new90b9039090pOOT*(l90genericProfileActionsJPanel: Object; l90fileInputStream: Object; l90name: Object): Object;
   VAR this: GenericProfileActions;
 BEGIN
     GenericProfileActions9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GenericProfileActions9090init9039090pOOT(this, l90genericProfileActionsJPanel, l90fileInputStream, l90name);
+    GenericProfileActions9090init90b9039090pOOT(this, l90genericProfileActionsJPanel, l90fileInputStream, l90name);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END GenericProfileActions9090new9039090pOOT;
+END GenericProfileActions9090new90b9039090pOOT;
 PROCEDURE (VAR this: GenericProfileActionsDesc) m90init9019090pO90rV*(l90genericProfileActionsJPanel: Object);
 BEGIN
         GenericProfileActions9090u90setGenericProfileActionsJPanel9019090hO(this.jself, l90genericProfileActionsJPanel);

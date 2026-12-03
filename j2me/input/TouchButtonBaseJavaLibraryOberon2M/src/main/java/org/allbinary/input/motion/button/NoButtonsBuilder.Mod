@@ -57,7 +57,7 @@ PROCEDURE (VAR this: NoButtonsBuilderDesc) m90getList9009090p90rO*(): Object;
             jretv := l90list; jret := TRUE; RETURN;
   END jtry90N679927;
 BEGIN
-        jtbrk90N679927 := FALSE; jtcont90N679927 := FALSE;
+        jtbrk90N679927 := FALSE; jtcont90N679927 := FALSE; jres90N679927 := NIL;
         jtry90N679927(); jres90N679927 := jr90takeExc();
         IF jres90N679927 # NIL THEN
             jexc90N679927 := jr90excObj(jres90N679927);

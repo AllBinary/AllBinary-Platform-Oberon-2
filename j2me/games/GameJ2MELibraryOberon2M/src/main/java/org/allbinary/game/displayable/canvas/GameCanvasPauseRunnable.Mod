@@ -65,7 +65,7 @@ PROCEDURE (VAR this: GameCanvasPauseRunnableDesc) m90processLoopSleep9009090p90r
             END;
   END jtry90N83185;
 BEGIN
-        jtbrk90N83185 := FALSE; jtcont90N83185 := FALSE;
+        jtbrk90N83185 := FALSE; jtcont90N83185 := FALSE; jres90N83185 := NIL;
         jtry90N83185(); jres90N83185 := jr90takeExc();
         IF jres90N83185 # NIL THEN
             jexc90N83185 := jr90excObj(jres90N83185);

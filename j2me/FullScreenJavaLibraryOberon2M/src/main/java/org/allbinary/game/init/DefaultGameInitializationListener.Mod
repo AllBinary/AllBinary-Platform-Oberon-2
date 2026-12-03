@@ -91,7 +91,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N77831 := FALSE; jtcont90N77831 := FALSE;
+        jtbrk90N77831 := FALSE; jtcont90N77831 := FALSE; jres90N77831 := NIL;
         jtry90N77831(); jres90N77831 := jr90takeExc();
         IF jres90N77831 # NIL THEN
             jexc90N77831 := jr90excObj(jres90N77831);

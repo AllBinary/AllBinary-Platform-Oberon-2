@@ -169,7 +169,7 @@ BEGIN
             RETURN SVGAsJSONSimpleLoader9090uget90EMPTY90POINTS(this.jself);
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N71076 := FALSE; jtcont90N71076 := FALSE;
+        jtbrk90N71076 := FALSE; jtcont90N71076 := FALSE; jres90N71076 := NIL;
         jtry90N71076(); jres90N71076 := jr90takeExc();
         IF jres90N71076 # NIL THEN
             jexc90N71076 := jr90excObj(jres90N71076);
@@ -344,7 +344,7 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90readInt9039090pOTI90rI*(l90an
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N751399;
 BEGIN
-        jtbrk90N751399 := FALSE; jtcont90N751399 := FALSE;
+        jtbrk90N751399 := FALSE; jtcont90N751399 := FALSE; jres90N751399 := NIL;
         jtry90N751399(); jres90N751399 := jr90takeExc();
         IF jres90N751399 # NIL THEN
             jexc90N751399 := jr90excObj(jres90N751399);

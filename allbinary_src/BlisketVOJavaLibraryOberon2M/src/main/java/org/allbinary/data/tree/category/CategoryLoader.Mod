@@ -51,19 +51,19 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90getDoc9019090pO90rO*(l90categoryInte
     l90document: Object;
     l90e2: Object;
     l90e: Object;
-    jres90N73832: Object;
-    jexc90N73832: Object;
-    jtbrk90N73832: BOOLEAN;
-    jtcont90N73832: BOOLEAN;
-    jres90N74464: Object;
-    jexc90N74464: Object;
-    jtbrk90N74464: BOOLEAN;
-    jtcont90N74464: BOOLEAN;
+    jres90N739957: Object;
+    jexc90N739957: Object;
+    jtbrk90N739957: BOOLEAN;
+    jtcont90N739957: BOOLEAN;
+    jres90N745899: Object;
+    jexc90N745899: Object;
+    jtbrk90N745899: BOOLEAN;
+    jtcont90N745899: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE ^ jtry90N73832();
-  PROCEDURE ^ jtry90N74464();
-  PROCEDURE jtry90N73832();
+  PROCEDURE ^ jtry90N739957();
+  PROCEDURE ^ jtry90N745899();
+  PROCEDURE jtry90N739957();
   BEGIN
             IF (jm90getPath9019090hO9090cCategoryPropertiesInterface(jm90getProperties9009090h9090cCategoryInterface(l90categoryInterface), jm90getHierarchy9009090h9090cCategoryInterface(l90categoryInterface)) # NIL) THEN
                 IF (jm90getLevel9009090h9090cCategoryHierarchyInterface(jm90getHierarchy9009090h9090cCategoryInterface(l90categoryInterface)) = 1) THEN
@@ -95,32 +95,32 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90getDoc9019090pO90rO*(l90categoryInte
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73832;
-  PROCEDURE jtry90N74464();
+  END jtry90N739957;
+  PROCEDURE jtry90N745899();
   BEGIN
                     jm90log9009090h9090cCategoryInterface(l90categoryInterface);
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N74464;
+  END jtry90N745899;
 BEGIN
-        jtbrk90N73832 := FALSE; jtcont90N73832 := FALSE;
-        jtry90N73832(); jres90N73832 := jr90takeExc();
-        IF jres90N73832 # NIL THEN
-            jexc90N73832 := jr90excObj(jres90N73832);
+        jtbrk90N739957 := FALSE; jtcont90N739957 := FALSE; jres90N739957 := NIL;
+        jtry90N739957(); jres90N739957 := jr90takeExc();
+        IF jres90N739957 # NIL THEN
+            jexc90N739957 := jr90excObj(jres90N739957);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N73832) THEN
-                l90e := jexc90N73832;
+            IF jisa90Exception(jexc90N739957) THEN
+                l90e := jexc90N739957;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
-                jtbrk90N74464 := FALSE; jtcont90N74464 := FALSE;
-                jtry90N74464(); jres90N74464 := jr90takeExc();
-                IF jres90N74464 # NIL THEN
-                    jexc90N74464 := jr90excObj(jres90N74464);
+                jtbrk90N745899 := FALSE; jtcont90N745899 := FALSE; jres90N745899 := NIL;
+                jtry90N745899(); jres90N745899 := jr90takeExc();
+                IF jres90N745899 # NIL THEN
+                    jexc90N745899 := jr90excObj(jres90N745899);
                     IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N74464) THEN
-                        l90e2 := jexc90N74464;
+            IF jisa90Exception(jexc90N745899) THEN
+                        l90e2 := jexc90N745899;
                     jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Could Not Log Category"), this.jself, jr90str("getDoc"), l90e);
                     IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                        jr90throw(jres90N74464);
+                        jr90throw(jres90N745899);
                         IF jr90exc # NIL THEN RETURN NIL END;
                     END;
                     IF jr90exc # NIL THEN RETURN NIL END;
@@ -131,7 +131,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N73832);
+                jr90throw(jres90N739957);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -144,28 +144,28 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90get9019090pO90rO*(l90categoryInterfa
     l90document: Object;
     l90categoryNode: Object;
     l90e: Object;
-    jres90N74721: Object;
-    jexc90N74721: Object;
-    jtbrk90N74721: BOOLEAN;
-    jtcont90N74721: BOOLEAN;
+    jres90N74846: Object;
+    jexc90N74846: Object;
+    jtbrk90N74846: BOOLEAN;
+    jtcont90N74846: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N74721();
+  PROCEDURE jtry90N74846();
   BEGIN
             l90document := CategoryLoader9090u90getDoc9019090hO(this.jself, l90categoryInterface);
             IF jr90exc # NIL THEN RETURN END;
             l90categoryNode := DomSearchHelper9090s90getNode9029090hTU(jgetf90NAME9090cCategoryData(CategoryData9090s90getInstance9009090h()), jm90getChildNodes9009090h9090cDocument(l90document));
             IF jr90exc # NIL THEN RETURN END;
             jretv := CategoryLoader9090u90addProperties9029090hOU(this.jself, l90categoryInterface, jm90getChildNodes9009090h9090cNode(l90categoryNode)); jret := TRUE; RETURN;
-  END jtry90N74721;
+  END jtry90N74846;
 BEGIN
-        jtbrk90N74721 := FALSE; jtcont90N74721 := FALSE;
-        jtry90N74721(); jres90N74721 := jr90takeExc();
-        IF jres90N74721 # NIL THEN
-            jexc90N74721 := jr90excObj(jres90N74721);
+        jtbrk90N74846 := FALSE; jtcont90N74846 := FALSE; jres90N74846 := NIL;
+        jtry90N74846(); jres90N74846 := jr90takeExc();
+        IF jres90N74846 # NIL THEN
+            jexc90N74846 := jr90excObj(jres90N74846);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N74721) THEN
-                l90e := jexc90N74721;
+            IF jisa90Exception(jexc90N74846) THEN
+                l90e := jexc90N74846;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -173,7 +173,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N74721);
+                jr90throw(jres90N74846);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -186,28 +186,28 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90get9019090pO90rO*(l90document: Objec
     l90categoryNode: Object;
     l90loadedCategoryInterface: Object;
     l90e: Object;
-    jres90N75142: Object;
-    jexc90N75142: Object;
-    jtbrk90N75142: BOOLEAN;
-    jtcont90N75142: BOOLEAN;
+    jres90N75267: Object;
+    jexc90N75267: Object;
+    jtbrk90N75267: BOOLEAN;
+    jtcont90N75267: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75142();
+  PROCEDURE jtry90N75267();
   BEGIN
             l90categoryNode := DomSearchHelper9090s90getNode9029090hTU(jgetf90NAME9090cCategoryData(CategoryData9090s90getInstance9009090h()), jm90getChildNodes9009090h9090cDocument(l90document));
             IF jr90exc # NIL THEN RETURN END;
             l90loadedCategoryInterface := jm90getRootInstanceFromNode9019090hO9090cCategoryFactoryInterface(this.f90categoryFactoryInterface, l90categoryNode);
             IF jr90exc # NIL THEN RETURN END;
             jretv := CategoryLoader9090u90addProperties9029090hOU(this.jself, l90loadedCategoryInterface, jm90getChildNodes9009090h9090cNode(l90categoryNode)); jret := TRUE; RETURN;
-  END jtry90N75142;
+  END jtry90N75267;
 BEGIN
-        jtbrk90N75142 := FALSE; jtcont90N75142 := FALSE;
-        jtry90N75142(); jres90N75142 := jr90takeExc();
-        IF jres90N75142 # NIL THEN
-            jexc90N75142 := jr90excObj(jres90N75142);
+        jtbrk90N75267 := FALSE; jtcont90N75267 := FALSE; jres90N75267 := NIL;
+        jtry90N75267(); jres90N75267 := jr90takeExc();
+        IF jres90N75267 # NIL THEN
+            jexc90N75267 := jr90excObj(jres90N75267);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75142) THEN
-                l90e := jexc90N75142;
+            IF jisa90Exception(jexc90N75267) THEN
+                l90e := jexc90N75267;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -215,7 +215,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N75142);
+                jr90throw(jres90N75267);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -227,26 +227,26 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90getAll9019090pO90rO*(l90categoryInte
   VAR
     l90document: Object;
     l90e: Object;
-    jres90N75571: Object;
-    jexc90N75571: Object;
-    jtbrk90N75571: BOOLEAN;
-    jtcont90N75571: BOOLEAN;
+    jres90N756996: Object;
+    jexc90N756996: Object;
+    jtbrk90N756996: BOOLEAN;
+    jtcont90N756996: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75571();
+  PROCEDURE jtry90N756996();
   BEGIN
             l90document := CategoryLoader9090u90getDoc9019090hO(this.jself, l90categoryInterface);
             IF jr90exc # NIL THEN RETURN END;
             jretv := CategoryLoader9090u90getAll9019090hO(this.jself, l90document); jret := TRUE; RETURN;
-  END jtry90N75571;
+  END jtry90N756996;
 BEGIN
-        jtbrk90N75571 := FALSE; jtcont90N75571 := FALSE;
-        jtry90N75571(); jres90N75571 := jr90takeExc();
-        IF jres90N75571 # NIL THEN
-            jexc90N75571 := jr90excObj(jres90N75571);
+        jtbrk90N756996 := FALSE; jtcont90N756996 := FALSE; jres90N756996 := NIL;
+        jtry90N756996(); jres90N756996 := jr90takeExc();
+        IF jres90N756996 # NIL THEN
+            jexc90N756996 := jr90excObj(jres90N756996);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75571) THEN
-                l90e := jexc90N75571;
+            IF jisa90Exception(jexc90N756996) THEN
+                l90e := jexc90N756996;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -254,7 +254,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N75571);
+                jr90throw(jres90N756996);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -267,28 +267,28 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90getAll9019090pO90rO*(l90document: Ob
     l90categoryNode: Object;
     l90loadedCategoryInterface: Object;
     l90e: Object;
-    jres90N758990: Object;
-    jexc90N758990: Object;
-    jtbrk90N758990: BOOLEAN;
-    jtcont90N758990: BOOLEAN;
+    jres90N76015: Object;
+    jexc90N76015: Object;
+    jtbrk90N76015: BOOLEAN;
+    jtcont90N76015: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N758990();
+  PROCEDURE jtry90N76015();
   BEGIN
             l90categoryNode := DomSearchHelper9090s90getNode9029090hTU(jgetf90NAME9090cCategoryData(CategoryData9090s90getInstance9009090h()), jm90getChildNodes9009090h9090cDocument(l90document));
             IF jr90exc # NIL THEN RETURN END;
             l90loadedCategoryInterface := jm90getRootInstanceFromNode9019090hO9090cCategoryFactoryInterface(this.f90categoryFactoryInterface, l90categoryNode);
             IF jr90exc # NIL THEN RETURN END;
             jretv := CategoryLoader9090u90addProperties9029090hOU(this.jself, l90loadedCategoryInterface, jm90getChildNodes9009090h9090cNode(l90categoryNode)); jret := TRUE; RETURN;
-  END jtry90N758990;
+  END jtry90N76015;
 BEGIN
-        jtbrk90N758990 := FALSE; jtcont90N758990 := FALSE;
-        jtry90N758990(); jres90N758990 := jr90takeExc();
-        IF jres90N758990 # NIL THEN
-            jexc90N758990 := jr90excObj(jres90N758990);
+        jtbrk90N76015 := FALSE; jtcont90N76015 := FALSE; jres90N76015 := NIL;
+        jtry90N76015(); jres90N76015 := jr90takeExc();
+        IF jres90N76015 # NIL THEN
+            jexc90N76015 := jr90excObj(jres90N76015);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N758990) THEN
-                l90e := jexc90N758990;
+            IF jisa90Exception(jexc90N76015) THEN
+                l90e := jexc90N76015;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -296,7 +296,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N758990);
+                jr90throw(jres90N76015);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -310,13 +310,13 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90getAll9029090pOO90rO*(l90parentCateg
     l90categoryInterface: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N763199: Object;
-    jexc90N763199: Object;
-    jtbrk90N763199: BOOLEAN;
-    jtcont90N763199: BOOLEAN;
+    jres90N76444: Object;
+    jexc90N76444: Object;
+    jtbrk90N76444: BOOLEAN;
+    jtcont90N76444: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N763199();
+  PROCEDURE jtry90N76444();
   BEGIN
             IF (l90categoryNodeList # NIL) THEN
                 l90index := 0;
@@ -337,15 +337,15 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90getAll9029090pOO90rO*(l90parentCateg
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90parentCategoryInterface; jret := TRUE; RETURN;
-  END jtry90N763199;
+  END jtry90N76444;
 BEGIN
-        jtbrk90N763199 := FALSE; jtcont90N763199 := FALSE;
-        jtry90N763199(); jres90N763199 := jr90takeExc();
-        IF jres90N763199 # NIL THEN
-            jexc90N763199 := jr90excObj(jres90N763199);
+        jtbrk90N76444 := FALSE; jtcont90N76444 := FALSE; jres90N76444 := NIL;
+        jtry90N76444(); jres90N76444 := jr90takeExc();
+        IF jres90N76444 # NIL THEN
+            jexc90N76444 := jr90excObj(jres90N76444);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N763199) THEN
-                l90e := jexc90N763199;
+            IF jisa90Exception(jexc90N76444) THEN
+                l90e := jexc90N76444;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -353,7 +353,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N763199);
+                jr90throw(jres90N76444);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -367,13 +367,13 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90addProperties9029090pOO90rO*(l90load
     l90categoryPropertiesInterface: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N769975: Object;
-    jexc90N769975: Object;
-    jtbrk90N769975: BOOLEAN;
-    jtcont90N769975: BOOLEAN;
+    jres90N77100: Object;
+    jexc90N77100: Object;
+    jtbrk90N77100: BOOLEAN;
+    jtcont90N77100: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N769975();
+  PROCEDURE jtry90N77100();
   BEGIN
             IF (l90categoryNodeList # NIL) THEN
                 l90index := 0;
@@ -394,15 +394,15 @@ PROCEDURE (VAR this: CategoryLoaderDesc) m90addProperties9029090pOO90rO*(l90load
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90loadedCategoryInterface; jret := TRUE; RETURN;
-  END jtry90N769975;
+  END jtry90N77100;
 BEGIN
-        jtbrk90N769975 := FALSE; jtcont90N769975 := FALSE;
-        jtry90N769975(); jres90N769975 := jr90takeExc();
-        IF jres90N769975 # NIL THEN
-            jexc90N769975 := jr90excObj(jres90N769975);
+        jtbrk90N77100 := FALSE; jtcont90N77100 := FALSE; jres90N77100 := NIL;
+        jtry90N77100(); jres90N77100 := jr90takeExc();
+        IF jres90N77100 # NIL THEN
+            jexc90N77100 := jr90excObj(jres90N77100);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N769975) THEN
-                l90e := jexc90N769975;
+            IF jisa90Exception(jexc90N77100) THEN
+                l90e := jexc90N77100;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -410,7 +410,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N769975);
+                jr90throw(jres90N77100);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

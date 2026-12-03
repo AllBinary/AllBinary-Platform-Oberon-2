@@ -82,7 +82,7 @@ PROCEDURE (VAR this: TransformTagDesc) m90view9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N699557;
 BEGIN
-        jtbrk90N699557 := FALSE; jtcont90N699557 := FALSE;
+        jtbrk90N699557 := FALSE; jtcont90N699557 := FALSE; jres90N699557 := NIL;
         jtry90N699557(); jres90N699557 := jr90takeExc();
         IF jres90N699557 # NIL THEN
             jexc90N699557 := jr90excObj(jres90N699557);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: TransformTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := TransformTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N699887;
 BEGIN
-        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE;
+        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE; jres90N699887 := NIL;
         jtry90N699887(); jres90N699887 := jr90takeExc();
         IF jres90N699887 # NIL THEN
             jexc90N699887 := jr90excObj(jres90N699887);

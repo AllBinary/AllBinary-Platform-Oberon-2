@@ -52,7 +52,7 @@ BEGIN
 END OpenGLBitmapFactory9090s90getInstance9009090p;
 PROCEDURE (VAR this: OpenGLBitmapFactoryDesc) m90createBitmap9039090pIIO90rO*(l90width: INTEGER; l90height: INTEGER; l90config: Object): Object;
 BEGIN
-        RETURN OpenGLBitmap9090new9019090hO(Image9090s90createImage9029090hII(l90width, l90height));
+        RETURN OpenGLBitmap9090new9019090hO(Image9090s90createImageWH9029090hII(l90width, l90height));
     RETURN NIL;
 END m90createBitmap9039090pIIO90rO;
 PROCEDURE (VAR this: OpenGLBitmapFactoryDesc) m90decodeStream9019090pO90rO*(l90inputStream: Object): Object;

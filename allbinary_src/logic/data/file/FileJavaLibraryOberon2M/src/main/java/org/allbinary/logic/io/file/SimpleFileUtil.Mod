@@ -124,7 +124,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90byteArray := jgetf90NULL90BYTE90ARRAY9090cNullUtil(this.f90nullUtil);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70838 := FALSE; jtcont90N70838 := FALSE;
+        jtbrk90N70838 := FALSE; jtcont90N70838 := FALSE; jres90N70838 := NIL;
         jtry90N70838(); jres90N70838 := jr90takeExc();
         IF jres90N70838 # NIL THEN
             jexc90N70838 := jr90excObj(jres90N70838);

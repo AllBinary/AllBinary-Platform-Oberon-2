@@ -127,7 +127,7 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmapGL9049090pOTIO90rO*(l
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N817599;
 BEGIN
-        jtbrk90N817599 := FALSE; jtcont90N817599 := FALSE;
+        jtbrk90N817599 := FALSE; jtcont90N817599 := FALSE; jres90N817599 := NIL;
         jtry90N817599(); jres90N817599 := jr90takeExc();
         IF jres90N817599 # NIL THEN
             jexc90N817599 := jr90excObj(jres90N817599);
@@ -225,7 +225,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90cellsPerRow7 := (this.f90CELLS90PER90ROW * 7);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90image := Image9090s90createImage9029090hUU(TrueTypeFontUtil9090uget90textureSize(this.jself), TrueTypeFontUtil9090uget90textureSize(this.jself));
+        l90image := Image9090s90createImageWH9029090hUU(TrueTypeFontUtil9090uget90textureSize(this.jself), TrueTypeFontUtil9090uget90textureSize(this.jself));
         IF jr90exc # NIL THEN RETURN NIL END;
         l90graphics := jm90getGraphics9009090h9090cImage(l90image);
         IF jr90exc # NIL THEN RETURN NIL END;

@@ -123,7 +123,7 @@ PROCEDURE (VAR this: OrderHistoryHelperDesc) m90setOrderStatus9009090p90rT*(): O
             jretv := jr90str("Error Setting Order Status"); jret := TRUE; RETURN;
   END jtry90N75180;
 BEGIN
-        jtbrk90N75180 := FALSE; jtcont90N75180 := FALSE;
+        jtbrk90N75180 := FALSE; jtcont90N75180 := FALSE; jres90N75180 := NIL;
         jtry90N75180(); jres90N75180 := jr90takeExc();
         IF jres90N75180 # NIL THEN
             jexc90N75180 := jr90excObj(jres90N75180);

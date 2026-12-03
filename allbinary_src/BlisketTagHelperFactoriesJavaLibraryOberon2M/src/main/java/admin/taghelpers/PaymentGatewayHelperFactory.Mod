@@ -52,7 +52,7 @@ PROCEDURE (VAR this: PaymentGatewayHelperFactoryDesc) m90getInstance9029090pOO90
             jretv := PaymentGatewayHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699436;
 BEGIN
-        jtbrk90N699436 := FALSE; jtcont90N699436 := FALSE;
+        jtbrk90N699436 := FALSE; jtcont90N699436 := FALSE; jres90N699436 := NIL;
         jtry90N699436(); jres90N699436 := jr90takeExc();
         IF jres90N699436 # NIL THEN
             jexc90N699436 := jr90excObj(jres90N699436);

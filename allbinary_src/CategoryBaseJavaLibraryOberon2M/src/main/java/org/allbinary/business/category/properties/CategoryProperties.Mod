@@ -63,7 +63,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CategoryProperties9090new9019090pO;
-PROCEDURE CategoryProperties9090init9019090pO*(this: CategoryProperties; l90categoryPropertiesHashMap: Object);
+PROCEDURE CategoryProperties9090init90b9019090pO*(this: CategoryProperties; l90categoryPropertiesHashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -71,17 +71,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90category := String9090new9019090hT(jcast90String(jm90get9019090hT9090cHashMap(l90categoryPropertiesHashMap, jgetf90NAME9090cCategoryData(CategoryData9090s90getInstance9009090h()))));
         IF jr90exc # NIL THEN RETURN END;
-END CategoryProperties9090init9019090pO;
-PROCEDURE CategoryProperties9090new9019090pO*(l90categoryPropertiesHashMap: Object): Object;
+END CategoryProperties9090init90b9019090pO;
+PROCEDURE CategoryProperties9090new90b9019090pO*(l90categoryPropertiesHashMap: Object): Object;
   VAR this: CategoryProperties;
 BEGIN
     CategoryProperties9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CategoryProperties9090init9019090pO(this, l90categoryPropertiesHashMap);
+    CategoryProperties9090init90b9019090pO(this, l90categoryPropertiesHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CategoryProperties9090new9019090pO;
+END CategoryProperties9090new90b9019090pO;
 PROCEDURE (VAR this: CategoryPropertiesDesc) m90isRealRoot9009090p90rZ*(): BOOLEAN;
 BEGIN
         RETURN FALSE;

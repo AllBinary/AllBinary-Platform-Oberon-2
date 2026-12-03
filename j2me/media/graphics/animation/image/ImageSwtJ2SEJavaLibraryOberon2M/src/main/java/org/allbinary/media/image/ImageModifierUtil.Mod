@@ -306,7 +306,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90getImageArray9019090pAO90rAO*(l90
             jretv := l90newImageArray; jret := TRUE; RETURN;
   END jtry90N78506;
 BEGIN
-        jtbrk90N78506 := FALSE; jtcont90N78506 := FALSE;
+        jtbrk90N78506 := FALSE; jtcont90N78506 := FALSE; jres90N78506 := NIL;
         jtry90N78506(); jres90N78506 := jr90takeExc();
         IF jres90N78506 # NIL THEN
             jexc90N78506 := jr90excObj(jres90N78506);

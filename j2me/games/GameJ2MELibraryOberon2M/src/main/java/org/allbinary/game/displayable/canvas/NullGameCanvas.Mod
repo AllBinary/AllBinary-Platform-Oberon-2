@@ -50,7 +50,7 @@ PROCEDURE NullGameCanvas9090s90createNull9009090p*(): Object;
 BEGIN
     NullGameCanvas9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N84815 := FALSE; jtcont90N84815 := FALSE;
+        jtbrk90N84815 := FALSE; jtcont90N84815 := FALSE; jres90N84815 := NIL;
         jtry90N84815(); jres90N84815 := jr90takeExc();
         IF jres90N84815 # NIL THEN
             jexc90N84815 := jr90excObj(jres90N84815);
@@ -168,7 +168,7 @@ PROCEDURE (VAR this: NullGameCanvasDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N86225;
 BEGIN
-        jtbrk90N86225 := FALSE; jtcont90N86225 := FALSE;
+        jtbrk90N86225 := FALSE; jtcont90N86225 := FALSE; jres90N86225 := NIL;
         jtry90N86225(); jres90N86225 := jr90takeExc();
         IF jres90N86225 # NIL THEN
             jexc90N86225 := jr90excObj(jres90N86225);

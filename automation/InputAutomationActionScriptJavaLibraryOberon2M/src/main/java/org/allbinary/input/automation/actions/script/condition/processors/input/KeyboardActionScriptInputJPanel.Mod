@@ -402,7 +402,7 @@ PROCEDURE (VAR this: KeyboardActionScriptInputJPanelDesc) m90okJButtonActionPerf
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N7999988;
 BEGIN
-        jtbrk90N7999988 := FALSE; jtcont90N7999988 := FALSE;
+        jtbrk90N7999988 := FALSE; jtcont90N7999988 := FALSE; jres90N7999988 := NIL;
         jtry90N7999988(); jres90N7999988 := jr90takeExc();
         IF jres90N7999988 # NIL THEN
             jexc90N7999988 := jr90excObj(jres90N7999988);

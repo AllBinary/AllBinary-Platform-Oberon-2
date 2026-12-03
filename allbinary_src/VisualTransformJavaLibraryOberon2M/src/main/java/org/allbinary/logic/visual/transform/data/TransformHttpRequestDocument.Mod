@@ -77,7 +77,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     TransformHttpRequestDocument9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N72752 := FALSE; jtcont90N72752 := FALSE;
+        jtbrk90N72752 := FALSE; jtcont90N72752 := FALSE; jres90N72752 := NIL;
         jtry90N72752(); jres90N72752 := jr90takeExc();
         IF jres90N72752 # NIL THEN
             jexc90N72752 := jr90excObj(jres90N72752);
@@ -144,7 +144,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     TransformHttpRequestDocument9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73547 := FALSE; jtcont90N73547 := FALSE;
+        jtbrk90N73547 := FALSE; jtcont90N73547 := FALSE; jres90N73547 := NIL;
         jtry90N73547(); jres90N73547 := jr90takeExc();
         IF jres90N73547 # NIL THEN
             jexc90N73547 := jr90excObj(jres90N73547);

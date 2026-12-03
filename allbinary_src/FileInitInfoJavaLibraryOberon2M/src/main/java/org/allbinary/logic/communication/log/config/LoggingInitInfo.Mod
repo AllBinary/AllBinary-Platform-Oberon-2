@@ -76,29 +76,29 @@ END LoggingInitInfo9090s90getDoc9009090p;
 PROCEDURE LoggingInitInfo9090s90write9009090p*();
   VAR
     l90e: Object;
-    jres90N73148: Object;
-    jexc90N73148: Object;
-    jtbrk90N73148: BOOLEAN;
-    jtcont90N73148: BOOLEAN;
-  PROCEDURE jtry90N73148();
+    jres90N732993: Object;
+    jexc90N732993: Object;
+    jtbrk90N732993: BOOLEAN;
+    jtcont90N732993: BOOLEAN;
+  PROCEDURE jtry90N732993();
   BEGIN
             jr90setget(LoggingInitInfo9090sget90hasRead(), FALSE);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73148;
+  END jtry90N732993;
 BEGIN
     LoggingInitInfo9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73148 := FALSE; jtcont90N73148 := FALSE;
-        jtry90N73148(); jres90N73148 := jr90takeExc();
-        IF jres90N73148 # NIL THEN
-            jexc90N73148 := jr90excObj(jres90N73148);
+        jtbrk90N732993 := FALSE; jtcont90N732993 := FALSE; jres90N732993 := NIL;
+        jtry90N732993(); jres90N732993 := jr90takeExc();
+        IF jres90N732993 # NIL THEN
+            jexc90N732993 := jr90excObj(jres90N732993);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73148) THEN
-                l90e := jexc90N73148;
+            IF jisa90Exception(jexc90N732993) THEN
+                l90e := jexc90N732993;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73148);
+                jr90throw(jres90N732993);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -115,11 +115,11 @@ PROCEDURE LoggingInitInfo9090s90read9009090p*();
     l90logConfigInfo: Object;
     l90i: INTEGER;
     l90e: Object;
-    jres90N732799: Object;
-    jexc90N732799: Object;
-    jtbrk90N732799: BOOLEAN;
-    jtcont90N732799: BOOLEAN;
-  PROCEDURE jtry90N732799();
+    jres90N73424: Object;
+    jexc90N73424: Object;
+    jtbrk90N73424: BOOLEAN;
+    jtcont90N73424: BOOLEAN;
+  PROCEDURE jtry90N73424();
   BEGIN
             l90document := LoggingInitInfo9090s90getDoc9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -145,21 +145,21 @@ PROCEDURE LoggingInitInfo9090s90read9009090p*();
                 l90i := l90i + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N732799;
+  END jtry90N73424;
 BEGIN
     LoggingInitInfo9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N732799 := FALSE; jtcont90N732799 := FALSE;
-        jtry90N732799(); jres90N732799 := jr90takeExc();
-        IF jres90N732799 # NIL THEN
-            jexc90N732799 := jr90excObj(jres90N732799);
+        jtbrk90N73424 := FALSE; jtcont90N73424 := FALSE; jres90N73424 := NIL;
+        jtry90N73424(); jres90N73424 := jr90takeExc();
+        IF jres90N73424 # NIL THEN
+            jexc90N73424 := jr90excObj(jres90N73424);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N732799) THEN
-                l90e := jexc90N732799;
+            IF jisa90Exception(jexc90N73424) THEN
+                l90e := jexc90N73424;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N732799);
+                jr90throw(jres90N73424);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -192,27 +192,27 @@ END LoggingInitInfo9090s90updateIfNeeded9009090p;
 PROCEDURE (VAR this: LoggingInitInfoDesc) m90isValid9009090p90rZ*(): BOOLEAN;
   VAR
     l90e: Object;
-    jres90N74238: Object;
-    jexc90N74238: Object;
-    jtbrk90N74238: BOOLEAN;
-    jtcont90N74238: BOOLEAN;
+    jres90N74383: Object;
+    jexc90N74383: Object;
+    jtbrk90N74383: BOOLEAN;
+    jtcont90N74383: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N74238();
+  PROCEDURE jtry90N74383();
   BEGIN
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N74238;
+  END jtry90N74383;
 BEGIN
-        jtbrk90N74238 := FALSE; jtcont90N74238 := FALSE;
-        jtry90N74238(); jres90N74238 := jr90takeExc();
-        IF jres90N74238 # NIL THEN
-            jexc90N74238 := jr90excObj(jres90N74238);
+        jtbrk90N74383 := FALSE; jtcont90N74383 := FALSE; jres90N74383 := NIL;
+        jtry90N74383(); jres90N74383 := jr90takeExc();
+        IF jres90N74383 # NIL THEN
+            jexc90N74383 := jr90excObj(jres90N74383);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N74238) THEN
-                l90e := jexc90N74238;
+            IF jisa90Exception(jexc90N74383) THEN
+                l90e := jexc90N74383;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N74238);
+                jr90throw(jres90N74383);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;
@@ -313,29 +313,29 @@ PROCEDURE (VAR this: LoggingInitInfoDesc) m90toString9009090p90rT*(): Object;
   VAR
     l90document: Object;
     l90e: Object;
-    jres90N75426: Object;
-    jexc90N75426: Object;
-    jtbrk90N75426: BOOLEAN;
-    jtcont90N75426: BOOLEAN;
+    jres90N75571: Object;
+    jexc90N75571: Object;
+    jtbrk90N75571: BOOLEAN;
+    jtcont90N75571: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N75426();
+  PROCEDURE jtry90N75571();
   BEGIN
             l90document := LoggingInitInfo9090s90getDoc9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jretv := XmlDocumentHelper9090s90toString9019090hO(l90document); jret := TRUE; RETURN;
-  END jtry90N75426;
+  END jtry90N75571;
 BEGIN
-        jtbrk90N75426 := FALSE; jtcont90N75426 := FALSE;
-        jtry90N75426(); jres90N75426 := jr90takeExc();
-        IF jres90N75426 # NIL THEN
-            jexc90N75426 := jr90excObj(jres90N75426);
+        jtbrk90N75571 := FALSE; jtcont90N75571 := FALSE; jres90N75571 := NIL;
+        jtry90N75571(); jres90N75571 := jr90takeExc();
+        IF jres90N75571 # NIL THEN
+            jexc90N75571 := jr90excObj(jres90N75571);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N75426) THEN
-                l90e := jexc90N75426;
+            IF jisa90Exception(jexc90N75571) THEN
+                l90e := jexc90N75571;
             RETURN jr90str("Error");
             ELSE
-                jr90throw(jres90N75426);
+                jr90throw(jres90N75571);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: WorkFlowHelperFactoryDesc) m90getInstance9029090pOO90rO*(l9
             jretv := WorkFlowHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699103;
 BEGIN
-        jtbrk90N699103 := FALSE; jtcont90N699103 := FALSE;
+        jtbrk90N699103 := FALSE; jtcont90N699103 := FALSE; jres90N699103 := NIL;
         jtry90N699103(); jres90N699103 := jr90takeExc();
         IF jres90N699103 # NIL THEN
             jexc90N699103 := jr90excObj(jres90N699103);

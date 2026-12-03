@@ -94,7 +94,7 @@ PROCEDURE (VAR this: OrderHistoryTagDesc) m90setOrderStatus9009090p90rT*(): Obje
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70638;
 BEGIN
-        jtbrk90N70638 := FALSE; jtcont90N70638 := FALSE;
+        jtbrk90N70638 := FALSE; jtcont90N70638 := FALSE; jres90N70638 := NIL;
         jtry90N70638(); jres90N70638 := jr90takeExc();
         IF jres90N70638 # NIL THEN
             jexc90N70638 := jr90excObj(jres90N70638);
@@ -151,7 +151,7 @@ PROCEDURE (VAR this: OrderHistoryTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := OrderHistoryTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N71562;
 BEGIN
-        jtbrk90N71562 := FALSE; jtcont90N71562 := FALSE;
+        jtbrk90N71562 := FALSE; jtcont90N71562 := FALSE; jres90N71562 := NIL;
         jtry90N71562(); jres90N71562 := jr90takeExc();
         IF jres90N71562 # NIL THEN
             jexc90N71562 := jr90excObj(jres90N71562);

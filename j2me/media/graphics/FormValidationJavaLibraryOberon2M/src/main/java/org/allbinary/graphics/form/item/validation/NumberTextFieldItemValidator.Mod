@@ -76,7 +76,7 @@ BEGIN
         l90textLength := jm90length9009090h9090cString(l90string);
         IF jr90exc # NIL THEN RETURN NIL END;
         IF ((l90textLength > 0) & (l90textLength < this.f90maxChars)) THEN
-            jtbrk90N75527 := FALSE; jtcont90N75527 := FALSE;
+            jtbrk90N75527 := FALSE; jtcont90N75527 := FALSE; jres90N75527 := NIL;
             jtry90N75527(); jres90N75527 := jr90takeExc();
             IF jres90N75527 # NIL THEN
                 jexc90N75527 := jr90excObj(jres90N75527);
@@ -153,7 +153,7 @@ BEGIN
         l90stringMaker := StringMaker9090new9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
         IF ((l90textLength > 0) & (l90textLength < this.f90maxChars)) THEN
-            jtbrk90N76441 := FALSE; jtcont90N76441 := FALSE;
+            jtbrk90N76441 := FALSE; jtcont90N76441 := FALSE; jres90N76441 := NIL;
             jtry90N76441(); jres90N76441 := jr90takeExc();
             IF jres90N76441 # NIL THEN
                 jexc90N76441 := jr90excObj(jres90N76441);

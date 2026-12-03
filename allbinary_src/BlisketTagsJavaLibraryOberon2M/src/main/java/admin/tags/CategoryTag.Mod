@@ -74,7 +74,7 @@ PROCEDURE (VAR this: CategoryTagDesc) m90viewCategory9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N70605;
 BEGIN
-        jtbrk90N70605 := FALSE; jtcont90N70605 := FALSE;
+        jtbrk90N70605 := FALSE; jtcont90N70605 := FALSE; jres90N70605 := NIL;
         jtry90N70605(); jres90N70605 := jr90takeExc();
         IF jres90N70605 # NIL THEN
             jexc90N70605 := jr90excObj(jres90N70605);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: CategoryTagDesc) m90viewCategories9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N71142;
 BEGIN
-        jtbrk90N71142 := FALSE; jtcont90N71142 := FALSE;
+        jtbrk90N71142 := FALSE; jtcont90N71142 := FALSE; jres90N71142 := NIL;
         jtry90N71142(); jres90N71142 := jr90takeExc();
         IF jres90N71142 # NIL THEN
             jexc90N71142 := jr90excObj(jres90N71142);
@@ -200,7 +200,7 @@ PROCEDURE (VAR this: CategoryTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := CategoryTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N716799;
 BEGIN
-        jtbrk90N716799 := FALSE; jtcont90N716799 := FALSE;
+        jtbrk90N716799 := FALSE; jtcont90N716799 := FALSE; jres90N716799 := NIL;
         jtry90N716799(); jres90N716799 := jr90takeExc();
         IF jres90N716799 # NIL THEN
             jexc90N716799 := jr90excObj(jres90N716799);

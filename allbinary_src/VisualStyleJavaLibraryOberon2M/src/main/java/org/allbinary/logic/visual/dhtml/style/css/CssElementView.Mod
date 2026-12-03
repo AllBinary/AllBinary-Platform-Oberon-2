@@ -129,7 +129,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     CssElementView9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N729925 := FALSE; jtcont90N729925 := FALSE;
+        jtbrk90N729925 := FALSE; jtcont90N729925 := FALSE; jres90N729925 := NIL;
         jtry90N729925(); jres90N729925 := jr90takeExc();
         IF jres90N729925 # NIL THEN
             jexc90N729925 := jr90excObj(jres90N729925);

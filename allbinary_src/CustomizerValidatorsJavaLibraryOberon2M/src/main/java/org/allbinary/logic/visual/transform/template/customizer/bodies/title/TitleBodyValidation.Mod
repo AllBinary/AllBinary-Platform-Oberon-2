@@ -107,7 +107,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TitleBodyValidation9090new9019090pO;
-PROCEDURE TitleBodyValidation9090init9019090pO*(this: TitleBodyValidation; l90hashMap: Object);
+PROCEDURE TitleBodyValidation9090init90b9019090pO*(this: TitleBodyValidation; l90hashMap: Object);
 BEGIN
     Validation9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -120,17 +120,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         TitleBodyValidation9090u90getFormData9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
-END TitleBodyValidation9090init9019090pO;
-PROCEDURE TitleBodyValidation9090new9019090pO*(l90hashMap: Object): Object;
+END TitleBodyValidation9090init90b9019090pO;
+PROCEDURE TitleBodyValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: TitleBodyValidation;
 BEGIN
     TitleBodyValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TitleBodyValidation9090init9019090pO(this, l90hashMap);
+    TitleBodyValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TitleBodyValidation9090new9019090pO;
+END TitleBodyValidation9090new90b9019090pO;
 PROCEDURE (VAR this: TitleBodyValidationDesc) m90getFormData9019090pO90rV*(l90hashMap: Object);
 BEGIN
         this.f90body := jcast90String(jm90get9019090hT9090cHashMap(l90hashMap, jgetf90NAME9090cBodyData(BodyData9090s90getInstance9009090h())));
@@ -172,7 +172,7 @@ PROCEDURE (VAR this: TitleBodyValidationDesc) m90isValid9009090p90rO*(): Object;
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N735993;
 BEGIN
-        jtbrk90N735993 := FALSE; jtcont90N735993 := FALSE;
+        jtbrk90N735993 := FALSE; jtcont90N735993 := FALSE; jres90N735993 := NIL;
         jtry90N735993(); jres90N735993 := jr90takeExc();
         IF jres90N735993 # NIL THEN
             jexc90N735993 := jr90excObj(jres90N735993);
@@ -221,7 +221,7 @@ PROCEDURE (VAR this: TitleBodyValidationDesc) m90validationInfo9009090p90rT*(): 
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N74306;
 BEGIN
-        jtbrk90N74306 := FALSE; jtcont90N74306 := FALSE;
+        jtbrk90N74306 := FALSE; jtcont90N74306 := FALSE; jres90N74306 := NIL;
         jtry90N74306(); jres90N74306 := jr90takeExc();
         IF jres90N74306 # NIL THEN
             jexc90N74306 := jr90excObj(jres90N74306);

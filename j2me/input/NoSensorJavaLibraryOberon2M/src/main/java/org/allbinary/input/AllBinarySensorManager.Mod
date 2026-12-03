@@ -69,7 +69,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     AllBinarySensorManager9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68999999 := FALSE; jtcont90N68999999 := FALSE;
+        jtbrk90N68999999 := FALSE; jtcont90N68999999 := FALSE; jres90N68999999 := NIL;
         jtry90N68999999(); jres90N68999999 := jr90takeExc();
         IF jres90N68999999 # NIL THEN
             jexc90N68999999 := jr90excObj(jres90N68999999);

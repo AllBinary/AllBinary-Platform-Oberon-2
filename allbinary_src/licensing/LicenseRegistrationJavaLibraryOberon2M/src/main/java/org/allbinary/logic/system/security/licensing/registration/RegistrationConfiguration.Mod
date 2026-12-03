@@ -39,11 +39,11 @@ PROCEDURE RegistrationConfiguration9090init9009090p*(this: RegistrationConfigura
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N71058: Object;
-    jexc90N71058: Object;
-    jtbrk90N71058: BOOLEAN;
-    jtcont90N71058: BOOLEAN;
-  PROCEDURE jtry90N71058();
+    jres90N71082: Object;
+    jexc90N71082: Object;
+    jtbrk90N71082: BOOLEAN;
+    jtcont90N71082: BOOLEAN;
+  PROCEDURE jtry90N71082();
   BEGIN
             IF jm90isFile9019090hT9090cFileFactory(FileFactory9090s90getInstance9009090h(), this.f90FILE) THEN
                 RegistrationConfiguration9090u90read9009090h(this);
@@ -53,25 +53,25 @@ PROCEDURE RegistrationConfiguration9090init9009090p*(this: RegistrationConfigura
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71058;
+  END jtry90N71082;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     RegistrationConfiguration9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71058 := FALSE; jtcont90N71058 := FALSE;
-        jtry90N71058(); jres90N71058 := jr90takeExc();
-        IF jres90N71058 # NIL THEN
-            jexc90N71058 := jr90excObj(jres90N71058);
+        jtbrk90N71082 := FALSE; jtcont90N71082 := FALSE; jres90N71082 := NIL;
+        jtry90N71082(); jres90N71082 := jr90takeExc();
+        IF jres90N71082 # NIL THEN
+            jexc90N71082 := jr90excObj(jres90N71082);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71058) THEN
-                l90e := jexc90N71058;
+            IF jisa90Exception(jexc90N71082) THEN
+                l90e := jexc90N71082;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71058);
+                jr90throw(jres90N71082);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -116,11 +116,11 @@ PROCEDURE (VAR this: RegistrationConfigurationDesc) m90write9009090p90rV*();
     l90dataOutputStream: Object;
     l90fileInputStreamFactory: Object;
     l90fileOutputStream: Object;
-    jres90N71742: Object;
-    jexc90N71742: Object;
-    jtbrk90N71742: BOOLEAN;
-    jtcont90N71742: BOOLEAN;
-  PROCEDURE jtry90N71742();
+    jres90N71766: Object;
+    jexc90N71766: Object;
+    jtbrk90N71766: BOOLEAN;
+    jtcont90N71766: BOOLEAN;
+  PROCEDURE jtry90N71766();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Write Configuration: ")), RegistrationConfiguration9090u90toString9009090h(this.jself))), this.jself, jr90str("write"));
             IF jr90exc # NIL THEN RETURN END;
@@ -134,18 +134,18 @@ PROCEDURE (VAR this: RegistrationConfigurationDesc) m90write9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90flush9009090h9090cAbDataOutputStream(l90dataOutputStream);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71742;
+  END jtry90N71766;
 BEGIN
         l90dataOutputStream := NIL;
-        jtbrk90N71742 := FALSE; jtcont90N71742 := FALSE;
-        jtry90N71742(); jres90N71742 := jr90takeExc();
-        IF jres90N71742 # NIL THEN
-            jexc90N71742 := jr90excObj(jres90N71742);
+        jtbrk90N71766 := FALSE; jtcont90N71766 := FALSE; jres90N71766 := NIL;
+        jtry90N71766(); jres90N71766 := jr90takeExc();
+        IF jres90N71766 # NIL THEN
+            jexc90N71766 := jr90excObj(jres90N71766);
             IF jr90exc # NIL THEN RETURN END;
             IF TRUE THEN
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90dataOutputStream);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N71742);
+                jr90throw(jres90N71766);
                 IF jr90exc # NIL THEN RETURN END;
             END;
         END;

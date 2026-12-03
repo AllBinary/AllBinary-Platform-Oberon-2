@@ -72,7 +72,7 @@ BEGIN
     DirectionalAnalogLocationInputProcessor9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90inputProcessorArray := l90inputProcessorArray;
-        jtbrk90N716899 := FALSE; jtcont90N716899 := FALSE;
+        jtbrk90N716899 := FALSE; jtcont90N716899 := FALSE; jres90N716899 := NIL;
         jtry90N716899(); jres90N716899 := jr90takeExc();
         IF jres90N716899 # NIL THEN
             jexc90N716899 := jr90excObj(jres90N716899);
@@ -154,7 +154,7 @@ PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m90process9029
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72311;
 BEGIN
-        jtbrk90N72311 := FALSE; jtcont90N72311 := FALSE;
+        jtbrk90N72311 := FALSE; jtcont90N72311 := FALSE; jres90N72311 := NIL;
         jtry90N72311(); jres90N72311 := jr90takeExc();
         IF jres90N72311 # NIL THEN
             jexc90N72311 := jr90excObj(jres90N72311);

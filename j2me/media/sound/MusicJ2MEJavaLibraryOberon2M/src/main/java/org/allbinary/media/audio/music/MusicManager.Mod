@@ -216,7 +216,7 @@ PROCEDURE (VAR this: MusicManagerDesc) m90process9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76133;
 BEGIN
-        jtbrk90N76133 := FALSE; jtcont90N76133 := FALSE;
+        jtbrk90N76133 := FALSE; jtcont90N76133 := FALSE; jres90N76133 := NIL;
         jtry90N76133(); jres90N76133 := jr90takeExc();
         IF jres90N76133 # NIL THEN
             jexc90N76133 := jr90excObj(jres90N76133);
@@ -281,7 +281,7 @@ PROCEDURE (VAR this: MusicManagerDesc) m90stop9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N789960;
 BEGIN
-        jtbrk90N789960 := FALSE; jtcont90N789960 := FALSE;
+        jtbrk90N789960 := FALSE; jtcont90N789960 := FALSE; jres90N789960 := NIL;
         jtry90N789960(); jres90N789960 := jr90takeExc();
         IF jres90N789960 # NIL THEN
             jexc90N789960 := jr90excObj(jres90N789960);

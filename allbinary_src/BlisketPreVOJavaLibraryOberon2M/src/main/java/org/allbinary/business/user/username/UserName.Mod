@@ -84,7 +84,7 @@ PROCEDURE (VAR this: UserNameDesc) m90isValid9009090p90rO*(): Object;
             jretv := UserName9090u90isValid9019090hT(this.jself, this.f90userName); jret := TRUE; RETURN;
   END jtry90N699713;
 BEGIN
-        jtbrk90N699713 := FALSE; jtcont90N699713 := FALSE;
+        jtbrk90N699713 := FALSE; jtcont90N699713 := FALSE; jres90N699713 := NIL;
         jtry90N699713(); jres90N699713 := jr90takeExc();
         IF jres90N699713 # NIL THEN
             jexc90N699713 := jr90excObj(jres90N699713);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: UserNameDesc) m90isValid9019090pT90rO*(l90aUserName: Object
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70040 := FALSE; jtcont90N70040 := FALSE;
+        jtbrk90N70040 := FALSE; jtcont90N70040 := FALSE; jres90N70040 := NIL;
         jtry90N70040(); jres90N70040 := jr90takeExc();
         IF jres90N70040 # NIL THEN
             jexc90N70040 := jr90excObj(jres90N70040);

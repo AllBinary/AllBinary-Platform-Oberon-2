@@ -143,7 +143,7 @@ PROCEDURE (VAR this: PathAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: 
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N7799994;
 BEGIN
-        jtbrk90N7799994 := FALSE; jtcont90N7799994 := FALSE;
+        jtbrk90N7799994 := FALSE; jtcont90N7799994 := FALSE; jres90N7799994 := NIL;
         jtry90N7799994(); jres90N7799994 := jr90takeExc();
         IF jres90N7799994 # NIL THEN
             jexc90N7799994 := jr90excObj(jres90N7799994);

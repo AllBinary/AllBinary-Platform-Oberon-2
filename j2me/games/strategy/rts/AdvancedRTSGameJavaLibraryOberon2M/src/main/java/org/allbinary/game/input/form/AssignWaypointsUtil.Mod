@@ -96,7 +96,7 @@ PROCEDURE (VAR this: AssignWaypointsUtilDesc) m90set9029090pOO90rV*(l90unitLayer
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799378;
 BEGIN
-        jtbrk90N799378 := FALSE; jtcont90N799378 := FALSE;
+        jtbrk90N799378 := FALSE; jtcont90N799378 := FALSE; jres90N799378 := NIL;
         jtry90N799378(); jres90N799378 := jr90takeExc();
         IF jres90N799378 # NIL THEN
             jexc90N799378 := jr90excObj(jres90N799378);

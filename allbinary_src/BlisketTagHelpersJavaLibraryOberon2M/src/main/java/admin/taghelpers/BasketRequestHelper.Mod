@@ -108,7 +108,7 @@ PROCEDURE (VAR this: BasketRequestHelperDesc) m90addItemToBasket9009090p90rO*():
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N73664;
 BEGIN
-        jtbrk90N73664 := FALSE; jtcont90N73664 := FALSE;
+        jtbrk90N73664 := FALSE; jtcont90N73664 := FALSE; jres90N73664 := NIL;
         jtry90N73664(); jres90N73664 := jr90takeExc();
         IF jres90N73664 # NIL THEN
             jexc90N73664 := jr90excObj(jres90N73664);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: BasketRequestHelperDesc) m90removeItemFromBasket9009090p90r
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N74232;
 BEGIN
-        jtbrk90N74232 := FALSE; jtcont90N74232 := FALSE;
+        jtbrk90N74232 := FALSE; jtcont90N74232 := FALSE; jres90N74232 := NIL;
         jtry90N74232(); jres90N74232 := jr90takeExc();
         IF jres90N74232 # NIL THEN
             jexc90N74232 := jr90excObj(jres90N74232);
@@ -206,7 +206,7 @@ PROCEDURE (VAR this: BasketRequestHelperDesc) m90adjustBasket9009090p90rO*(): Ob
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N74683;
 BEGIN
-        jtbrk90N74683 := FALSE; jtcont90N74683 := FALSE;
+        jtbrk90N74683 := FALSE; jtcont90N74683 := FALSE; jres90N74683 := NIL;
         jtry90N74683(); jres90N74683 := jr90takeExc();
         IF jres90N74683 # NIL THEN
             jexc90N74683 := jr90excObj(jres90N74683);

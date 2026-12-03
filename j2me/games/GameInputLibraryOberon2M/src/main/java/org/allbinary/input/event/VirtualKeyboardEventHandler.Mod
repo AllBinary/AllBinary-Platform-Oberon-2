@@ -77,7 +77,7 @@ PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m90open9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699704;
 BEGIN
-        jtbrk90N699704 := FALSE; jtcont90N699704 := FALSE;
+        jtbrk90N699704 := FALSE; jtcont90N699704 := FALSE; jres90N699704 := NIL;
         jtry90N699704(); jres90N699704 := jr90takeExc();
         IF jres90N699704 # NIL THEN
             jexc90N699704 := jr90excObj(jres90N699704);
@@ -108,7 +108,7 @@ PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m90close9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699887;
 BEGIN
-        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE;
+        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE; jres90N699887 := NIL;
         jtry90N699887(); jres90N699887 := jr90takeExc();
         IF jres90N699887 # NIL THEN
             jexc90N699887 := jr90excObj(jres90N699887);

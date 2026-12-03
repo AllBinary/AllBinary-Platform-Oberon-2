@@ -62,7 +62,7 @@ PROCEDURE (VAR this: CategoryPropertiesValidationViewDesc) m90validationInfo9009
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N708995;
 BEGIN
-        jtbrk90N708995 := FALSE; jtcont90N708995 := FALSE;
+        jtbrk90N708995 := FALSE; jtcont90N708995 := FALSE; jres90N708995 := NIL;
         jtry90N708995(); jres90N708995 := jr90takeExc();
         IF jres90N708995 # NIL THEN
             jexc90N708995 := jr90excObj(jres90N708995);

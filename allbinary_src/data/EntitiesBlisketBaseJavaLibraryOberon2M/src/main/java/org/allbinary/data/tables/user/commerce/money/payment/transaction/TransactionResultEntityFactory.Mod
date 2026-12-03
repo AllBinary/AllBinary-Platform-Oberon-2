@@ -65,7 +65,7 @@ PROCEDURE (VAR this: TransactionResultEntityFactoryDesc) m90getTransactionResult
             jretv := TransactionResultEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71623;
 BEGIN
-        jtbrk90N71623 := FALSE; jtcont90N71623 := FALSE;
+        jtbrk90N71623 := FALSE; jtcont90N71623 := FALSE; jres90N71623 := NIL;
         jtry90N71623(); jres90N71623 := jr90takeExc();
         IF jres90N71623 # NIL THEN
             jexc90N71623 := jr90excObj(jres90N71623);

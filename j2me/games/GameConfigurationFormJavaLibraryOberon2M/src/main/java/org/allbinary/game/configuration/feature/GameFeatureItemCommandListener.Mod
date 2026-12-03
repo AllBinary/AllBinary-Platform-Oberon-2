@@ -62,7 +62,7 @@ PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m90commandAction9029090
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78567;
 BEGIN
-        jtbrk90N78567 := FALSE; jtcont90N78567 := FALSE;
+        jtbrk90N78567 := FALSE; jtcont90N78567 := FALSE; jres90N78567 := NIL;
         jtry90N78567(); jres90N78567 := jr90takeExc();
         IF jres90N78567 # NIL THEN
             jexc90N78567 := jr90excObj(jres90N78567);

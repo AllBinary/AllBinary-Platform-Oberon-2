@@ -70,7 +70,7 @@ PROCEDURE (VAR this: TransformInfoEntityDesc) m90insert9019090pO90rV*(l90values:
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N768997;
 BEGIN
-        jtbrk90N768997 := FALSE; jtcont90N768997 := FALSE;
+        jtbrk90N768997 := FALSE; jtcont90N768997 := FALSE; jres90N768997 := NIL;
         jtry90N768997(); jres90N768997 := jr90takeExc();
         IF jres90N768997 # NIL THEN
             jexc90N768997 := jr90excObj(jres90N768997);
@@ -107,7 +107,7 @@ PROCEDURE (VAR this: TransformInfoEntityDesc) m90delete9019090pT90rV*(l90value: 
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N77254;
 BEGIN
-        jtbrk90N77254 := FALSE; jtcont90N77254 := FALSE;
+        jtbrk90N77254 := FALSE; jtcont90N77254 := FALSE; jres90N77254 := NIL;
         jtry90N77254(); jres90N77254 := jr90takeExc();
         IF jres90N77254 # NIL THEN
             jexc90N77254 := jr90excObj(jres90N77254);

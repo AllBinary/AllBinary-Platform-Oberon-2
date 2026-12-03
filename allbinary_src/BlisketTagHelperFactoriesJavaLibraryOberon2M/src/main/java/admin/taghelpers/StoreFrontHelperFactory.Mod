@@ -52,7 +52,7 @@ PROCEDURE (VAR this: StoreFrontHelperFactoryDesc) m90getInstance9029090pOO90rO*(
             jretv := StoreFrontHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699417;
 BEGIN
-        jtbrk90N699417 := FALSE; jtcont90N699417 := FALSE;
+        jtbrk90N699417 := FALSE; jtcont90N699417 := FALSE; jres90N699417 := NIL;
         jtry90N699417(); jres90N699417 := jr90takeExc();
         IF jres90N699417 # NIL THEN
             jexc90N699417 := jr90excObj(jres90N699417);

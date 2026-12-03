@@ -102,7 +102,7 @@ PROCEDURE (VAR this: ContextUriResolverDesc) m90resolve9029090pTT90rO*(l90href: 
             jretv := StreamSource9090new9019090hO(jm90getInputStream9019090hO9090cCryptFileReader(CryptFileReader9090new9029090hTT(jgetf90UNCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h()), jgetf90ENCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h())), l90fileAbPath)); jret := TRUE; RETURN;
   END jtry90N699807;
 BEGIN
-        jtbrk90N699807 := FALSE; jtcont90N699807 := FALSE;
+        jtbrk90N699807 := FALSE; jtcont90N699807 := FALSE; jres90N699807 := NIL;
         jtry90N699807(); jres90N699807 := jr90takeExc();
         IF jres90N699807 # NIL THEN
             jexc90N699807 := jr90excObj(jres90N699807);
@@ -138,7 +138,7 @@ PROCEDURE (VAR this: ContextUriResolverDesc) m90toString9009090p90rT*(): Object;
             jretv := jr90concat(jr90concat(URLGLOBALS9090s90getMainPath9009090h(), jgetf90INSTALLPATH9090cFREEBLISKET90PATH90GLOBALS(FREEBLISKET90PATH90GLOBALS9090s90getInstance9009090h())), jgetf90IMPORT90URL9090cURIResolverStrings(this.f90uriResolverStrings)); jret := TRUE; RETURN;
   END jtry90N71028;
 BEGIN
-        jtbrk90N71028 := FALSE; jtcont90N71028 := FALSE;
+        jtbrk90N71028 := FALSE; jtcont90N71028 := FALSE; jres90N71028 := NIL;
         jtry90N71028(); jres90N71028 := jr90takeExc();
         IF jres90N71028 # NIL THEN
             jexc90N71028 := jr90excObj(jres90N71028);

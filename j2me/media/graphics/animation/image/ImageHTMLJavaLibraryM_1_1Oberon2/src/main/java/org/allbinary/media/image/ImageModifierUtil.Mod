@@ -179,7 +179,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90copy9049090pAOIOO90rV*(l90imageAr
     jtcont90N82265: BOOLEAN;
   PROCEDURE jtry90N82265();
   BEGIN
-            l90image2 := Image9090s90createImage9029090hUU(jm90width9009090h9090cImage(l90image3), jm90height9009090h9090cImage(l90image3));
+            l90image2 := Image9090s90createImageWH9029090hUU(jm90width9009090h9090cImage(l90image3), jm90height9009090h9090cImage(l90image3));
             IF jr90exc # NIL THEN RETURN END;
             l90graphics := jm90getGraphics9009090h9090cImage(l90image2);
             IF jr90exc # NIL THEN RETURN END;
@@ -188,7 +188,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90copy9049090pAOIOO90rV*(l90imageAr
             l90imageArray.a[l90index] := l90image2;
   END jtry90N82265;
 BEGIN
-        jtbrk90N82265 := FALSE; jtcont90N82265 := FALSE;
+        jtbrk90N82265 := FALSE; jtcont90N82265 := FALSE; jres90N82265 := NIL;
         jtry90N82265(); jres90N82265 := jr90takeExc();
         IF jres90N82265 # NIL THEN
             jexc90N82265 := jr90excObj(jres90N82265);

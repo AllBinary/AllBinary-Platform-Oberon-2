@@ -52,7 +52,7 @@ PROCEDURE (VAR this: AuthenticationHelperFactoryDesc) m90getInstance9029090pOO90
             jretv := AuthenticationHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699815;
 BEGIN
-        jtbrk90N699815 := FALSE; jtcont90N699815 := FALSE;
+        jtbrk90N699815 := FALSE; jtcont90N699815 := FALSE; jres90N699815 := NIL;
         jtry90N699815(); jres90N699815 := jr90takeExc();
         IF jres90N699815 # NIL THEN
             jexc90N699815 := jr90excObj(jres90N699815);
@@ -88,7 +88,7 @@ PROCEDURE (VAR this: AuthenticationHelperFactoryDesc) m90getInstance9029090pOO90
             jretv := AuthenticationHelper9090new9029090hOO(l90hashMap, l90httpServletRequest); jret := TRUE; RETURN;
   END jtry90N70114;
 BEGIN
-        jtbrk90N70114 := FALSE; jtcont90N70114 := FALSE;
+        jtbrk90N70114 := FALSE; jtcont90N70114 := FALSE; jres90N70114 := NIL;
         jtry90N70114(); jres90N70114 := jr90takeExc();
         IF jres90N70114 # NIL THEN
             jexc90N70114 := jr90excObj(jres90N70114);

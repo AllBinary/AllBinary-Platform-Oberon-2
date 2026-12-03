@@ -50,7 +50,7 @@ PROCEDURE ForcedLogUtil9090s90log9029090pTO*(l90message: Object; l90anyType: Obj
 BEGIN
     ForcedLogUtil9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N665995 := FALSE; jtcont90N665995 := FALSE;
+        jtbrk90N665995 := FALSE; jtcont90N665995 := FALSE; jres90N665995 := NIL;
         jtry90N665995(); jres90N665995 := jr90takeExc();
         IF jres90N665995 # NIL THEN
             jexc90N665995 := jr90excObj(jres90N665995);

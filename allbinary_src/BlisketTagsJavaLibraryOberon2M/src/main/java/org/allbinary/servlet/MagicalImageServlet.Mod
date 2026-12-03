@@ -49,11 +49,11 @@ PROCEDURE (VAR this: MagicalImageServletDesc) m90processRequest9029090pOO90rV*(l
     l90outputStream: Object;
     l90byteArray: JIntArray;
     l90e: Object;
-    jres90N73122: Object;
-    jexc90N73122: Object;
-    jtbrk90N73122: BOOLEAN;
-    jtcont90N73122: BOOLEAN;
-  PROCEDURE jtry90N73122();
+    jres90N73247: Object;
+    jexc90N73247: Object;
+    jtbrk90N73247: BOOLEAN;
+    jtcont90N73247: BOOLEAN;
+  PROCEDURE jtry90N73247();
   BEGIN
             jm90init9019090hO9090cBlisketServletUtil(BlisketServletUtil9090s90getInstance9009090h(), l90request);
             IF jr90exc # NIL THEN RETURN END;
@@ -71,16 +71,16 @@ PROCEDURE (VAR this: MagicalImageServletDesc) m90processRequest9029090pOO90rV*(l
             IF jr90exc # NIL THEN RETURN END;
             jm90write9019090hAB(jm90getOutputStream9009090h9090cHttpServletResponse(l90response), l90byteArray);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73122;
+  END jtry90N73247;
 BEGIN
         l90inputStream := NIL;
-        jtbrk90N73122 := FALSE; jtcont90N73122 := FALSE;
-        jtry90N73122(); jres90N73122 := jr90takeExc();
-        IF jres90N73122 # NIL THEN
-            jexc90N73122 := jr90excObj(jres90N73122);
+        jtbrk90N73247 := FALSE; jtcont90N73247 := FALSE; jres90N73247 := NIL;
+        jtry90N73247(); jres90N73247 := jr90takeExc();
+        IF jres90N73247 # NIL THEN
+            jexc90N73247 := jr90excObj(jres90N73247);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73122) THEN
-                l90e := jexc90N73122;
+            IF jisa90Exception(jexc90N73247) THEN
+                l90e := jexc90N73247;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90VIEWERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("processRequest()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
@@ -94,7 +94,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N73122);
+                jr90throw(jres90N73247);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

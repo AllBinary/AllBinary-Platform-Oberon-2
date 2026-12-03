@@ -148,7 +148,7 @@ PROCEDURE (VAR this: OrderHelperDesc) m90setPaymentGateway9009090p90rO*(): Objec
                     IF jr90exc # NIL THEN RETURN END;
   END jtry90N777799;
 BEGIN
-        jtbrk90N76565 := FALSE; jtcont90N76565 := FALSE;
+        jtbrk90N76565 := FALSE; jtcont90N76565 := FALSE; jres90N76565 := NIL;
         jtry90N76565(); jres90N76565 := jr90takeExc();
         IF jres90N76565 # NIL THEN
             jexc90N76565 := jr90excObj(jres90N76565);
@@ -160,7 +160,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str("Failed to set PaymentGateway for Order: "));
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jtbrk90N777799 := FALSE; jtcont90N777799 := FALSE;
+                jtbrk90N777799 := FALSE; jtcont90N777799 := FALSE; jres90N777799 := NIL;
                 jtry90N777799(); jres90N777799 := jr90takeExc();
                 IF jres90N777799 # NIL THEN
                     jexc90N777799 := jr90excObj(jres90N777799);
@@ -230,7 +230,7 @@ PROCEDURE (VAR this: OrderHelperDesc) m90process9009090p90rT*(): Object;
                 IF jr90exc # NIL THEN RETURN END;
   END jtry90N78560;
 BEGIN
-        jtbrk90N78158 := FALSE; jtcont90N78158 := FALSE;
+        jtbrk90N78158 := FALSE; jtcont90N78158 := FALSE; jres90N78158 := NIL;
         jtry90N78158(); jres90N78158 := jr90takeExc();
         IF jres90N78158 # NIL THEN
             jexc90N78158 := jr90excObj(jres90N78158);
@@ -241,7 +241,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str("Failed to Process Order: "));
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N78560 := FALSE; jtcont90N78560 := FALSE;
+            jtbrk90N78560 := FALSE; jtcont90N78560 := FALSE; jres90N78560 := NIL;
             jtry90N78560(); jres90N78560 := jr90takeExc();
             IF jres90N78560 # NIL THEN
                 jexc90N78560 := jr90excObj(jres90N78560);

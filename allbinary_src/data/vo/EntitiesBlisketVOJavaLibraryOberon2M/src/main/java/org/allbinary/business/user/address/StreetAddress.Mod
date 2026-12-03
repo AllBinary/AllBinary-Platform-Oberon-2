@@ -97,7 +97,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StreetAddress9090new9019090pO;
-PROCEDURE StreetAddress9090init9019090pO*(this: StreetAddress; l90streetAddress: Object);
+PROCEDURE StreetAddress9090init90b9019090pO*(this: StreetAddress; l90streetAddress: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -121,18 +121,18 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         StreetAddress9090u90log9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
-END StreetAddress9090init9019090pO;
-PROCEDURE StreetAddress9090new9019090pO*(l90streetAddress: Object): Object;
+END StreetAddress9090init90b9019090pO;
+PROCEDURE StreetAddress9090new90b9019090pO*(l90streetAddress: Object): Object;
   VAR this: StreetAddress;
 BEGIN
     StreetAddress9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StreetAddress9090init9019090pO(this, l90streetAddress);
+    StreetAddress9090init90b9019090pO(this, l90streetAddress);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StreetAddress9090new9019090pO;
-PROCEDURE StreetAddress9090init9019090pO*(this: StreetAddress; l90request: Object);
+END StreetAddress9090new90b9019090pO;
+PROCEDURE StreetAddress9090init90c9019090pO*(this: StreetAddress; l90request: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -154,17 +154,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         StreetAddress9090u90log9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
-END StreetAddress9090init9019090pO;
-PROCEDURE StreetAddress9090new9019090pO*(l90request: Object): Object;
+END StreetAddress9090init90c9019090pO;
+PROCEDURE StreetAddress9090new90c9019090pO*(l90request: Object): Object;
   VAR this: StreetAddress;
 BEGIN
     StreetAddress9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StreetAddress9090init9019090pO(this, l90request);
+    StreetAddress9090init90c9019090pO(this, l90request);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StreetAddress9090new9019090pO;
+END StreetAddress9090new90c9019090pO;
 PROCEDURE StreetAddress9090init9069090pTTTTTT*(this: StreetAddress; l90name: Object; l90street: Object; l90city: Object; l90state: Object; l90code: Object; l90country: Object);
 BEGIN
     Object9090init9009090h(this);
@@ -190,7 +190,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StreetAddress9090new9069090pTTTTTT;
-PROCEDURE StreetAddress9090init9019090pO*(this: StreetAddress; l90address: Object);
+PROCEDURE StreetAddress9090init90d9019090pO*(this: StreetAddress; l90address: Object);
   VAR
     l90def: Object;
 BEGIN
@@ -222,17 +222,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         StreetAddress9090u90log9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
-END StreetAddress9090init9019090pO;
-PROCEDURE StreetAddress9090new9019090pO*(l90address: Object): Object;
+END StreetAddress9090init90d9019090pO;
+PROCEDURE StreetAddress9090new90d9019090pO*(l90address: Object): Object;
   VAR this: StreetAddress;
 BEGIN
     StreetAddress9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    StreetAddress9090init9019090pO(this, l90address);
+    StreetAddress9090init90d9019090pO(this, l90address);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END StreetAddress9090new9019090pO;
+END StreetAddress9090new90d9019090pO;
 PROCEDURE (VAR this: StreetAddressDesc) m90log9009090p90rV*();
 BEGIN
         IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
@@ -416,7 +416,7 @@ PROCEDURE (VAR this: StreetAddressDesc) m90toValidationInfoNode9019090pO90rO*(l9
             jretv := l90node; jret := TRUE; RETURN;
   END jtry90N788099;
 BEGIN
-        jtbrk90N788099 := FALSE; jtcont90N788099 := FALSE;
+        jtbrk90N788099 := FALSE; jtcont90N788099 := FALSE; jres90N788099 := NIL;
         jtry90N788099(); jres90N788099 := jr90takeExc();
         IF jres90N788099 # NIL THEN
             jexc90N788099 := jr90excObj(jres90N788099);

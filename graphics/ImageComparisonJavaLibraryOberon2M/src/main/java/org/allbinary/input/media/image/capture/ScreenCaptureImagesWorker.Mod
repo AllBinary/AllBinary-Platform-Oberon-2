@@ -107,7 +107,7 @@ PROCEDURE (VAR this: ScreenCaptureImagesWorkerDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N709974;
 BEGIN
-        jtbrk90N709974 := FALSE; jtcont90N709974 := FALSE;
+        jtbrk90N709974 := FALSE; jtcont90N709974 := FALSE; jres90N709974 := NIL;
         jtry90N709974(); jres90N709974 := jr90takeExc();
         IF jres90N709974 # NIL THEN
             jexc90N709974 := jr90excObj(jres90N709974);

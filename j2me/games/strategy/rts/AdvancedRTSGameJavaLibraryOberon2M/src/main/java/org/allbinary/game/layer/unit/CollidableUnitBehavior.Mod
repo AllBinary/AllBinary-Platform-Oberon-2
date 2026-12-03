@@ -285,7 +285,7 @@ PROCEDURE (VAR this: SimpleSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyTyp
 BEGIN
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N88406 := FALSE; jtcont90N88406 := FALSE;
+            jtbrk90N88406 := FALSE; jtcont90N88406 := FALSE; jres90N88406 := NIL;
             jtry90N88406(); jres90N88406 := jr90takeExc();
             IF jres90N88406 # NIL THEN
                 jexc90N88406 := jr90excObj(jres90N88406);

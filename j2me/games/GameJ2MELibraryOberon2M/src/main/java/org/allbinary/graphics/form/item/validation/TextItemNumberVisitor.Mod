@@ -62,7 +62,7 @@ BEGIN
             IF jm90isNumber9019090hT9090cStringValidationUtil(l90stringValidationUtil, l90value) THEN
                 RETURN jgetf90TRUE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());
             ELSE
-                jtbrk90N689905 := FALSE; jtcont90N689905 := FALSE;
+                jtbrk90N689905 := FALSE; jtcont90N689905 := FALSE; jres90N689905 := NIL;
                 jtry90N689905(); jres90N689905 := jr90takeExc();
                 IF jres90N689905 # NIL THEN
                     jexc90N689905 := jr90excObj(jres90N689905);

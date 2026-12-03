@@ -82,7 +82,7 @@ PROCEDURE (VAR this: ExitRunnableDesc) m90run9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
   END jtry90N77145;
 BEGIN
-        jtbrk90N767799 := FALSE; jtcont90N767799 := FALSE;
+        jtbrk90N767799 := FALSE; jtcont90N767799 := FALSE; jres90N767799 := NIL;
         jtry90N767799(); jres90N767799 := jr90takeExc();
         IF jres90N767799 # NIL THEN
             jexc90N767799 := jr90excObj(jres90N767799);
@@ -91,7 +91,7 @@ BEGIN
                 l90e := jexc90N767799;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N77145 := FALSE; jtcont90N77145 := FALSE;
+            jtbrk90N77145 := FALSE; jtcont90N77145 := FALSE; jres90N77145 := NIL;
             jtry90N77145(); jres90N77145 := jr90takeExc();
             IF jres90N77145 # NIL THEN
                 jexc90N77145 := jr90excObj(jres90N77145);

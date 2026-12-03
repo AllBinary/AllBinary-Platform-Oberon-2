@@ -54,7 +54,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     CategoryRequestHelper9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75023 := FALSE; jtcont90N75023 := FALSE;
+        jtbrk90N75023 := FALSE; jtcont90N75023 := FALSE; jres90N75023 := NIL;
         jtry90N75023(); jres90N75023 := jr90takeExc();
         IF jres90N75023 # NIL THEN
             jexc90N75023 := jr90excObj(jres90N75023);
@@ -184,7 +184,7 @@ PROCEDURE (VAR this: CategoryRequestHelperDesc) m90getXmlData9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75488;
 BEGIN
-        jtbrk90N75488 := FALSE; jtcont90N75488 := FALSE;
+        jtbrk90N75488 := FALSE; jtcont90N75488 := FALSE; jres90N75488 := NIL;
         jtry90N75488(); jres90N75488 := jr90takeExc();
         IF jres90N75488 # NIL THEN
             jexc90N75488 := jr90excObj(jres90N75488);
@@ -267,7 +267,7 @@ PROCEDURE (VAR this: CategoryRequestHelperDesc) m90insert9009090p90rT*(): Object
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N78020;
 BEGIN
-        jtbrk90N78020 := FALSE; jtcont90N78020 := FALSE;
+        jtbrk90N78020 := FALSE; jtcont90N78020 := FALSE; jres90N78020 := NIL;
         jtry90N78020(); jres90N78020 := jr90takeExc();
         IF jres90N78020 # NIL THEN
             jexc90N78020 := jr90excObj(jres90N78020);
@@ -339,14 +339,14 @@ PROCEDURE (VAR this: CategoryRequestHelperDesc) m90delete9009090p90rT*(): Object
                 jretv := l90error; jret := TRUE; RETURN;
   END jtry90N789933;
 BEGIN
-        jtbrk90N78558 := FALSE; jtcont90N78558 := FALSE;
+        jtbrk90N78558 := FALSE; jtcont90N78558 := FALSE; jres90N78558 := NIL;
         jtry90N78558(); jres90N78558 := jr90takeExc();
         IF jres90N78558 # NIL THEN
             jexc90N78558 := jr90excObj(jres90N78558);
             IF jr90exc # NIL THEN RETURN NIL END;
             IF jisa90Exception(jexc90N78558) THEN
                 l90e := jexc90N78558;
-            jtbrk90N789933 := FALSE; jtcont90N789933 := FALSE;
+            jtbrk90N789933 := FALSE; jtcont90N789933 := FALSE; jres90N789933 := NIL;
             jtry90N789933(); jres90N789933 := jr90takeExc();
             IF jres90N789933 # NIL THEN
                 jexc90N789933 := jr90excObj(jres90N789933);
@@ -403,7 +403,7 @@ PROCEDURE (VAR this: CategoryRequestHelperDesc) m90viewCategory9009090p90rT*(): 
             jretv := l90xmlString; jret := TRUE; RETURN;
   END jtry90N799381;
 BEGIN
-        jtbrk90N799381 := FALSE; jtcont90N799381 := FALSE;
+        jtbrk90N799381 := FALSE; jtcont90N799381 := FALSE; jres90N799381 := NIL;
         jtry90N799381(); jres90N799381 := jr90takeExc();
         IF jres90N799381 # NIL THEN
             jexc90N799381 := jr90excObj(jres90N799381);
@@ -450,7 +450,7 @@ PROCEDURE (VAR this: CategoryRequestHelperDesc) m90viewCategories9009090p90rT*()
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N799848;
 BEGIN
-        jtbrk90N799848 := FALSE; jtcont90N799848 := FALSE;
+        jtbrk90N799848 := FALSE; jtcont90N799848 := FALSE; jres90N799848 := NIL;
         jtry90N799848(); jres90N799848 := jr90takeExc();
         IF jres90N799848 # NIL THEN
             jexc90N799848 := jr90excObj(jres90N799848);
@@ -497,7 +497,7 @@ PROCEDURE (VAR this: CategoryRequestHelperDesc) m90update9009090p90rT*(): Object
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N80255;
 BEGIN
-        jtbrk90N80255 := FALSE; jtcont90N80255 := FALSE;
+        jtbrk90N80255 := FALSE; jtcont90N80255 := FALSE; jres90N80255 := NIL;
         jtry90N80255(); jres90N80255 := jr90takeExc();
         IF jres90N80255 # NIL THEN
             jexc90N80255 := jr90excObj(jres90N80255);

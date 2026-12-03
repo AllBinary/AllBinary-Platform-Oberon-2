@@ -48,7 +48,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     InputAutomationGenericModuleServiceFactory9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N67744 := FALSE; jtcont90N67744 := FALSE;
+        jtbrk90N67744 := FALSE; jtcont90N67744 := FALSE; jres90N67744 := NIL;
         jtry90N67744(); jres90N67744 := jr90takeExc();
         IF jres90N67744 # NIL THEN
             jexc90N67744 := jr90excObj(jres90N67744);

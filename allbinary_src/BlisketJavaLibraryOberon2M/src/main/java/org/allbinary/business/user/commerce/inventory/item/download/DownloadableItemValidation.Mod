@@ -116,7 +116,7 @@ PROCEDURE (VAR this: DownloadableItemValidationDesc) m90isValid9009090p90rO*(): 
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N71688;
 BEGIN
-        jtbrk90N71688 := FALSE; jtcont90N71688 := FALSE;
+        jtbrk90N71688 := FALSE; jtcont90N71688 := FALSE; jres90N71688 := NIL;
         jtry90N71688(); jres90N71688 := jr90takeExc();
         IF jres90N71688 # NIL THEN
             jexc90N71688 := jr90excObj(jres90N71688);
@@ -266,7 +266,7 @@ PROCEDURE (VAR this: DownloadableItemValidationDesc) m90validationInfo9009090p90
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N73603;
 BEGIN
-        jtbrk90N73603 := FALSE; jtcont90N73603 := FALSE;
+        jtbrk90N73603 := FALSE; jtcont90N73603 := FALSE; jres90N73603 := NIL;
         jtry90N73603(); jres90N73603 := jr90takeExc();
         IF jres90N73603 # NIL THEN
             jexc90N73603 := jr90excObj(jres90N73603);

@@ -66,7 +66,7 @@ PROCEDURE (VAR this: DemoGameStartupRunnableDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N83306;
 BEGIN
-        jtbrk90N83306 := FALSE; jtcont90N83306 := FALSE;
+        jtbrk90N83306 := FALSE; jtcont90N83306 := FALSE; jres90N83306 := NIL;
         jtry90N83306(); jres90N83306 := jr90takeExc();
         IF jres90N83306 # NIL THEN
             jexc90N83306 := jr90excObj(jres90N83306);

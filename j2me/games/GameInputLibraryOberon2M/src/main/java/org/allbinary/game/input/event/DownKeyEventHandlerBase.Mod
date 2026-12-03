@@ -112,7 +112,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N68605 := FALSE; jtcont90N68605 := FALSE;
+            jtbrk90N68605 := FALSE; jtcont90N68605 := FALSE; jres90N68605 := NIL;
             jtry90N68605(); jres90N68605 := jr90takeExc();
             IF jres90N68605 # NIL THEN
                 jexc90N68605 := jr90excObj(jres90N68605);
@@ -133,7 +133,7 @@ BEGIN
         
         WHILE (l90index < jm90size9009090h9090cBasicArrayList(this.f90eventListenerInterfaceList)) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N689964 := FALSE; jtcont90N689964 := FALSE;
+            jtbrk90N689964 := FALSE; jtcont90N689964 := FALSE; jres90N689964 := NIL;
             jtry90N689964(); jres90N689964 := jr90takeExc();
             IF jres90N689964 # NIL THEN
                 jexc90N689964 := jr90excObj(jres90N689964);
@@ -189,7 +189,7 @@ BEGIN
         l90index := l90size;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N699355 := FALSE; jtcont90N699355 := FALSE;
+            jtbrk90N699355 := FALSE; jtcont90N699355 := FALSE; jres90N699355 := NIL;
             jtry90N699355(); jres90N699355 := jr90takeExc();
             IF jres90N699355 # NIL THEN
                 jexc90N699355 := jr90excObj(jres90N699355);
@@ -210,7 +210,7 @@ BEGIN
         
         WHILE (l90index < jm90size9009090h9090cBasicArrayList(this.f90eventListenerInterfaceList)) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N69969999 := FALSE; jtcont90N69969999 := FALSE;
+            jtbrk90N69969999 := FALSE; jtcont90N69969999 := FALSE; jres90N69969999 := NIL;
             jtry90N69969999(); jres90N69969999 := jr90takeExc();
             IF jres90N69969999 # NIL THEN
                 jexc90N69969999 := jr90excObj(jres90N69969999);
@@ -279,7 +279,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < jm90size9009090h9090cBasicArrayList(this.f90list)) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N70653 := FALSE; jtcont90N70653 := FALSE;
+            jtbrk90N70653 := FALSE; jtcont90N70653 := FALSE; jres90N70653 := NIL;
             jtry90N70653(); jres90N70653 := jr90takeExc();
             IF jres90N70653 # NIL THEN
                 jexc90N70653 := jr90excObj(jres90N70653);

@@ -58,7 +58,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         ReleaseTouchInputToGameKeyEventAction9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68364 := FALSE; jtcont90N68364 := FALSE;
+        jtbrk90N68364 := FALSE; jtcont90N68364 := FALSE; jres90N68364 := NIL;
         jtry90N68364(); jres90N68364 := jr90takeExc();
         IF jres90N68364 # NIL THEN
             jexc90N68364 := jr90excObj(jres90N68364);

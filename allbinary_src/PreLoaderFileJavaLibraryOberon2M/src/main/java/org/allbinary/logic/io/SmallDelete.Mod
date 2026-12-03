@@ -54,13 +54,13 @@ PROCEDURE (VAR this: SmallDeleteDesc) m90deleteAtStart9029090pTT90rZ*(l90start: 
     l90idFile: Object;
     l90idOutData: Object;
     l90e: Object;
-    jres90N699110: Object;
-    jexc90N699110: Object;
-    jtbrk90N699110: BOOLEAN;
-    jtcont90N699110: BOOLEAN;
+    jres90N699142: Object;
+    jexc90N699142: Object;
+    jtbrk90N699142: BOOLEAN;
+    jtcont90N699142: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N699110();
+  PROCEDURE jtry90N699142();
   BEGIN
             
             
@@ -81,15 +81,15 @@ PROCEDURE (VAR this: SmallDeleteDesc) m90deleteAtStart9029090pTT90rZ*(l90start: 
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry90N699110;
+  END jtry90N699142;
 BEGIN
-        jtbrk90N699110 := FALSE; jtcont90N699110 := FALSE;
-        jtry90N699110(); jres90N699110 := jr90takeExc();
-        IF jres90N699110 # NIL THEN
-            jexc90N699110 := jr90excObj(jres90N699110);
+        jtbrk90N699142 := FALSE; jtcont90N699142 := FALSE; jres90N699142 := NIL;
+        jtry90N699142(); jres90N699142 := jr90takeExc();
+        IF jres90N699142 # NIL THEN
+            jexc90N699142 := jr90excObj(jres90N699142);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N699110) THEN
-                l90e := jexc90N699110;
+            IF jisa90Exception(jexc90N699142) THEN
+                l90e := jexc90N699142;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90IDLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("deleteAtStart"), l90e);
                 IF jr90exc # NIL THEN RETURN FALSE END;
@@ -97,7 +97,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N699110);
+                jr90throw(jres90N699142);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;
@@ -114,13 +114,13 @@ PROCEDURE (VAR this: SmallDeleteDesc) m90deleteBetween9039090pTTT90rZ*(l90start:
     l90idFile: Object;
     l90idOutData: Object;
     l90e: Object;
-    jres90N699835: Object;
-    jexc90N699835: Object;
-    jtbrk90N699835: BOOLEAN;
-    jtcont90N699835: BOOLEAN;
+    jres90N699867: Object;
+    jexc90N699867: Object;
+    jtbrk90N699867: BOOLEAN;
+    jtcont90N699867: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N699835();
+  PROCEDURE jtry90N699867();
   BEGIN
             
             
@@ -143,15 +143,15 @@ PROCEDURE (VAR this: SmallDeleteDesc) m90deleteBetween9039090pTTT90rZ*(l90start:
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := FALSE; jret := TRUE; RETURN;
-  END jtry90N699835;
+  END jtry90N699867;
 BEGIN
-        jtbrk90N699835 := FALSE; jtcont90N699835 := FALSE;
-        jtry90N699835(); jres90N699835 := jr90takeExc();
-        IF jres90N699835 # NIL THEN
-            jexc90N699835 := jr90excObj(jres90N699835);
+        jtbrk90N699867 := FALSE; jtcont90N699867 := FALSE; jres90N699867 := NIL;
+        jtry90N699867(); jres90N699867 := jr90takeExc();
+        IF jres90N699867 # NIL THEN
+            jexc90N699867 := jr90excObj(jres90N699867);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N699835) THEN
-                l90e := jexc90N699835;
+            IF jisa90Exception(jexc90N699867) THEN
+                l90e := jexc90N699867;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90IDLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("deleteAtStart"), l90e);
                 IF jr90exc # NIL THEN RETURN FALSE END;
@@ -159,7 +159,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N699835);
+                jr90throw(jres90N699867);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;

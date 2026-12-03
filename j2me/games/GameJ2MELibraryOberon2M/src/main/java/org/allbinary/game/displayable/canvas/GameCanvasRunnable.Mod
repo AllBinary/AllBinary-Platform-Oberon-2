@@ -64,7 +64,7 @@ PROCEDURE (VAR this: GameCanvasRunnableDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N830299;
 BEGIN
-        jtbrk90N830299 := FALSE; jtcont90N830299 := FALSE;
+        jtbrk90N830299 := FALSE; jtcont90N830299 := FALSE; jres90N830299 := NIL;
         jtry90N830299(); jres90N830299 := jr90takeExc();
         IF jres90N830299 # NIL THEN
             jexc90N830299 := jr90excObj(jres90N830299);

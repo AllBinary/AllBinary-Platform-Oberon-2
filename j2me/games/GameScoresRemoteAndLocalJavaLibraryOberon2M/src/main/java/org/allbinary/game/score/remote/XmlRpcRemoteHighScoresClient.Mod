@@ -52,13 +52,13 @@ PROCEDURE (VAR this: XmlRpcRemoteHighScoresClientDesc) m90get9029090pOO90rO*(l90
     l90hashtable: Object;
     l90result: Object;
     l90e: Object;
-    jres90N720995: Object;
-    jexc90N720995: Object;
-    jtbrk90N720995: BOOLEAN;
-    jtcont90N720995: BOOLEAN;
+    jres90N72124: Object;
+    jexc90N72124: Object;
+    jtbrk90N72124: BOOLEAN;
+    jtcont90N72124: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N720995();
+  PROCEDURE jtry90N72124();
   BEGIN
             l90param := BasicArrayListD9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -99,15 +99,15 @@ PROCEDURE (VAR this: XmlRpcRemoteHighScoresClientDesc) m90get9029090pOO90rO*(l90
             jr90setget(XmlRpcRemoteHighScoresClient9090uget90isOnline(this.jself), TRUE);
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90result; jret := TRUE; RETURN;
-  END jtry90N720995;
+  END jtry90N72124;
 BEGIN
-        jtbrk90N720995 := FALSE; jtcont90N720995 := FALSE;
-        jtry90N720995(); jres90N720995 := jr90takeExc();
-        IF jres90N720995 # NIL THEN
-            jexc90N720995 := jr90excObj(jres90N720995);
+        jtbrk90N72124 := FALSE; jtcont90N72124 := FALSE; jres90N72124 := NIL;
+        jtry90N72124(); jres90N72124 := jr90takeExc();
+        IF jres90N72124 # NIL THEN
+            jexc90N72124 := jr90excObj(jres90N72124);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90IOException(jexc90N720995) THEN
-                l90e := jexc90N720995;
+            IF jisa90IOException(jexc90N72124) THEN
+                l90e := jexc90N72124;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90strO(XmlRpcRemoteHighScoresClient9090uget90TRYING90OTHER90SERVERS(this.jself)), jm90getStackTrace9019090hU9090cExceptionUtil(ExceptionUtil9090s90getInstance9009090h(), l90e)), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (~jm90startsWith9019090hU(jm90getMessage9009090h(l90e), XmlRpcRemoteHighScoresClient9090uget90HOST90NOT90RESOLVED(this.jself))) THEN
@@ -117,18 +117,18 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            ELSIF jisa90XmlRpcException(jexc90N720995) THEN
-                l90e := jexc90N720995;
+            ELSIF jisa90XmlRpcException(jexc90N72124) THEN
+                l90e := jexc90N72124;
             jm90put9049090hUOTU9090cLogUtil(this.f90logUtil, XmlRpcRemoteHighScoresClient9090uget90SERVER90REPORTED90ERROR(this.jself), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcRemoteHighScoresClient9090u90tryAnother9019090hO(this.jself, l90anyType);
-            ELSIF jisa90Exception(jexc90N720995) THEN
-                l90e := jexc90N720995;
+            ELSIF jisa90Exception(jexc90N72124) THEN
+                l90e := jexc90N72124;
             jm90put9049090hUOTU9090cLogUtil(this.f90logUtil, XmlRpcRemoteHighScoresClient9090uget90UNKNOWN90ERROR(this.jself), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN XmlRpcRemoteHighScoresClient9090u90tryAnother9019090hO(this.jself, l90anyType);
             ELSE
-                jr90throw(jres90N720995);
+                jr90throw(jres90N72124);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

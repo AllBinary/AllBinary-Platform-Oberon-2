@@ -166,7 +166,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
                 l90column := jm90getColumn9009090h9090cGeographicMapCellPosition(l90cellPosition);
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N71625 := FALSE; jtcont90N71625 := FALSE;
+                jtbrk90N71625 := FALSE; jtcont90N71625 := FALSE; jres90N71625 := NIL;
                 jtry90N71625(); jres90N71625 := jr90takeExc();
                 IF jres90N71625 # NIL THEN
                     jexc90N71625 := jr90excObj(jres90N71625);

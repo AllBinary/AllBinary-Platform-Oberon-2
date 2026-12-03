@@ -184,7 +184,7 @@ PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90paint9019090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N785699;
 BEGIN
-        jtbrk90N785699 := FALSE; jtcont90N785699 := FALSE;
+        jtbrk90N785699 := FALSE; jtcont90N785699 := FALSE; jres90N785699 := NIL;
         jtry90N785699(); jres90N785699 := jr90takeExc();
         IF jres90N785699 # NIL THEN
             jexc90N785699 := jr90excObj(jres90N785699);

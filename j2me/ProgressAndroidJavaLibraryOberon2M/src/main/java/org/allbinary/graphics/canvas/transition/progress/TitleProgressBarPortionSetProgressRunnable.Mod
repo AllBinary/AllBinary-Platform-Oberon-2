@@ -55,7 +55,7 @@ PROCEDURE (VAR this: TitleProgressBarPortionSetProgressRunnableDesc) m90run90090
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N81670;
 BEGIN
-        jtbrk90N81670 := FALSE; jtcont90N81670 := FALSE;
+        jtbrk90N81670 := FALSE; jtcont90N81670 := FALSE; jres90N81670 := NIL;
         jtry90N81670(); jres90N81670 := jr90takeExc();
         IF jres90N81670 # NIL THEN
             jexc90N81670 := jr90excObj(jres90N81670);

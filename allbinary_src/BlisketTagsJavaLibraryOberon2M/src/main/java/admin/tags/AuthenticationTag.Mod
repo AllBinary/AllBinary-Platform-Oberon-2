@@ -98,7 +98,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90changePassword9009090p90rZ*(): BO
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N741992;
 BEGIN
-        jtbrk90N741992 := FALSE; jtcont90N741992 := FALSE;
+        jtbrk90N741992 := FALSE; jtcont90N741992 := FALSE; jres90N741992 := NIL;
         jtry90N741992(); jres90N741992 := jr90takeExc();
         IF jres90N741992 # NIL THEN
             jexc90N741992 := jr90excObj(jres90N741992);
@@ -150,7 +150,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90newPassword9009090p90rZ*(): BOOLE
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N746998;
 BEGIN
-        jtbrk90N746998 := FALSE; jtcont90N746998 := FALSE;
+        jtbrk90N746998 := FALSE; jtcont90N746998 := FALSE; jres90N746998 := NIL;
         jtry90N746998(); jres90N746998 := jr90takeExc();
         IF jres90N746998 # NIL THEN
             jexc90N746998 := jr90excObj(jres90N746998);
@@ -202,7 +202,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90invalidateSession9009090p90rI*():
             jretv := jm90intValue9009090h9090cInteger(l90resultInteger); jret := TRUE; RETURN;
   END jtry90N75204;
 BEGIN
-        jtbrk90N75204 := FALSE; jtcont90N75204 := FALSE;
+        jtbrk90N75204 := FALSE; jtcont90N75204 := FALSE; jres90N75204 := NIL;
         jtry90N75204(); jres90N75204 := jr90takeExc();
         IF jres90N75204 # NIL THEN
             jexc90N75204 := jr90excObj(jres90N75204);
@@ -254,7 +254,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90isSessionOld9009090p90rZ*(): BOOL
             jretv := jm90booleanValue9009090h9090cBoolean(l90resultBoolean); jret := TRUE; RETURN;
   END jtry90N75722;
 BEGIN
-        jtbrk90N75722 := FALSE; jtcont90N75722 := FALSE;
+        jtbrk90N75722 := FALSE; jtcont90N75722 := FALSE; jres90N75722 := NIL;
         jtry90N75722(); jres90N75722 := jr90takeExc();
         IF jres90N75722 # NIL THEN
             jexc90N75722 := jr90excObj(jres90N75722);
@@ -312,7 +312,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90isRoleValid9009090p90rZ*(): BOOLE
             jretv := jm90booleanValue9009090h9090cBoolean(l90resultBoolean); jret := TRUE; RETURN;
   END jtry90N76228;
 BEGIN
-        jtbrk90N76228 := FALSE; jtcont90N76228 := FALSE;
+        jtbrk90N76228 := FALSE; jtcont90N76228 := FALSE; jres90N76228 := NIL;
         jtry90N76228(); jres90N76228 := jr90takeExc();
         IF jres90N76228 # NIL THEN
             jexc90N76228 := jr90excObj(jres90N76228);
@@ -365,7 +365,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90validRole9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N769912;
 BEGIN
-        jtbrk90N769912 := FALSE; jtcont90N769912 := FALSE;
+        jtbrk90N769912 := FALSE; jtcont90N769912 := FALSE; jres90N769912 := NIL;
         jtry90N769912(); jres90N769912 := jr90takeExc();
         IF jres90N769912 # NIL THEN
             jexc90N769912 := jr90excObj(jres90N769912);
@@ -420,7 +420,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90invalidRole9009090p90rT*(): Objec
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N774499;
 BEGIN
-        jtbrk90N774499 := FALSE; jtcont90N774499 := FALSE;
+        jtbrk90N774499 := FALSE; jtcont90N774499 := FALSE; jres90N774499 := NIL;
         jtry90N774499(); jres90N774499 := jr90takeExc();
         IF jres90N774499 # NIL THEN
             jexc90N774499 := jr90excObj(jres90N774499);
@@ -480,7 +480,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90isAuthenticationSessionValid90090
             jretv := jm90booleanValue9009090h9090cBoolean(l90resultBoolean); jret := TRUE; RETURN;
   END jtry90N779986;
 BEGIN
-        jtbrk90N779986 := FALSE; jtcont90N779986 := FALSE;
+        jtbrk90N779986 := FALSE; jtcont90N779986 := FALSE; jres90N779986 := NIL;
         jtry90N779986(); jres90N779986 := jr90takeExc();
         IF jres90N779986 # NIL THEN
             jexc90N779986 := jr90excObj(jres90N779986);
@@ -538,7 +538,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90processIfNewLogin9009090p90rZ*():
             jretv := jm90booleanValue9009090h9090cBoolean(l90resultBoolean); jret := TRUE; RETURN;
   END jtry90N78610;
 BEGIN
-        jtbrk90N78610 := FALSE; jtcont90N78610 := FALSE;
+        jtbrk90N78610 := FALSE; jtcont90N78610 := FALSE; jres90N78610 := NIL;
         jtry90N78610(); jres90N78610 := jr90takeExc();
         IF jres90N78610 # NIL THEN
             jexc90N78610 := jr90excObj(jres90N78610);
@@ -590,7 +590,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90processInvalidation9009090p90rZ*(
             jretv := jm90booleanValue9009090h9090cBoolean(l90resultBoolean); jret := TRUE; RETURN;
   END jtry90N799264;
 BEGIN
-        jtbrk90N799264 := FALSE; jtcont90N799264 := FALSE;
+        jtbrk90N799264 := FALSE; jtcont90N799264 := FALSE; jres90N799264 := NIL;
         jtry90N799264(); jres90N799264 := jr90takeExc();
         IF jres90N799264 # NIL THEN
             jexc90N799264 := jr90excObj(jres90N799264);
@@ -800,7 +800,7 @@ PROCEDURE (VAR this: AuthenticationTagDesc) m90doStartTag9009090p90rI*(): INTEGE
             jretv := AuthenticationTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N799770;
 BEGIN
-        jtbrk90N799770 := FALSE; jtcont90N799770 := FALSE;
+        jtbrk90N799770 := FALSE; jtcont90N799770 := FALSE; jres90N799770 := NIL;
         jtry90N799770(); jres90N799770 := jr90takeExc();
         IF jres90N799770 # NIL THEN
             jexc90N799770 := jr90excObj(jres90N799770);

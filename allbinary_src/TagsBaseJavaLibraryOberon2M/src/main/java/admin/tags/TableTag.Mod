@@ -128,7 +128,7 @@ PROCEDURE (VAR this: TableTagDesc) m90drop9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N72164;
 BEGIN
-        jtbrk90N72164 := FALSE; jtcont90N72164 := FALSE;
+        jtbrk90N72164 := FALSE; jtcont90N72164 := FALSE; jres90N72164 := NIL;
         jtry90N72164(); jres90N72164 := jr90takeExc();
         IF jres90N72164 # NIL THEN
             jexc90N72164 := jr90excObj(jres90N72164);
@@ -179,7 +179,7 @@ PROCEDURE (VAR this: TableTagDesc) m90create9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N726799;
 BEGIN
-        jtbrk90N726799 := FALSE; jtcont90N726799 := FALSE;
+        jtbrk90N726799 := FALSE; jtcont90N726799 := FALSE; jres90N726799 := NIL;
         jtry90N726799(); jres90N726799 := jr90takeExc();
         IF jres90N726799 # NIL THEN
             jexc90N726799 := jr90excObj(jres90N726799);
@@ -230,7 +230,7 @@ PROCEDURE (VAR this: TableTagDesc) m90restore9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N731799;
 BEGIN
-        jtbrk90N731799 := FALSE; jtcont90N731799 := FALSE;
+        jtbrk90N731799 := FALSE; jtcont90N731799 := FALSE; jres90N731799 := NIL;
         jtry90N731799(); jres90N731799 := jr90takeExc();
         IF jres90N731799 # NIL THEN
             jexc90N731799 := jr90excObj(jres90N731799);
@@ -281,7 +281,7 @@ PROCEDURE (VAR this: TableTagDesc) m90backup9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N736799;
 BEGIN
-        jtbrk90N736799 := FALSE; jtcont90N736799 := FALSE;
+        jtbrk90N736799 := FALSE; jtcont90N736799 := FALSE; jres90N736799 := NIL;
         jtry90N736799(); jres90N736799 := jr90takeExc();
         IF jres90N736799 # NIL THEN
             jexc90N736799 := jr90excObj(jres90N736799);
@@ -329,7 +329,7 @@ PROCEDURE (VAR this: TableTagDesc) m90insert9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N741799;
 BEGIN
-        jtbrk90N741799 := FALSE; jtcont90N741799 := FALSE;
+        jtbrk90N741799 := FALSE; jtcont90N741799 := FALSE; jres90N741799 := NIL;
         jtry90N741799(); jres90N741799 := jr90takeExc();
         IF jres90N741799 # NIL THEN
             jexc90N741799 := jr90excObj(jres90N741799);
@@ -377,7 +377,7 @@ PROCEDURE (VAR this: TableTagDesc) m90delete9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N74610;
 BEGIN
-        jtbrk90N74610 := FALSE; jtcont90N74610 := FALSE;
+        jtbrk90N74610 := FALSE; jtcont90N74610 := FALSE; jres90N74610 := NIL;
         jtry90N74610(); jres90N74610 := jr90takeExc();
         IF jres90N74610 # NIL THEN
             jexc90N74610 := jr90excObj(jres90N74610);
@@ -425,7 +425,7 @@ PROCEDURE (VAR this: TableTagDesc) m90update9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N75053;
 BEGIN
-        jtbrk90N75053 := FALSE; jtcont90N75053 := FALSE;
+        jtbrk90N75053 := FALSE; jtcont90N75053 := FALSE; jres90N75053 := NIL;
         jtry90N75053(); jres90N75053 := jr90takeExc();
         IF jres90N75053 # NIL THEN
             jexc90N75053 := jr90excObj(jres90N75053);
@@ -590,7 +590,7 @@ PROCEDURE (VAR this: TableTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := TableTag9090uget90EVAL90BODY90INCLUDE(this.jself); jret := TRUE; RETURN;
   END jtry90N75488;
 BEGIN
-        jtbrk90N75488 := FALSE; jtcont90N75488 := FALSE;
+        jtbrk90N75488 := FALSE; jtcont90N75488 := FALSE; jres90N75488 := NIL;
         jtry90N75488(); jres90N75488 := jr90takeExc();
         IF jres90N75488 # NIL THEN
             jexc90N75488 := jr90excObj(jres90N75488);

@@ -54,13 +54,13 @@ PROCEDURE (VAR this: CustomizersViewDesc) m90toXmlNode9019090pO90rO*(l90document
     l90objectArray: JObjArray;
     l90viewNameNode: Object;
     l90e: Object;
-    jres90N74835: Object;
-    jexc90N74835: Object;
-    jtbrk90N74835: BOOLEAN;
-    jtcont90N74835: BOOLEAN;
+    jres90N75044: Object;
+    jexc90N75044: Object;
+    jtbrk90N75044: BOOLEAN;
+    jtcont90N75044: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N74835();
+  PROCEDURE jtry90N75044();
   BEGIN
             l90node := jm90createElement9019090hT9090cDocument(l90document, TransformTemplateCustomizersData9090sget90NAME());
             IF jr90exc # NIL THEN RETURN END;
@@ -98,15 +98,15 @@ PROCEDURE (VAR this: CustomizersViewDesc) m90toXmlNode9019090pO90rO*(l90document
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90node; jret := TRUE; RETURN;
-  END jtry90N74835;
+  END jtry90N75044;
 BEGIN
-        jtbrk90N74835 := FALSE; jtcont90N74835 := FALSE;
-        jtry90N74835(); jres90N74835 := jr90takeExc();
-        IF jres90N74835 # NIL THEN
-            jexc90N74835 := jr90excObj(jres90N74835);
+        jtbrk90N75044 := FALSE; jtcont90N75044 := FALSE; jres90N75044 := NIL;
+        jtry90N75044(); jres90N75044 := jr90takeExc();
+        IF jres90N75044 # NIL THEN
+            jexc90N75044 := jr90excObj(jres90N75044);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N74835) THEN
-                l90e := jexc90N74835;
+            IF jisa90Exception(jexc90N75044) THEN
+                l90e := jexc90N75044;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90XSLLOGGINGERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("toXmlNode"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -114,7 +114,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N74835);
+                jr90throw(jres90N75044);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -130,26 +130,26 @@ END m90addDomNodeInterfaces9009090p90rV;
 PROCEDURE (VAR this: CustomizersViewDesc) m90view9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N76141: Object;
-    jexc90N76141: Object;
-    jtbrk90N76141: BOOLEAN;
-    jtcont90N76141: BOOLEAN;
+    jres90N76350: Object;
+    jexc90N76350: Object;
+    jtbrk90N76350: BOOLEAN;
+    jtcont90N76350: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N76141();
+  PROCEDURE jtry90N76350();
   BEGIN
             CustomizersView9090u90addDomNodeInterfaces9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
             jretv := CustomizersView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
-  END jtry90N76141;
+  END jtry90N76350;
 BEGIN
-        jtbrk90N76141 := FALSE; jtcont90N76141 := FALSE;
-        jtry90N76141(); jres90N76141 := jr90takeExc();
-        IF jres90N76141 # NIL THEN
-            jexc90N76141 := jr90excObj(jres90N76141);
+        jtbrk90N76350 := FALSE; jtcont90N76350 := FALSE; jres90N76350 := NIL;
+        jtry90N76350(); jres90N76350 := jr90takeExc();
+        IF jres90N76350 # NIL THEN
+            jexc90N76350 := jr90excObj(jres90N76350);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N76141) THEN
-                l90e := jexc90N76141;
+            IF jisa90Exception(jexc90N76350) THEN
+                l90e := jexc90N76350;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("view()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -158,7 +158,7 @@ BEGIN
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N76141);
+                jr90throw(jres90N76350);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

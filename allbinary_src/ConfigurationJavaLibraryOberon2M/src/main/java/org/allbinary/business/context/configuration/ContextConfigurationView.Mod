@@ -50,24 +50,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ContextConfigurationView9090new9019090pO;
-PROCEDURE ContextConfigurationView9090init9019090pO*(this: ContextConfigurationView; l90contextConfigurationInterface: Object);
+PROCEDURE ContextConfigurationView9090init90b9019090pO*(this: ContextConfigurationView; l90contextConfigurationInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     ContextConfigurationView9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90contextConfigurationInterface := l90contextConfigurationInterface;
-END ContextConfigurationView9090init9019090pO;
-PROCEDURE ContextConfigurationView9090new9019090pO*(l90contextConfigurationInterface: Object): Object;
+END ContextConfigurationView9090init90b9019090pO;
+PROCEDURE ContextConfigurationView9090new90b9019090pO*(l90contextConfigurationInterface: Object): Object;
   VAR this: ContextConfigurationView;
 BEGIN
     ContextConfigurationView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    ContextConfigurationView9090init9019090pO(this, l90contextConfigurationInterface);
+    ContextConfigurationView9090init90b9019090pO(this, l90contextConfigurationInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END ContextConfigurationView9090new9019090pO;
+END ContextConfigurationView9090new90b9019090pO;
 PROCEDURE (VAR this: ContextConfigurationViewDesc) m90getContextConfigurationInterface9009090p90rO*(): Object;
 BEGIN
         RETURN this.f90contextConfigurationInterface;

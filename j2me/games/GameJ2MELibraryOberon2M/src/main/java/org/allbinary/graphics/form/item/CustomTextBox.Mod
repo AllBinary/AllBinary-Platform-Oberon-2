@@ -103,7 +103,7 @@ PROCEDURE (VAR this: CustomTextBoxDesc) m90keyPressedByDevice9029090pII90rV*(l90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N85840;
 BEGIN
-        jtbrk90N85840 := FALSE; jtcont90N85840 := FALSE;
+        jtbrk90N85840 := FALSE; jtcont90N85840 := FALSE; jres90N85840 := NIL;
         jtry90N85840(); jres90N85840 := jr90takeExc();
         IF jres90N85840 # NIL THEN
             jexc90N85840 := jr90excObj(jres90N85840);

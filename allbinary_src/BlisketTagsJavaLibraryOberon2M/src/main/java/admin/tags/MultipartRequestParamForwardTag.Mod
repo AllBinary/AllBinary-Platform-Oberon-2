@@ -79,7 +79,7 @@ PROCEDURE (VAR this: MultipartRequestParamForwardTagDesc) m90doStartTag9009090p9
             jretv := Tag9090sget90SKIP90BODY(); jret := TRUE; RETURN;
   END jtry90N71163;
 BEGIN
-        jtbrk90N71163 := FALSE; jtcont90N71163 := FALSE;
+        jtbrk90N71163 := FALSE; jtcont90N71163 := FALSE; jres90N71163 := NIL;
         jtry90N71163(); jres90N71163 := jr90takeExc();
         IF jres90N71163 # NIL THEN
             jexc90N71163 := jr90excObj(jres90N71163);

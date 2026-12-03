@@ -122,7 +122,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             this.f90endProcessor := NotHTMLEndProcessor9090new9019090hO(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N994727 := FALSE; jtcont90N994727 := FALSE;
+            jtbrk90N994727 := FALSE; jtcont90N994727 := FALSE; jres90N994727 := NIL;
             jtry90N994727(); jres90N994727 := jr90takeExc();
             IF jres90N994727 # NIL THEN
                 jexc90N994727 := jr90excObj(jres90N994727);
@@ -439,7 +439,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         IF (l90image = NullImage9090sget90NULL90IMAGE()) THEN
             l90inputStream := NIL;
-            jtbrk90N9999310 := FALSE; jtcont90N9999310 := FALSE;
+            jtbrk90N9999310 := FALSE; jtcont90N9999310 := FALSE; jres90N9999310 := NIL;
             jtry90N9999310(); jres90N9999310 := jr90takeExc();
             IF jres90N9999310 # NIL THEN
                 jexc90N9999310 := jr90excObj(jres90N9999310);

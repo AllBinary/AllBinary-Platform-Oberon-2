@@ -136,7 +136,7 @@ PROCEDURE (VAR this: ShippingMethodsViewDesc) m90toXmlNode9019090pO90rO*(l90docu
             jretv := l90shippingMethodsNode; jret := TRUE; RETURN;
   END jtry90N75381;
 BEGIN
-        jtbrk90N75381 := FALSE; jtcont90N75381 := FALSE;
+        jtbrk90N75381 := FALSE; jtcont90N75381 := FALSE; jres90N75381 := NIL;
         jtry90N75381(); jres90N75381 := jr90takeExc();
         IF jres90N75381 # NIL THEN
             jexc90N75381 := jr90excObj(jres90N75381);
@@ -181,7 +181,7 @@ PROCEDURE (VAR this: ShippingMethodsViewDesc) m90view9009090p90rT*(): Object;
             jretv := ShippingMethodsView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N77361;
 BEGIN
-        jtbrk90N77361 := FALSE; jtcont90N77361 := FALSE;
+        jtbrk90N77361 := FALSE; jtcont90N77361 := FALSE; jres90N77361 := NIL;
         jtry90N77361(); jres90N77361 := jr90takeExc();
         IF jres90N77361 # NIL THEN
             jexc90N77361 := jr90excObj(jres90N77361);

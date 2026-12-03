@@ -191,7 +191,7 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90copy9049090pAOIOO90rV*(l90imageAr
             l90imageArray.a[l90index] := l90image2;
   END jtry90N83028;
 BEGIN
-        jtbrk90N83028 := FALSE; jtcont90N83028 := FALSE;
+        jtbrk90N83028 := FALSE; jtcont90N83028 := FALSE; jres90N83028 := NIL;
         jtry90N83028(); jres90N83028 := jr90takeExc();
         IF jres90N83028 # NIL THEN
             jexc90N83028 := jr90excObj(jres90N83028);

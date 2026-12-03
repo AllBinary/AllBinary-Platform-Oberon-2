@@ -90,7 +90,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90scaledImage := Image9090s90createImage9029090hII(l90width, l90height);
+        l90scaledImage := Image9090s90createImageWH9029090hII(l90width, l90height);
         IF jr90exc # NIL THEN RETURN NIL END;
         l90htmlImage := jcast90PlaynMutableImage(l90scaledImage);
         IF jr90exc # NIL THEN RETURN NIL END;

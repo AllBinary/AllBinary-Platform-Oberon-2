@@ -52,40 +52,40 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreThemeCategoryProperties9090new9029090pOO;
-PROCEDURE RootStoreThemeCategoryProperties9090init9029090pOO*(this: RootStoreThemeCategoryProperties; l90transformInfoInterface: Object; l90node: Object);
+PROCEDURE RootStoreThemeCategoryProperties9090init90b9029090pOO*(this: RootStoreThemeCategoryProperties; l90transformInfoInterface: Object; l90node: Object);
 BEGIN
         RootStoreCategoryProperties9090init9029090hOO(this, l90transformInfoInterface, l90node);
         IF jr90exc # NIL THEN RETURN END;
         RootStoreThemeCategoryProperties9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryProperties9090init9029090pOO;
-PROCEDURE RootStoreThemeCategoryProperties9090new9029090pOO*(l90transformInfoInterface: Object; l90node: Object): Object;
+END RootStoreThemeCategoryProperties9090init90b9029090pOO;
+PROCEDURE RootStoreThemeCategoryProperties9090new90b9029090pOO*(l90transformInfoInterface: Object; l90node: Object): Object;
   VAR this: RootStoreThemeCategoryProperties;
 BEGIN
     RootStoreThemeCategoryProperties9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryProperties9090init9029090pOO(this, l90transformInfoInterface, l90node);
+    RootStoreThemeCategoryProperties9090init90b9029090pOO(this, l90transformInfoInterface, l90node);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryProperties9090new9029090pOO;
-PROCEDURE RootStoreThemeCategoryProperties9090init9029090pOO*(this: RootStoreThemeCategoryProperties; l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object);
+END RootStoreThemeCategoryProperties9090new90b9029090pOO;
+PROCEDURE RootStoreThemeCategoryProperties9090init90c9029090pOO*(this: RootStoreThemeCategoryProperties; l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object);
 BEGIN
         RootStoreCategoryProperties9090init9029090hOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
         IF jr90exc # NIL THEN RETURN END;
         RootStoreThemeCategoryProperties9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryProperties9090init9029090pOO;
-PROCEDURE RootStoreThemeCategoryProperties9090new9029090pOO*(l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object): Object;
+END RootStoreThemeCategoryProperties9090init90c9029090pOO;
+PROCEDURE RootStoreThemeCategoryProperties9090new90c9029090pOO*(l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreThemeCategoryProperties;
 BEGIN
     RootStoreThemeCategoryProperties9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryProperties9090init9029090pOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
+    RootStoreThemeCategoryProperties9090init90c9029090pOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryProperties9090new9029090pOO;
+END RootStoreThemeCategoryProperties9090new90c9029090pOO;
 PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesDesc) m90initPath9009090p90rV*();
   VAR
     l90transformInfoHttpStoreInterface: Object;

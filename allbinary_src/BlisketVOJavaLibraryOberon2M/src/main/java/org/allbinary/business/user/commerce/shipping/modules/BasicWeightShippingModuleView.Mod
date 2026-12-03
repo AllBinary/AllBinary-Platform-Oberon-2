@@ -79,7 +79,7 @@ PROCEDURE (VAR this: BasicWeightShippingModuleViewDesc) m90toXmlNode9019090pO90r
             jretv := l90shippingMethodNode; jret := TRUE; RETURN;
   END jtry90N71168;
 BEGIN
-        jtbrk90N71168 := FALSE; jtcont90N71168 := FALSE;
+        jtbrk90N71168 := FALSE; jtcont90N71168 := FALSE; jres90N71168 := NIL;
         jtry90N71168(); jres90N71168 := jr90takeExc();
         IF jres90N71168 # NIL THEN
             jexc90N71168 := jr90excObj(jres90N71168);
@@ -118,7 +118,7 @@ PROCEDURE (VAR this: BasicWeightShippingModuleViewDesc) m90toXmlDoc9009090p90rO*
             jretv := l90document; jret := TRUE; RETURN;
   END jtry90N71621;
 BEGIN
-        jtbrk90N71621 := FALSE; jtcont90N71621 := FALSE;
+        jtbrk90N71621 := FALSE; jtcont90N71621 := FALSE; jres90N71621 := NIL;
         jtry90N71621(); jres90N71621 := jr90takeExc();
         IF jres90N71621 # NIL THEN
             jexc90N71621 := jr90excObj(jres90N71621);
@@ -154,7 +154,7 @@ PROCEDURE (VAR this: BasicWeightShippingModuleViewDesc) m90view9009090p90rT*(): 
             jretv := jgetf90NOT90IMPLEMENTED9090cCommonStrings(BasicWeightShippingModuleView9090uget90commonStrings(this.jself)); jret := TRUE; RETURN;
   END jtry90N71885;
 BEGIN
-        jtbrk90N71885 := FALSE; jtcont90N71885 := FALSE;
+        jtbrk90N71885 := FALSE; jtcont90N71885 := FALSE; jres90N71885 := NIL;
         jtry90N71885(); jres90N71885 := jr90takeExc();
         IF jres90N71885 # NIL THEN
             jexc90N71885 := jr90excObj(jres90N71885);

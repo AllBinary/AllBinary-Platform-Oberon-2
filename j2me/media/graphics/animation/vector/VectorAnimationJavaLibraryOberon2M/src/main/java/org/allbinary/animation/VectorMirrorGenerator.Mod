@@ -118,7 +118,7 @@ PROCEDURE (VAR this: VectorMirrorGeneratorDesc) m90getInstance9029090pAI3I90rAI3
             jretv := l90newPoints; jret := TRUE; RETURN;
   END jtry90N685994;
 BEGIN
-        jtbrk90N685994 := FALSE; jtcont90N685994 := FALSE;
+        jtbrk90N685994 := FALSE; jtcont90N685994 := FALSE; jres90N685994 := NIL;
         jtry90N685994(); jres90N685994 := jr90takeExc();
         IF jres90N685994 # NIL THEN
             jexc90N685994 := jr90excObj(jres90N685994);

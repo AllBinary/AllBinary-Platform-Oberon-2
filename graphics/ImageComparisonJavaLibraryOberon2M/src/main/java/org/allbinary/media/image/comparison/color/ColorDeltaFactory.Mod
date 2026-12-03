@@ -46,7 +46,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90instance := jr90str("ColorDeltaFactory");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68164 := FALSE; jtcont90N68164 := FALSE;
+        jtbrk90N68164 := FALSE; jtcont90N68164 := FALSE; jres90N68164 := NIL;
         jtry90N68164(); jres90N68164 := jr90takeExc();
         IF jres90N68164 # NIL THEN
             jexc90N68164 := jr90excObj(jres90N68164);

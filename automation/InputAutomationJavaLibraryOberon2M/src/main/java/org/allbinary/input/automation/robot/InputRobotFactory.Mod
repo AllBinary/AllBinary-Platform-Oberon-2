@@ -78,7 +78,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     InputRobotFactory9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N720997 := FALSE; jtcont90N720997 := FALSE;
+        jtbrk90N720997 := FALSE; jtcont90N720997 := FALSE; jres90N720997 := NIL;
         jtry90N720997(); jres90N720997 := jr90takeExc();
         IF jres90N720997 # NIL THEN
             jexc90N720997 := jr90excObj(jres90N720997);

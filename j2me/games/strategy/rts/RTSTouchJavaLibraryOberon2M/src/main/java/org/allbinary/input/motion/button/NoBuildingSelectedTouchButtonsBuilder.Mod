@@ -61,7 +61,7 @@ PROCEDURE (VAR this: NoBuildingSelectedTouchButtonsBuilderDesc) m90getList900909
             jretv := l90list; jret := TRUE; RETURN;
   END jtry90N68023;
 BEGIN
-        jtbrk90N68023 := FALSE; jtcont90N68023 := FALSE;
+        jtbrk90N68023 := FALSE; jtcont90N68023 := FALSE; jres90N68023 := NIL;
         jtry90N68023(); jres90N68023 := jr90takeExc();
         IF jres90N68023 # NIL THEN
             jexc90N68023 := jr90excObj(jres90N68023);

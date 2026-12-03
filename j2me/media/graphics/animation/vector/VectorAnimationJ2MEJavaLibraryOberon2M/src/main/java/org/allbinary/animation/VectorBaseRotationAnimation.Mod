@@ -127,7 +127,7 @@ PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m90paintXY9039090pOII90rV*
 BEGIN
         jm90setBasicColorP9029090hOU9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, this.f90basicColor);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N699734 := FALSE; jtcont90N699734 := FALSE;
+        jtbrk90N699734 := FALSE; jtcont90N699734 := FALSE; jres90N699734 := NIL;
         jtry90N699734(); jres90N699734 := jr90takeExc();
         IF jres90N699734 # NIL THEN
             jexc90N699734 := jr90excObj(jres90N699734);

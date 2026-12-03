@@ -61,7 +61,7 @@ PROCEDURE (VAR this: XmlValidationTransformTagDesc) m90isValid9009090p90rZ*(): B
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N70026;
 BEGIN
-        jtbrk90N70026 := FALSE; jtcont90N70026 := FALSE;
+        jtbrk90N70026 := FALSE; jtcont90N70026 := FALSE; jres90N70026 := NIL;
         jtry90N70026(); jres90N70026 := jr90takeExc();
         IF jres90N70026 # NIL THEN
             jexc90N70026 := jr90excObj(jres90N70026);
@@ -109,7 +109,7 @@ PROCEDURE (VAR this: XmlValidationTransformTagDesc) m90doStartTag9009090p90rI*()
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70457;
 BEGIN
-        jtbrk90N70457 := FALSE; jtcont90N70457 := FALSE;
+        jtbrk90N70457 := FALSE; jtcont90N70457 := FALSE; jres90N70457 := NIL;
         jtry90N70457(); jres90N70457 := jr90takeExc();
         IF jres90N70457 # NIL THEN
             jexc90N70457 := jr90excObj(jres90N70457);

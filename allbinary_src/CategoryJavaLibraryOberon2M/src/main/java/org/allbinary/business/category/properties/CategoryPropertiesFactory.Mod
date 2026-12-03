@@ -60,7 +60,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CategoryPropertiesFactory9090new9019090pO;
-PROCEDURE CategoryPropertiesFactory9090init9019090pO*(this: CategoryPropertiesFactory; l90categoryPropertiesHashMap: Object);
+PROCEDURE CategoryPropertiesFactory9090init90b9019090pO*(this: CategoryPropertiesFactory; l90categoryPropertiesHashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -68,17 +68,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90categoryPropertiesInterface := jcast90CategoryPropertiesInterface(CategoryProperties9090new9019090hO(l90categoryPropertiesHashMap));
         IF jr90exc # NIL THEN RETURN END;
-END CategoryPropertiesFactory9090init9019090pO;
-PROCEDURE CategoryPropertiesFactory9090new9019090pO*(l90categoryPropertiesHashMap: Object): Object;
+END CategoryPropertiesFactory9090init90b9019090pO;
+PROCEDURE CategoryPropertiesFactory9090new90b9019090pO*(l90categoryPropertiesHashMap: Object): Object;
   VAR this: CategoryPropertiesFactory;
 BEGIN
     CategoryPropertiesFactory9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CategoryPropertiesFactory9090init9019090pO(this, l90categoryPropertiesHashMap);
+    CategoryPropertiesFactory9090init90b9019090pO(this, l90categoryPropertiesHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CategoryPropertiesFactory9090new9019090pO;
+END CategoryPropertiesFactory9090new90b9019090pO;
 PROCEDURE (VAR this: CategoryPropertiesFactoryDesc) m90getInstance9009090p90rO*(): Object;
   VAR
     l90commonStrings: Object;
@@ -94,7 +94,7 @@ PROCEDURE (VAR this: CategoryPropertiesFactoryDesc) m90getInstance9009090p90rO*(
             jretv := jcast90CategoryPropertiesInterface(this.f90categoryPropertiesInterface); jret := TRUE; RETURN;
   END jtry90N71446;
 BEGIN
-        jtbrk90N71446 := FALSE; jtcont90N71446 := FALSE;
+        jtbrk90N71446 := FALSE; jtcont90N71446 := FALSE; jres90N71446 := NIL;
         jtry90N71446(); jres90N71446 := jr90takeExc();
         IF jres90N71446 # NIL THEN
             jexc90N71446 := jr90excObj(jres90N71446);

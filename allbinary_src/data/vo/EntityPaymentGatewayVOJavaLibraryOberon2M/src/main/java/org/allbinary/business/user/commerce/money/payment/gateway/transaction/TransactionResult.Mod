@@ -57,7 +57,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     TransactionResult9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N70011 := FALSE; jtcont90N70011 := FALSE;
+        jtbrk90N70011 := FALSE; jtcont90N70011 := FALSE; jres90N70011 := NIL;
         jtry90N70011(); jres90N70011 := jr90takeExc();
         IF jres90N70011 # NIL THEN
             jexc90N70011 := jr90excObj(jres90N70011);

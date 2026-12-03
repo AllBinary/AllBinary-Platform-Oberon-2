@@ -64,7 +64,7 @@ PROCEDURE (VAR this: AdvertisementTagDesc) m90doStartTag9009090p90rI*(): INTEGER
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N67707;
 BEGIN
-        jtbrk90N67707 := FALSE; jtcont90N67707 := FALSE;
+        jtbrk90N67707 := FALSE; jtcont90N67707 := FALSE; jres90N67707 := NIL;
         jtry90N67707(); jres90N67707 := jr90takeExc();
         IF jres90N67707 # NIL THEN
             jexc90N67707 := jr90excObj(jres90N67707);

@@ -46,7 +46,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90instance := jr90str("ImageComparisonCacheSingleton");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68001 := FALSE; jtcont90N68001 := FALSE;
+        jtbrk90N68001 := FALSE; jtcont90N68001 := FALSE; jres90N68001 := NIL;
         jtry90N68001(); jres90N68001 := jr90takeExc();
         IF jres90N68001 # NIL THEN
             jexc90N68001 := jr90excObj(jres90N68001);

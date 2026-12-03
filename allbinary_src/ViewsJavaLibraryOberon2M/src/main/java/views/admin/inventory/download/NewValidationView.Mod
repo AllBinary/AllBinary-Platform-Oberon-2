@@ -53,7 +53,7 @@ PROCEDURE (VAR this: NewValidationViewDesc) m90isValid9009090p90rO*(): Object;
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N72477;
 BEGIN
-        jtbrk90N72477 := FALSE; jtcont90N72477 := FALSE;
+        jtbrk90N72477 := FALSE; jtcont90N72477 := FALSE; jres90N72477 := NIL;
         jtry90N72477(); jres90N72477 := jr90takeExc();
         IF jres90N72477 # NIL THEN
             jexc90N72477 := jr90excObj(jres90N72477);

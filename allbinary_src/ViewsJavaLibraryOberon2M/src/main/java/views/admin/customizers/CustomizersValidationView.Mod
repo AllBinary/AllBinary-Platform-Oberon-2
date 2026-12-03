@@ -57,7 +57,7 @@ PROCEDURE (VAR this: CustomizersValidationViewDesc) m90isValid9009090p90rO*(): O
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N719903;
 BEGIN
-        jtbrk90N719903 := FALSE; jtcont90N719903 := FALSE;
+        jtbrk90N719903 := FALSE; jtcont90N719903 := FALSE; jres90N719903 := NIL;
         jtry90N719903(); jres90N719903 := jr90takeExc();
         IF jres90N719903 # NIL THEN
             jexc90N719903 := jr90excObj(jres90N719903);
@@ -93,7 +93,7 @@ PROCEDURE (VAR this: CustomizersValidationViewDesc) m90validationInfo9009090p90r
             jretv := jr90str("No Customizers"); jret := TRUE; RETURN;
   END jtry90N721996;
 BEGIN
-        jtbrk90N721996 := FALSE; jtcont90N721996 := FALSE;
+        jtbrk90N721996 := FALSE; jtcont90N721996 := FALSE; jres90N721996 := NIL;
         jtry90N721996(); jres90N721996 := jr90takeExc();
         IF jres90N721996 # NIL THEN
             jexc90N721996 := jr90excObj(jres90N721996);

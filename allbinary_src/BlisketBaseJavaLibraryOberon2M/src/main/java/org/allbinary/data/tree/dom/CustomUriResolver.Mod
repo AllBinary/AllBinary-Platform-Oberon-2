@@ -98,7 +98,7 @@ PROCEDURE (VAR this: CustomUriResolverDesc) m90resolve9029090pTT90rO*(l90href: O
             jretv := StreamSource9090new9019090hO(jm90getInputStream9019090hO9090cCryptFileReader(CryptFileReader9090new9029090hTT(jgetf90UNCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h()), jgetf90ENCRYPTED90EXTENSION9090cTransformInfoTemplateData(TransformInfoTemplateData9090s90getInstance9009090h())), l90fileAbPath)); jret := TRUE; RETURN;
   END jtry90N699887;
 BEGIN
-        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE;
+        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE; jres90N699887 := NIL;
         jtry90N699887(); jres90N699887 := jr90takeExc();
         IF jres90N699887 # NIL THEN
             jexc90N699887 := jr90excObj(jres90N699887);

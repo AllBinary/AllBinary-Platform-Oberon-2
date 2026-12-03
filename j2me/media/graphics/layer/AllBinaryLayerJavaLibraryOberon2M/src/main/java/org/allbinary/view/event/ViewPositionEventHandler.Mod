@@ -93,7 +93,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N6999905 := FALSE; jtcont90N6999905 := FALSE;
+            jtbrk90N6999905 := FALSE; jtcont90N6999905 := FALSE; jres90N6999905 := NIL;
             jtry90N6999905(); jres90N6999905 := jr90takeExc();
             IF jres90N6999905 # NIL THEN
                 jexc90N6999905 := jr90excObj(jres90N6999905);

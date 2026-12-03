@@ -105,7 +105,7 @@ PROCEDURE (VAR this: RTSPlayerGameInputDesc) m90onDisplayChangeEvent9019090pO90r
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N997848;
 BEGIN
-        jtbrk90N997848 := FALSE; jtcont90N997848 := FALSE;
+        jtbrk90N997848 := FALSE; jtcont90N997848 := FALSE; jres90N997848 := NIL;
         jtry90N997848(); jres90N997848 := jr90takeExc();
         IF jres90N997848 # NIL THEN
             jexc90N997848 := jr90excObj(jres90N997848);
@@ -206,7 +206,7 @@ PROCEDURE (VAR this: RTSPlayerGameInputDesc) m90processInput9019090pO90rV*(l90la
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N9999077;
 BEGIN
-        jtbrk90N9999077 := FALSE; jtcont90N9999077 := FALSE;
+        jtbrk90N9999077 := FALSE; jtcont90N9999077 := FALSE; jres90N9999077 := NIL;
         jtry90N9999077(); jres90N9999077 := jr90takeExc();
         IF jres90N9999077 # NIL THEN
             jexc90N9999077 := jr90excObj(jres90N9999077);

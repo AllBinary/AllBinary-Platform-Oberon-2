@@ -81,7 +81,7 @@ PROCEDURE (VAR this: TagWorkFlowFactoryDesc) m90getInstance9039090pOOO90rO*(l90a
             jretv := jcast90WorkFlowInterface(jm90getInstance9049090hOTAOAO9090cAbeFactory(AbeFactory9090s90getInstance9009090h(), l90abeClientInformation, l90workFlowClassName, l90classes, l90params)); jret := TRUE; RETURN;
   END jtry90N704099;
 BEGIN
-        jtbrk90N704099 := FALSE; jtcont90N704099 := FALSE;
+        jtbrk90N704099 := FALSE; jtcont90N704099 := FALSE; jres90N704099 := NIL;
         jtry90N704099(); jres90N704099 := jr90takeExc();
         IF jres90N704099 # NIL THEN
             jexc90N704099 := jr90excObj(jres90N704099);

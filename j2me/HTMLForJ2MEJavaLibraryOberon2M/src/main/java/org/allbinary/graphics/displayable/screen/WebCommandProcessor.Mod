@@ -70,7 +70,7 @@ PROCEDURE (VAR this: WebCommandProcessorDesc) m90process9039090pOOO90rV*(l90midl
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N77462;
 BEGIN
-        jtbrk90N77462 := FALSE; jtcont90N77462 := FALSE;
+        jtbrk90N77462 := FALSE; jtcont90N77462 := FALSE; jres90N77462 := NIL;
         jtry90N77462(); jres90N77462 := jr90takeExc();
         IF jres90N77462 # NIL THEN
             jexc90N77462 := jr90excObj(jres90N77462);

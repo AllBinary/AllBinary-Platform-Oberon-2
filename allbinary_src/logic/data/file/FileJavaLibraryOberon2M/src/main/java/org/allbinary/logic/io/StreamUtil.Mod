@@ -89,7 +89,7 @@ PROCEDURE (VAR this: StreamUtilDesc) m90getByteArray9039090pOOAB90rAB*(l90inputS
   END jtry90N699357;
 BEGIN
         l90outputStream := l90outputStream2;
-        jtbrk90N699357 := FALSE; jtcont90N699357 := FALSE;
+        jtbrk90N699357 := FALSE; jtcont90N699357 := FALSE; jres90N699357 := NIL;
         jtry90N699357(); jres90N699357 := jr90takeExc();
         IF jres90N699357 # NIL THEN
             jexc90N699357 := jr90excObj(jres90N699357);
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: StreamUtilDesc) m90close9019090pO90rZ*(l90closeable: Object
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N699628;
 BEGIN
-        jtbrk90N699628 := FALSE; jtcont90N699628 := FALSE;
+        jtbrk90N699628 := FALSE; jtcont90N699628 := FALSE; jres90N699628 := NIL;
         jtry90N699628(); jres90N699628 := jr90takeExc();
         IF jres90N699628 # NIL THEN
             jexc90N699628 := jr90excObj(jres90N699628);

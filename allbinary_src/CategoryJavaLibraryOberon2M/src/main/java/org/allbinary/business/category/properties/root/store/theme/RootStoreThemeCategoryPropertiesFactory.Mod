@@ -60,7 +60,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RootStoreThemeCategoryPropertiesFactory9090new9029090pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory9090init9029090pOO*(this: RootStoreThemeCategoryPropertiesFactory; l90transformInfoInterface: Object; l90node: Object);
+PROCEDURE RootStoreThemeCategoryPropertiesFactory9090init90b9029090pOO*(this: RootStoreThemeCategoryPropertiesFactory; l90transformInfoInterface: Object; l90node: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -68,18 +68,18 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90categoryPropertiesInterface := jcast90CategoryPropertiesInterface(RootStoreThemeCategoryProperties9090new9029090hOO(l90transformInfoInterface, l90node));
         IF jr90exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryPropertiesFactory9090init9029090pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory9090new9029090pOO*(l90transformInfoInterface: Object; l90node: Object): Object;
+END RootStoreThemeCategoryPropertiesFactory9090init90b9029090pOO;
+PROCEDURE RootStoreThemeCategoryPropertiesFactory9090new90b9029090pOO*(l90transformInfoInterface: Object; l90node: Object): Object;
   VAR this: RootStoreThemeCategoryPropertiesFactory;
 BEGIN
     RootStoreThemeCategoryPropertiesFactory9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryPropertiesFactory9090init9029090pOO(this, l90transformInfoInterface, l90node);
+    RootStoreThemeCategoryPropertiesFactory9090init90b9029090pOO(this, l90transformInfoInterface, l90node);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryPropertiesFactory9090new9029090pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory9090init9029090pOO*(this: RootStoreThemeCategoryPropertiesFactory; l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object);
+END RootStoreThemeCategoryPropertiesFactory9090new90b9029090pOO;
+PROCEDURE RootStoreThemeCategoryPropertiesFactory9090init90c9029090pOO*(this: RootStoreThemeCategoryPropertiesFactory; l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -87,17 +87,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90categoryPropertiesInterface := jcast90CategoryPropertiesInterface(RootStoreThemeCategoryProperties9090new9029090hOO(l90transformInfoInterface, l90categoryPropertiesHashMap));
         IF jr90exc # NIL THEN RETURN END;
-END RootStoreThemeCategoryPropertiesFactory9090init9029090pOO;
-PROCEDURE RootStoreThemeCategoryPropertiesFactory9090new9029090pOO*(l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object): Object;
+END RootStoreThemeCategoryPropertiesFactory9090init90c9029090pOO;
+PROCEDURE RootStoreThemeCategoryPropertiesFactory9090new90c9029090pOO*(l90transformInfoInterface: Object; l90categoryPropertiesHashMap: Object): Object;
   VAR this: RootStoreThemeCategoryPropertiesFactory;
 BEGIN
     RootStoreThemeCategoryPropertiesFactory9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RootStoreThemeCategoryPropertiesFactory9090init9029090pOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
+    RootStoreThemeCategoryPropertiesFactory9090init90c9029090pOO(this, l90transformInfoInterface, l90categoryPropertiesHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RootStoreThemeCategoryPropertiesFactory9090new9029090pOO;
+END RootStoreThemeCategoryPropertiesFactory9090new90c9029090pOO;
 PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesFactoryDesc) m90getInstance9009090p90rO*(): Object;
   VAR
     l90commonStrings: Object;
@@ -113,7 +113,7 @@ PROCEDURE (VAR this: RootStoreThemeCategoryPropertiesFactoryDesc) m90getInstance
             jretv := jcast90CategoryPropertiesInterface(this.f90categoryPropertiesInterface); jret := TRUE; RETURN;
   END jtry90N72346;
 BEGIN
-        jtbrk90N72346 := FALSE; jtcont90N72346 := FALSE;
+        jtbrk90N72346 := FALSE; jtcont90N72346 := FALSE; jres90N72346 := NIL;
         jtry90N72346(); jres90N72346 := jr90takeExc();
         IF jres90N72346 # NIL THEN
             jexc90N72346 := jr90excObj(jres90N72346);

@@ -75,7 +75,7 @@ PROCEDURE (VAR this: PaymentTagDesc) m90select9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N732299;
 BEGIN
-        jtbrk90N732299 := FALSE; jtcont90N732299 := FALSE;
+        jtbrk90N732299 := FALSE; jtcont90N732299 := FALSE; jres90N732299 := NIL;
         jtry90N732299(); jres90N732299 := jr90takeExc();
         IF jres90N732299 # NIL THEN
             jexc90N732299 := jr90excObj(jres90N732299);
@@ -141,7 +141,7 @@ PROCEDURE (VAR this: PaymentTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := PaymentTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N73763;
 BEGIN
-        jtbrk90N73763 := FALSE; jtcont90N73763 := FALSE;
+        jtbrk90N73763 := FALSE; jtcont90N73763 := FALSE; jres90N73763 := NIL;
         jtry90N73763(); jres90N73763 := jr90takeExc();
         IF jres90N73763 # NIL THEN
             jexc90N73763 := jr90excObj(jres90N73763);

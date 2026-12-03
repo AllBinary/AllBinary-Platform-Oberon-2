@@ -62,7 +62,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     ImageUtil9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N991774 := FALSE; jtcont90N991774 := FALSE;
+        jtbrk90N991774 := FALSE; jtcont90N991774 := FALSE; jres90N991774 := NIL;
         jtry90N991774(); jres90N991774 := jr90takeExc();
         IF jres90N991774 # NIL THEN
             jexc90N991774 := jr90excObj(jres90N991774);

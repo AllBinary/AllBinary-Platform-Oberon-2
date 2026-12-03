@@ -119,7 +119,7 @@ PROCEDURE (VAR this: CheatGameInputProcessorDesc) m90update9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N84488;
 BEGIN
-        jtbrk90N84488 := FALSE; jtcont90N84488 := FALSE;
+        jtbrk90N84488 := FALSE; jtcont90N84488 := FALSE; jres90N84488 := NIL;
         jtry90N84488(); jres90N84488 := jr90takeExc();
         IF jres90N84488 # NIL THEN
             jexc90N84488 := jr90excObj(jres90N84488);

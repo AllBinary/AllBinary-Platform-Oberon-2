@@ -92,13 +92,13 @@ PROCEDURE FileLog9090s90createLogFile9009090p*(): BOOLEAN;
     l90raFile: Object;
     l90canWrite: BOOLEAN;
     l90e: Object;
-    jres90N702899: Object;
-    jexc90N702899: Object;
-    jtbrk90N702899: BOOLEAN;
-    jtcont90N702899: BOOLEAN;
+    jres90N71032: Object;
+    jexc90N71032: Object;
+    jtbrk90N71032: BOOLEAN;
+    jtcont90N71032: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N702899();
+  PROCEDURE jtry90N71032();
   BEGIN
             jr90setget(FileLog9090sget90logFile(), File9090new9029090hTT(FileLog9090uget90logPath(NIL), FileLog9090uget90fileName(NIL)));
             IF jr90exc # NIL THEN RETURN END;
@@ -119,22 +119,22 @@ PROCEDURE FileLog9090s90createLogFile9009090p*(): BOOLEAN;
             l90canWrite := jm90canWrite9009090h9090cFile(FileLog9090sget90logFile());
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90canWrite; jret := TRUE; RETURN;
-  END jtry90N702899;
+  END jtry90N71032;
 BEGIN
     FileLog9090clinit();
     IF jr90exc # NIL THEN RETURN FALSE END;
-        jtbrk90N702899 := FALSE; jtcont90N702899 := FALSE;
-        jtry90N702899(); jres90N702899 := jr90takeExc();
-        IF jres90N702899 # NIL THEN
-            jexc90N702899 := jr90excObj(jres90N702899);
+        jtbrk90N71032 := FALSE; jtcont90N71032 := FALSE; jres90N71032 := NIL;
+        jtry90N71032(); jres90N71032 := jr90takeExc();
+        IF jres90N71032 # NIL THEN
+            jexc90N71032 := jr90excObj(jres90N71032);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N702899) THEN
-                l90e := jexc90N702899;
+            IF jisa90Exception(jexc90N71032) THEN
+                l90e := jexc90N71032;
             jm90println9019090hT9090cPrintStream(System9090sget90out(), jr90concat(jr90str("Error Creating Log: "), jr90strO(l90e)));
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N702899);
+                jr90throw(jres90N71032);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;
@@ -149,13 +149,13 @@ PROCEDURE FileLog9090s90createLogFileBackup9009090p*(): BOOLEAN;
     l90tmpOut: Object;
     l90tmpIn: Object;
     l90e: Object;
-    jres90N70831: Object;
-    jexc90N70831: Object;
-    jtbrk90N70831: BOOLEAN;
-    jtcont90N70831: BOOLEAN;
+    jres90N71574: Object;
+    jexc90N71574: Object;
+    jtbrk90N71574: BOOLEAN;
+    jtcont90N71574: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N70831();
+  PROCEDURE jtry90N71574();
   BEGIN
             l90stringMaker := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -196,22 +196,22 @@ PROCEDURE FileLog9090s90createLogFileBackup9009090p*(): BOOLEAN;
             jm90delete9009090h9090cFile(FileLog9090sget90logFile());
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N70831;
+  END jtry90N71574;
 BEGIN
     FileLog9090clinit();
     IF jr90exc # NIL THEN RETURN FALSE END;
-        jtbrk90N70831 := FALSE; jtcont90N70831 := FALSE;
-        jtry90N70831(); jres90N70831 := jr90takeExc();
-        IF jres90N70831 # NIL THEN
-            jexc90N70831 := jr90excObj(jres90N70831);
+        jtbrk90N71574 := FALSE; jtcont90N71574 := FALSE; jres90N71574 := NIL;
+        jtry90N71574(); jres90N71574 := jr90takeExc();
+        IF jres90N71574 # NIL THEN
+            jexc90N71574 := jr90excObj(jres90N71574);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N70831) THEN
-                l90e := jexc90N70831;
+            IF jisa90Exception(jexc90N71574) THEN
+                l90e := jexc90N71574;
             jm90println9019090hT9090cPrintStream(System9090sget90out(), jr90concat(jr90str("Error Creating Backup: "), jr90strO(l90e)));
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N70831);
+                jr90throw(jres90N71574);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;
@@ -232,13 +232,13 @@ PROCEDURE FileLog9090s90put9049090pTOTO*(l90specialMessage: Object; l90anyType: 
     l90className: Object;
     l90message: Object;
     l90e: Object;
-    jres90N719936: Object;
-    jexc90N719936: Object;
-    jtbrk90N719936: BOOLEAN;
-    jtcont90N719936: BOOLEAN;
+    jres90N726799: Object;
+    jexc90N726799: Object;
+    jtbrk90N726799: BOOLEAN;
+    jtcont90N726799: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N719936();
+  PROCEDURE jtry90N726799();
   BEGIN
             IF (FileLog9090sget90firstTime() = TRUE) THEN
                 FileLog9090s90createLogFileBackup9009090h();
@@ -284,20 +284,20 @@ PROCEDURE FileLog9090s90put9049090pTOTO*(l90specialMessage: Object; l90anyType: 
             jm90flush9009090h9090cBufferedWriter(FileLog9090sget90fileOut());
             IF jr90exc # NIL THEN RETURN END;
             jretv := String9090new9019090hT(jr90concat(FileLog9090sget90ORG90ALLBINARY(), l90message)); jret := TRUE; RETURN;
-  END jtry90N719936;
+  END jtry90N726799;
 BEGIN
     FileLog9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N719936 := FALSE; jtcont90N719936 := FALSE;
-        jtry90N719936(); jres90N719936 := jr90takeExc();
-        IF jres90N719936 # NIL THEN
-            jexc90N719936 := jr90excObj(jres90N719936);
+        jtbrk90N726799 := FALSE; jtcont90N726799 := FALSE; jres90N726799 := NIL;
+        jtry90N726799(); jres90N726799 := jr90takeExc();
+        IF jres90N726799 # NIL THEN
+            jexc90N726799 := jr90excObj(jres90N726799);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N719936) THEN
-                l90e := jexc90N719936;
+            IF jisa90Exception(jexc90N726799) THEN
+                l90e := jexc90N726799;
             RETURN String9090new9019090hT(jr90concat(jr90str("Error: "), jr90strO(l90e)));
             ELSE
-                jr90throw(jres90N719936);
+                jr90throw(jres90N726799);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -317,13 +317,13 @@ PROCEDURE FileLog9090s90put9049090pTTTO*(l90specialMessage: Object; l90className
     l90length: LONGINT;
     l90message: Object;
     l90e: Object;
-    jres90N73111: Object;
-    jexc90N73111: Object;
-    jtbrk90N73111: BOOLEAN;
-    jtcont90N73111: BOOLEAN;
+    jres90N73854: Object;
+    jexc90N73854: Object;
+    jtbrk90N73854: BOOLEAN;
+    jtcont90N73854: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N73111();
+  PROCEDURE jtry90N73854();
   BEGIN
             IF (FileLog9090sget90firstTime() = TRUE) THEN
                 FileLog9090s90createLogFileBackup9009090h();
@@ -362,20 +362,20 @@ PROCEDURE FileLog9090s90put9049090pTTTO*(l90specialMessage: Object; l90className
             jm90flush9009090h9090cBufferedWriter(FileLog9090sget90fileOut());
             IF jr90exc # NIL THEN RETURN END;
             jretv := String9090new9019090hT(jr90concat(FileLog9090sget90ORG90ALLBINARY(), l90message)); jret := TRUE; RETURN;
-  END jtry90N73111;
+  END jtry90N73854;
 BEGIN
     FileLog9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N73111 := FALSE; jtcont90N73111 := FALSE;
-        jtry90N73111(); jres90N73111 := jr90takeExc();
-        IF jres90N73111 # NIL THEN
-            jexc90N73111 := jr90excObj(jres90N73111);
+        jtbrk90N73854 := FALSE; jtcont90N73854 := FALSE; jres90N73854 := NIL;
+        jtry90N73854(); jres90N73854 := jr90takeExc();
+        IF jres90N73854 # NIL THEN
+            jexc90N73854 := jr90excObj(jres90N73854);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N73111) THEN
-                l90e := jexc90N73111;
+            IF jisa90Exception(jexc90N73854) THEN
+                l90e := jexc90N73854;
             RETURN String9090new9019090hT(jr90concat(jr90str("Error: "), jr90strO(l90e)));
             ELSE
-                jr90throw(jres90N73111);
+                jr90throw(jres90N73854);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

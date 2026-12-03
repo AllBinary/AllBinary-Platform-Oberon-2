@@ -67,25 +67,25 @@ PROCEDURE (VAR this: AndroidHardwareDesc) m90init9019090pT90rV*(l90filePath: Obj
   VAR
     l90lineNumberReader: Object;
     l90e: Object;
-    jres90N716799: Object;
-    jexc90N716799: Object;
-    jtbrk90N716799: BOOLEAN;
-    jtcont90N716799: BOOLEAN;
-  PROCEDURE jtry90N716799();
+    jres90N72123: Object;
+    jexc90N72123: Object;
+    jtbrk90N72123: BOOLEAN;
+    jtcont90N72123: BOOLEAN;
+  PROCEDURE jtry90N72123();
   BEGIN
             l90lineNumberReader := AndroidHardware9090u90get9019090hT(this.jself, l90filePath);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N716799;
+  END jtry90N72123;
 BEGIN
         l90lineNumberReader := NullCloseable9090sget90NULL90CLOSEABLE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N716799 := FALSE; jtcont90N716799 := FALSE;
-        jtry90N716799(); jres90N716799 := jr90takeExc();
-        IF jres90N716799 # NIL THEN
-            jexc90N716799 := jr90excObj(jres90N716799);
+        jtbrk90N72123 := FALSE; jtcont90N72123 := FALSE; jres90N72123 := NIL;
+        jtry90N72123(); jres90N72123 := jr90takeExc();
+        IF jres90N72123 # NIL THEN
+            jexc90N72123 := jr90excObj(jres90N72123);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N716799) THEN
-                l90e := jexc90N716799;
+            IF jisa90Exception(jexc90N72123) THEN
+                l90e := jexc90N72123;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Hardware Data: "), AndroidHardware9090u90toString9009090h(this.jself)), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             jr90throw(l90e);
@@ -96,7 +96,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N716799);
+                jr90throw(jres90N72123);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

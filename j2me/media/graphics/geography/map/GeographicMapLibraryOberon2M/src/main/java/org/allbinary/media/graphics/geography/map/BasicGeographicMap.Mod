@@ -179,7 +179,7 @@ BEGIN
         l90i90row := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
         IF ((jm90getColumns9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer) > l90i90column) & (jm90getRows9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer) > l90i90row)) THEN
-            jtbrk90N719946 := FALSE; jtcont90N719946 := FALSE;
+            jtbrk90N719946 := FALSE; jtcont90N719946 := FALSE; jres90N719946 := NIL;
             jtry90N719946(); jres90N719946 := jr90takeExc();
             IF jres90N719946 # NIL THEN
                 jexc90N719946 := jr90excObj(jres90N719946);

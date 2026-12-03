@@ -78,7 +78,7 @@ PROCEDURE (VAR this: BasicTextEmailTagDesc) m90send9009090p90rT*(): Object;
             jretv := jr90str("Email Sent"); jret := TRUE; RETURN;
   END jtry90N72015;
 BEGIN
-        jtbrk90N72015 := FALSE; jtcont90N72015 := FALSE;
+        jtbrk90N72015 := FALSE; jtcont90N72015 := FALSE; jres90N72015 := NIL;
         jtry90N72015(); jres90N72015 := jr90takeExc();
         IF jres90N72015 # NIL THEN
             jexc90N72015 := jr90excObj(jres90N72015);
@@ -118,7 +118,7 @@ PROCEDURE (VAR this: BasicTextEmailTagDesc) m90doStartTag9009090p90rI*(): INTEGE
             jretv := BasicTextEmailTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N72551;
 BEGIN
-        jtbrk90N72551 := FALSE; jtcont90N72551 := FALSE;
+        jtbrk90N72551 := FALSE; jtcont90N72551 := FALSE; jres90N72551 := NIL;
         jtry90N72551(); jres90N72551 := jr90takeExc();
         IF jres90N72551 # NIL THEN
             jexc90N72551 := jr90excObj(jres90N72551);

@@ -55,23 +55,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ThemesValidation9090new9019090pO;
-PROCEDURE ThemesValidation9090init9019090pO*(this: ThemesValidation; l90hashMap: Object);
+PROCEDURE ThemesValidation9090init90b9019090pO*(this: ThemesValidation; l90hashMap: Object);
 BEGIN
     Validation9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     ThemesValidation9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-END ThemesValidation9090init9019090pO;
-PROCEDURE ThemesValidation9090new9019090pO*(l90hashMap: Object): Object;
+END ThemesValidation9090init90b9019090pO;
+PROCEDURE ThemesValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: ThemesValidation;
 BEGIN
     ThemesValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    ThemesValidation9090init9019090pO(this, l90hashMap);
+    ThemesValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END ThemesValidation9090new9019090pO;
+END ThemesValidation9090new90b9019090pO;
 PROCEDURE (VAR this: ThemesValidationDesc) m90isValid9009090p90rO*(): Object;
 BEGIN
         RETURN TRUE;

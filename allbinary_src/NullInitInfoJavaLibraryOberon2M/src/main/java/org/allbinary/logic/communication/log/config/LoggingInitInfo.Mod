@@ -58,7 +58,7 @@ PROCEDURE LoggingInitInfo9090s90write9009090p*();
 BEGIN
     LoggingInitInfo9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N669928 := FALSE; jtcont90N669928 := FALSE;
+        jtbrk90N669928 := FALSE; jtcont90N669928 := FALSE; jres90N669928 := NIL;
         jtry90N669928(); jres90N669928 := jr90takeExc();
         IF jres90N669928 # NIL THEN
             jexc90N669928 := jr90excObj(jres90N669928);
@@ -87,7 +87,7 @@ PROCEDURE LoggingInitInfo9090s90read9009090p*();
 BEGIN
     LoggingInitInfo9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N67063 := FALSE; jtcont90N67063 := FALSE;
+        jtbrk90N67063 := FALSE; jtcont90N67063 := FALSE; jres90N67063 := NIL;
         jtry90N67063(); jres90N67063 := jr90takeExc();
         IF jres90N67063 # NIL THEN
             jexc90N67063 := jr90excObj(jres90N67063);
@@ -141,7 +141,7 @@ PROCEDURE (VAR this: LoggingInitInfoDesc) m90isValid9009090p90rZ*(): BOOLEAN;
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N67422;
 BEGIN
-        jtbrk90N67422 := FALSE; jtcont90N67422 := FALSE;
+        jtbrk90N67422 := FALSE; jtcont90N67422 := FALSE; jres90N67422 := NIL;
         jtry90N67422(); jres90N67422 := jr90takeExc();
         IF jres90N67422 # NIL THEN
             jexc90N67422 := jr90excObj(jres90N67422);
@@ -227,7 +227,7 @@ PROCEDURE (VAR this: LoggingInitInfoDesc) m90toString9009090p90rT*(): Object;
             jretv := NIL; jret := TRUE; RETURN;
   END jtry90N68187;
 BEGIN
-        jtbrk90N68187 := FALSE; jtcont90N68187 := FALSE;
+        jtbrk90N68187 := FALSE; jtcont90N68187 := FALSE; jres90N68187 := NIL;
         jtry90N68187(); jres90N68187 := jr90takeExc();
         IF jres90N68187 # NIL THEN
             jexc90N68187 := jr90excObj(jres90N68187);

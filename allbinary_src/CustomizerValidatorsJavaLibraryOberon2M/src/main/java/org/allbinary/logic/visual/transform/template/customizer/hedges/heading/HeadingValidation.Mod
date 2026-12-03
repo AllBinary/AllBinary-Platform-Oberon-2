@@ -75,7 +75,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HeadingValidation9090new9019090pO;
-PROCEDURE HeadingValidation9090init9019090pO*(this: HeadingValidation; l90hashMap: Object);
+PROCEDURE HeadingValidation9090init90b9019090pO*(this: HeadingValidation; l90hashMap: Object);
 BEGIN
     Validation9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -83,17 +83,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         HeadingValidation9090u90getFormData9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
-END HeadingValidation9090init9019090pO;
-PROCEDURE HeadingValidation9090new9019090pO*(l90hashMap: Object): Object;
+END HeadingValidation9090init90b9019090pO;
+PROCEDURE HeadingValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: HeadingValidation;
 BEGIN
     HeadingValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HeadingValidation9090init9019090pO(this, l90hashMap);
+    HeadingValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END HeadingValidation9090new9019090pO;
+END HeadingValidation9090new90b9019090pO;
 PROCEDURE (VAR this: HeadingValidationDesc) m90getFormData9019090pO90rV*(l90hashMap: Object);
 BEGIN
         this.f90title := TitleValidation9090new9019090hO(l90hashMap);
@@ -146,7 +146,7 @@ PROCEDURE (VAR this: HeadingValidationDesc) m90isValid9009090p90rO*(): Object;
             jretv := l90valid; jret := TRUE; RETURN;
   END jtry90N72524;
 BEGIN
-        jtbrk90N72524 := FALSE; jtcont90N72524 := FALSE;
+        jtbrk90N72524 := FALSE; jtcont90N72524 := FALSE; jres90N72524 := NIL;
         jtry90N72524(); jres90N72524 := jr90takeExc();
         IF jres90N72524 # NIL THEN
             jexc90N72524 := jr90excObj(jres90N72524);
@@ -208,7 +208,7 @@ PROCEDURE (VAR this: HeadingValidationDesc) m90validationInfo9009090p90rT*(): Ob
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N73408;
 BEGIN
-        jtbrk90N73408 := FALSE; jtcont90N73408 := FALSE;
+        jtbrk90N73408 := FALSE; jtcont90N73408 := FALSE; jres90N73408 := NIL;
         jtry90N73408(); jres90N73408 := jr90takeExc();
         IF jres90N73408 # NIL THEN
             jexc90N73408 := jr90excObj(jres90N73408);

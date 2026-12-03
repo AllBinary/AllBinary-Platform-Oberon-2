@@ -57,31 +57,31 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m90saveWithBatik9029090pOO90rV*(l
   VAR
     l90batikPNGImageWriter: Object;
     l90fileOutputStream: Object;
-    jres90N71078: Object;
-    jexc90N71078: Object;
-    jtbrk90N71078: BOOLEAN;
-    jtcont90N71078: BOOLEAN;
-  PROCEDURE jtry90N71078();
+    jres90N712299: Object;
+    jexc90N712299: Object;
+    jtbrk90N712299: BOOLEAN;
+    jtcont90N712299: BOOLEAN;
+  PROCEDURE jtry90N712299();
   BEGIN
             jm90writeImage9029090hOO9090cPNGImageWriter(l90batikPNGImageWriter, l90bufferedImage, l90fileOutputStream);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71078;
+  END jtry90N712299;
 BEGIN
         l90batikPNGImageWriter := PNGImageWriter9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
         l90fileOutputStream := AbFileOutputStream9090s90createFromAbFile9019090hO(l90file);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71078 := FALSE; jtcont90N71078 := FALSE;
-        jtry90N71078(); jres90N71078 := jr90takeExc();
-        IF jres90N71078 # NIL THEN
-            jexc90N71078 := jr90excObj(jres90N71078);
+        jtbrk90N712299 := FALSE; jtcont90N712299 := FALSE; jres90N712299 := NIL;
+        jtry90N712299(); jres90N712299 := jr90takeExc();
+        IF jres90N712299 # NIL THEN
+            jexc90N712299 := jr90excObj(jres90N712299);
             IF jr90exc # NIL THEN RETURN END;
             IF TRUE THEN
             jm90flush9009090h9090cAbFileOutputStream(l90fileOutputStream);
             IF jr90exc # NIL THEN RETURN END;
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90fileOutputStream);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N71078);
+                jr90throw(jres90N712299);
                 IF jr90exc # NIL THEN RETURN END;
             END;
         END;
@@ -105,23 +105,23 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m90saveWithImageIO9029090pOO90rV*
     l90e2: Object;
     l90iter: Object;
     l90iwp: Object;
-    jres90N71543: Object;
-    jexc90N71543: Object;
-    jtbrk90N71543: BOOLEAN;
-    jtcont90N71543: BOOLEAN;
-    jres90N71551: Object;
-    jexc90N71551: Object;
-    jtbrk90N71551: BOOLEAN;
-    jtcont90N71551: BOOLEAN;
-    jres90N71603: Object;
-    jexc90N71603: Object;
-    jtbrk90N71603: BOOLEAN;
-    jtcont90N71603: BOOLEAN;
+    jres90N716994: Object;
+    jexc90N716994: Object;
+    jtbrk90N716994: BOOLEAN;
+    jtcont90N716994: BOOLEAN;
+    jres90N71702: Object;
+    jexc90N71702: Object;
+    jtbrk90N71702: BOOLEAN;
+    jtcont90N71702: BOOLEAN;
+    jres90N71754: Object;
+    jexc90N71754: Object;
+    jtbrk90N71754: BOOLEAN;
+    jtcont90N71754: BOOLEAN;
     jret: BOOLEAN;
-  PROCEDURE ^ jtry90N71543();
-  PROCEDURE ^ jtry90N71551();
-  PROCEDURE ^ jtry90N71603();
-  PROCEDURE jtry90N71543();
+  PROCEDURE ^ jtry90N716994();
+  PROCEDURE ^ jtry90N71702();
+  PROCEDURE ^ jtry90N71754();
+  PROCEDURE jtry90N716994();
   BEGIN
             l90iter := ImageIO9090s90getImageWritersByFormatName9019090hT(jr90str("jpeg"));
             IF jr90exc # NIL THEN RETURN END;
@@ -147,23 +147,23 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m90saveWithImageIO9029090pOO90rV*
             IF jr90exc # NIL THEN RETURN END;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Wrote Image: "), jm90getAbsolutePath9009090h9090cFile(l90file)), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71543;
-  PROCEDURE jtry90N71551();
+  END jtry90N716994;
+  PROCEDURE jtry90N71702();
   BEGIN
                 IF (l90ios # NIL) THEN
                     jm90flush9009090h9090cImageOutputStream(l90ios);
                     IF jr90exc # NIL THEN RETURN END;
-                    jtbrk90N71603 := FALSE; jtcont90N71603 := FALSE;
-                    jtry90N71603(); jres90N71603 := jr90takeExc();
-                    IF jres90N71603 # NIL THEN
-                        jexc90N71603 := jr90excObj(jres90N71603);
+                    jtbrk90N71754 := FALSE; jtcont90N71754 := FALSE; jres90N71754 := NIL;
+                    jtry90N71754(); jres90N71754 := jr90takeExc();
+                    IF jres90N71754 # NIL THEN
+                        jexc90N71754 := jr90excObj(jres90N71754);
                         IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71603) THEN
-                            l90e := jexc90N71603;
+            IF jisa90Exception(jexc90N71754) THEN
+                            l90e := jexc90N71754;
                         jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(ImagePersistanceUtil9090uget90commonStrings(this.jself)), l90ios, jgetf90CLOSE9090cCommonStrings(ImagePersistanceUtil9090uget90commonStrings(this.jself)), l90e);
                         IF jr90exc # NIL THEN RETURN END;
             ELSE
-                            jr90throw(jres90N71603);
+                            jr90throw(jres90N71754);
                             IF jr90exc # NIL THEN RETURN END;
                         END;
                         IF jr90exc # NIL THEN RETURN END;
@@ -175,8 +175,8 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m90saveWithImageIO9029090pOO90rV*
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71551;
-  PROCEDURE jtry90N71603();
+  END jtry90N71702;
+  PROCEDURE jtry90N71754();
   BEGIN
                         IF (l90ios # NIL) THEN
                             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cImageOutputStream(l90ios), l90ios, jgetf90CLOSE9090cCommonStrings(this.f90commonStrings));
@@ -185,51 +185,51 @@ PROCEDURE (VAR this: ImagePersistanceUtilDesc) m90saveWithImageIO9029090pOO90rV*
                             IF jr90exc # NIL THEN RETURN END;
                         END;
                         IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71603;
+  END jtry90N71754;
 BEGIN
         l90writer := NIL;
         l90ios := NIL;
-        jtbrk90N71543 := FALSE; jtcont90N71543 := FALSE;
-        jtry90N71543(); jres90N71543 := jr90takeExc();
-        IF jres90N71543 # NIL THEN
-            jexc90N71543 := jr90excObj(jres90N71543);
+        jtbrk90N716994 := FALSE; jtcont90N716994 := FALSE; jres90N716994 := NIL;
+        jtry90N716994(); jres90N716994 := jr90takeExc();
+        IF jres90N716994 # NIL THEN
+            jexc90N716994 := jr90excObj(jres90N716994);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71543) THEN
-                l90e := jexc90N71543;
+            IF jisa90Exception(jexc90N716994) THEN
+                l90e := jexc90N716994;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-            jtbrk90N71551 := FALSE; jtcont90N71551 := FALSE;
-            jtry90N71551(); jres90N71551 := jr90takeExc();
-            IF jres90N71551 # NIL THEN
-                jexc90N71551 := jr90excObj(jres90N71551);
+            jtbrk90N71702 := FALSE; jtcont90N71702 := FALSE; jres90N71702 := NIL;
+            jtry90N71702(); jres90N71702 := jr90takeExc();
+            IF jres90N71702 # NIL THEN
+                jexc90N71702 := jr90excObj(jres90N71702);
                 IF jr90exc # NIL THEN RETURN END;
-            IF jisa90IOException(jexc90N71551) THEN
-                    l90e2 := jexc90N71551;
+            IF jisa90IOException(jexc90N71702) THEN
+                    l90e2 := jexc90N71702;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings), l90e2);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                    jr90throw(jres90N71551);
+                    jr90throw(jres90N71702);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
             END;
-                jr90throw(jres90N71543);
+                jr90throw(jres90N716994);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
-            jtbrk90N71551 := FALSE; jtcont90N71551 := FALSE;
-            jtry90N71551(); jres90N71551 := jr90takeExc();
-            IF jres90N71551 # NIL THEN
-                jexc90N71551 := jr90excObj(jres90N71551);
+            jtbrk90N71702 := FALSE; jtcont90N71702 := FALSE; jres90N71702 := NIL;
+            jtry90N71702(); jres90N71702 := jr90takeExc();
+            IF jres90N71702 # NIL THEN
+                jexc90N71702 := jr90excObj(jres90N71702);
                 IF jr90exc # NIL THEN RETURN END;
-            IF jisa90IOException(jexc90N71551) THEN
-                    l90e2 := jexc90N71551;
+            IF jisa90IOException(jexc90N71702) THEN
+                    l90e2 := jexc90N71702;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90SAVE9090cCommonStrings(this.f90commonStrings), l90e2);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                    jr90throw(jres90N71551);
+                    jr90throw(jres90N71702);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;

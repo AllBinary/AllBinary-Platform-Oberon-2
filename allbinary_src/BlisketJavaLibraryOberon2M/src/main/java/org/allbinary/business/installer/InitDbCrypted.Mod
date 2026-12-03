@@ -64,13 +64,13 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m90addUsers9009090p90rO*(): Object;
     l90LOGDBUSER: Object;
     l90LOGDBPASSWORD: Object;
     l90e: Object;
-    jres90N78077: Object;
-    jexc90N78077: Object;
-    jtbrk90N78077: BOOLEAN;
-    jtcont90N78077: BOOLEAN;
+    jres90N78208: Object;
+    jexc90N78208: Object;
+    jtbrk90N78208: BOOLEAN;
+    jtcont90N78208: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N78077();
+  PROCEDURE jtry90N78208();
   BEGIN
             jm90putF9039090hTOU9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, this.f90METHOD90ADD90USERS);
             IF jr90exc # NIL THEN RETURN END;
@@ -147,20 +147,20 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m90addUsers9009090p90rO*(): Object;
             jm90putF9039090hTOU9090cLogUtil(this.f90logUtil, jgetf90END9090cCommonStrings(this.f90commonStrings), this.jself, this.f90METHOD90ADD90USERS);
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N78077;
+  END jtry90N78208;
 BEGIN
-        jtbrk90N78077 := FALSE; jtcont90N78077 := FALSE;
-        jtry90N78077(); jres90N78077 := jr90takeExc();
-        IF jres90N78077 # NIL THEN
-            jexc90N78077 := jr90excObj(jres90N78077);
+        jtbrk90N78208 := FALSE; jtcont90N78208 := FALSE; jres90N78208 := NIL;
+        jtry90N78208(); jres90N78208 := jr90takeExc();
+        IF jres90N78208 # NIL THEN
+            jexc90N78208 := jr90excObj(jres90N78208);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N78077) THEN
-                l90e := jexc90N78077;
+            IF jisa90Exception(jexc90N78208) THEN
+                l90e := jexc90N78208;
             jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90METHOD90ADD90USERS, l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN TRUE;
             ELSE
-                jr90throw(jres90N78077);
+                jr90throw(jres90N78208);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -178,13 +178,13 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m90addDatabases9009090p90rO*(): Object;
     l90file: Object;
     l90idOutData: Object;
     l90e: Object;
-    jres90N7999918: Object;
-    jexc90N7999918: Object;
-    jtbrk90N7999918: BOOLEAN;
-    jtcont90N7999918: BOOLEAN;
+    jres90N800499: Object;
+    jexc90N800499: Object;
+    jtbrk90N800499: BOOLEAN;
+    jtcont90N800499: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N7999918();
+  PROCEDURE jtry90N800499();
   BEGIN
             jm90putF9039090hTOU9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, this.f90METHOD90ADD90DATABASES);
             IF jr90exc # NIL THEN RETURN END;
@@ -247,20 +247,20 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m90addDatabases9009090p90rO*(): Object;
             jm90writeBytes9019090hT9090cAbDataOutputStream(l90idOutData, jm90toString9009090h9090cStringMaker(this.f90sqlCommandLog));
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N7999918;
+  END jtry90N800499;
 BEGIN
-        jtbrk90N7999918 := FALSE; jtcont90N7999918 := FALSE;
-        jtry90N7999918(); jres90N7999918 := jr90takeExc();
-        IF jres90N7999918 # NIL THEN
-            jexc90N7999918 := jr90excObj(jres90N7999918);
+        jtbrk90N800499 := FALSE; jtcont90N800499 := FALSE; jres90N800499 := NIL;
+        jtry90N800499(); jres90N800499 := jr90takeExc();
+        IF jres90N800499 # NIL THEN
+            jexc90N800499 := jr90excObj(jres90N800499);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N7999918) THEN
-                l90e := jexc90N7999918;
+            IF jisa90Exception(jexc90N800499) THEN
+                l90e := jexc90N800499;
             jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90METHOD90ADD90DATABASES, l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN TRUE;
             ELSE
-                jr90throw(jres90N7999918);
+                jr90throw(jres90N800499);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -272,13 +272,13 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m90addTables9009090p90rO*(): Object;
   VAR
     l90stringBuffer: Object;
     l90e: Object;
-    jres90N813499: Object;
-    jexc90N813499: Object;
-    jtbrk90N813499: BOOLEAN;
-    jtcont90N813499: BOOLEAN;
+    jres90N81480: Object;
+    jexc90N81480: Object;
+    jtbrk90N81480: BOOLEAN;
+    jtcont90N81480: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N813499();
+  PROCEDURE jtry90N81480();
   BEGIN
             l90stringBuffer := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -319,20 +319,20 @@ PROCEDURE (VAR this: InitDbCryptedDesc) m90addTables9009090p90rO*(): Object;
             jm90putF9039090hTOU9090cLogUtil(this.f90logUtil, jr90concat(jr90strO(InitDbCrypted9090uget90ADD90TABLES90RESULTS90LABEL(this.jself)), jm90toString9009090h9090cStringMaker(l90stringBuffer)), this.jself, this.f90METHOD90ADD90TABLES);
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N813499;
+  END jtry90N81480;
 BEGIN
-        jtbrk90N813499 := FALSE; jtcont90N813499 := FALSE;
-        jtry90N813499(); jres90N813499 := jr90takeExc();
-        IF jres90N813499 # NIL THEN
-            jexc90N813499 := jr90excObj(jres90N813499);
+        jtbrk90N81480 := FALSE; jtcont90N81480 := FALSE; jres90N81480 := NIL;
+        jtry90N81480(); jres90N81480 := jr90takeExc();
+        IF jres90N81480 # NIL THEN
+            jexc90N81480 := jr90excObj(jres90N81480);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N813499) THEN
-                l90e := jexc90N813499;
+            IF jisa90Exception(jexc90N81480) THEN
+                l90e := jexc90N81480;
             jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90METHOD90ADD90TABLES, l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N813499);
+                jr90throw(jres90N81480);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

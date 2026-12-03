@@ -52,23 +52,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END EditCssStyleValidation9090new9019090pO;
-PROCEDURE EditCssStyleValidation9090init9019090pO*(this: EditCssStyleValidation; l90hashMap: Object);
+PROCEDURE EditCssStyleValidation9090init90b9019090pO*(this: EditCssStyleValidation; l90hashMap: Object);
 BEGIN
         CssStyleValidation9090init9019090hO(this, l90hashMap);
         IF jr90exc # NIL THEN RETURN END;
         EditCssStyleValidation9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-END EditCssStyleValidation9090init9019090pO;
-PROCEDURE EditCssStyleValidation9090new9019090pO*(l90hashMap: Object): Object;
+END EditCssStyleValidation9090init90b9019090pO;
+PROCEDURE EditCssStyleValidation9090new90b9019090pO*(l90hashMap: Object): Object;
   VAR this: EditCssStyleValidation;
 BEGIN
     EditCssStyleValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    EditCssStyleValidation9090init9019090pO(this, l90hashMap);
+    EditCssStyleValidation9090init90b9019090pO(this, l90hashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END EditCssStyleValidation9090new9019090pO;
+END EditCssStyleValidation9090new90b9019090pO;
 PROCEDURE (VAR this: EditCssStyleValidationDesc) m90isValid9009090p90rO*(): Object;
 BEGIN
         RETURN EditCssStyleValidation9090super90isValid9009090h(this.jself);

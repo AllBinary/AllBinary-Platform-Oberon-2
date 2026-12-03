@@ -38,7 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TimeLastModifiedView9090new9019090pO;
-PROCEDURE TimeLastModifiedView9090init9019090pO*(this: TimeLastModifiedView; l90node: Object);
+PROCEDURE TimeLastModifiedView9090init90b9019090pO*(this: TimeLastModifiedView; l90node: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -46,17 +46,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         TimeLastModifiedView9090u90setTimeLastModified9019090hO(this, TimeLastModified9090new9019090hT(DomNodeHelper9090s90getTextNodeValue9019090hO(l90node)));
         IF jr90exc # NIL THEN RETURN END;
-END TimeLastModifiedView9090init9019090pO;
-PROCEDURE TimeLastModifiedView9090new9019090pO*(l90node: Object): Object;
+END TimeLastModifiedView9090init90b9019090pO;
+PROCEDURE TimeLastModifiedView9090new90b9019090pO*(l90node: Object): Object;
   VAR this: TimeLastModifiedView;
 BEGIN
     TimeLastModifiedView9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TimeLastModifiedView9090init9019090pO(this, l90node);
+    TimeLastModifiedView9090init90b9019090pO(this, l90node);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TimeLastModifiedView9090new9019090pO;
+END TimeLastModifiedView9090new90b9019090pO;
 PROCEDURE (VAR this: TimeLastModifiedViewDesc) m90toXmlNode9019090pO90rO*(l90document: Object): Object;
 BEGIN
         RETURN ModDomHelper9090s90createTextNode9039090hOTT(l90document, jgetf90TIMECREATED9090cEntryData(EntryData9090s90getInstance9009090h()), jm90toString9009090h9090cTimeLastModified(TimeLastModifiedView9090u90getTimeLastModified9009090h(this.jself)));

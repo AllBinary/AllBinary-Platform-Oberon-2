@@ -49,27 +49,27 @@ BEGIN
 END MIDPUtil9090s90getInstance9009090p;
 PROCEDURE (VAR this: MIDPUtilDesc) m90createImageWH9029090pII90rO*(l90width: INTEGER; l90height: INTEGER): Object;
 BEGIN
-        RETURN Image9090s90createImage9029090hII(l90width, l90height);
+        RETURN Image9090s90createImageWH9029090hII(l90width, l90height);
     RETURN NIL;
 END m90createImageWH9029090pII90rO;
 PROCEDURE (VAR this: MIDPUtilDesc) m90createImageFromByteArray9039090pABII90rO*(l90imageData: JIntArray; l90imageOffset: INTEGER; l90imageLength: INTEGER): Object;
 BEGIN
-        RETURN Image9090s90createImage9039090hABII(l90imageData, l90imageOffset, l90imageLength);
+        RETURN Image9090s90createImageFromByteArray9039090hABII(l90imageData, l90imageOffset, l90imageLength);
     RETURN NIL;
 END m90createImageFromByteArray9039090pABII90rO;
 PROCEDURE (VAR this: MIDPUtilDesc) m90createImageFromInputStream9019090pO90rO*(l90inputStream: Object): Object;
 BEGIN
-        RETURN Image9090s90createImage9019090hO(l90inputStream);
+        RETURN Image9090s90createImageFromInputStream9019090hO(l90inputStream);
     RETURN NIL;
 END m90createImageFromInputStream9019090pO90rO;
 PROCEDURE (VAR this: MIDPUtilDesc) m90createPlayerFromInputStream9029090pOT90rO*(l90inputStream: Object; l90type: Object): Object;
 BEGIN
-        RETURN Manager9090s90createPlayer9029090hOT(l90inputStream, l90type);
+        RETURN Manager9090s90createPlayerFromInputStream9029090hOT(l90inputStream, l90type);
     RETURN NIL;
 END m90createPlayerFromInputStream9029090pOT90rO;
 PROCEDURE (VAR this: MIDPUtilDesc) m90appendItem9029090pOO90rI*(l90form: Object; l90item: Object): INTEGER;
 BEGIN
-        RETURN jm90append9019090hO9090cForm(l90form, l90item);
+        RETURN jm90appendItem9019090hO9090cForm(l90form, l90item);
     RETURN 0;
 END m90appendItem9029090pOO90rI;
 

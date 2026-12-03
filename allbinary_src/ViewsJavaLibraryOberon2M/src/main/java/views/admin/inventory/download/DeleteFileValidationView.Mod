@@ -91,7 +91,7 @@ PROCEDURE (VAR this: DeleteFileValidationViewDesc) m90isValid9009090p90rO*(): Ob
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N76074;
 BEGIN
-        jtbrk90N76074 := FALSE; jtcont90N76074 := FALSE;
+        jtbrk90N76074 := FALSE; jtcont90N76074 := FALSE; jres90N76074 := NIL;
         jtry90N76074(); jres90N76074 := jr90takeExc();
         IF jres90N76074 # NIL THEN
             jexc90N76074 := jr90excObj(jres90N76074);
@@ -161,7 +161,7 @@ PROCEDURE (VAR this: DeleteFileValidationViewDesc) m90validationInfo9009090p90rT
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N76701;
 BEGIN
-        jtbrk90N76701 := FALSE; jtcont90N76701 := FALSE;
+        jtbrk90N76701 := FALSE; jtcont90N76701 := FALSE; jres90N76701 := NIL;
         jtry90N76701(); jres90N76701 := jr90takeExc();
         IF jres90N76701 # NIL THEN
             jexc90N76701 := jr90excObj(jres90N76701);

@@ -260,7 +260,7 @@ PROCEDURE (VAR this: GameMidletDesc) m90destroyApp9019090pZ90rV*(l90unconditiona
 BEGIN
         l90METHOD90NAME := jr90str("GameMidlet::destroyApp");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N104214 := FALSE; jtcont90N104214 := FALSE;
+        jtbrk90N104214 := FALSE; jtcont90N104214 := FALSE; jres90N104214 := NIL;
         jtry90N104214(); jres90N104214 := jr90takeExc();
         IF jres90N104214 # NIL THEN
             jexc90N104214 := jr90excObj(jres90N104214);
@@ -319,7 +319,7 @@ PROCEDURE (VAR this: GameMidletDesc) m90startApp9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N1047993;
 BEGIN
-        jtbrk90N1047993 := FALSE; jtcont90N1047993 := FALSE;
+        jtbrk90N1047993 := FALSE; jtcont90N1047993 := FALSE; jres90N1047993 := NIL;
         jtry90N1047993(); jres90N1047993 := jr90takeExc();
         IF jres90N1047993 # NIL THEN
             jexc90N1047993 := jr90excObj(jres90N1047993);
@@ -749,7 +749,7 @@ PROCEDURE (VAR this: GameMidletDesc) m90commandAction9029090pOO90rV*(l90command:
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N105468;
 BEGIN
-        jtbrk90N105468 := FALSE; jtcont90N105468 := FALSE;
+        jtbrk90N105468 := FALSE; jtcont90N105468 := FALSE; jres90N105468 := NIL;
         jtry90N105468(); jres90N105468 := jr90takeExc();
         IF jres90N105468 # NIL THEN
             jexc90N105468 := jr90excObj(jres90N105468);

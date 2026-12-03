@@ -106,7 +106,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90init9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N88128;
 BEGIN
-        jtbrk90N88128 := FALSE; jtcont90N88128 := FALSE;
+        jtbrk90N88128 := FALSE; jtcont90N88128 := FALSE; jres90N88128 := NIL;
         jtry90N88128(); jres90N88128 := jr90takeExc();
         IF jres90N88128 # NIL THEN
             jexc90N88128 := jr90excObj(jres90N88128);
@@ -149,7 +149,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90initActivity9019090pO9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N88467;
 BEGIN
-        jtbrk90N88467 := FALSE; jtcont90N88467 := FALSE;
+        jtbrk90N88467 := FALSE; jtcont90N88467 := FALSE; jres90N88467 := NIL;
         jtry90N88467(); jres90N88467 := jr90takeExc();
         IF jres90N88467 # NIL THEN
             jexc90N88467 := jr90excObj(jres90N88467);
@@ -203,7 +203,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90updateCurrent9009090p9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N889918;
 BEGIN
-        jtbrk90N889918 := FALSE; jtcont90N889918 := FALSE;
+        jtbrk90N889918 := FALSE; jtcont90N889918 := FALSE; jres90N889918 := NIL;
         jtry90N889918(); jres90N889918 := jr90takeExc();
         IF jres90N889918 # NIL THEN
             jexc90N889918 := jr90excObj(jres90N889918);
@@ -239,7 +239,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90onDisplayChangeEvent90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N8995998;
 BEGIN
-        jtbrk90N8995998 := FALSE; jtcont90N8995998 := FALSE;
+        jtbrk90N8995998 := FALSE; jtcont90N8995998 := FALSE; jres90N8995998 := NIL;
         jtry90N8995998(); jres90N8995998 := jr90takeExc();
         IF jres90N8995998 # NIL THEN
             jexc90N8995998 := jr90excObj(jres90N8995998);
@@ -285,7 +285,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90loadProgressImages9009
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N899884;
 BEGIN
-        jtbrk90N899884 := FALSE; jtcont90N899884 := FALSE;
+        jtbrk90N899884 := FALSE; jtcont90N899884 := FALSE; jres90N899884 := NIL;
         jtry90N899884(); jres90N899884 := jr90takeExc();
         IF jres90N899884 # NIL THEN
             jexc90N899884 := jr90excObj(jres90N899884);
@@ -336,7 +336,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90start9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N9905996;
 BEGIN
-        jtbrk90N9905996 := FALSE; jtcont90N9905996 := FALSE;
+        jtbrk90N9905996 := FALSE; jtcont90N9905996 := FALSE; jres90N9905996 := NIL;
         jtry90N9905996(); jres90N9905996 := jr90takeExc();
         IF jres90N9905996 # NIL THEN
             jexc90N9905996 := jr90excObj(jres90N9905996);
@@ -369,7 +369,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90end9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N990868;
 BEGIN
-        jtbrk90N990868 := FALSE; jtcont90N990868 := FALSE;
+        jtbrk90N990868 := FALSE; jtcont90N990868 := FALSE; jres90N990868 := NIL;
         jtry90N990868(); jres90N990868 := jr90takeExc();
         IF jres90N990868 # NIL THEN
             jexc90N990868 := jr90excObj(jres90N990868);
@@ -404,7 +404,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90addEarlyPortion9039090
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N991140;
 BEGIN
-        jtbrk90N991140 := FALSE; jtcont90N991140 := FALSE;
+        jtbrk90N991140 := FALSE; jtcont90N991140 := FALSE; jres90N991140 := NIL;
         jtry90N991140(); jres90N991140 := jr90takeExc();
         IF jres90N991140 # NIL THEN
             jexc90N991140 := jr90excObj(jres90N991140);
@@ -436,7 +436,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90addPortion9039090pITI9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N991485;
 BEGIN
-        jtbrk90N991485 := FALSE; jtcont90N991485 := FALSE;
+        jtbrk90N991485 := FALSE; jtcont90N991485 := FALSE; jres90N991485 := NIL;
         jtry90N991485(); jres90N991485 := jr90takeExc();
         IF jres90N991485 # NIL THEN
             jexc90N991485 := jr90excObj(jres90N991485);
@@ -468,7 +468,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90addNormalPortion902909
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N991787;
 BEGIN
-        jtbrk90N991787 := FALSE; jtcont90N991787 := FALSE;
+        jtbrk90N991787 := FALSE; jtcont90N991787 := FALSE; jres90N991787 := NIL;
         jtry90N991787(); jres90N991787 := jr90takeExc();
         IF jres90N991787 # NIL THEN
             jexc90N991787 := jr90excObj(jres90N991787);
@@ -499,7 +499,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90setValue9019090pI90rV*
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N992068;
 BEGIN
-        jtbrk90N992068 := FALSE; jtcont90N992068 := FALSE;
+        jtbrk90N992068 := FALSE; jtcont90N992068 := FALSE; jres90N992068 := NIL;
         jtry90N992068(); jres90N992068 := jr90takeExc();
         IF jres90N992068 # NIL THEN
             jexc90N992068 := jr90excObj(jres90N992068);
@@ -631,7 +631,7 @@ PROCEDURE (VAR this: AndroidBasicTitleProgressBarDesc) m90paint29019090pO90rV*(l
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N9942994;
 BEGIN
-        jtbrk90N9942994 := FALSE; jtcont90N9942994 := FALSE;
+        jtbrk90N9942994 := FALSE; jtcont90N9942994 := FALSE; jres90N9942994 := NIL;
         jtry90N9942994(); jres90N9942994 := jr90takeExc();
         IF jres90N9942994 # NIL THEN
             jexc90N9942994 := jr90excObj(jres90N9942994);

@@ -52,7 +52,7 @@ PROCEDURE (VAR this: BillingAddressHelperFactoryDesc) m90getInstance9029090pOO90
             jretv := BillingAddressHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N86408;
 BEGIN
-        jtbrk90N86408 := FALSE; jtcont90N86408 := FALSE;
+        jtbrk90N86408 := FALSE; jtcont90N86408 := FALSE; jres90N86408 := NIL;
         jtry90N86408(); jres90N86408 := jr90takeExc();
         IF jres90N86408 # NIL THEN
             jexc90N86408 := jr90excObj(jres90N86408);

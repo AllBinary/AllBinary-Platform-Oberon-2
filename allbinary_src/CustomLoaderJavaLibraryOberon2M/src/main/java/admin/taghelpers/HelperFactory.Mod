@@ -76,7 +76,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70045 := FALSE; jtcont90N70045 := FALSE;
+        jtbrk90N70045 := FALSE; jtcont90N70045 := FALSE; jres90N70045 := NIL;
         jtry90N70045(); jres90N70045 := jr90takeExc();
         IF jres90N70045 # NIL THEN
             jexc90N70045 := jr90excObj(jres90N70045);
@@ -150,7 +150,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N71146 := FALSE; jtcont90N71146 := FALSE;
+        jtbrk90N71146 := FALSE; jtcont90N71146 := FALSE; jres90N71146 := NIL;
         jtry90N71146(); jres90N71146 := jr90takeExc();
         IF jres90N71146 # NIL THEN
             jexc90N71146 := jr90excObj(jres90N71146);
@@ -227,7 +227,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N72274 := FALSE; jtcont90N72274 := FALSE;
+        jtbrk90N72274 := FALSE; jtcont90N72274 := FALSE; jres90N72274 := NIL;
         jtry90N72274(); jres90N72274 := jr90takeExc();
         IF jres90N72274 # NIL THEN
             jexc90N72274 := jr90excObj(jres90N72274);
@@ -285,7 +285,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N73512 := FALSE; jtcont90N73512 := FALSE;
+        jtbrk90N73512 := FALSE; jtcont90N73512 := FALSE; jres90N73512 := NIL;
         jtry90N73512(); jres90N73512 := jr90takeExc();
         IF jres90N73512 # NIL THEN
             jexc90N73512 := jr90excObj(jres90N73512);

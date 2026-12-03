@@ -79,7 +79,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TransformInfoHttpStore9090new9039090pOOO;
-PROCEDURE TransformInfoHttpStore9090init9039090pOOO*(this: TransformInfoHttpStore; l90storeFrontInterface: Object; l90propertiesHashMap: Object; l90pageContext: Object);
+PROCEDURE TransformInfoHttpStore9090init90b9039090pOOO*(this: TransformInfoHttpStore; l90storeFrontInterface: Object; l90propertiesHashMap: Object; l90pageContext: Object);
 BEGIN
         TransformInfoHttp9090init9029090hOO(this, l90propertiesHashMap, l90pageContext);
         IF jr90exc # NIL THEN RETURN END;
@@ -92,17 +92,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         TransformInfoHttpStore9090u90setStoreName9019090hT(this, jm90getName9009090h9090cStoreFrontInterface(l90storeFrontInterface));
         IF jr90exc # NIL THEN RETURN END;
-END TransformInfoHttpStore9090init9039090pOOO;
-PROCEDURE TransformInfoHttpStore9090new9039090pOOO*(l90storeFrontInterface: Object; l90propertiesHashMap: Object; l90pageContext: Object): Object;
+END TransformInfoHttpStore9090init90b9039090pOOO;
+PROCEDURE TransformInfoHttpStore9090new90b9039090pOOO*(l90storeFrontInterface: Object; l90propertiesHashMap: Object; l90pageContext: Object): Object;
   VAR this: TransformInfoHttpStore;
 BEGIN
     TransformInfoHttpStore9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TransformInfoHttpStore9090init9039090pOOO(this, l90storeFrontInterface, l90propertiesHashMap, l90pageContext);
+    TransformInfoHttpStore9090init90b9039090pOOO(this, l90storeFrontInterface, l90propertiesHashMap, l90pageContext);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TransformInfoHttpStore9090new9039090pOOO;
+END TransformInfoHttpStore9090new90b9039090pOOO;
 PROCEDURE (VAR this: TransformInfoHttpStoreDesc) m90getPath9009090p90rT*(): Object;
   VAR
     l90stringBuffer: Object;

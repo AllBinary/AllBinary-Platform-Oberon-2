@@ -100,7 +100,7 @@ PROCEDURE (VAR this: BasicHud901Desc) m90updateMeasurement9019090pO90rV*(l90grap
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N714599;
 BEGIN
-        jtbrk90N714599 := FALSE; jtcont90N714599 := FALSE;
+        jtbrk90N714599 := FALSE; jtcont90N714599 := FALSE; jres90N714599 := NIL;
         jtry90N714599(); jres90N714599 := jr90takeExc();
         IF jres90N714599 # NIL THEN
             jexc90N714599 := jr90excObj(jres90N714599);

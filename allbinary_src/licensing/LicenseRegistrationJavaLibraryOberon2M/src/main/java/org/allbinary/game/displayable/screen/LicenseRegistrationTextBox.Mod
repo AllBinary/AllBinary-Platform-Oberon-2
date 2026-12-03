@@ -83,7 +83,7 @@ PROCEDURE (VAR this: LicenseRegistrationTextBoxDesc) m90open9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N86248;
 BEGIN
-        jtbrk90N86248 := FALSE; jtcont90N86248 := FALSE;
+        jtbrk90N86248 := FALSE; jtcont90N86248 := FALSE; jres90N86248 := NIL;
         jtry90N86248(); jres90N86248 := jr90takeExc();
         IF jres90N86248 # NIL THEN
             jexc90N86248 := jr90excObj(jres90N86248);
@@ -121,7 +121,7 @@ PROCEDURE (VAR this: LicenseRegistrationTextBoxDesc) m90close9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N86520;
 BEGIN
-        jtbrk90N86520 := FALSE; jtcont90N86520 := FALSE;
+        jtbrk90N86520 := FALSE; jtcont90N86520 := FALSE; jres90N86520 := NIL;
         jtry90N86520(); jres90N86520 := jr90takeExc();
         IF jres90N86520 # NIL THEN
             jexc90N86520 := jr90excObj(jres90N86520);

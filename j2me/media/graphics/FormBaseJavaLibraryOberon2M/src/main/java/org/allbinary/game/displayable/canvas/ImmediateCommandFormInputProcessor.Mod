@@ -60,7 +60,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onPressGameKeyEv
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N816399;
 BEGIN
-        jtbrk90N816399 := FALSE; jtcont90N816399 := FALSE;
+        jtbrk90N816399 := FALSE; jtcont90N816399 := FALSE; jres90N816399 := NIL;
         jtry90N816399(); jres90N816399 := jr90takeExc();
         IF jres90N816399 # NIL THEN
             jexc90N816399 := jr90excObj(jres90N816399);
@@ -96,7 +96,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onDownGameKeyEve
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N819936;
 BEGIN
-        jtbrk90N819936 := FALSE; jtcont90N819936 := FALSE;
+        jtbrk90N819936 := FALSE; jtcont90N819936 := FALSE; jres90N819936 := NIL;
         jtry90N819936(); jres90N819936 := jr90takeExc();
         IF jres90N819936 # NIL THEN
             jexc90N819936 := jr90excObj(jres90N819936);
@@ -132,7 +132,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onUpGameKeyEvent
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N82233;
 BEGIN
-        jtbrk90N82233 := FALSE; jtcont90N82233 := FALSE;
+        jtbrk90N82233 := FALSE; jtcont90N82233 := FALSE; jres90N82233 := NIL;
         jtry90N82233(); jres90N82233 := jr90takeExc();
         IF jres90N82233 # NIL THEN
             jexc90N82233 := jr90excObj(jres90N82233);
@@ -168,7 +168,7 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onMotionGestureE
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N82530;
 BEGIN
-        jtbrk90N82530 := FALSE; jtcont90N82530 := FALSE;
+        jtbrk90N82530 := FALSE; jtcont90N82530 := FALSE; jres90N82530 := NIL;
         jtry90N82530(); jres90N82530 := jr90takeExc();
         IF jres90N82530 # NIL THEN
             jexc90N82530 := jr90excObj(jres90N82530);

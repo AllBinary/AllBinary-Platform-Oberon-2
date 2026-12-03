@@ -70,7 +70,7 @@ PROCEDURE (VAR this: PlatformInputMappingFactoryDesc) m90getPersistentInputMappi
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N68313;
 BEGIN
-        jtbrk90N68313 := FALSE; jtcont90N68313 := FALSE;
+        jtbrk90N68313 := FALSE; jtcont90N68313 := FALSE; jres90N68313 := NIL;
         jtry90N68313(); jres90N68313 := jr90takeExc();
         IF jres90N68313 # NIL THEN
             jexc90N68313 := jr90excObj(jres90N68313);

@@ -42,7 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultipartRequestParams9090new9019090pO;
-PROCEDURE MultipartRequestParams9090init9019090pO*(this: MultipartRequestParams; l90pageContext: Object);
+PROCEDURE MultipartRequestParams9090init90b9019090pO*(this: MultipartRequestParams; l90pageContext: Object);
 BEGIN
         RequestParams9090init9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
@@ -50,17 +50,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         MultipartRequestParams9090u90processMultipartRequest9019090hO(this, jcast90HttpServletRequest(jm90getRequest9009090h9090cPageContext(l90pageContext)));
         IF jr90exc # NIL THEN RETURN END;
-END MultipartRequestParams9090init9019090pO;
-PROCEDURE MultipartRequestParams9090new9019090pO*(l90pageContext: Object): Object;
+END MultipartRequestParams9090init90b9019090pO;
+PROCEDURE MultipartRequestParams9090new90b9019090pO*(l90pageContext: Object): Object;
   VAR this: MultipartRequestParams;
 BEGIN
     MultipartRequestParams9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    MultipartRequestParams9090init9019090pO(this, l90pageContext);
+    MultipartRequestParams9090init90b9019090pO(this, l90pageContext);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END MultipartRequestParams9090new9019090pO;
+END MultipartRequestParams9090new90b9019090pO;
 PROCEDURE (VAR this: MultipartRequestParamsDesc) m90setSpecial9009090p90rV*();
 BEGIN
         this.f90special := TRUE;
@@ -126,7 +126,7 @@ PROCEDURE (VAR this: MultipartRequestParamsDesc) m90processMultipartRequest90190
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78852;
 BEGIN
-        jtbrk90N78852 := FALSE; jtcont90N78852 := FALSE;
+        jtbrk90N78852 := FALSE; jtcont90N78852 := FALSE; jres90N78852 := NIL;
         jtry90N78852(); jres90N78852 := jr90takeExc();
         IF jres90N78852 # NIL THEN
             jexc90N78852 := jr90excObj(jres90N78852);

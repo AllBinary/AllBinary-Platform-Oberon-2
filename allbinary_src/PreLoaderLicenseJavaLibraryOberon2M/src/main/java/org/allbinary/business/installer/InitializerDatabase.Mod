@@ -106,7 +106,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InitializerDatabase9090new9029090pOO;
-PROCEDURE InitializerDatabase9090init9029090pOO*(this: InitializerDatabase; l90abeClientInformation: Object; l90initHashMap: Object);
+PROCEDURE InitializerDatabase9090init90b9029090pOO*(this: InitializerDatabase; l90abeClientInformation: Object; l90initHashMap: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -114,17 +114,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         InitializerDatabase9090u90getFormData9029090hOO(this, l90abeClientInformation, l90initHashMap);
         IF jr90exc # NIL THEN RETURN END;
-END InitializerDatabase9090init9029090pOO;
-PROCEDURE InitializerDatabase9090new9029090pOO*(l90abeClientInformation: Object; l90initHashMap: Object): Object;
+END InitializerDatabase9090init90b9029090pOO;
+PROCEDURE InitializerDatabase9090new90b9029090pOO*(l90abeClientInformation: Object; l90initHashMap: Object): Object;
   VAR this: InitializerDatabase;
 BEGIN
     InitializerDatabase9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    InitializerDatabase9090init9029090pOO(this, l90abeClientInformation, l90initHashMap);
+    InitializerDatabase9090init90b9029090pOO(this, l90abeClientInformation, l90initHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END InitializerDatabase9090new9029090pOO;
+END InitializerDatabase9090new90b9029090pOO;
 PROCEDURE (VAR this: InitializerDatabaseDesc) m90getFormData9029090pOO90rV*(l90abeClientInformation: Object; l90hashMap: Object);
   VAR
     l90initializerData: Object;
@@ -173,7 +173,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m90getFormData9029090pOO90rV*(l90a
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N74347;
 BEGIN
-        jtbrk90N74347 := FALSE; jtcont90N74347 := FALSE;
+        jtbrk90N74347 := FALSE; jtcont90N74347 := FALSE; jres90N74347 := NIL;
         jtry90N74347(); jres90N74347 := jr90takeExc();
         IF jres90N74347 # NIL THEN
             jexc90N74347 := jr90excObj(jres90N74347);
@@ -206,7 +206,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m90isJdbcDriverValid9019090pT90rZ*
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N75313;
 BEGIN
-        jtbrk90N75313 := FALSE; jtcont90N75313 := FALSE;
+        jtbrk90N75313 := FALSE; jtcont90N75313 := FALSE; jres90N75313 := NIL;
         jtry90N75313(); jres90N75313 := jr90takeExc();
         IF jres90N75313 # NIL THEN
             jexc90N75313 := jr90excObj(jres90N75313);
@@ -321,7 +321,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m90createUsers9009090p90rZ*(): BOO
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N768996;
 BEGIN
-        jtbrk90N768996 := FALSE; jtcont90N768996 := FALSE;
+        jtbrk90N768996 := FALSE; jtcont90N768996 := FALSE; jres90N768996 := NIL;
         jtry90N768996(); jres90N768996 := jr90takeExc();
         IF jres90N768996 # NIL THEN
             jexc90N768996 := jr90excObj(jres90N768996);
@@ -356,7 +356,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m90createDatabases9009090p90rZ*():
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N77052;
 BEGIN
-        jtbrk90N77052 := FALSE; jtcont90N77052 := FALSE;
+        jtbrk90N77052 := FALSE; jtcont90N77052 := FALSE; jres90N77052 := NIL;
         jtry90N77052(); jres90N77052 := jr90takeExc();
         IF jres90N77052 # NIL THEN
             jexc90N77052 := jr90excObj(jres90N77052);
@@ -391,7 +391,7 @@ PROCEDURE (VAR this: InitializerDatabaseDesc) m90createTables9009090p90rZ*(): BO
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N77204;
 BEGIN
-        jtbrk90N77204 := FALSE; jtcont90N77204 := FALSE;
+        jtbrk90N77204 := FALSE; jtcont90N77204 := FALSE; jres90N77204 := NIL;
         jtry90N77204(); jres90N77204 := jr90takeExc();
         IF jres90N77204 # NIL THEN
             jexc90N77204 := jr90excObj(jres90N77204);

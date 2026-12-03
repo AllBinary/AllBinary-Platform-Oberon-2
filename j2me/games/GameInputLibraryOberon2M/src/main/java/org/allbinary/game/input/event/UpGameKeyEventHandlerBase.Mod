@@ -98,7 +98,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N68368 := FALSE; jtcont90N68368 := FALSE;
+            jtbrk90N68368 := FALSE; jtcont90N68368 := FALSE; jres90N68368 := NIL;
             jtry90N68368(); jres90N68368 := jr90takeExc();
             IF jres90N68368 # NIL THEN
                 jexc90N68368 := jr90excObj(jres90N68368);
@@ -161,7 +161,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N6992599 := FALSE; jtcont90N6992599 := FALSE;
+            jtbrk90N6992599 := FALSE; jtcont90N6992599 := FALSE; jres90N6992599 := NIL;
             jtry90N6992599(); jres90N6992599 := jr90takeExc();
             IF jres90N6992599 # NIL THEN
                 jexc90N6992599 := jr90excObj(jres90N6992599);

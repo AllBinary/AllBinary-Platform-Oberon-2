@@ -63,13 +63,13 @@ PROCEDURE (VAR this: PartnerIdentifierFileUtilDesc) m90get9009090p90rT*(): Objec
     l90partnerString: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N6999981: Object;
-    jexc90N6999981: Object;
-    jtbrk90N6999981: BOOLEAN;
-    jtcont90N6999981: BOOLEAN;
+    jres90N69999992: Object;
+    jexc90N69999992: Object;
+    jtbrk90N69999992: BOOLEAN;
+    jtcont90N69999992: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N6999981();
+  PROCEDURE jtry90N69999992();
   BEGIN
             l90resourceUtil := ResourceUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -91,22 +91,22 @@ PROCEDURE (VAR this: PartnerIdentifierFileUtilDesc) m90get9009090p90rT*(): Objec
             jm90close9009090h9090cInputStreamReader(l90inputStreamReader);
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90partnerString; jret := TRUE; RETURN;
-  END jtry90N6999981;
+  END jtry90N69999992;
 BEGIN
-        jtbrk90N6999981 := FALSE; jtcont90N6999981 := FALSE;
-        jtry90N6999981(); jres90N6999981 := jr90takeExc();
-        IF jres90N6999981 # NIL THEN
-            jexc90N6999981 := jr90excObj(jres90N6999981);
+        jtbrk90N69999992 := FALSE; jtcont90N69999992 := FALSE; jres90N69999992 := NIL;
+        jtry90N69999992(); jres90N69999992 := jr90takeExc();
+        IF jres90N69999992 # NIL THEN
+            jexc90N69999992 := jr90excObj(jres90N69999992);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N6999981) THEN
-                l90e := jexc90N6999981;
+            IF jisa90Exception(jexc90N69999992) THEN
+                l90e := jexc90N69999992;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90GET9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jgetf90NULL90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
             ELSE
-                jr90throw(jres90N6999981);
+                jr90throw(jres90N69999992);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

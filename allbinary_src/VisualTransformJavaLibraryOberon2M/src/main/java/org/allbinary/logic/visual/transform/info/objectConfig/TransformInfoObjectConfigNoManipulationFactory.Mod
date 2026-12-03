@@ -71,7 +71,7 @@ PROCEDURE (VAR this: TransformInfoObjectConfigNoManipulationFactoryDesc) m90getI
             jretv := TransformInfoObjectConfig9090new9029090hOO(l90transformInfoInterface, DomDocumentHelper9090s90create9019090hT(l90data)); jret := TRUE; RETURN;
   END jtry90N702998;
 BEGIN
-        jtbrk90N702998 := FALSE; jtcont90N702998 := FALSE;
+        jtbrk90N702998 := FALSE; jtcont90N702998 := FALSE; jres90N702998 := NIL;
         jtry90N702998(); jres90N702998 := jr90takeExc();
         IF jres90N702998 # NIL THEN
             jexc90N702998 := jr90excObj(jres90N702998);

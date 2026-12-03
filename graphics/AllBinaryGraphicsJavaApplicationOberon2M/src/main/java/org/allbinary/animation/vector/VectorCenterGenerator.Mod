@@ -197,7 +197,7 @@ PROCEDURE (VAR this: VectorCenterGeneratorDesc) m90getInstance9019090pO90rV*(l90
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72460;
 BEGIN
-        jtbrk90N72460 := FALSE; jtcont90N72460 := FALSE;
+        jtbrk90N72460 := FALSE; jtcont90N72460 := FALSE; jres90N72460 := NIL;
         jtry90N72460(); jres90N72460 := jr90takeExc();
         IF jres90N72460 # NIL THEN
             jexc90N72460 := jr90excObj(jres90N72460);

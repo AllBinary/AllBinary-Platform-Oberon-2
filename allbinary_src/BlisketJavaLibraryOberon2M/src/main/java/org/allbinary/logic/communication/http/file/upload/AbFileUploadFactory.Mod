@@ -88,7 +88,7 @@ PROCEDURE (VAR this: AbFileUploadFactoryDesc) m90getFileItemStreamList9019090pO9
             jretv := l90items; jret := TRUE; RETURN;
   END jtry90N779910;
 BEGIN
-        jtbrk90N779910 := FALSE; jtcont90N779910 := FALSE;
+        jtbrk90N779910 := FALSE; jtcont90N779910 := FALSE; jres90N779910 := NIL;
         jtry90N779910(); jres90N779910 := jr90takeExc();
         IF jres90N779910 # NIL THEN
             jexc90N779910 := jr90excObj(jres90N779910);
@@ -131,7 +131,7 @@ PROCEDURE (VAR this: AbFileUploadFactoryDesc) m90getFileItemList9019090pO90rO*(l
             jretv := jm90parseRequest9019090hO9090cAbFileUpload(l90abFileUpload, l90httpServletRequest); jret := TRUE; RETURN;
   END jtry90N785994;
 BEGIN
-        jtbrk90N785994 := FALSE; jtcont90N785994 := FALSE;
+        jtbrk90N785994 := FALSE; jtcont90N785994 := FALSE; jres90N785994 := NIL;
         jtry90N785994(); jres90N785994 := jr90takeExc();
         IF jres90N785994 # NIL THEN
             jexc90N785994 := jr90excObj(jres90N785994);

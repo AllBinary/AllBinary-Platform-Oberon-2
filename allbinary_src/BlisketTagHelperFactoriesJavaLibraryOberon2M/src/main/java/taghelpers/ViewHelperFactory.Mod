@@ -52,7 +52,7 @@ PROCEDURE (VAR this: ViewHelperFactoryDesc) m90getInstance9029090pOO90rO*(l90has
             jretv := ViewHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N6994998;
 BEGIN
-        jtbrk90N6994998 := FALSE; jtcont90N6994998 := FALSE;
+        jtbrk90N6994998 := FALSE; jtcont90N6994998 := FALSE; jres90N6994998 := NIL;
         jtry90N6994998(); jres90N6994998 := jr90takeExc();
         IF jres90N6994998 # NIL THEN
             jexc90N6994998 := jr90excObj(jres90N6994998);

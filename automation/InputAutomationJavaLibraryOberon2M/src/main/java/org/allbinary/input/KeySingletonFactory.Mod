@@ -55,7 +55,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90STATIC90BLOCK := jr90str("Static Block");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N739955 := FALSE; jtcont90N739955 := FALSE;
+        jtbrk90N739955 := FALSE; jtcont90N739955 := FALSE; jres90N739955 := NIL;
         jtry90N739955(); jres90N739955 := jr90takeExc();
         IF jres90N739955 # NIL THEN
             jexc90N739955 := jr90excObj(jres90N739955);

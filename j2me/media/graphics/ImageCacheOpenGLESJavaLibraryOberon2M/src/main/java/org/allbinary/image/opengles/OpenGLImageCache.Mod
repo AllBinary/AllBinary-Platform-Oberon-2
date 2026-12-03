@@ -159,7 +159,7 @@ PROCEDURE (VAR this: OpenGLImageCacheDesc) m90init9019090pO90rV*(l90image: Objec
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799303;
 BEGIN
-        jtbrk90N799303 := FALSE; jtcont90N799303 := FALSE;
+        jtbrk90N799303 := FALSE; jtcont90N799303 := FALSE; jres90N799303 := NIL;
         jtry90N799303(); jres90N799303 := jr90takeExc();
         IF jres90N799303 # NIL THEN
             jexc90N799303 := jr90excObj(jres90N799303);

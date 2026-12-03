@@ -85,7 +85,7 @@ PROCEDURE (VAR this: LazyImageRotationAnimationDesc) m90setRealAnimation9009090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N77351;
 BEGIN
-        jtbrk90N77351 := FALSE; jtcont90N77351 := FALSE;
+        jtbrk90N77351 := FALSE; jtcont90N77351 := FALSE; jres90N77351 := NIL;
         jtry90N77351(); jres90N77351 := jr90takeExc();
         IF jres90N77351 # NIL THEN
             jexc90N77351 := jr90excObj(jres90N77351);
@@ -298,7 +298,7 @@ PROCEDURE (VAR this: LazyImageRotationAnimationDesc) m90paintXY9039090pOII90rV*(
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N80350;
 BEGIN
-        jtbrk90N80350 := FALSE; jtcont90N80350 := FALSE;
+        jtbrk90N80350 := FALSE; jtcont90N80350 := FALSE; jres90N80350 := NIL;
         jtry90N80350(); jres90N80350 := jr90takeExc();
         IF jres90N80350 # NIL THEN
             jexc90N80350 := jr90excObj(jres90N80350);
@@ -327,7 +327,7 @@ PROCEDURE (VAR this: LazyImageRotationAnimationDesc) m90paintThreedXYZ9049090pOI
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N80620;
 BEGIN
-        jtbrk90N80620 := FALSE; jtcont90N80620 := FALSE;
+        jtbrk90N80620 := FALSE; jtcont90N80620 := FALSE; jres90N80620 := NIL;
         jtry90N80620(); jres90N80620 := jr90takeExc();
         IF jres90N80620 # NIL THEN
             jexc90N80620 := jr90excObj(jres90N80620);
@@ -419,7 +419,7 @@ PROCEDURE (VAR this: ActualRotationAnimationDesc) m90paintXY9039090pOII90rV*(l90
                     IF jr90exc # NIL THEN RETURN END;
   END jtry90N76402;
 BEGIN
-                jtbrk90N76402 := FALSE; jtcont90N76402 := FALSE;
+                jtbrk90N76402 := FALSE; jtcont90N76402 := FALSE; jres90N76402 := NIL;
                 jtry90N76402(); jres90N76402 := jr90takeExc();
                 IF jres90N76402 # NIL THEN
                     jexc90N76402 := jr90excObj(jres90N76402);
@@ -453,7 +453,7 @@ PROCEDURE (VAR this: ActualRotationAnimationDesc) m90paintThreedXYZ9049090pOIII9
                     IF jr90exc # NIL THEN RETURN END;
   END jtry90N76755;
 BEGIN
-                jtbrk90N76755 := FALSE; jtcont90N76755 := FALSE;
+                jtbrk90N76755 := FALSE; jtcont90N76755 := FALSE; jres90N76755 := NIL;
                 jtry90N76755(); jres90N76755 := jr90takeExc();
                 IF jres90N76755 # NIL THEN
                     jexc90N76755 := jr90excObj(jres90N76755);

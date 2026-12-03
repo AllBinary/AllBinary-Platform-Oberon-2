@@ -210,31 +210,31 @@ PROCEDURE (VAR this: RotationImageJPanel901Desc) m90run9009090p90rV*();
     l90logUtil: Object;
     l90angleAsString: Object;
     l90e: Object;
-    jres90N72128: Object;
-    jexc90N72128: Object;
-    jtbrk90N72128: BOOLEAN;
-    jtcont90N72128: BOOLEAN;
-  PROCEDURE jtry90N72128();
+    jres90N72140: Object;
+    jexc90N72140: Object;
+    jtbrk90N72140: BOOLEAN;
+    jtcont90N72140: BOOLEAN;
+  PROCEDURE jtry90N72140();
   BEGIN
                     l90angleAsString := jcast90String(jm90getSelectedItem9009090h9090cJComboBox(jgetf90totalAngleJComboBox(this.f90jouter90RotationImageJPanel901)));
                     IF jr90exc # NIL THEN RETURN END;
                     jm90process9039090hOTO9090cImageArrayRotationUtil(ImageArrayRotationUtil9090s90getInstance9009090h(), jm90getImageProcessorInput9009090h(this.f90jouter90RotationImageJPanel901), l90angleAsString, this.f90jouter90RotationImageJPanel901);
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72128;
+  END jtry90N72140;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N72128 := FALSE; jtcont90N72128 := FALSE;
-                jtry90N72128(); jres90N72128 := jr90takeExc();
-                IF jres90N72128 # NIL THEN
-                    jexc90N72128 := jr90excObj(jres90N72128);
+                jtbrk90N72140 := FALSE; jtcont90N72140 := FALSE; jres90N72140 := NIL;
+                jtry90N72140(); jres90N72140 := jr90takeExc();
+                IF jres90N72140 # NIL THEN
+                    jexc90N72140 := jr90excObj(jres90N72140);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N72128) THEN
-                        l90e := jexc90N72128;
+                    IF jisa90Exception(jexc90N72140) THEN
+                        l90e := jexc90N72140;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(RotationImageJPanel9019090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(RotationImageJPanel9019090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N72128);
+                        jr90throw(jres90N72140);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;

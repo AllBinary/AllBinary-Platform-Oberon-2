@@ -60,11 +60,11 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90insert9029090pTO90rV*(l90userName:
     l90itemInterface: Object;
     l90i: INTEGER;
     l90e: Object;
-    jres90N80847: Object;
-    jexc90N80847: Object;
-    jtbrk90N80847: BOOLEAN;
-    jtcont90N80847: BOOLEAN;
-  PROCEDURE jtry90N80847();
+    jres90N808599: Object;
+    jexc90N808599: Object;
+    jtbrk90N808599: BOOLEAN;
+    jtcont90N808599: BOOLEAN;
+  PROCEDURE jtry90N808599();
   BEGIN
             l90basket := jm90getBasket9009090h9090cOrderInterface(l90order);
             IF jr90exc # NIL THEN RETURN END;
@@ -185,24 +185,24 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90insert9029090pTO90rV*(l90userName:
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N80847;
+  END jtry90N808599;
 BEGIN
         l90vector := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N80847 := FALSE; jtcont90N80847 := FALSE;
-        jtry90N80847(); jres90N80847 := jr90takeExc();
-        IF jres90N80847 # NIL THEN
-            jexc90N80847 := jr90excObj(jres90N80847);
+        jtbrk90N808599 := FALSE; jtcont90N808599 := FALSE; jres90N808599 := NIL;
+        jtry90N808599(); jres90N808599 := jr90takeExc();
+        IF jres90N808599 # NIL THEN
+            jexc90N808599 := jr90excObj(jres90N808599);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N80847) THEN
-                l90e := jexc90N80847;
+            IF jisa90Exception(jexc90N808599) THEN
+                l90e := jexc90N808599;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Command Failed: "), jm90toString9009090h9090cBasicArrayList(l90vector)), this.jself, OrderItemsEntity9090uget90INSERT(this.jself), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N80847);
+                jr90throw(jres90N808599);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -213,11 +213,11 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90setStatus9039090pTTT90rV*(l90order
     l90whereHashMap: Object;
     l90updateHashMap: Object;
     l90e: Object;
-    jres90N83373: Object;
-    jexc90N83373: Object;
-    jtbrk90N83373: BOOLEAN;
-    jtcont90N83373: BOOLEAN;
-  PROCEDURE jtry90N83373();
+    jres90N83385: Object;
+    jexc90N83385: Object;
+    jtbrk90N83385: BOOLEAN;
+    jtcont90N83385: BOOLEAN;
+  PROCEDURE jtry90N83385();
   BEGIN
             l90whereHashMap := jm90createHashMap9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
             IF jr90exc # NIL THEN RETURN END;
@@ -231,22 +231,22 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90setStatus9039090pTTT90rV*(l90order
             IF jr90exc # NIL THEN RETURN END;
             OrderItemsEntity9090super90updateWhere9029090hOO(this.jself, l90whereHashMap, l90updateHashMap);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N83373;
+  END jtry90N83385;
 BEGIN
-        jtbrk90N83373 := FALSE; jtcont90N83373 := FALSE;
-        jtry90N83373(); jres90N83373 := jr90takeExc();
-        IF jres90N83373 # NIL THEN
-            jexc90N83373 := jr90excObj(jres90N83373);
+        jtbrk90N83385 := FALSE; jtcont90N83385 := FALSE; jres90N83385 := NIL;
+        jtry90N83385(); jres90N83385 := jr90takeExc();
+        IF jres90N83385 # NIL THEN
+            jexc90N83385 := jr90excObj(jres90N83385);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N83373) THEN
-                l90e := jexc90N83373;
+            IF jisa90Exception(jexc90N83385) THEN
+                l90e := jexc90N83385;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("setStatus"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N83373);
+                jr90throw(jres90N83385);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -259,13 +259,13 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90isEverythingShipped9019090pT90rZ*(
     l90status: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N838997: Object;
-    jexc90N838997: Object;
-    jtbrk90N838997: BOOLEAN;
-    jtcont90N838997: BOOLEAN;
+    jres90N8399099: Object;
+    jexc90N8399099: Object;
+    jtbrk90N8399099: BOOLEAN;
+    jtcont90N8399099: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N838997();
+  PROCEDURE jtry90N8399099();
   BEGIN
             l90itemStatusVector := OrderItemsEntity9090super90getColumnWhere9039090hTTT(this.jself, OrderHistoryData9090sget90STATUS(), OrderData9090sget90ID(), l90orderId);
             IF jr90exc # NIL THEN RETURN END;
@@ -284,15 +284,15 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90isEverythingShipped9019090pT90rZ*(
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N838997;
+  END jtry90N8399099;
 BEGIN
-        jtbrk90N838997 := FALSE; jtcont90N838997 := FALSE;
-        jtry90N838997(); jres90N838997 := jr90takeExc();
-        IF jres90N838997 # NIL THEN
-            jexc90N838997 := jr90excObj(jres90N838997);
+        jtbrk90N8399099 := FALSE; jtcont90N8399099 := FALSE; jres90N8399099 := NIL;
+        jtry90N8399099(); jres90N8399099 := jr90takeExc();
+        IF jres90N8399099 # NIL THEN
+            jexc90N8399099 := jr90excObj(jres90N8399099);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N838997) THEN
-                l90e := jexc90N838997;
+            IF jisa90Exception(jexc90N8399099) THEN
+                l90e := jexc90N8399099;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("isEverythingShipped"), l90e);
                 IF jr90exc # NIL THEN RETURN FALSE END;
@@ -300,7 +300,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N838997);
+                jr90throw(jres90N8399099);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;
@@ -321,13 +321,13 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90getBasketReview9019090pT90rO*(l90o
     l90item: Object;
     l90i: INTEGER;
     l90e: Object;
-    jres90N84460: Object;
-    jexc90N84460: Object;
-    jtbrk90N84460: BOOLEAN;
-    jtcont90N84460: BOOLEAN;
+    jres90N84472: Object;
+    jexc90N84472: Object;
+    jtbrk90N84472: BOOLEAN;
+    jtcont90N84472: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N84460();
+  PROCEDURE jtry90N84472();
   BEGIN
             l90basketReview := BasketReview9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -379,15 +379,15 @@ PROCEDURE (VAR this: OrderItemsEntityDesc) m90getBasketReview9019090pT90rO*(l90o
                 jretv := NIL; jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84460;
+  END jtry90N84472;
 BEGIN
-        jtbrk90N84460 := FALSE; jtcont90N84460 := FALSE;
-        jtry90N84460(); jres90N84460 := jr90takeExc();
-        IF jres90N84460 # NIL THEN
-            jexc90N84460 := jr90excObj(jres90N84460);
+        jtbrk90N84472 := FALSE; jtcont90N84472 := FALSE; jres90N84472 := NIL;
+        jtry90N84472(); jres90N84472 := jr90takeExc();
+        IF jres90N84472 # NIL THEN
+            jexc90N84472 := jr90excObj(jres90N84472);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N84460) THEN
-                l90e := jexc90N84460;
+            IF jisa90Exception(jexc90N84472) THEN
+                l90e := jexc90N84472;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90SQLLOGGING9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getBasketReview"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -395,7 +395,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N84460);
+                jr90throw(jres90N84472);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

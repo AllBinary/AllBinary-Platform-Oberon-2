@@ -60,7 +60,7 @@ PROCEDURE (VAR this: MetaViewDesc) m90toXmlNode9019090pO90rO*(l90document: Objec
             jretv := jm90toXmlNode9019090hO9090cMetasValidation(this.f90metasValidation, l90document); jret := TRUE; RETURN;
   END jtry90N725991;
 BEGIN
-        jtbrk90N725991 := FALSE; jtcont90N725991 := FALSE;
+        jtbrk90N725991 := FALSE; jtcont90N725991 := FALSE; jres90N725991 := NIL;
         jtry90N725991(); jres90N725991 := jr90takeExc();
         IF jres90N725991 # NIL THEN
             jexc90N725991 := jr90excObj(jres90N725991);
@@ -99,7 +99,7 @@ PROCEDURE (VAR this: MetaViewDesc) m90view9009090p90rT*(): Object;
             jretv := MetaView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N72862;
 BEGIN
-        jtbrk90N72862 := FALSE; jtcont90N72862 := FALSE;
+        jtbrk90N72862 := FALSE; jtcont90N72862 := FALSE; jres90N72862 := NIL;
         jtry90N72862(); jres90N72862 := jr90takeExc();
         IF jres90N72862 # NIL THEN
             jexc90N72862 := jr90excObj(jres90N72862);

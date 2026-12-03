@@ -78,7 +78,7 @@ PROCEDURE (VAR this: GameKeyFromMotionGestureEventListenerDesc) m90onCompleteMot
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699324;
 BEGIN
-        jtbrk90N699324 := FALSE; jtcont90N699324 := FALSE;
+        jtbrk90N699324 := FALSE; jtcont90N699324 := FALSE; jres90N699324 := NIL;
         jtry90N699324(); jres90N699324 := jr90takeExc();
         IF jres90N699324 # NIL THEN
             jexc90N699324 := jr90excObj(jres90N699324);

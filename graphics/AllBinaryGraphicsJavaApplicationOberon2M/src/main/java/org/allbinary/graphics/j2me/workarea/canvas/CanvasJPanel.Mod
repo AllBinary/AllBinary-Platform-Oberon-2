@@ -77,7 +77,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90grid := Grid9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N81402 := FALSE; jtcont90N81402 := FALSE;
+        jtbrk90N81402 := FALSE; jtcont90N81402 := FALSE; jres90N81402 := NIL;
         jtry90N81402(); jres90N81402 := jr90takeExc();
         IF jres90N81402 # NIL THEN
             jexc90N81402 := jr90excObj(jres90N81402);
@@ -162,7 +162,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90grid := Grid9090new9019090hO(jm90getGrid9009090h9090cCanvasDom(l90canvasDom));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N817899 := FALSE; jtcont90N817899 := FALSE;
+        jtbrk90N817899 := FALSE; jtcont90N817899 := FALSE; jres90N817899 := NIL;
         jtry90N817899(); jres90N817899 := jr90takeExc();
         IF jres90N817899 # NIL THEN
             jexc90N817899 := jr90excObj(jres90N817899);
@@ -290,7 +290,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m90setGrid9029090pII90rV*(l90xSize: INTEG
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N83803;
 BEGIN
-        jtbrk90N83803 := FALSE; jtcont90N83803 := FALSE;
+        jtbrk90N83803 := FALSE; jtcont90N83803 := FALSE; jres90N83803 := NIL;
         jtry90N83803(); jres90N83803 := jr90takeExc();
         IF jres90N83803 # NIL THEN
             jexc90N83803 := jr90excObj(jres90N83803);
@@ -510,7 +510,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m90setNewTool9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N87170;
 BEGIN
-        jtbrk90N87170 := FALSE; jtcont90N87170 := FALSE;
+        jtbrk90N87170 := FALSE; jtcont90N87170 := FALSE; jres90N87170 := NIL;
         jtry90N87170(); jres90N87170 := jr90takeExc();
         IF jres90N87170 # NIL THEN
             jexc90N87170 := jr90excObj(jres90N87170);
@@ -695,7 +695,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m90paint9019090pO90rV*(l90graphics: Objec
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N8997199;
 BEGIN
-        jtbrk90N8997199 := FALSE; jtcont90N8997199 := FALSE;
+        jtbrk90N8997199 := FALSE; jtcont90N8997199 := FALSE; jres90N8997199 := NIL;
         jtry90N8997199(); jres90N8997199 := jr90takeExc();
         IF jres90N8997199 # NIL THEN
             jexc90N8997199 := jr90excObj(jres90N8997199);
@@ -923,7 +923,7 @@ PROCEDURE (VAR this: CanvasJPanelDesc) m90keyPressed9019090pO90rV*(l90keyEvent: 
 BEGIN
         jm90setStatus9019090hT9090cStatusFactory(StatusFactory9090s90getInstance9009090h(), jr90str("Key Pressed"));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N992850 := FALSE; jtcont90N992850 := FALSE;
+        jtbrk90N992850 := FALSE; jtcont90N992850 := FALSE; jres90N992850 := NIL;
         jtry90N992850(); jres90N992850 := jr90takeExc();
         IF jres90N992850 # NIL THEN
             jexc90N992850 := jr90excObj(jres90N992850);

@@ -60,7 +60,7 @@ PROCEDURE (VAR this: CssCustomizerViewDesc) m90view9009090p90rT*(): Object;
             jretv := CssCustomizerView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N70178;
 BEGIN
-        jtbrk90N70178 := FALSE; jtcont90N70178 := FALSE;
+        jtbrk90N70178 := FALSE; jtcont90N70178 := FALSE; jres90N70178 := NIL;
         jtry90N70178(); jres90N70178 := jr90takeExc();
         IF jres90N70178 # NIL THEN
             jexc90N70178 := jr90excObj(jres90N70178);

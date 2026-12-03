@@ -95,7 +95,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Payment9090new9019090pO;
-PROCEDURE Payment9090init9019090pO*(this: Payment; l90request: Object);
+PROCEDURE Payment9090init90b9019090pO*(this: Payment; l90request: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -129,17 +129,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90magneticInkCheckReader := jm90getParameter9019090hT9090cServletRequest(l90request, PaymentData9090sget90MAGNETICINKCHECKREADER());
         IF jr90exc # NIL THEN RETURN END;
-END Payment9090init9019090pO;
-PROCEDURE Payment9090new9019090pO*(l90request: Object): Object;
+END Payment9090init90b9019090pO;
+PROCEDURE Payment9090new90b9019090pO*(l90request: Object): Object;
   VAR this: Payment;
 BEGIN
     Payment9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    Payment9090init9019090pO(this, l90request);
+    Payment9090init90b9019090pO(this, l90request);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END Payment9090new9019090pO;
+END Payment9090new90b9019090pO;
 PROCEDURE Payment9090init9009090p*(this: Payment);
 BEGIN
     Object9090init9009090h(this);

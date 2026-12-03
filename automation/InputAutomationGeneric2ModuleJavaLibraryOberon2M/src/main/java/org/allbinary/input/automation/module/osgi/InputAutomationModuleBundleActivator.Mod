@@ -105,7 +105,7 @@ PROCEDURE (VAR this: InputAutomationModuleBundleActivatorDesc) m90addModules9019
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N689936;
 BEGIN
-        jtbrk90N689936 := FALSE; jtcont90N689936 := FALSE;
+        jtbrk90N689936 := FALSE; jtcont90N689936 := FALSE; jres90N689936 := NIL;
         jtry90N689936(); jres90N689936 := jr90takeExc();
         IF jres90N689936 # NIL THEN
             jexc90N689936 := jr90excObj(jres90N689936);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: InputAutomationModuleBundleActivatorDesc) m90removeModules9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699503;
 BEGIN
-        jtbrk90N699503 := FALSE; jtcont90N699503 := FALSE;
+        jtbrk90N699503 := FALSE; jtcont90N699503 := FALSE; jres90N699503 := NIL;
         jtry90N699503(); jres90N699503 := jr90takeExc();
         IF jres90N699503 # NIL THEN
             jexc90N699503 := jr90excObj(jres90N699503);

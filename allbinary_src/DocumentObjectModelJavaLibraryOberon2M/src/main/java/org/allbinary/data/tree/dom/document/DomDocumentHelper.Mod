@@ -82,7 +82,7 @@ PROCEDURE DomDocumentHelper9090s90create9009090p*(): Object;
 BEGIN
     DomDocumentHelper9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70422 := FALSE; jtcont90N70422 := FALSE;
+        jtbrk90N70422 := FALSE; jtcont90N70422 := FALSE; jres90N70422 := NIL;
         jtry90N70422(); jres90N70422 := jr90takeExc();
         IF jres90N70422 # NIL THEN
             jexc90N70422 := jr90excObj(jres90N70422);
@@ -124,7 +124,7 @@ PROCEDURE DomDocumentHelper9090s90create9019090pO*(l90inputStream: Object): Obje
 BEGIN
     DomDocumentHelper9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70646 := FALSE; jtcont90N70646 := FALSE;
+        jtbrk90N70646 := FALSE; jtcont90N70646 := FALSE; jres90N70646 := NIL;
         jtry90N70646(); jres90N70646 := jr90takeExc();
         IF jres90N70646 # NIL THEN
             jexc90N70646 := jr90excObj(jres90N70646);
@@ -167,7 +167,7 @@ PROCEDURE DomDocumentHelper9090s90create9019090pT*(l90xmlString: Object): Object
 BEGIN
     DomDocumentHelper9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N709921 := FALSE; jtcont90N709921 := FALSE;
+        jtbrk90N709921 := FALSE; jtcont90N709921 := FALSE; jres90N709921 := NIL;
         jtry90N709921(); jres90N709921 := jr90takeExc();
         IF jres90N709921 # NIL THEN
             jexc90N709921 := jr90excObj(jres90N709921);

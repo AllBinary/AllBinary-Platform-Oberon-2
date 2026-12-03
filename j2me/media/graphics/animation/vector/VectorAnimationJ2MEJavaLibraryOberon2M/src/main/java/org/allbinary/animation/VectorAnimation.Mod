@@ -200,7 +200,7 @@ PROCEDURE (VAR this: VectorAnimationDesc) m90paintVectors9039090pOII90rV*(l90gra
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N711995;
 BEGIN
-        jtbrk90N711995 := FALSE; jtcont90N711995 := FALSE;
+        jtbrk90N711995 := FALSE; jtcont90N711995 := FALSE; jres90N711995 := NIL;
         jtry90N711995(); jres90N711995 := jr90takeExc();
         IF jres90N711995 # NIL THEN
             jexc90N711995 := jr90excObj(jres90N711995);

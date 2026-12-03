@@ -140,7 +140,7 @@ PROCEDURE (VAR this: HighScoresCanvasDesc) m90executeUpdate9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N87333;
 BEGIN
-        jtbrk90N87333 := FALSE; jtcont90N87333 := FALSE;
+        jtbrk90N87333 := FALSE; jtcont90N87333 := FALSE; jres90N87333 := NIL;
         jtry90N87333(); jres90N87333 := jr90takeExc();
         IF jres90N87333 # NIL THEN
             jexc90N87333 := jr90excObj(jres90N87333);
@@ -186,7 +186,7 @@ PROCEDURE (VAR this: HighScoresCanvasDesc) m90setHighScoresArray9019090pAO90rV*(
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N87560;
 BEGIN
-        jtbrk90N87560 := FALSE; jtcont90N87560 := FALSE;
+        jtbrk90N87560 := FALSE; jtcont90N87560 := FALSE; jres90N87560 := NIL;
         jtry90N87560(); jres90N87560 := jr90takeExc();
         IF jres90N87560 # NIL THEN
             jexc90N87560 := jr90excObj(jres90N87560);

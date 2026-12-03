@@ -265,7 +265,7 @@ PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90paint9019090pO90rV*(l90g
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78181;
 BEGIN
-        jtbrk90N78181 := FALSE; jtcont90N78181 := FALSE;
+        jtbrk90N78181 := FALSE; jtcont90N78181 := FALSE; jres90N78181 := NIL;
         jtry90N78181(); jres90N78181 := jr90takeExc();
         IF jres90N78181 # NIL THEN
             jexc90N78181 := jr90excObj(jres90N78181);

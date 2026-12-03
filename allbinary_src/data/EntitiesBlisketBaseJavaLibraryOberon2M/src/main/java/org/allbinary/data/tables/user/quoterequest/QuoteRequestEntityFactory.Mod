@@ -65,7 +65,7 @@ PROCEDURE (VAR this: QuoteRequestEntityFactoryDesc) m90getQuoteRequestEntityInst
             jretv := QuoteRequestEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71641;
 BEGIN
-        jtbrk90N71641 := FALSE; jtcont90N71641 := FALSE;
+        jtbrk90N71641 := FALSE; jtcont90N71641 := FALSE; jres90N71641 := NIL;
         jtry90N71641(); jres90N71641 := jr90takeExc();
         IF jres90N71641 # NIL THEN
             jexc90N71641 := jr90excObj(jres90N71641);

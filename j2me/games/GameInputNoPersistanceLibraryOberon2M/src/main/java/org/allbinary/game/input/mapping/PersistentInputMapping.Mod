@@ -140,7 +140,7 @@ PROCEDURE (VAR this: PersistentInputMappingDesc) m90init9019090pO90rV*(l90abeCli
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71834 := FALSE; jtcont90N71834 := FALSE;
+        jtbrk90N71834 := FALSE; jtcont90N71834 := FALSE; jres90N71834 := NIL;
         jtry90N71834(); jres90N71834 := jr90takeExc();
         IF jres90N71834 # NIL THEN
             jexc90N71834 := jr90excObj(jres90N71834);

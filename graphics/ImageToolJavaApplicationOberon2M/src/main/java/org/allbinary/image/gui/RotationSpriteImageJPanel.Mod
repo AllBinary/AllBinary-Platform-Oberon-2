@@ -198,11 +198,11 @@ PROCEDURE (VAR this: RotationSpriteImageJPanel901Desc) m90run9009090p90rV*();
     l90isWritten: BOOLEAN;
     l90index: INTEGER;
     l90e: Object;
-    jres90N72427: Object;
-    jexc90N72427: Object;
-    jtbrk90N72427: BOOLEAN;
-    jtcont90N72427: BOOLEAN;
-  PROCEDURE jtry90N72427();
+    jres90N724399: Object;
+    jexc90N724399: Object;
+    jtbrk90N724399: BOOLEAN;
+    jtcont90N724399: BOOLEAN;
+  PROCEDURE jtry90N724399();
   BEGIN
                     
                     l90imageProcessorInput := jm90getImageProcessorInput9009090h(this.f90jouter90RotationSpriteImageJPanel901);
@@ -244,21 +244,21 @@ PROCEDURE (VAR this: RotationSpriteImageJPanel901Desc) m90run9009090p90rV*();
                         l90index := l90index + 1;
                     END;
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72427;
+  END jtry90N724399;
 BEGIN
                 l90logUtil := LogUtil9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N72427 := FALSE; jtcont90N72427 := FALSE;
-                jtry90N72427(); jres90N72427 := jr90takeExc();
-                IF jres90N72427 # NIL THEN
-                    jexc90N72427 := jr90excObj(jres90N72427);
+                jtbrk90N724399 := FALSE; jtcont90N724399 := FALSE; jres90N724399 := NIL;
+                jtry90N724399(); jres90N724399 := jr90takeExc();
+                IF jres90N724399 # NIL THEN
+                    jexc90N724399 := jr90excObj(jres90N724399);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N72427) THEN
-                        l90e := jexc90N72427;
+                    IF jisa90Exception(jexc90N724399) THEN
+                        l90e := jexc90N724399;
                     jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(RotationSpriteImageJPanel9019090uget90commonStrings(this.jself)), this.jself, jgetf90RUN9090cCommonStrings(RotationSpriteImageJPanel9019090uget90commonStrings(this.jself)), l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N72427);
+                        jr90throw(jres90N724399);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;

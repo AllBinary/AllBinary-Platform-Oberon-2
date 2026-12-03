@@ -69,7 +69,7 @@ PROCEDURE (VAR this: ViewHelperDesc) m90view9009090p90rT*(): Object;
             jretv := jm90view9009090h9090cTransformInterface(this.f90componentInterface); jret := TRUE; RETURN;
   END jtry90N72582;
 BEGIN
-        jtbrk90N72582 := FALSE; jtcont90N72582 := FALSE;
+        jtbrk90N72582 := FALSE; jtcont90N72582 := FALSE; jres90N72582 := NIL;
         jtry90N72582(); jres90N72582 := jr90takeExc();
         IF jres90N72582 # NIL THEN
             jexc90N72582 := jr90excObj(jres90N72582);
@@ -116,7 +116,7 @@ PROCEDURE (VAR this: ViewHelperDesc) m90toXmlDoc9009090p90rO*(): Object;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N729941;
 BEGIN
-        jtbrk90N729941 := FALSE; jtcont90N729941 := FALSE;
+        jtbrk90N729941 := FALSE; jtcont90N729941 := FALSE; jres90N729941 := NIL;
         jtry90N729941(); jres90N729941 := jr90takeExc();
         IF jres90N729941 # NIL THEN
             jexc90N729941 := jr90excObj(jres90N729941);

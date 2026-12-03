@@ -104,7 +104,7 @@ PROCEDURE (VAR this: AbFileSystemDesc) m90close9019090pO90rZ*(l90closeable: Obje
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N699670;
 BEGIN
-        jtbrk90N699670 := FALSE; jtcont90N699670 := FALSE;
+        jtbrk90N699670 := FALSE; jtcont90N699670 := FALSE; jres90N699670 := NIL;
         jtry90N699670(); jres90N699670 := jr90takeExc();
         IF jres90N699670 # NIL THEN
             jexc90N699670 := jr90excObj(jres90N699670);

@@ -98,7 +98,7 @@ PROCEDURE (VAR this: OpenGLUtilDesc) m90onSurfaceCreated9019090pO90rV*(l90gl: Ob
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N88882;
 BEGIN
-        jtbrk90N88882 := FALSE; jtcont90N88882 := FALSE;
+        jtbrk90N88882 := FALSE; jtcont90N88882 := FALSE; jres90N88882 := NIL;
         jtry90N88882(); jres90N88882 := jr90takeExc();
         IF jres90N88882 # NIL THEN
             jexc90N88882 := jr90excObj(jres90N88882);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: OpenGLUtilDesc) m90onSurfaceCreated9029090pOO90rV*(l90gl: O
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N899200;
 BEGIN
-        jtbrk90N899200 := FALSE; jtcont90N899200 := FALSE;
+        jtbrk90N899200 := FALSE; jtcont90N899200 := FALSE; jres90N899200 := NIL;
         jtry90N899200(); jres90N899200 := jr90takeExc();
         IF jres90N899200 # NIL THEN
             jexc90N899200 := jr90excObj(jres90N899200);

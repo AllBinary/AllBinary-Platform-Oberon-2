@@ -72,7 +72,7 @@ BEGIN
         l90initEmulatorFactory := InitEmulatorFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
         IF (~jm90isInitEmulator9009090h9090cInitEmulatorFactory(l90initEmulatorFactory)) THEN
-            jtbrk90N72060 := FALSE; jtcont90N72060 := FALSE;
+            jtbrk90N72060 := FALSE; jtcont90N72060 := FALSE; jres90N72060 := NIL;
             jtry90N72060(); jres90N72060 := jr90takeExc();
             IF jres90N72060 # NIL THEN
                 jexc90N72060 := jr90excObj(jres90N72060);

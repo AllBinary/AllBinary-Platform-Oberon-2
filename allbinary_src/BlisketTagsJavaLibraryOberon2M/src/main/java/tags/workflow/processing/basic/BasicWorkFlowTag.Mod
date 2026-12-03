@@ -64,7 +64,7 @@ PROCEDURE (VAR this: BasicWorkFlowTagDesc) m90doStartTag9009090p90rI*(): INTEGER
             jretv := BasicWorkFlowTag9090super90doStartTag9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N699036;
 BEGIN
-        jtbrk90N699036 := FALSE; jtcont90N699036 := FALSE;
+        jtbrk90N699036 := FALSE; jtcont90N699036 := FALSE; jres90N699036 := NIL;
         jtry90N699036(); jres90N699036 := jr90takeExc();
         IF jres90N699036 # NIL THEN
             jexc90N699036 := jr90excObj(jres90N699036);

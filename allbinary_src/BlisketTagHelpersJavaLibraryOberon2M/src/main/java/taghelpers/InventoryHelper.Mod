@@ -105,7 +105,7 @@ PROCEDURE (VAR this: InventoryHelperDesc) m90viewSummary9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N737199;
 BEGIN
-        jtbrk90N737199 := FALSE; jtcont90N737199 := FALSE;
+        jtbrk90N737199 := FALSE; jtcont90N737199 := FALSE; jres90N737199 := NIL;
         jtry90N737199(); jres90N737199 := jr90takeExc();
         IF jres90N737199 # NIL THEN
             jexc90N737199 := jr90excObj(jres90N737199);
@@ -165,7 +165,7 @@ PROCEDURE (VAR this: InventoryHelperDesc) m90search9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N74221;
 BEGIN
-        jtbrk90N74221 := FALSE; jtcont90N74221 := FALSE;
+        jtbrk90N74221 := FALSE; jtcont90N74221 := FALSE; jres90N74221 := NIL;
         jtry90N74221(); jres90N74221 := jr90takeExc();
         IF jres90N74221 # NIL THEN
             jexc90N74221 := jr90excObj(jres90N74221);

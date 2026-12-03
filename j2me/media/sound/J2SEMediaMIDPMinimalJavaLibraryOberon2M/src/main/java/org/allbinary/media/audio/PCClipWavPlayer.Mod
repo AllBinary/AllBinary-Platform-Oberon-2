@@ -55,7 +55,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90clip := NullClip9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N844199 := FALSE; jtcont90N844199 := FALSE;
+        jtbrk90N844199 := FALSE; jtcont90N844199 := FALSE; jres90N844199 := NIL;
         jtry90N844199(); jres90N844199 := jr90takeExc();
         IF jres90N844199 # NIL THEN
             jexc90N844199 := jr90excObj(jres90N844199);
@@ -246,7 +246,7 @@ PROCEDURE (VAR this: PCClipWavPlayer901Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
   END jtry90N84873;
 BEGIN
-                jtbrk90N84873 := FALSE; jtcont90N84873 := FALSE;
+                jtbrk90N84873 := FALSE; jtcont90N84873 := FALSE; jres90N84873 := NIL;
                 jtry90N84873(); jres90N84873 := jr90takeExc();
                 IF jres90N84873 # NIL THEN
                     jexc90N84873 := jr90excObj(jres90N84873);
@@ -300,7 +300,7 @@ PROCEDURE (VAR this: PCClipWavPlayer902Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
   END jtry90N85285;
 BEGIN
-                jtbrk90N85285 := FALSE; jtcont90N85285 := FALSE;
+                jtbrk90N85285 := FALSE; jtcont90N85285 := FALSE; jres90N85285 := NIL;
                 jtry90N85285(); jres90N85285 := jr90takeExc();
                 IF jres90N85285 # NIL THEN
                     jexc90N85285 := jr90excObj(jres90N85285);
@@ -354,7 +354,7 @@ PROCEDURE (VAR this: PCClipWavPlayer903Desc) m90run9009090p90rV*();
                     IF jr90exc # NIL THEN RETURN END;
   END jtry90N85867;
 BEGIN
-                jtbrk90N85867 := FALSE; jtcont90N85867 := FALSE;
+                jtbrk90N85867 := FALSE; jtcont90N85867 := FALSE; jres90N85867 := NIL;
                 jtry90N85867(); jres90N85867 := jr90takeExc();
                 IF jres90N85867 # NIL THEN
                     jexc90N85867 := jr90excObj(jres90N85867);

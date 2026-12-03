@@ -82,7 +82,7 @@ PROCEDURE (VAR this: UserEntityDesc) m90insert9019090pO90rV*(l90values: Object);
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N799285;
 BEGIN
-        jtbrk90N799285 := FALSE; jtcont90N799285 := FALSE;
+        jtbrk90N799285 := FALSE; jtcont90N799285 := FALSE; jres90N799285 := NIL;
         jtry90N799285(); jres90N799285 := jr90takeExc();
         IF jres90N799285 # NIL THEN
             jexc90N799285 := jr90excObj(jres90N799285);
@@ -255,7 +255,7 @@ PROCEDURE (VAR this: UserEntityDesc) m90deleteWhere9029090pTT90rV*(l90key: Objec
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N81733;
 BEGIN
-        jtbrk90N81733 := FALSE; jtcont90N81733 := FALSE;
+        jtbrk90N81733 := FALSE; jtcont90N81733 := FALSE; jres90N81733 := NIL;
         jtry90N81733(); jres90N81733 := jr90takeExc();
         IF jres90N81733 # NIL THEN
             jexc90N81733 := jr90excObj(jres90N81733);
@@ -354,7 +354,7 @@ PROCEDURE (VAR this: UserEntityDesc) m90login9029090pTT90rT*(l90userName: Object
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N82107;
 BEGIN
-        jtbrk90N82107 := FALSE; jtcont90N82107 := FALSE;
+        jtbrk90N82107 := FALSE; jtcont90N82107 := FALSE; jres90N82107 := NIL;
         jtry90N82107(); jres90N82107 := jr90takeExc();
         IF jres90N82107 # NIL THEN
             jexc90N82107 := jr90excObj(jres90N82107);

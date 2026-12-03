@@ -87,7 +87,7 @@ PROCEDURE (VAR this: LinuxOperatingSystemFactoryDesc) m90getOperatingSystemInsta
             jretv := l90operatingSystemInterface; jret := TRUE; RETURN;
   END jtry90N699305;
 BEGIN
-        jtbrk90N699305 := FALSE; jtcont90N699305 := FALSE;
+        jtbrk90N699305 := FALSE; jtcont90N699305 := FALSE; jres90N699305 := NIL;
         jtry90N699305(); jres90N699305 := jr90takeExc();
         IF jres90N699305 # NIL THEN
             jexc90N699305 := jr90excObj(jres90N699305);

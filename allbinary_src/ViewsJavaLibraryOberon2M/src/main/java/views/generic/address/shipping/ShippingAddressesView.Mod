@@ -85,7 +85,7 @@ PROCEDURE (VAR this: ShippingAddressesViewDesc) m90toXmlNode9019090pO90rO*(l90do
             jretv := l90billingAddressesNode; jret := TRUE; RETURN;
   END jtry90N73152;
 BEGIN
-        jtbrk90N73152 := FALSE; jtcont90N73152 := FALSE;
+        jtbrk90N73152 := FALSE; jtcont90N73152 := FALSE; jres90N73152 := NIL;
         jtry90N73152(); jres90N73152 := jr90takeExc();
         IF jres90N73152 # NIL THEN
             jexc90N73152 := jr90excObj(jres90N73152);
@@ -129,7 +129,7 @@ PROCEDURE (VAR this: ShippingAddressesViewDesc) m90view9009090p90rT*(): Object;
             jretv := ShippingAddressesView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N73861;
 BEGIN
-        jtbrk90N73861 := FALSE; jtcont90N73861 := FALSE;
+        jtbrk90N73861 := FALSE; jtcont90N73861 := FALSE; jres90N73861 := NIL;
         jtry90N73861(); jres90N73861 := jr90takeExc();
         IF jres90N73861 # NIL THEN
             jexc90N73861 := jr90excObj(jres90N73861);

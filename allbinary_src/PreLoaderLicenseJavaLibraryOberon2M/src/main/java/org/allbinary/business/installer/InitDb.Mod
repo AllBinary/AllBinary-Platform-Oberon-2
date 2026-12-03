@@ -103,7 +103,7 @@ PROCEDURE (VAR this: InitDbDesc) m90getHostName9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N68067;
 BEGIN
-        jtbrk90N68067 := FALSE; jtcont90N68067 := FALSE;
+        jtbrk90N68067 := FALSE; jtcont90N68067 := FALSE; jres90N68067 := NIL;
         jtry90N68067(); jres90N68067 := jr90takeExc();
         IF jres90N68067 # NIL THEN
             jexc90N68067 := jr90excObj(jres90N68067);
@@ -143,7 +143,7 @@ PROCEDURE (VAR this: InitDbDesc) m90addUsers9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N68336;
 BEGIN
-        jtbrk90N68336 := FALSE; jtcont90N68336 := FALSE;
+        jtbrk90N68336 := FALSE; jtcont90N68336 := FALSE; jres90N68336 := NIL;
         jtry90N68336(); jres90N68336 := jr90takeExc();
         IF jres90N68336 # NIL THEN
             jexc90N68336 := jr90excObj(jres90N68336);
@@ -183,7 +183,7 @@ PROCEDURE (VAR this: InitDbDesc) m90addDatabases9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N68610;
 BEGIN
-        jtbrk90N68610 := FALSE; jtcont90N68610 := FALSE;
+        jtbrk90N68610 := FALSE; jtcont90N68610 := FALSE; jres90N68610 := NIL;
         jtry90N68610(); jres90N68610 := jr90takeExc();
         IF jres90N68610 # NIL THEN
             jexc90N68610 := jr90excObj(jres90N68610);
@@ -223,7 +223,7 @@ PROCEDURE (VAR this: InitDbDesc) m90addTables9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N68884;
 BEGIN
-        jtbrk90N68884 := FALSE; jtcont90N68884 := FALSE;
+        jtbrk90N68884 := FALSE; jtcont90N68884 := FALSE; jres90N68884 := NIL;
         jtry90N68884(); jres90N68884 := jr90takeExc();
         IF jres90N68884 # NIL THEN
             jexc90N68884 := jr90excObj(jres90N68884);
@@ -263,7 +263,7 @@ PROCEDURE (VAR this: InitDbDesc) m90useTemporaryMainPath9009090p90rZ*(): BOOLEAN
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N699158;
 BEGIN
-        jtbrk90N699158 := FALSE; jtcont90N699158 := FALSE;
+        jtbrk90N699158 := FALSE; jtcont90N699158 := FALSE; jres90N699158 := NIL;
         jtry90N699158(); jres90N699158 := jr90takeExc();
         IF jres90N699158 # NIL THEN
             jexc90N699158 := jr90excObj(jres90N699158);
@@ -303,7 +303,7 @@ PROCEDURE (VAR this: InitDbDesc) m90useNormalMainPath9009090p90rZ*(): BOOLEAN;
             jretv := jm90booleanValue9009090h9090cBoolean(l90result); jret := TRUE; RETURN;
   END jtry90N699432;
 BEGIN
-        jtbrk90N699432 := FALSE; jtcont90N699432 := FALSE;
+        jtbrk90N699432 := FALSE; jtcont90N699432 := FALSE; jres90N699432 := NIL;
         jtry90N699432(); jres90N699432 := jr90takeExc();
         IF jres90N699432 # NIL THEN
             jexc90N699432 := jr90excObj(jres90N699432);

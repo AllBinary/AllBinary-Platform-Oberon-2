@@ -47,7 +47,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         CompleteMotionGestureInputEvent9090u90setName9019090hT(this, l90name);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68061 := FALSE; jtcont90N68061 := FALSE;
+        jtbrk90N68061 := FALSE; jtcont90N68061 := FALSE; jres90N68061 := NIL;
         jtry90N68061(); jres90N68061 := jr90takeExc();
         IF jres90N68061 # NIL THEN
             jexc90N68061 := jr90excObj(jres90N68061);

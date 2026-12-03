@@ -345,7 +345,7 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90process9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N84500;
 BEGIN
-        jtbrk90N84500 := FALSE; jtcont90N84500 := FALSE;
+        jtbrk90N84500 := FALSE; jtcont90N84500 := FALSE; jres90N84500 := NIL;
         jtry90N84500(); jres90N84500 := jr90takeExc();
         IF jres90N84500 # NIL THEN
             jexc90N84500 := jr90excObj(jres90N84500);
@@ -383,7 +383,7 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90processForced9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N84708;
 BEGIN
-        jtbrk90N84708 := FALSE; jtcont90N84708 := FALSE;
+        jtbrk90N84708 := FALSE; jtcont90N84708 := FALSE; jres90N84708 := NIL;
         jtry90N84708(); jres90N84708 := jr90takeExc();
         IF jres90N84708 # NIL THEN
             jexc90N84708 := jr90excObj(jres90N84708);

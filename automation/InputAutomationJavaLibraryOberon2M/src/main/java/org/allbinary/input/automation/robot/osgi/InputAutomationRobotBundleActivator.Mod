@@ -110,7 +110,7 @@ PROCEDURE (VAR this: InputAutomationRobotBundleActivatorDesc) m90addRobots901909
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699525;
 BEGIN
-        jtbrk90N699525 := FALSE; jtcont90N699525 := FALSE;
+        jtbrk90N699525 := FALSE; jtcont90N699525 := FALSE; jres90N699525 := NIL;
         jtry90N699525(); jres90N699525 := jr90takeExc();
         IF jres90N699525 # NIL THEN
             jexc90N699525 := jr90excObj(jres90N699525);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: InputAutomationRobotBundleActivatorDesc) m90removeRobots901
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N6999977;
 BEGIN
-        jtbrk90N6999977 := FALSE; jtcont90N6999977 := FALSE;
+        jtbrk90N6999977 := FALSE; jtcont90N6999977 := FALSE; jres90N6999977 := NIL;
         jtry90N6999977(); jres90N6999977 := jr90takeExc();
         IF jres90N6999977 # NIL THEN
             jexc90N6999977 := jr90excObj(jres90N6999977);

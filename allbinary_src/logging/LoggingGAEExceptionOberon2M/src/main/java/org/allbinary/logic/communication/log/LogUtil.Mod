@@ -100,7 +100,7 @@ PROCEDURE (VAR this: LogUtilDesc) m90putL9019090pO90rV*(l90log: Object);
 BEGIN
         l90exception := jm90getThrowable9009090h9090cLog(l90log);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N6999915 := FALSE; jtcont90N6999915 := FALSE;
+        jtbrk90N6999915 := FALSE; jtcont90N6999915 := FALSE; jres90N6999915 := NIL;
         jtry90N6999915(); jres90N6999915 := jr90takeExc();
         IF jres90N6999915 # NIL THEN
             jexc90N6999915 := jr90excObj(jres90N6999915);
@@ -147,7 +147,7 @@ PROCEDURE (VAR this: LogUtilDesc) m90put9049090pTOTO90rV*(l90specialMessage: Obj
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N70462;
 BEGIN
-        jtbrk90N70462 := FALSE; jtcont90N70462 := FALSE;
+        jtbrk90N70462 := FALSE; jtcont90N70462 := FALSE; jres90N70462 := NIL;
         jtry90N70462(); jres90N70462 := jr90takeExc();
         IF jres90N70462 # NIL THEN
             jexc90N70462 := jr90excObj(jres90N70462);

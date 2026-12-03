@@ -76,7 +76,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TransformInfoHttp9090new9039090pOOO;
-PROCEDURE TransformInfoHttp9090init9039090pOOO*(this: TransformInfoHttp; l90databaseHashMap: Object; l90propertiesHashMap: Object; l90pageContext: Object);
+PROCEDURE TransformInfoHttp9090init90b9039090pOOO*(this: TransformInfoHttp; l90databaseHashMap: Object; l90propertiesHashMap: Object; l90pageContext: Object);
 BEGIN
         TransformInfo9090init9009090h(this);
         IF jr90exc # NIL THEN RETURN END;
@@ -91,17 +91,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         TransformInfoHttp9090u90set9019090hO(this, l90databaseHashMap);
         IF jr90exc # NIL THEN RETURN END;
-END TransformInfoHttp9090init9039090pOOO;
-PROCEDURE TransformInfoHttp9090new9039090pOOO*(l90databaseHashMap: Object; l90propertiesHashMap: Object; l90pageContext: Object): Object;
+END TransformInfoHttp9090init90b9039090pOOO;
+PROCEDURE TransformInfoHttp9090new90b9039090pOOO*(l90databaseHashMap: Object; l90propertiesHashMap: Object; l90pageContext: Object): Object;
   VAR this: TransformInfoHttp;
 BEGIN
     TransformInfoHttp9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TransformInfoHttp9090init9039090pOOO(this, l90databaseHashMap, l90propertiesHashMap, l90pageContext);
+    TransformInfoHttp9090init90b9039090pOOO(this, l90databaseHashMap, l90propertiesHashMap, l90pageContext);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TransformInfoHttp9090new9039090pOOO;
+END TransformInfoHttp9090new90b9039090pOOO;
 PROCEDURE TransformInfoHttp9090init9029090pOO*(this: TransformInfoHttp; l90propertiesHashMap: Object; l90pageContext: Object);
 BEGIN
         TransformInfo9090init9009090h(this);

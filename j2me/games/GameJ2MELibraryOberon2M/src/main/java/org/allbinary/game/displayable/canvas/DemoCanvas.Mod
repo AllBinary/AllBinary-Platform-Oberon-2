@@ -216,7 +216,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m90onDisplayChangeEvent9019090pO90rV*(l90di
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N105242;
 BEGIN
-        jtbrk90N105242 := FALSE; jtcont90N105242 := FALSE;
+        jtbrk90N105242 := FALSE; jtcont90N105242 := FALSE; jres90N105242 := NIL;
         jtry90N105242(); jres90N105242 := jr90takeExc();
         IF jres90N105242 # NIL THEN
             jexc90N105242 := jr90excObj(jres90N105242);
@@ -288,7 +288,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90add9019090hO9090cBasicArrayList(l90commandList, jgetf90DISPLAY9090cHighScoreCommands(HighScoreCommands9090s90getInstance9009090h()));
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N106272 := FALSE; jtcont90N106272 := FALSE;
+            jtbrk90N106272 := FALSE; jtcont90N106272 := FALSE; jres90N106272 := NIL;
             jtry90N106272(); jres90N106272 := jr90takeExc();
             IF jres90N106272 # NIL THEN
                 jexc90N106272 := jr90excObj(jres90N106272);
@@ -468,7 +468,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m90addGameKeyEvent9029090pIZ90rV*(l90keyCod
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N1099444;
 BEGIN
-        jtbrk90N1099444 := FALSE; jtcont90N1099444 := FALSE;
+        jtbrk90N1099444 := FALSE; jtcont90N1099444 := FALSE; jres90N1099444 := NIL;
         jtry90N1099444(); jres90N1099444 := jr90takeExc();
         IF jres90N1099444 # NIL THEN
             jexc90N1099444 := jr90excObj(jres90N1099444);
@@ -509,7 +509,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m90removeGameKeyEvent9029090pIZ90rV*(l90key
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N109999993;
 BEGIN
-        jtbrk90N109999993 := FALSE; jtcont90N109999993 := FALSE;
+        jtbrk90N109999993 := FALSE; jtcont90N109999993 := FALSE; jres90N109999993 := NIL;
         jtry90N109999993(); jres90N109999993 := jr90takeExc();
         IF jres90N109999993 # NIL THEN
             jexc90N109999993 := jr90excObj(jres90N109999993);
@@ -967,7 +967,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m90run9009090p90rV*();
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START90RUNNABLE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N116368 := FALSE; jtcont90N116368 := FALSE;
+        jtbrk90N116368 := FALSE; jtcont90N116368 := FALSE; jres90N116368 := NIL;
         jtry90N116368(); jres90N116368 := jr90takeExc();
         IF jres90N116368 # NIL THEN
             jexc90N116368 := jr90excObj(jres90N116368);
@@ -1026,7 +1026,7 @@ PROCEDURE (VAR this: DemoCanvasDesc) m90setRunning9019090pZ90rV*(l90running: BOO
 BEGIN
         DemoCanvas9090super90setRunning9019090hZ(this.jself, l90running);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N1177993 := FALSE; jtcont90N1177993 := FALSE;
+        jtbrk90N1177993 := FALSE; jtcont90N1177993 := FALSE; jres90N1177993 := NIL;
         jtry90N1177993(); jres90N1177993 := jr90takeExc();
         IF jres90N1177993 # NIL THEN
             jexc90N1177993 := jr90excObj(jres90N1177993);

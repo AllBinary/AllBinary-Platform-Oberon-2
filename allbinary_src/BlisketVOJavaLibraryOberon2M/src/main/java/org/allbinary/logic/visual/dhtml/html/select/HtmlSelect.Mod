@@ -86,11 +86,11 @@ PROCEDURE (VAR this: HtmlSelectDesc) m90addOptions9019090pT90rV*(l90fileName: Ob
     l90lineReader: Object;
     l90option: Object;
     l90e: Object;
-    jres90N71583: Object;
-    jexc90N71583: Object;
-    jtbrk90N71583: BOOLEAN;
-    jtcont90N71583: BOOLEAN;
-  PROCEDURE jtry90N71583();
+    jres90N715899: Object;
+    jexc90N715899: Object;
+    jtbrk90N715899: BOOLEAN;
+    jtcont90N715899: BOOLEAN;
+  PROCEDURE jtry90N715899();
   BEGIN
             l90lineReader := LineReader9090new9019090hT(l90fileName);
             IF jr90exc # NIL THEN RETURN END;
@@ -102,19 +102,19 @@ PROCEDURE (VAR this: HtmlSelectDesc) m90addOptions9019090pT90rV*(l90fileName: Ob
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71583;
+  END jtry90N715899;
 BEGIN
-        jtbrk90N71583 := FALSE; jtcont90N71583 := FALSE;
-        jtry90N71583(); jres90N71583 := jr90takeExc();
-        IF jres90N71583 # NIL THEN
-            jexc90N71583 := jr90excObj(jres90N71583);
+        jtbrk90N715899 := FALSE; jtcont90N715899 := FALSE; jres90N715899 := NIL;
+        jtry90N715899(); jres90N715899 := jr90takeExc();
+        IF jres90N715899 # NIL THEN
+            jexc90N715899 := jr90excObj(jres90N715899);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71583) THEN
-                l90e := jexc90N71583;
+            IF jisa90Exception(jexc90N715899) THEN
+                l90e := jexc90N715899;
             HtmlSelect9090u90addOption9019090hT(this.jself, jr90str("Error"));
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71583);
+                jr90throw(jres90N715899);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

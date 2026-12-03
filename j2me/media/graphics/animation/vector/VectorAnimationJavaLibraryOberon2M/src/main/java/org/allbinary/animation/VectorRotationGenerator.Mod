@@ -115,7 +115,7 @@ PROCEDURE (VAR this: VectorRotationGeneratorDesc) m90getInstanceFrames9049090pII
             jretv := l90newPoints; jret := TRUE; RETURN;
   END jtry90N699142;
 BEGIN
-        jtbrk90N699142 := FALSE; jtcont90N699142 := FALSE;
+        jtbrk90N699142 := FALSE; jtcont90N699142 := FALSE; jres90N699142 := NIL;
         jtry90N699142(); jres90N699142 := jr90takeExc();
         IF jres90N699142 # NIL THEN
             jexc90N699142 := jr90excObj(jres90N699142);

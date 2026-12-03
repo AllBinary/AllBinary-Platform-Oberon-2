@@ -96,7 +96,7 @@ PROCEDURE (VAR this: TransformFactoryDesc) m90getInstance9039090pOTO90rO*(l90abe
             jretv := jcast90TransformInterface(l90anyType); jret := TRUE; RETURN;
   END jtry90N739957;
 BEGIN
-        jtbrk90N739957 := FALSE; jtcont90N739957 := FALSE;
+        jtbrk90N739957 := FALSE; jtcont90N739957 := FALSE; jres90N739957 := NIL;
         jtry90N739957(); jres90N739957 := jr90takeExc();
         IF jres90N739957 # NIL THEN
             jexc90N739957 := jr90excObj(jres90N739957);
@@ -164,7 +164,7 @@ PROCEDURE (VAR this: TransformFactoryDesc) m90getInstance9039090pOOO90rO*(l90abe
             jretv := jcast90TransformInterface(l90anyType); jret := TRUE; RETURN;
   END jtry90N74887;
 BEGIN
-        jtbrk90N74887 := FALSE; jtcont90N74887 := FALSE;
+        jtbrk90N74887 := FALSE; jtcont90N74887 := FALSE; jres90N74887 := NIL;
         jtry90N74887(); jres90N74887 := jr90takeExc();
         IF jres90N74887 # NIL THEN
             jexc90N74887 := jr90excObj(jres90N74887);
@@ -222,7 +222,7 @@ PROCEDURE (VAR this: TransformFactoryDesc) m90getInstance9029090pOO90rO*(l90abeC
             jretv := jcast90TransformInterface(l90anyType); jret := TRUE; RETURN;
   END jtry90N76117;
 BEGIN
-        jtbrk90N76117 := FALSE; jtcont90N76117 := FALSE;
+        jtbrk90N76117 := FALSE; jtcont90N76117 := FALSE; jres90N76117 := NIL;
         jtry90N76117(); jres90N76117 := jr90takeExc();
         IF jres90N76117 # NIL THEN
             jexc90N76117 := jr90excObj(jres90N76117);

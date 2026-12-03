@@ -68,7 +68,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     AndroidMediaPlayerWrapperListener9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73073 := FALSE; jtcont90N73073 := FALSE;
+        jtbrk90N73073 := FALSE; jtcont90N73073 := FALSE; jres90N73073 := NIL;
         jtry90N73073(); jres90N73073 := jr90takeExc();
         IF jres90N73073 # NIL THEN
             jexc90N73073 := jr90excObj(jres90N73073);

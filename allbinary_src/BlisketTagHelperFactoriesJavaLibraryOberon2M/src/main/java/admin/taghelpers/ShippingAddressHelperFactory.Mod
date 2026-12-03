@@ -52,7 +52,7 @@ PROCEDURE (VAR this: ShippingAddressHelperFactoryDesc) m90getInstance9029090pOO9
             jretv := ShippingAddressHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N699754;
 BEGIN
-        jtbrk90N699754 := FALSE; jtcont90N699754 := FALSE;
+        jtbrk90N699754 := FALSE; jtcont90N699754 := FALSE; jres90N699754 := NIL;
         jtry90N699754(); jres90N699754 := jr90takeExc();
         IF jres90N699754 # NIL THEN
             jexc90N699754 := jr90excObj(jres90N699754);

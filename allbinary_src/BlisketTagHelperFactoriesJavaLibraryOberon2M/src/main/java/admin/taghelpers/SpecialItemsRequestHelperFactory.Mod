@@ -52,7 +52,7 @@ PROCEDURE (VAR this: SpecialItemsRequestHelperFactoryDesc) m90getInstance9029090
             jretv := SpecialItemsRequestHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N6992992;
 BEGIN
-        jtbrk90N6992992 := FALSE; jtcont90N6992992 := FALSE;
+        jtbrk90N6992992 := FALSE; jtcont90N6992992 := FALSE; jres90N6992992 := NIL;
         jtry90N6992992(); jres90N6992992 := jr90takeExc();
         IF jres90N6992992 # NIL THEN
             jexc90N6992992 := jr90excObj(jres90N6992992);

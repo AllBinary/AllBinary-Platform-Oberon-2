@@ -65,7 +65,7 @@ PROCEDURE (VAR this: PaymentEntityFactoryDesc) m90getPaymentEntityInstance900909
             jretv := PaymentEntity9090new9009090h(); jret := TRUE; RETURN;
   END jtry90N71606;
 BEGIN
-        jtbrk90N71606 := FALSE; jtcont90N71606 := FALSE;
+        jtbrk90N71606 := FALSE; jtcont90N71606 := FALSE; jres90N71606 := NIL;
         jtry90N71606(); jres90N71606 := jr90takeExc();
         IF jres90N71606 # NIL THEN
             jexc90N71606 := jr90excObj(jres90N71606);

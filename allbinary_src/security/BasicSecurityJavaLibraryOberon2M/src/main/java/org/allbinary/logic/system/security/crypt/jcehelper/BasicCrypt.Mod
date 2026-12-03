@@ -43,7 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         l90key := jgetf90NULL90BYTE90ARRAY9090cNullUtil(NullUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N67173 := FALSE; jtcont90N67173 := FALSE;
+        jtbrk90N67173 := FALSE; jtcont90N67173 := FALSE; jres90N67173 := NIL;
         jtry90N67173(); jres90N67173 := jr90takeExc();
         IF jres90N67173 # NIL THEN
             jexc90N67173 := jr90excObj(jres90N67173);
@@ -86,7 +86,7 @@ PROCEDURE (VAR this: BasicCryptDesc) m90encrypt9019090pAB90rAB*(l90array: JIntAr
             jretv := BasicCrypt9090u90mutilate9019090hAB(this.jself, l90array); jret := TRUE; RETURN;
   END jtry90N67445;
 BEGIN
-        jtbrk90N67445 := FALSE; jtcont90N67445 := FALSE;
+        jtbrk90N67445 := FALSE; jtcont90N67445 := FALSE; jres90N67445 := NIL;
         jtry90N67445(); jres90N67445 := jr90takeExc();
         IF jres90N67445 # NIL THEN
             jexc90N67445 := jr90excObj(jres90N67445);
@@ -119,7 +119,7 @@ PROCEDURE (VAR this: BasicCryptDesc) m90decrypt9019090pAB90rAB*(l90array: JIntAr
             jretv := BasicCrypt9090u90mutilate9019090hAB(this.jself, l90array); jret := TRUE; RETURN;
   END jtry90N67661;
 BEGIN
-        jtbrk90N67661 := FALSE; jtcont90N67661 := FALSE;
+        jtbrk90N67661 := FALSE; jtcont90N67661 := FALSE; jres90N67661 := NIL;
         jtry90N67661(); jres90N67661 := jr90takeExc();
         IF jres90N67661 # NIL THEN
             jexc90N67661 := jr90excObj(jres90N67661);

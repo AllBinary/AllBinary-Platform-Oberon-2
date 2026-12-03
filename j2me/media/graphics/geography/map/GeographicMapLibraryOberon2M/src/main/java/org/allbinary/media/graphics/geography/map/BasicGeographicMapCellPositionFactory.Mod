@@ -131,7 +131,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90rows := BasicGeographicMapCellPositionFactory9090u90getRows9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71170 := FALSE; jtcont90N71170 := FALSE;
+        jtbrk90N71170 := FALSE; jtcont90N71170 := FALSE; jres90N71170 := NIL;
         jtry90N71170(); jres90N71170 := jr90takeExc();
         IF jres90N71170 # NIL THEN
             jexc90N71170 := jr90excObj(jres90N71170);

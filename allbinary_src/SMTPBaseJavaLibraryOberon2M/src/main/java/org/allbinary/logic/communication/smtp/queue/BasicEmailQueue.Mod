@@ -137,7 +137,7 @@ PROCEDURE (VAR this: BasicEmailQueueDesc) m90send9019090pO90rZ*(l90emailInterfac
             jretv := TRUE; jret := TRUE; RETURN;
   END jtry90N6994991;
 BEGIN
-        jtbrk90N6994991 := FALSE; jtcont90N6994991 := FALSE;
+        jtbrk90N6994991 := FALSE; jtcont90N6994991 := FALSE; jres90N6994991 := NIL;
         jtry90N6994991(); jres90N6994991 := jr90takeExc();
         IF jres90N6994991 # NIL THEN
             jexc90N6994991 := jr90excObj(jres90N6994991);

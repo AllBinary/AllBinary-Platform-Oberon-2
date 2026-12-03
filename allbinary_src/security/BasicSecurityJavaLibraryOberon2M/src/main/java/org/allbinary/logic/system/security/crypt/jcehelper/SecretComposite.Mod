@@ -48,16 +48,16 @@ PROCEDURE (VAR this: SecretCompositeDesc) m90encrypt9019090pAB90rAB*(l90array: J
 BEGIN
         l90array := SecretComposite9090u90mutilate9019090hAB(this.jself, l90array);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90init9029090hUO9090cCipher(this.f90cipher, Cipher9090sget90ENCRYPT90MODE(), this.f90secretKey);
+        jm90init9029090hIO9090cCipher(this.f90cipher, Cipher9090sget90ENCRYPT90MODE(), this.f90secretKey);
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN jm90doFinal9019090hAB9090cCipher(this.f90cipher, l90array);
     RETURN NIL;
 END m90encrypt9019090pAB90rAB;
 PROCEDURE (VAR this: SecretCompositeDesc) m90decrypt9019090pAB90rAB*(l90array: JIntArray): JIntArray;
 BEGIN
-        jm90init9029090hUO9090cCipher(this.f90cipher, Cipher9090sget90DECRYPT90MODE(), this.f90secretKey);
+        jm90init9029090hIO9090cCipher(this.f90cipher, Cipher9090sget90DECRYPT90MODE(), this.f90secretKey);
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN SecretComposite9090u90mutilate9019090hU(this.jself, jm90doFinal9019090hAB9090cCipher(this.f90cipher, l90array));
+        RETURN SecretComposite9090u90mutilate9019090hAB(this.jself, jm90doFinal9019090hAB9090cCipher(this.f90cipher, l90array));
     RETURN NIL;
 END m90decrypt9019090pAB90rAB;
 PROCEDURE (VAR this: SecretCompositeDesc) m90mutilate9019090pAB90rAB*(l90array: JIntArray): JIntArray;

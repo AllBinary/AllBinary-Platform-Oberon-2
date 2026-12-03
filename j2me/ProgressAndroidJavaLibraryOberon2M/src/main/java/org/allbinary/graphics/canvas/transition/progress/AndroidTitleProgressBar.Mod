@@ -83,7 +83,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m90start9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N83536;
 BEGIN
-        jtbrk90N83536 := FALSE; jtcont90N83536 := FALSE;
+        jtbrk90N83536 := FALSE; jtcont90N83536 := FALSE; jres90N83536 := NIL;
         jtry90N83536(); jres90N83536 := jr90takeExc();
         IF jres90N83536 # NIL THEN
             jexc90N83536 := jr90excObj(jres90N83536);
@@ -116,7 +116,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m90end9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N83812;
 BEGIN
-        jtbrk90N83812 := FALSE; jtcont90N83812 := FALSE;
+        jtbrk90N83812 := FALSE; jtcont90N83812 := FALSE; jres90N83812 := NIL;
         jtry90N83812(); jres90N83812 := jr90takeExc();
         IF jres90N83812 # NIL THEN
             jexc90N83812 := jr90excObj(jres90N83812);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m90addPortion9039090pITI90rV*(
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N84088;
 BEGIN
-        jtbrk90N84088 := FALSE; jtcont90N84088 := FALSE;
+        jtbrk90N84088 := FALSE; jtcont90N84088 := FALSE; jres90N84088 := NIL;
         jtry90N84088(); jres90N84088 := jr90takeExc();
         IF jres90N84088 # NIL THEN
             jexc90N84088 := jr90excObj(jres90N84088);
@@ -180,7 +180,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m90addNormalPortion9029090pIT9
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N843990;
 BEGIN
-        jtbrk90N843990 := FALSE; jtcont90N843990 := FALSE;
+        jtbrk90N843990 := FALSE; jtcont90N843990 := FALSE; jres90N843990 := NIL;
         jtry90N843990(); jres90N843990 := jr90takeExc();
         IF jres90N843990 # NIL THEN
             jexc90N843990 := jr90excObj(jres90N843990);
@@ -211,7 +211,7 @@ PROCEDURE (VAR this: AndroidTitleProgressBarDesc) m90setValue9019090pI90rV*(l90v
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N84671;
 BEGIN
-        jtbrk90N84671 := FALSE; jtcont90N84671 := FALSE;
+        jtbrk90N84671 := FALSE; jtcont90N84671 := FALSE; jres90N84671 := NIL;
         jtry90N84671(); jres90N84671 := jr90takeExc();
         IF jres90N84671 # NIL THEN
             jexc90N84671 := jr90excObj(jres90N84671);
@@ -295,7 +295,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N813199 := FALSE; jtcont90N813199 := FALSE;
+            jtbrk90N813199 := FALSE; jtcont90N813199 := FALSE; jres90N813199 := NIL;
             jtry90N813199(); jres90N813199 := jr90takeExc();
             IF jres90N813199 # NIL THEN
                 jexc90N813199 := jr90excObj(jres90N813199);
@@ -373,7 +373,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N817899 := FALSE; jtcont90N817899 := FALSE;
+            jtbrk90N817899 := FALSE; jtcont90N817899 := FALSE; jres90N817899 := NIL;
             jtry90N817899(); jres90N817899 := jr90takeExc();
             IF jres90N817899 # NIL THEN
                 jexc90N817899 := jr90excObj(jres90N817899);
@@ -451,7 +451,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N82311 := FALSE; jtcont90N82311 := FALSE;
+            jtbrk90N82311 := FALSE; jtcont90N82311 := FALSE; jres90N82311 := NIL;
             jtry90N82311(); jres90N82311 := jr90takeExc();
             IF jres90N82311 # NIL THEN
                 jexc90N82311 := jr90excObj(jres90N82311);
@@ -526,7 +526,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N82785 := FALSE; jtcont90N82785 := FALSE;
+            jtbrk90N82785 := FALSE; jtcont90N82785 := FALSE; jres90N82785 := NIL;
             jtry90N82785(); jres90N82785 := jr90takeExc();
             IF jres90N82785 # NIL THEN
                 jexc90N82785 := jr90excObj(jres90N82785);

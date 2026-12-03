@@ -73,7 +73,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m90getCurrentLocation9009090p90rT*(): Ob
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N72702;
 BEGIN
-        jtbrk90N72702 := FALSE; jtcont90N72702 := FALSE;
+        jtbrk90N72702 := FALSE; jtcont90N72702 := FALSE; jres90N72702 := NIL;
         jtry90N72702(); jres90N72702 := jr90takeExc();
         IF jres90N72702 # NIL THEN
             jexc90N72702 := jr90excObj(jres90N72702);
@@ -125,7 +125,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m90getCurrentHomeLocation9009090p90rT*()
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N73204;
 BEGIN
-        jtbrk90N73204 := FALSE; jtcont90N73204 := FALSE;
+        jtbrk90N73204 := FALSE; jtcont90N73204 := FALSE; jres90N73204 := NIL;
         jtry90N73204(); jres90N73204 := jr90takeExc();
         IF jres90N73204 # NIL THEN
             jexc90N73204 := jr90excObj(jres90N73204);
@@ -182,7 +182,7 @@ PROCEDURE (VAR this: StoreFrontTagDesc) m90doStartTag9009090p90rI*(): INTEGER;
             jretv := StoreFrontTag9090uget90SKIP90BODY(this.jself); jret := TRUE; RETURN;
   END jtry90N73706;
 BEGIN
-        jtbrk90N73706 := FALSE; jtcont90N73706 := FALSE;
+        jtbrk90N73706 := FALSE; jtcont90N73706 := FALSE; jres90N73706 := NIL;
         jtry90N73706(); jres90N73706 := jr90takeExc();
         IF jres90N73706 # NIL THEN
             jexc90N73706 := jr90excObj(jres90N73706);

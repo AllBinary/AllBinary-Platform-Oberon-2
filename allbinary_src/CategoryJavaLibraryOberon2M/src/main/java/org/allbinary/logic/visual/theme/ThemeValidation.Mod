@@ -117,7 +117,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ThemeValidation9090new9029090pOO;
-PROCEDURE ThemeValidation9090init9029090pOO*(this: ThemeValidation; l90storeThemeCategoryInterface: Object; l90node: Object);
+PROCEDURE ThemeValidation9090init90b9029090pOO*(this: ThemeValidation; l90storeThemeCategoryInterface: Object; l90node: Object);
   VAR
     l90themeNameNode: Object;
     l90valueNode: Object;
@@ -148,17 +148,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         ThemeValidation9090u90init9019090hO(this, l90storeThemeCategoryInterface);
         IF jr90exc # NIL THEN RETURN END;
-END ThemeValidation9090init9029090pOO;
-PROCEDURE ThemeValidation9090new9029090pOO*(l90storeThemeCategoryInterface: Object; l90node: Object): Object;
+END ThemeValidation9090init90b9029090pOO;
+PROCEDURE ThemeValidation9090new90b9029090pOO*(l90storeThemeCategoryInterface: Object; l90node: Object): Object;
   VAR this: ThemeValidation;
 BEGIN
     ThemeValidation9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    ThemeValidation9090init9029090pOO(this, l90storeThemeCategoryInterface, l90node);
+    ThemeValidation9090init90b9029090pOO(this, l90storeThemeCategoryInterface, l90node);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END ThemeValidation9090new9029090pOO;
+END ThemeValidation9090new90b9029090pOO;
 PROCEDURE (VAR this: ThemeValidationDesc) m90init9009090p90rV*();
   VAR
     l90categoryFactoryInterface: Object;
@@ -264,7 +264,7 @@ PROCEDURE (VAR this: ThemeValidationDesc) m90isValid9009090p90rO*(): Object;
             jretv := l90isValid; jret := TRUE; RETURN;
   END jtry90N78388;
 BEGIN
-        jtbrk90N78388 := FALSE; jtcont90N78388 := FALSE;
+        jtbrk90N78388 := FALSE; jtcont90N78388 := FALSE; jres90N78388 := NIL;
         jtry90N78388(); jres90N78388 := jr90takeExc();
         IF jres90N78388 # NIL THEN
             jexc90N78388 := jr90excObj(jres90N78388);
@@ -305,7 +305,7 @@ PROCEDURE (VAR this: ThemeValidationDesc) m90validationInfo9009090p90rT*(): Obje
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N799235;
 BEGIN
-        jtbrk90N799235 := FALSE; jtcont90N799235 := FALSE;
+        jtbrk90N799235 := FALSE; jtcont90N799235 := FALSE; jres90N799235 := NIL;
         jtry90N799235(); jres90N799235 := jr90takeExc();
         IF jres90N799235 # NIL THEN
             jexc90N799235 := jr90excObj(jres90N799235);

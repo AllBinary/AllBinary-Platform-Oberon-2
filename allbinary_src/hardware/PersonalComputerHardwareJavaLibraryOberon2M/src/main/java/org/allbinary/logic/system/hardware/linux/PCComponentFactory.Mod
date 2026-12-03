@@ -89,7 +89,7 @@ PROCEDURE (VAR this: PCComponentFactoryDesc) m90getInstance9029090pTT90rO*(l90co
             jretv := jcast90HardwareComponentInterface(Unknown9090new9019090hT(l90componentData)); jret := TRUE; RETURN;
   END jtry90N71768;
 BEGIN
-        jtbrk90N71768 := FALSE; jtcont90N71768 := FALSE;
+        jtbrk90N71768 := FALSE; jtcont90N71768 := FALSE; jres90N71768 := NIL;
         jtry90N71768(); jres90N71768 := jr90takeExc();
         IF jres90N71768 # NIL THEN
             jexc90N71768 := jr90excObj(jres90N71768);

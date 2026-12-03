@@ -102,7 +102,7 @@ PROCEDURE (VAR this: AbeLicenseClientDesc) m90get9019090pO90rO*(l90abeClientInfo
             jretv := l90abeLicenseInterface; jret := TRUE; RETURN;
   END jtry90N6995993;
 BEGIN
-        jtbrk90N6995993 := FALSE; jtcont90N6995993 := FALSE;
+        jtbrk90N6995993 := FALSE; jtcont90N6995993 := FALSE; jres90N6995993 := NIL;
         jtry90N6995993(); jres90N6995993 := jr90takeExc();
         IF jres90N6995993 # NIL THEN
             jexc90N6995993 := jr90excObj(jres90N6995993);

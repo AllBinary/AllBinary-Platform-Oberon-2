@@ -64,7 +64,7 @@ PROCEDURE (VAR this: StaticPagesEntityDesc) m90insert9019090pO90rV*(l90values: O
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75128;
 BEGIN
-        jtbrk90N75128 := FALSE; jtcont90N75128 := FALSE;
+        jtbrk90N75128 := FALSE; jtcont90N75128 := FALSE; jres90N75128 := NIL;
         jtry90N75128(); jres90N75128 := jr90takeExc();
         IF jres90N75128 # NIL THEN
             jexc90N75128 := jr90excObj(jres90N75128);

@@ -55,7 +55,7 @@ PROCEDURE (VAR this: DismissTitleProgressBarRunnableDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N807699;
 BEGIN
-        jtbrk90N807699 := FALSE; jtcont90N807699 := FALSE;
+        jtbrk90N807699 := FALSE; jtcont90N807699 := FALSE; jres90N807699 := NIL;
         jtry90N807699(); jres90N807699 := jr90takeExc();
         IF jres90N807699 # NIL THEN
             jexc90N807699 := jr90excObj(jres90N807699);

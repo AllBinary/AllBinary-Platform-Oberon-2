@@ -172,7 +172,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90SET9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73148 := FALSE; jtcont90N73148 := FALSE;
+        jtbrk90N73148 := FALSE; jtcont90N73148 := FALSE; jres90N73148 := NIL;
         jtry90N73148(); jres90N73148 := jr90takeExc();
         IF jres90N73148 # NIL THEN
             jexc90N73148 := jr90excObj(jres90N73148);
@@ -306,7 +306,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90SET9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N74732 := FALSE; jtcont90N74732 := FALSE;
+        jtbrk90N74732 := FALSE; jtcont90N74732 := FALSE; jres90N74732 := NIL;
         jtry90N74732(); jres90N74732 := jr90takeExc();
         IF jres90N74732 # NIL THEN
             jexc90N74732 := jr90excObj(jres90N74732);
@@ -367,7 +367,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90CLOSE90QUOTE9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N77087 := FALSE; jtcont90N77087 := FALSE;
+        jtbrk90N77087 := FALSE; jtcont90N77087 := FALSE; jres90N77087 := NIL;
         jtry90N77087(); jres90N77087 := jr90takeExc();
         IF jres90N77087 # NIL THEN
             jexc90N77087 := jr90excObj(jres90N77087);
@@ -453,7 +453,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90WHERE9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N777599 := FALSE; jtcont90N777599 := FALSE;
+        jtbrk90N777599 := FALSE; jtcont90N777599 := FALSE; jres90N777599 := NIL;
         jtry90N777599(); jres90N777599 := jr90takeExc();
         IF jres90N777599 # NIL THEN
             jexc90N777599 := jr90excObj(jres90N777599);
@@ -526,7 +526,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90VALUES9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N789973 := FALSE; jtcont90N789973 := FALSE;
+        jtbrk90N789973 := FALSE; jtcont90N789973 := FALSE; jres90N789973 := NIL;
         jtry90N789973(); jres90N789973 := jr90takeExc();
         IF jres90N789973 # NIL THEN
             jexc90N789973 := jr90excObj(jres90N789973);
@@ -653,7 +653,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90WHERE9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N801499 := FALSE; jtcont90N801499 := FALSE;
+        jtbrk90N801499 := FALSE; jtcont90N801499 := FALSE; jres90N801499 := NIL;
         jtry90N801499(); jres90N801499 := jr90takeExc();
         IF jres90N801499 # NIL THEN
             jexc90N801499 := jr90excObj(jres90N801499);
@@ -791,7 +791,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90WHERE9090cSqlStrings(this.f90sqlStrings));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N821995 := FALSE; jtcont90N821995 := FALSE;
+        jtbrk90N821995 := FALSE; jtcont90N821995 := FALSE; jres90N821995 := NIL;
         jtry90N821995(); jres90N821995 := jr90takeExc();
         IF jres90N821995 # NIL THEN
             jexc90N821995 := jr90excObj(jres90N821995);
@@ -883,7 +883,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, AbSqlRow9090u90getTableName9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N84158 := FALSE; jtcont90N84158 := FALSE;
+        jtbrk90N84158 := FALSE; jtcont90N84158 := FALSE; jres90N84158 := NIL;
         jtry90N84158(); jres90N84158 := jr90takeExc();
         IF jres90N84158 # NIL THEN
             jexc90N84158 := jr90excObj(jres90N84158);
@@ -1036,7 +1036,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, AbSqlRow9090u90getTableName9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N85364 := FALSE; jtcont90N85364 := FALSE;
+        jtbrk90N85364 := FALSE; jtcont90N85364 := FALSE; jres90N85364 := NIL;
         jtry90N85364(); jres90N85364 := jr90takeExc();
         IF jres90N85364 # NIL THEN
             jexc90N85364 := jr90excObj(jres90N85364);
@@ -1156,7 +1156,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, AbSqlRow9090u90getTableName9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N87731 := FALSE; jtcont90N87731 := FALSE;
+        jtbrk90N87731 := FALSE; jtcont90N87731 := FALSE; jres90N87731 := NIL;
         jtry90N87731(); jres90N87731 := jr90takeExc();
         IF jres90N87731 # NIL THEN
             jexc90N87731 := jr90excObj(jres90N87731);

@@ -56,7 +56,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m90drop9009090p90rT*(): Object;
             jretv := jm90dropTable9009090h9090cTransformInfoEntity(TransformInfoEntityBuilder9090s90getInstance9009090h()); jret := TRUE; RETURN;
   END jtry90N70614;
 BEGIN
-        jtbrk90N70614 := FALSE; jtcont90N70614 := FALSE;
+        jtbrk90N70614 := FALSE; jtcont90N70614 := FALSE; jres90N70614 := NIL;
         jtry90N70614(); jres90N70614 := jr90takeExc();
         IF jres90N70614 # NIL THEN
             jexc90N70614 := jr90excObj(jres90N70614);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m90create9009090p90rT*(): Object;
             jretv := jm90createTable9009090h9090cTransformInfoEntity(TransformInfoEntityBuilder9090s90getInstance9009090h()); jret := TRUE; RETURN;
   END jtry90N708994;
 BEGIN
-        jtbrk90N708994 := FALSE; jtcont90N708994 := FALSE;
+        jtbrk90N708994 := FALSE; jtcont90N708994 := FALSE; jres90N708994 := NIL;
         jtry90N708994(); jres90N708994 := jr90takeExc();
         IF jres90N708994 # NIL THEN
             jexc90N708994 := jr90excObj(jres90N708994);
@@ -145,7 +145,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m90restore9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N711599;
 BEGIN
-        jtbrk90N711599 := FALSE; jtcont90N711599 := FALSE;
+        jtbrk90N711599 := FALSE; jtcont90N711599 := FALSE; jres90N711599 := NIL;
         jtry90N711599(); jres90N711599 := jr90takeExc();
         IF jres90N711599 # NIL THEN
             jexc90N711599 := jr90excObj(jres90N711599);
@@ -195,7 +195,7 @@ PROCEDURE (VAR this: TransformInfoHelperDesc) m90backup9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N71637;
 BEGIN
-        jtbrk90N71637 := FALSE; jtcont90N71637 := FALSE;
+        jtbrk90N71637 := FALSE; jtcont90N71637 := FALSE; jres90N71637 := NIL;
         jtry90N71637(); jres90N71637 := jr90takeExc();
         IF jres90N71637 # NIL THEN
             jexc90N71637 := jr90excObj(jres90N71637);

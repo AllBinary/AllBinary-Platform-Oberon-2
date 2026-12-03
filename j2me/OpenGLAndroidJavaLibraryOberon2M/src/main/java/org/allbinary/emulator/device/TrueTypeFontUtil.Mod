@@ -66,11 +66,11 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90saveFontAtlasAsFile9009090p90rV*()
     l90fos: Object;
     l90bitmap: Object;
     l90e: Object;
-    jres90N84505: Object;
-    jexc90N84505: Object;
-    jtbrk90N84505: BOOLEAN;
-    jtcont90N84505: BOOLEAN;
-  PROCEDURE jtry90N84505();
+    jres90N846599: Object;
+    jexc90N846599: Object;
+    jtbrk90N846599: BOOLEAN;
+    jtcont90N846599: BOOLEAN;
+  PROCEDURE jtry90N846599();
   BEGIN
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -86,21 +86,21 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90saveFontAtlasAsFile9009090p90rV*()
             IF jr90exc # NIL THEN RETURN END;
             jm90compress9039090hUIO9090cBitmap(l90bitmap, jgetf90PNG(Bitmap9090sget90CompressFormat()), 100, l90fos);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84505;
+  END jtry90N846599;
 BEGIN
-        jtbrk90N84505 := FALSE; jtcont90N84505 := FALSE;
-        jtry90N84505(); jres90N84505 := jr90takeExc();
-        IF jres90N84505 # NIL THEN
-            jexc90N84505 := jr90excObj(jres90N84505);
+        jtbrk90N846599 := FALSE; jtcont90N846599 := FALSE; jres90N846599 := NIL;
+        jtry90N846599(); jres90N846599 := jr90takeExc();
+        IF jres90N846599 # NIL THEN
+            jexc90N846599 := jr90excObj(jres90N846599);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N84505) THEN
-                l90e := jexc90N84505;
+            IF jisa90Exception(jexc90N846599) THEN
+                l90e := jexc90N846599;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N84505);
+                jr90throw(jres90N846599);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

@@ -101,7 +101,7 @@ PROCEDURE (VAR this: BasicPersitanceDesc) m90delete9029090pOI90rV*(l90abeClientI
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N701699 := FALSE; jtcont90N701699 := FALSE;
+        jtbrk90N701699 := FALSE; jtcont90N701699 := FALSE; jres90N701699 := NIL;
         jtry90N701699(); jres90N701699 := jr90takeExc();
         IF jres90N701699 # NIL THEN
             jexc90N701699 := jr90excObj(jres90N701699);

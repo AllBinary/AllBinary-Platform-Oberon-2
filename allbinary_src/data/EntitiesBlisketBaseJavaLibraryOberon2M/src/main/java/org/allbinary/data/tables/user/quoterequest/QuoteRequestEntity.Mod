@@ -61,7 +61,7 @@ PROCEDURE (VAR this: QuoteRequestEntityDesc) m90insert9019090pO90rV*(l90values: 
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75345;
 BEGIN
-        jtbrk90N75345 := FALSE; jtcont90N75345 := FALSE;
+        jtbrk90N75345 := FALSE; jtcont90N75345 := FALSE; jres90N75345 := NIL;
         jtry90N75345(); jres90N75345 := jr90takeExc();
         IF jres90N75345 # NIL THEN
             jexc90N75345 := jr90excObj(jres90N75345);
@@ -124,7 +124,7 @@ PROCEDURE (VAR this: QuoteRequestEntityDesc) m90deleteWhere9029090pTT90rV*(l90ke
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76181;
 BEGIN
-        jtbrk90N76181 := FALSE; jtcont90N76181 := FALSE;
+        jtbrk90N76181 := FALSE; jtcont90N76181 := FALSE; jres90N76181 := NIL;
         jtry90N76181(); jres90N76181 := jr90takeExc();
         IF jres90N76181 # NIL THEN
             jexc90N76181 := jr90excObj(jres90N76181);

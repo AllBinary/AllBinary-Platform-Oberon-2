@@ -113,7 +113,7 @@ PROCEDURE (VAR this: CellPositionFactoryDesc) m90getInstanceColRow9029090pII90rO
             jretv := this.f90cellPositionArray.a[l90i90column](JObjArray).a[l90i90row]; jret := TRUE; RETURN;
   END jtry90N684993;
 BEGIN
-        jtbrk90N684993 := FALSE; jtcont90N684993 := FALSE;
+        jtbrk90N684993 := FALSE; jtcont90N684993 := FALSE; jres90N684993 := NIL;
         jtry90N684993(); jres90N684993 := jr90takeExc();
         IF jres90N684993 # NIL THEN
             jexc90N684993 := jr90excObj(jres90N684993);

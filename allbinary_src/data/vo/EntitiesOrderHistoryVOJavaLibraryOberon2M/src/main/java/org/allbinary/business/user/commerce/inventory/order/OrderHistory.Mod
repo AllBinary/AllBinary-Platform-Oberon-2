@@ -99,7 +99,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OrderHistory9090new9029090pOO;
-PROCEDURE OrderHistory9090init9029090pOO*(this: OrderHistory; l90basketInterface: Object; l90orderHistoryHashMap: Object);
+PROCEDURE OrderHistory9090init90b9029090pOO*(this: OrderHistory; l90basketInterface: Object; l90orderHistoryHashMap: Object);
 BEGIN
         Order9090init9069090hTOTTTT(this, jcast90String(jm90get9019090hT9090cHashMap(l90orderHistoryHashMap, jgetf90NAME9090cStoreFrontData(StoreFrontData9090s90getInstance9009090h()))), l90basketInterface, jcast90String(jm90get9019090hT9090cHashMap(l90orderHistoryHashMap, OrderData9090sget90ID())), jcast90String(jm90get9019090hT9090cHashMap(l90orderHistoryHashMap, ShippingMethodData9090sget90NAME())), jcast90String(jm90get9019090hT9090cHashMap(l90orderHistoryHashMap, jgetf90SPECIAL9090cEntryData(EntryData9090s90getInstance9009090h()))), jcast90String(jm90get9019090hT9090cHashMap(l90orderHistoryHashMap, PaymentData9090sget90METHOD())));
         IF jr90exc # NIL THEN RETURN END;
@@ -139,17 +139,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         OrderHistory9090super90setStoreCancelComments9019090hT(this, jcast90String(jm90get9019090hT9090cHashMap(l90orderHistoryHashMap, OrderData9090sget90STORECANCELCOMMENT())));
         IF jr90exc # NIL THEN RETURN END;
-END OrderHistory9090init9029090pOO;
-PROCEDURE OrderHistory9090new9029090pOO*(l90basketInterface: Object; l90orderHistoryHashMap: Object): Object;
+END OrderHistory9090init90b9029090pOO;
+PROCEDURE OrderHistory9090new90b9029090pOO*(l90basketInterface: Object; l90orderHistoryHashMap: Object): Object;
   VAR this: OrderHistory;
 BEGIN
     OrderHistory9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    OrderHistory9090init9029090pOO(this, l90basketInterface, l90orderHistoryHashMap);
+    OrderHistory9090init90b9029090pOO(this, l90basketInterface, l90orderHistoryHashMap);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END OrderHistory9090new9029090pOO;
+END OrderHistory9090new90b9029090pOO;
 PROCEDURE (VAR this: OrderHistoryDesc) m90setUserName9019090pT90rV*(l90value: Object);
 BEGIN
         this.f90userName := l90value;

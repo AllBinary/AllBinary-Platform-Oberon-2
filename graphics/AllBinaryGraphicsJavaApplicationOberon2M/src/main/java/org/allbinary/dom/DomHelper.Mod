@@ -56,13 +56,13 @@ PROCEDURE (VAR this: DomHelperDesc) m90createDocument9009090p90rO*(): Object;
     l90builder: Object;
     l90document: Object;
     l90e: Object;
-    jres90N70662: Object;
-    jexc90N70662: Object;
-    jtbrk90N70662: BOOLEAN;
-    jtcont90N70662: BOOLEAN;
+    jres90N70674: Object;
+    jexc90N70674: Object;
+    jtbrk90N70674: BOOLEAN;
+    jtcont90N70674: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N70662();
+  PROCEDURE jtry90N70674();
   BEGIN
             l90factory := DocumentBuilderFactory9090s90newInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -71,18 +71,18 @@ PROCEDURE (VAR this: DomHelperDesc) m90createDocument9009090p90rO*(): Object;
             l90document := jm90newDocument9009090h9090cDocumentBuilder(l90builder);
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90document; jret := TRUE; RETURN;
-  END jtry90N70662;
+  END jtry90N70674;
 BEGIN
-        jtbrk90N70662 := FALSE; jtcont90N70662 := FALSE;
-        jtry90N70662(); jres90N70662 := jr90takeExc();
-        IF jres90N70662 # NIL THEN
-            jexc90N70662 := jr90excObj(jres90N70662);
+        jtbrk90N70674 := FALSE; jtcont90N70674 := FALSE; jres90N70674 := NIL;
+        jtry90N70674(); jres90N70674 := jr90takeExc();
+        IF jres90N70674 # NIL THEN
+            jexc90N70674 := jr90excObj(jres90N70674);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70662) THEN
-                l90e := jexc90N70662;
+            IF jisa90Exception(jexc90N70674) THEN
+                l90e := jexc90N70674;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N70662);
+                jr90throw(jres90N70674);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -96,13 +96,13 @@ PROCEDURE (VAR this: DomHelperDesc) m90createDocument9019090pO90rO*(l90xmlFile: 
     l90builder: Object;
     l90document: Object;
     l90e: Object;
-    jres90N70882: Object;
-    jexc90N70882: Object;
-    jtbrk90N70882: BOOLEAN;
-    jtcont90N70882: BOOLEAN;
+    jres90N708994: Object;
+    jexc90N708994: Object;
+    jtbrk90N708994: BOOLEAN;
+    jtcont90N708994: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N70882();
+  PROCEDURE jtry90N708994();
   BEGIN
             l90factory := DocumentBuilderFactory9090s90newInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -111,19 +111,19 @@ PROCEDURE (VAR this: DomHelperDesc) m90createDocument9019090pO90rO*(l90xmlFile: 
             l90document := jm90parse9019090hO9090cDocumentBuilder(l90builder, l90xmlFile);
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90document; jret := TRUE; RETURN;
-  END jtry90N70882;
+  END jtry90N708994;
 BEGIN
-        jtbrk90N70882 := FALSE; jtcont90N70882 := FALSE;
-        jtry90N70882(); jres90N70882 := jr90takeExc();
-        IF jres90N70882 # NIL THEN
-            jexc90N70882 := jr90excObj(jres90N70882);
+        jtbrk90N708994 := FALSE; jtcont90N708994 := FALSE; jres90N708994 := NIL;
+        jtry90N708994(); jres90N708994 := jr90takeExc();
+        IF jres90N708994 # NIL THEN
+            jexc90N708994 := jr90excObj(jres90N708994);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70882) THEN
-                l90e := jexc90N70882;
+            IF jisa90Exception(jexc90N708994) THEN
+                l90e := jexc90N708994;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N70882);
+                jr90throw(jres90N708994);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -139,13 +139,13 @@ PROCEDURE (VAR this: DomHelperDesc) m90toString9019090pO90rT*(l90document: Objec
     l90copyTransformerFactory: Object;
     l90copyTransformer: Object;
     l90e: Object;
-    jres90N711499: Object;
-    jexc90N711499: Object;
-    jtbrk90N711499: BOOLEAN;
-    jtcont90N711499: BOOLEAN;
+    jres90N71161: Object;
+    jexc90N71161: Object;
+    jtbrk90N71161: BOOLEAN;
+    jtcont90N71161: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N711499();
+  PROCEDURE jtry90N71161();
   BEGIN
             l90domSource := DOMSource9090new9019090hO(l90document);
             IF jr90exc # NIL THEN RETURN END;
@@ -160,19 +160,19 @@ PROCEDURE (VAR this: DomHelperDesc) m90toString9019090pO90rT*(l90document: Objec
             jm90transform9029090hOO9090cTransformer(l90copyTransformer, l90domSource, l90streamResult);
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cByteArrayOutputStream(l90byteArrayOutputStream); jret := TRUE; RETURN;
-  END jtry90N711499;
+  END jtry90N71161;
 BEGIN
-        jtbrk90N711499 := FALSE; jtcont90N711499 := FALSE;
-        jtry90N711499(); jres90N711499 := jr90takeExc();
-        IF jres90N711499 # NIL THEN
-            jexc90N711499 := jr90excObj(jres90N711499);
+        jtbrk90N71161 := FALSE; jtcont90N71161 := FALSE; jres90N71161 := NIL;
+        jtry90N71161(); jres90N71161 := jr90takeExc();
+        IF jres90N71161 # NIL THEN
+            jexc90N71161 := jr90excObj(jres90N71161);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N711499) THEN
-                l90e := jexc90N711499;
+            IF jisa90Exception(jexc90N71161) THEN
+                l90e := jexc90N71161;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N711499);
+                jr90throw(jres90N71161);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -187,11 +187,11 @@ PROCEDURE (VAR this: DomHelperDesc) m90save9029090pOO90rV*(l90file: Object; l90d
     l90domSource: Object;
     l90streamResult: Object;
     l90e: Object;
-    jres90N71548: Object;
-    jexc90N71548: Object;
-    jtbrk90N71548: BOOLEAN;
-    jtcont90N71548: BOOLEAN;
-  PROCEDURE jtry90N71548();
+    jres90N71560: Object;
+    jexc90N71560: Object;
+    jtbrk90N71560: BOOLEAN;
+    jtcont90N71560: BOOLEAN;
+  PROCEDURE jtry90N71560();
   BEGIN
             l90copyTransformerFactory := TransformerFactory9090s90newInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -205,19 +205,19 @@ PROCEDURE (VAR this: DomHelperDesc) m90save9029090pOO90rV*(l90file: Object; l90d
             IF jr90exc # NIL THEN RETURN END;
             jm90transform9029090hOO9090cTransformer(l90copyTransformer, l90domSource, l90streamResult);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71548;
+  END jtry90N71560;
 BEGIN
-        jtbrk90N71548 := FALSE; jtcont90N71548 := FALSE;
-        jtry90N71548(); jres90N71548 := jr90takeExc();
-        IF jres90N71548 # NIL THEN
-            jexc90N71548 := jr90excObj(jres90N71548);
+        jtbrk90N71560 := FALSE; jtcont90N71560 := FALSE; jres90N71560 := NIL;
+        jtry90N71560(); jres90N71560 := jr90takeExc();
+        IF jres90N71560 # NIL THEN
+            jexc90N71560 := jr90excObj(jres90N71560);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71548) THEN
-                l90e := jexc90N71548;
+            IF jisa90Exception(jexc90N71560) THEN
+                l90e := jexc90N71560;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71548);
+                jr90throw(jres90N71560);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

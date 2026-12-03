@@ -70,7 +70,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m90insert9019090pO90rV*(l90values: Obje
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N759924;
 BEGIN
-        jtbrk90N759924 := FALSE; jtcont90N759924 := FALSE;
+        jtbrk90N759924 := FALSE; jtcont90N759924 := FALSE; jres90N759924 := NIL;
         jtry90N759924(); jres90N759924 := jr90takeExc();
         IF jres90N759924 # NIL THEN
             jexc90N759924 := jr90excObj(jres90N759924);
@@ -114,7 +114,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m90delete9029090pTT90rV*(l90name: Objec
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N76288;
 BEGIN
-        jtbrk90N76288 := FALSE; jtcont90N76288 := FALSE;
+        jtbrk90N76288 := FALSE; jtcont90N76288 := FALSE; jres90N76288 := NIL;
         jtry90N76288(); jres90N76288 := jr90takeExc();
         IF jres90N76288 # NIL THEN
             jexc90N76288 := jr90excObj(jres90N76288);
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m90get9029090pTT90rO*(l90name: Object; 
             jretv := jcast90WorkFlowInterface(jm90getInstance9029090hOO9090cDbWorkFlowFactory(DbWorkFlowFactory9090s90getInstance9009090h(), this.f90abeClientInformation, l90hashMap)); jret := TRUE; RETURN;
   END jtry90N76866;
 BEGIN
-        jtbrk90N76866 := FALSE; jtcont90N76866 := FALSE;
+        jtbrk90N76866 := FALSE; jtcont90N76866 := FALSE; jres90N76866 := NIL;
         jtry90N76866(); jres90N76866 := jr90takeExc();
         IF jres90N76866 # NIL THEN
             jexc90N76866 := jr90excObj(jres90N76866);
@@ -232,7 +232,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m90get9019090pT90rO*(l90storeName: Obje
             jretv := l90workFlowsVector; jret := TRUE; RETURN;
   END jtry90N775998;
 BEGIN
-        jtbrk90N775998 := FALSE; jtcont90N775998 := FALSE;
+        jtbrk90N775998 := FALSE; jtcont90N775998 := FALSE; jres90N775998 := NIL;
         jtry90N775998(); jres90N775998 := jr90takeExc();
         IF jres90N775998 # NIL THEN
             jexc90N775998 := jr90excObj(jres90N775998);
@@ -274,7 +274,7 @@ PROCEDURE (VAR this: WorkFlowEntityDesc) m90update9019090pO90rV*(l90updatedValue
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N78304;
 BEGIN
-        jtbrk90N78304 := FALSE; jtcont90N78304 := FALSE;
+        jtbrk90N78304 := FALSE; jtcont90N78304 := FALSE; jres90N78304 := NIL;
         jtry90N78304(); jres90N78304 := jr90takeExc();
         IF jres90N78304 # NIL THEN
             jexc90N78304 := jr90excObj(jres90N78304);

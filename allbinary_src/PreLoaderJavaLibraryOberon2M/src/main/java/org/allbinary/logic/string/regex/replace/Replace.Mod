@@ -325,7 +325,7 @@ PROCEDURE Replace9090s90main9019090pAT*(l90args: JObjArray);
 BEGIN
     Replace9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75866 := FALSE; jtcont90N75866 := FALSE;
+        jtbrk90N75866 := FALSE; jtcont90N75866 := FALSE; jres90N75866 := NIL;
         jtry90N75866(); jres90N75866 := jr90takeExc();
         IF jres90N75866 # NIL THEN
             jexc90N75866 := jr90excObj(jres90N75866);

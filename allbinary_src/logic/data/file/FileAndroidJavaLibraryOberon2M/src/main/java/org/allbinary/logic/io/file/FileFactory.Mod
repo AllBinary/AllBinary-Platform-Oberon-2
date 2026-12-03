@@ -52,29 +52,29 @@ END FileFactory9090s90getInstance9009090p;
 PROCEDURE (VAR this: FileFactoryDesc) m90isFile9019090pT90rZ*(l90path: Object): BOOLEAN;
   VAR
     l90e: Object;
-    jres90N70121: Object;
-    jexc90N70121: Object;
-    jtbrk90N70121: BOOLEAN;
-    jtcont90N70121: BOOLEAN;
+    jres90N70246: Object;
+    jexc90N70246: Object;
+    jtbrk90N70246: BOOLEAN;
+    jtcont90N70246: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N70121();
+  PROCEDURE jtry90N70246();
   BEGIN
             jm90openFileInput9019090hT9090cContext(this.f90context, l90path);
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N70121;
+  END jtry90N70246;
 BEGIN
-        jtbrk90N70121 := FALSE; jtcont90N70121 := FALSE;
-        jtry90N70121(); jres90N70121 := jr90takeExc();
-        IF jres90N70121 # NIL THEN
-            jexc90N70121 := jr90excObj(jres90N70121);
+        jtbrk90N70246 := FALSE; jtcont90N70246 := FALSE; jres90N70246 := NIL;
+        jtry90N70246(); jres90N70246 := jr90takeExc();
+        IF jres90N70246 # NIL THEN
+            jexc90N70246 := jr90excObj(jres90N70246);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90FileNotFoundException(jexc90N70121) THEN
-                l90e := jexc90N70121;
+            IF jisa90FileNotFoundException(jexc90N70246) THEN
+                l90e := jexc90N70246;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N70121);
+                jr90throw(jres90N70246);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;

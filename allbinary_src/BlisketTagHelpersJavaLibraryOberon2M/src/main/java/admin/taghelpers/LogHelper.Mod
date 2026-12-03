@@ -56,7 +56,7 @@ PROCEDURE (VAR this: LogHelperDesc) m90drop9009090p90rT*(): Object;
             jretv := jm90dropTable9009090h9090cLogTableEntity(jm90getLogTableEntityInstance9009090h9090cLogTableEntityFactory(LogTableEntityFactory9090s90getInstance9009090h())); jret := TRUE; RETURN;
   END jtry90N72521;
 BEGIN
-        jtbrk90N72521 := FALSE; jtcont90N72521 := FALSE;
+        jtbrk90N72521 := FALSE; jtcont90N72521 := FALSE; jres90N72521 := NIL;
         jtry90N72521(); jres90N72521 := jr90takeExc();
         IF jres90N72521 # NIL THEN
             jexc90N72521 := jr90excObj(jres90N72521);
@@ -95,7 +95,7 @@ PROCEDURE (VAR this: LogHelperDesc) m90create9009090p90rT*(): Object;
             jretv := jm90createTable9009090h9090cLogTableEntity(jm90getLogTableEntityInstance9009090h9090cLogTableEntityFactory(LogTableEntityFactory9090s90getInstance9009090h())); jret := TRUE; RETURN;
   END jtry90N728099;
 BEGIN
-        jtbrk90N728099 := FALSE; jtcont90N728099 := FALSE;
+        jtbrk90N728099 := FALSE; jtcont90N728099 := FALSE; jres90N728099 := NIL;
         jtry90N728099(); jres90N728099 := jr90takeExc();
         IF jres90N728099 # NIL THEN
             jexc90N728099 := jr90excObj(jres90N728099);
@@ -148,7 +148,7 @@ PROCEDURE (VAR this: LogHelperDesc) m90restore9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N73082;
 BEGIN
-        jtbrk90N73082 := FALSE; jtcont90N73082 := FALSE;
+        jtbrk90N73082 := FALSE; jtcont90N73082 := FALSE; jres90N73082 := NIL;
         jtry90N73082(); jres90N73082 := jr90takeExc();
         IF jres90N73082 # NIL THEN
             jexc90N73082 := jr90excObj(jres90N73082);
@@ -198,7 +198,7 @@ PROCEDURE (VAR this: LogHelperDesc) m90backup9009090p90rT*(): Object;
             jretv := l90result; jret := TRUE; RETURN;
   END jtry90N73610;
 BEGIN
-        jtbrk90N73610 := FALSE; jtcont90N73610 := FALSE;
+        jtbrk90N73610 := FALSE; jtcont90N73610 := FALSE; jres90N73610 := NIL;
         jtry90N73610(); jres90N73610 := jr90takeExc();
         IF jres90N73610 # NIL THEN
             jexc90N73610 := jr90excObj(jres90N73610);

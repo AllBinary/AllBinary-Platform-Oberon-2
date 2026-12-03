@@ -133,7 +133,7 @@ PROCEDURE (VAR this: InitInfoEntityDesc) m90get9009090p90rZ*(): BOOLEAN;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N74786;
 BEGIN
-        jtbrk90N74786 := FALSE; jtcont90N74786 := FALSE;
+        jtbrk90N74786 := FALSE; jtcont90N74786 := FALSE; jres90N74786 := NIL;
         jtry90N74786(); jres90N74786 := jr90takeExc();
         IF jres90N74786 # NIL THEN
             jexc90N74786 := jr90excObj(jres90N74786);
@@ -187,7 +187,7 @@ PROCEDURE (VAR this: InitInfoEntityDesc) m90is9009090p90rZ*(): BOOLEAN;
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N75342;
 BEGIN
-        jtbrk90N75342 := FALSE; jtcont90N75342 := FALSE;
+        jtbrk90N75342 := FALSE; jtcont90N75342 := FALSE; jres90N75342 := NIL;
         jtry90N75342(); jres90N75342 := jr90takeExc();
         IF jres90N75342 # NIL THEN
             jexc90N75342 := jr90excObj(jres90N75342);
@@ -238,7 +238,7 @@ PROCEDURE (VAR this: InitInfoEntityDesc) m90add9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N759942;
 BEGIN
-        jtbrk90N759942 := FALSE; jtcont90N759942 := FALSE;
+        jtbrk90N759942 := FALSE; jtcont90N759942 := FALSE; jres90N759942 := NIL;
         jtry90N759942(); jres90N759942 := jr90takeExc();
         IF jres90N759942 # NIL THEN
             jexc90N759942 := jr90excObj(jres90N759942);

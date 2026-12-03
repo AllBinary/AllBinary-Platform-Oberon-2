@@ -64,7 +64,7 @@ PROCEDURE (VAR this: SaveHighScoreRunnableDesc) m90run9009090p90rV*();
 BEGIN
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N838990 := FALSE; jtcont90N838990 := FALSE;
+        jtbrk90N838990 := FALSE; jtcont90N838990 := FALSE; jres90N838990 := NIL;
         jtry90N838990(); jres90N838990 := jr90takeExc();
         IF jres90N838990 # NIL THEN
             jexc90N838990 := jr90excObj(jres90N838990);

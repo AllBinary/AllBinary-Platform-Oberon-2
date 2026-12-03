@@ -52,7 +52,7 @@ PROCEDURE (VAR this: QuoteRequestHelperFactoryDesc) m90getInstance9029090pOO90rO
             jretv := QuoteRequestHelper9090new9029090hOO(l90hashMap, l90pageContext); jret := TRUE; RETURN;
   END jtry90N700699;
 BEGIN
-        jtbrk90N700699 := FALSE; jtcont90N700699 := FALSE;
+        jtbrk90N700699 := FALSE; jtcont90N700699 := FALSE; jres90N700699 := NIL;
         jtry90N700699(); jres90N700699 := jr90takeExc();
         IF jres90N700699 # NIL THEN
             jexc90N700699 := jr90excObj(jres90N700699);

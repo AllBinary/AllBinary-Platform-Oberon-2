@@ -207,7 +207,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CanvasDom9090new9019090pO;
-PROCEDURE CanvasDom9090init9019090pO*(this: CanvasDom; l90canvasJPanel: Object);
+PROCEDURE CanvasDom9090init90b9019090pO*(this: CanvasDom; l90canvasJPanel: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -223,17 +223,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90angle := jm90getAngle9009090h9090cCanvasJPanel(l90canvasJPanel);
         IF jr90exc # NIL THEN RETURN END;
-END CanvasDom9090init9019090pO;
-PROCEDURE CanvasDom9090new9019090pO*(l90canvasJPanel: Object): Object;
+END CanvasDom9090init90b9019090pO;
+PROCEDURE CanvasDom9090new90b9019090pO*(l90canvasJPanel: Object): Object;
   VAR this: CanvasDom;
 BEGIN
     CanvasDom9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    CanvasDom9090init9019090pO(this, l90canvasJPanel);
+    CanvasDom9090init90b9019090pO(this, l90canvasJPanel);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END CanvasDom9090new9019090pO;
+END CanvasDom9090new90b9019090pO;
 PROCEDURE (VAR this: CanvasDomDesc) m90getAngle9009090p90rD*(): LONGREAL;
 BEGIN
         RETURN this.f90angle;

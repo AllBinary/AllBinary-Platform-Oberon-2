@@ -158,7 +158,7 @@ PROCEDURE XmlDocumentHelper9090s90toString9019090pO*(l90document: Object): Objec
 BEGIN
     XmlDocumentHelper9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N716992 := FALSE; jtcont90N716992 := FALSE;
+        jtbrk90N716992 := FALSE; jtcont90N716992 := FALSE; jres90N716992 := NIL;
         jtry90N716992(); jres90N716992 := jr90takeExc();
         IF jres90N716992 # NIL THEN
             jexc90N716992 := jr90excObj(jres90N716992);

@@ -64,7 +64,7 @@ PROCEDURE (VAR this: PlayerQueueDesc) m90add9019090pO90rV*(l90sound: Object);
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N67863;
 BEGIN
-        jtbrk90N67863 := FALSE; jtcont90N67863 := FALSE;
+        jtbrk90N67863 := FALSE; jtcont90N67863 := FALSE; jres90N67863 := NIL;
         jtry90N67863(); jres90N67863 := jr90takeExc();
         IF jres90N67863 # NIL THEN
             jexc90N67863 := jr90excObj(jres90N67863);
@@ -117,7 +117,7 @@ PROCEDURE (VAR this: PlayerQueueDesc) m90process9009090p90rZ*(): BOOLEAN;
 BEGIN
         l90sound := NoSound9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN FALSE END;
-        jtbrk90N68141 := FALSE; jtcont90N68141 := FALSE;
+        jtbrk90N68141 := FALSE; jtcont90N68141 := FALSE; jres90N68141 := NIL;
         jtry90N68141(); jres90N68141 := jr90takeExc();
         IF jres90N68141 # NIL THEN
             jexc90N68141 := jr90excObj(jres90N68141);

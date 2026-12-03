@@ -108,7 +108,7 @@ PROCEDURE (VAR this: AbTransformerDesc) m90translate9019090pT90rT*(l90xmlDocumen
             jretv := jm90process9019090hT9090cTransformInfoObjectConfigGenerator(l90transformInfoObjectConfigGeneratorInterface, l90result); jret := TRUE; RETURN;
   END jtry90N71573;
 BEGIN
-        jtbrk90N71573 := FALSE; jtcont90N71573 := FALSE;
+        jtbrk90N71573 := FALSE; jtcont90N71573 := FALSE; jres90N71573 := NIL;
         jtry90N71573(); jres90N71573 := jr90takeExc();
         IF jres90N71573 # NIL THEN
             jexc90N71573 := jr90excObj(jres90N71573);

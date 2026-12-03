@@ -71,7 +71,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RequestParams9090new9019090pO;
-PROCEDURE RequestParams9090init9019090pO*(this: RequestParams; l90pageContext: Object);
+PROCEDURE RequestParams9090init90b9019090pO*(this: RequestParams; l90pageContext: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -81,17 +81,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Request Params Size: "), jr90strI(jm90size9009090h9090cSet(jm90keySet9009090h9090cMap(RequestParams9090u90getMap9009090h(this))))), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-END RequestParams9090init9019090pO;
-PROCEDURE RequestParams9090new9019090pO*(l90pageContext: Object): Object;
+END RequestParams9090init90b9019090pO;
+PROCEDURE RequestParams9090new90b9019090pO*(l90pageContext: Object): Object;
   VAR this: RequestParams;
 BEGIN
     RequestParams9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    RequestParams9090init9019090pO(this, l90pageContext);
+    RequestParams9090init90b9019090pO(this, l90pageContext);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END RequestParams9090new9019090pO;
+END RequestParams9090new90b9019090pO;
 PROCEDURE (VAR this: RequestParamsDesc) m90setMap9019090pO90rV*(l90map: Object);
 BEGIN
         this.f90map := l90map;
@@ -157,7 +157,7 @@ PROCEDURE (VAR this: RequestParamsDesc) m90toXmlNode9019090pO90rO*(l90document: 
             jretv := l90node; jret := TRUE; RETURN;
   END jtry90N71783;
 BEGIN
-        jtbrk90N71783 := FALSE; jtcont90N71783 := FALSE;
+        jtbrk90N71783 := FALSE; jtcont90N71783 := FALSE; jres90N71783 := NIL;
         jtry90N71783(); jres90N71783 := jr90takeExc();
         IF jres90N71783 # NIL THEN
             jexc90N71783 := jr90excObj(jres90N71783);

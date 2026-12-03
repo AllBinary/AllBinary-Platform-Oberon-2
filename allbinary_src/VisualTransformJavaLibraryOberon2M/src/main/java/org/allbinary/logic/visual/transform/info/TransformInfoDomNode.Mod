@@ -139,7 +139,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TransformInfoDomNode9090new9019090pO;
-PROCEDURE TransformInfoDomNode9090init9019090pO*(this: TransformInfoDomNode; l90transformInfoInterface: Object);
+PROCEDURE TransformInfoDomNode9090init90b9019090pO*(this: TransformInfoDomNode; l90transformInfoInterface: Object);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -148,17 +148,17 @@ BEGIN
         this.f90transformInfoInterface := l90transformInfoInterface;
         this.f90mappedName := jm90getName9009090h9090cTransformInfoInterface(l90transformInfoInterface);
         IF jr90exc # NIL THEN RETURN END;
-END TransformInfoDomNode9090init9019090pO;
-PROCEDURE TransformInfoDomNode9090new9019090pO*(l90transformInfoInterface: Object): Object;
+END TransformInfoDomNode9090init90b9019090pO;
+PROCEDURE TransformInfoDomNode9090new90b9019090pO*(l90transformInfoInterface: Object): Object;
   VAR this: TransformInfoDomNode;
 BEGIN
     TransformInfoDomNode9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TransformInfoDomNode9090init9019090pO(this, l90transformInfoInterface);
+    TransformInfoDomNode9090init90b9019090pO(this, l90transformInfoInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
-END TransformInfoDomNode9090new9019090pO;
+END TransformInfoDomNode9090new90b9019090pO;
 PROCEDURE TransformInfoDomNode9090init9029090pOT*(this: TransformInfoDomNode; l90transformInfoInterface: Object; l90mappedName: Object);
 BEGIN
     Object9090init9009090h(this);

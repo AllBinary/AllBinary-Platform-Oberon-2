@@ -83,7 +83,7 @@ PROCEDURE (VAR this: UserNameOrderHistoryViewDesc) m90view9009090p90rT*(): Objec
             jretv := UserNameOrderHistoryView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N78533;
 BEGIN
-        jtbrk90N78533 := FALSE; jtcont90N78533 := FALSE;
+        jtbrk90N78533 := FALSE; jtcont90N78533 := FALSE; jres90N78533 := NIL;
         jtry90N78533(); jres90N78533 := jr90takeExc();
         IF jres90N78533 # NIL THEN
             jexc90N78533 := jr90excObj(jres90N78533);
@@ -167,7 +167,7 @@ PROCEDURE (VAR this: UserNameOrderHistoryViewDesc) m90toXmlNode9019090pO90rO*(l9
             jretv := l90node; jret := TRUE; RETURN;
   END jtry90N78780;
 BEGIN
-        jtbrk90N78780 := FALSE; jtcont90N78780 := FALSE;
+        jtbrk90N78780 := FALSE; jtcont90N78780 := FALSE; jres90N78780 := NIL;
         jtry90N78780(); jres90N78780 := jr90takeExc();
         IF jres90N78780 # NIL THEN
             jexc90N78780 := jr90excObj(jres90N78780);

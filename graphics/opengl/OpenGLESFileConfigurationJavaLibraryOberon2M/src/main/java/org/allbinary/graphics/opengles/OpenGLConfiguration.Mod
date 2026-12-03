@@ -64,11 +64,11 @@ END OpenGLConfiguration9090s90getInstance9009090p;
 PROCEDURE OpenGLConfiguration9090init9009090p*(this: OpenGLConfiguration);
   VAR
     l90e: Object;
-    jres90N73316: Object;
-    jexc90N73316: Object;
-    jtbrk90N73316: BOOLEAN;
-    jtcont90N73316: BOOLEAN;
-  PROCEDURE jtry90N73316();
+    jres90N73340: Object;
+    jexc90N73340: Object;
+    jtbrk90N73340: BOOLEAN;
+    jtcont90N73340: BOOLEAN;
+  PROCEDURE jtry90N73340();
   BEGIN
             IF jm90isFile9019090hT9090cFileFactory(FileFactory9090s90getInstance9009090h(), this.f90FILE) THEN
                 OpenGLConfiguration9090u90read9009090h(this);
@@ -78,23 +78,23 @@ PROCEDURE OpenGLConfiguration9090init9009090p*(this: OpenGLConfiguration);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73316;
+  END jtry90N73340;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     OpenGLConfiguration9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73316 := FALSE; jtcont90N73316 := FALSE;
-        jtry90N73316(); jres90N73316 := jr90takeExc();
-        IF jres90N73316 # NIL THEN
-            jexc90N73316 := jr90excObj(jres90N73316);
+        jtbrk90N73340 := FALSE; jtcont90N73340 := FALSE; jres90N73340 := NIL;
+        jtry90N73340(); jres90N73340 := jr90takeExc();
+        IF jres90N73340 # NIL THEN
+            jexc90N73340 := jr90excObj(jres90N73340);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73316) THEN
-                l90e := jexc90N73316;
+            IF jisa90Exception(jexc90N73340) THEN
+                l90e := jexc90N73340;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73316);
+                jr90throw(jres90N73340);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -211,11 +211,11 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m90write9009090p90rV*();
     l90fileOutputStream: Object;
     l90dataOutputStream: Object;
     l90e: Object;
-    jres90N75534: Object;
-    jexc90N75534: Object;
-    jtbrk90N75534: BOOLEAN;
-    jtcont90N75534: BOOLEAN;
-  PROCEDURE jtry90N75534();
+    jres90N75558: Object;
+    jexc90N75558: Object;
+    jtbrk90N75558: BOOLEAN;
+    jtcont90N75558: BOOLEAN;
+  PROCEDURE jtry90N75558();
   BEGIN
             PreLogUtil9090s90put9039090hTOT(jr90concat(jr90str("Write Configuration: "), OpenGLConfiguration9090u90toString9009090h(this.jself)), this.jself, jr90str("write"));
             IF jr90exc # NIL THEN RETURN END;
@@ -244,23 +244,23 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m90write9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90flush9009090h9090cAbDataOutputStream(l90dataOutputStream);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75534;
+  END jtry90N75558;
 BEGIN
         l90closeable := NullCloseable9090sget90NULL90CLOSEABLE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75534 := FALSE; jtcont90N75534 := FALSE;
-        jtry90N75534(); jres90N75534 := jr90takeExc();
-        IF jres90N75534 # NIL THEN
-            jexc90N75534 := jr90excObj(jres90N75534);
+        jtbrk90N75558 := FALSE; jtcont90N75558 := FALSE; jres90N75558 := NIL;
+        jtry90N75558(); jres90N75558 := jr90takeExc();
+        IF jres90N75558 # NIL THEN
+            jexc90N75558 := jr90excObj(jres90N75558);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N75534) THEN
-                l90e := jexc90N75534;
+            IF jisa90Exception(jexc90N75558) THEN
+                l90e := jexc90N75558;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90closeable);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N75534);
+                jr90throw(jres90N75558);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

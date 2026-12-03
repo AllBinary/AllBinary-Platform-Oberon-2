@@ -90,7 +90,7 @@ PROCEDURE (VAR this: PlatformFormInputMappingFactoryDesc) m90getOrCreate9009090p
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N699040;
 BEGIN
-        jtbrk90N699040 := FALSE; jtcont90N699040 := FALSE;
+        jtbrk90N699040 := FALSE; jtcont90N699040 := FALSE; jres90N699040 := NIL;
         jtry90N699040(); jres90N699040 := jr90takeExc();
         IF jres90N699040 # NIL THEN
             jexc90N699040 := jr90excObj(jres90N699040);

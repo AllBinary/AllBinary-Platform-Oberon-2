@@ -66,7 +66,7 @@ PROCEDURE (VAR this: EditValidationUserViewDesc) m90isValid9009090p90rO*(): Obje
             jretv := jm90isValid9009090h9090cUserInterface(this.f90user); jret := TRUE; RETURN;
   END jtry90N73184;
 BEGIN
-        jtbrk90N73184 := FALSE; jtcont90N73184 := FALSE;
+        jtbrk90N73184 := FALSE; jtcont90N73184 := FALSE; jres90N73184 := NIL;
         jtry90N73184(); jres90N73184 := jr90takeExc();
         IF jres90N73184 # NIL THEN
             jexc90N73184 := jr90excObj(jres90N73184);
@@ -137,7 +137,7 @@ PROCEDURE (VAR this: EditValidationUserViewDesc) m90validationInfo9009090p90rT*(
             jretv := jm90toString9009090h9090cStringMaker(l90stringBuffer); jret := TRUE; RETURN;
   END jtry90N736199;
 BEGIN
-        jtbrk90N736199 := FALSE; jtcont90N736199 := FALSE;
+        jtbrk90N736199 := FALSE; jtcont90N736199 := FALSE; jres90N736199 := NIL;
         jtry90N736199(); jres90N736199 := jr90takeExc();
         IF jres90N736199 # NIL THEN
             jexc90N736199 := jr90excObj(jres90N736199);

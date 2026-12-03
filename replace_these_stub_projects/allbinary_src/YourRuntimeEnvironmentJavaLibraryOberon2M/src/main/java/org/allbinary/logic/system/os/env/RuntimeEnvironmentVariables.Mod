@@ -72,13 +72,13 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90get9009090p90rO*(): Obj
     l90key: Object;
     l90value: Object;
     l90e: Object;
-    jres90N70048: Object;
-    jexc90N70048: Object;
-    jtbrk90N70048: BOOLEAN;
-    jtcont90N70048: BOOLEAN;
+    jres90N703997: Object;
+    jexc90N703997: Object;
+    jtbrk90N703997: BOOLEAN;
+    jtcont90N703997: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N70048();
+  PROCEDURE jtry90N703997();
   BEGIN
             
             l90environmentVariables := Properties9090new9009090h();
@@ -126,15 +126,15 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90get9009090p90rO*(): Obj
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90environmentVariables; jret := TRUE; RETURN;
-  END jtry90N70048;
+  END jtry90N703997;
 BEGIN
-        jtbrk90N70048 := FALSE; jtcont90N70048 := FALSE;
-        jtry90N70048(); jres90N70048 := jr90takeExc();
-        IF jres90N70048 # NIL THEN
-            jexc90N70048 := jr90excObj(jres90N70048);
+        jtbrk90N703997 := FALSE; jtcont90N703997 := FALSE; jres90N703997 := NIL;
+        jtry90N703997(); jres90N703997 := jr90takeExc();
+        IF jres90N703997 # NIL THEN
+            jexc90N703997 := jr90excObj(jres90N703997);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70048) THEN
-                l90e := jexc90N70048;
+            IF jisa90Exception(jexc90N703997) THEN
+                l90e := jexc90N703997;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("get()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -142,7 +142,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N70048);
+                jr90throw(jres90N703997);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -153,24 +153,24 @@ END m90get9009090p90rO;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90getTempDir9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N71307: Object;
-    jexc90N71307: Object;
-    jtbrk90N71307: BOOLEAN;
-    jtcont90N71307: BOOLEAN;
+    jres90N71656: Object;
+    jexc90N71656: Object;
+    jtbrk90N71656: BOOLEAN;
+    jtcont90N71656: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N71307();
+  PROCEDURE jtry90N71656();
   BEGIN
             jretv := System9090s90getProperty9019090hT(jr90str("java.io.tmpdir")); jret := TRUE; RETURN;
-  END jtry90N71307;
+  END jtry90N71656;
 BEGIN
-        jtbrk90N71307 := FALSE; jtcont90N71307 := FALSE;
-        jtry90N71307(); jres90N71307 := jr90takeExc();
-        IF jres90N71307 # NIL THEN
-            jexc90N71307 := jr90excObj(jres90N71307);
+        jtbrk90N71656 := FALSE; jtcont90N71656 := FALSE; jres90N71656 := NIL;
+        jtry90N71656(); jres90N71656 := jr90takeExc();
+        IF jres90N71656 # NIL THEN
+            jexc90N71656 := jr90excObj(jres90N71656);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N71307) THEN
-                l90e := jexc90N71307;
+            IF jisa90Exception(jexc90N71656) THEN
+                l90e := jexc90N71656;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getTempDir()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -178,7 +178,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N71307);
+                jr90throw(jres90N71656);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -189,24 +189,24 @@ END m90getTempDir9009090p90rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90getLibraryPath9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N71544: Object;
-    jexc90N71544: Object;
-    jtbrk90N71544: BOOLEAN;
-    jtcont90N71544: BOOLEAN;
+    jres90N718993: Object;
+    jexc90N718993: Object;
+    jtbrk90N718993: BOOLEAN;
+    jtcont90N718993: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N71544();
+  PROCEDURE jtry90N718993();
   BEGIN
             jretv := System9090s90getProperty9019090hT(jr90str("java.library.path")); jret := TRUE; RETURN;
-  END jtry90N71544;
+  END jtry90N718993;
 BEGIN
-        jtbrk90N71544 := FALSE; jtcont90N71544 := FALSE;
-        jtry90N71544(); jres90N71544 := jr90takeExc();
-        IF jres90N71544 # NIL THEN
-            jexc90N71544 := jr90excObj(jres90N71544);
+        jtbrk90N718993 := FALSE; jtcont90N718993 := FALSE; jres90N718993 := NIL;
+        jtry90N718993(); jres90N718993 := jr90takeExc();
+        IF jres90N718993 # NIL THEN
+            jexc90N718993 := jr90excObj(jres90N718993);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N71544) THEN
-                l90e := jexc90N71544;
+            IF jisa90Exception(jexc90N718993) THEN
+                l90e := jexc90N718993;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getLibraryPath()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -214,7 +214,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N71544);
+                jr90throw(jres90N718993);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -225,24 +225,24 @@ END m90getLibraryPath9009090p90rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90getClassPath9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N71781: Object;
-    jexc90N71781: Object;
-    jtbrk90N71781: BOOLEAN;
-    jtcont90N71781: BOOLEAN;
+    jres90N72130: Object;
+    jexc90N72130: Object;
+    jtbrk90N72130: BOOLEAN;
+    jtcont90N72130: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N71781();
+  PROCEDURE jtry90N72130();
   BEGIN
             jretv := System9090s90getProperty9019090hT(jr90str("java.class.path")); jret := TRUE; RETURN;
-  END jtry90N71781;
+  END jtry90N72130;
 BEGIN
-        jtbrk90N71781 := FALSE; jtcont90N71781 := FALSE;
-        jtry90N71781(); jres90N71781 := jr90takeExc();
-        IF jres90N71781 # NIL THEN
-            jexc90N71781 := jr90excObj(jres90N71781);
+        jtbrk90N72130 := FALSE; jtcont90N72130 := FALSE; jres90N72130 := NIL;
+        jtry90N72130(); jres90N72130 := jr90takeExc();
+        IF jres90N72130 # NIL THEN
+            jexc90N72130 := jr90excObj(jres90N72130);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N71781) THEN
-                l90e := jexc90N71781;
+            IF jisa90Exception(jexc90N72130) THEN
+                l90e := jexc90N72130;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getClassPath()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -250,7 +250,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N71781);
+                jr90throw(jres90N72130);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -262,32 +262,32 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90updateLibraryPath901909
   VAR
     l90existingPath: Object;
     l90e: Object;
-    jres90N72018: Object;
-    jexc90N72018: Object;
-    jtbrk90N72018: BOOLEAN;
-    jtcont90N72018: BOOLEAN;
-  PROCEDURE jtry90N72018();
+    jres90N72367: Object;
+    jexc90N72367: Object;
+    jtbrk90N72367: BOOLEAN;
+    jtcont90N72367: BOOLEAN;
+  PROCEDURE jtry90N72367();
   BEGIN
             l90existingPath := RuntimeEnvironmentVariables9090u90getLibraryPath9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
             System9090s90setProperty9029090hTT(jr90str("java.library.path"), jr90concat(jr90concat(l90libPath, jr90str(":")), l90existingPath));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72018;
+  END jtry90N72367;
 BEGIN
-        jtbrk90N72018 := FALSE; jtcont90N72018 := FALSE;
-        jtry90N72018(); jres90N72018 := jr90takeExc();
-        IF jres90N72018 # NIL THEN
-            jexc90N72018 := jr90excObj(jres90N72018);
+        jtbrk90N72367 := FALSE; jtcont90N72367 := FALSE; jres90N72367 := NIL;
+        jtry90N72367(); jres90N72367 := jr90takeExc();
+        IF jres90N72367 # NIL THEN
+            jexc90N72367 := jr90excObj(jres90N72367);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N72018) THEN
-                l90e := jexc90N72018;
+            IF jisa90Exception(jexc90N72367) THEN
+                l90e := jexc90N72367;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("updateLibraryPath()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N72018);
+                jr90throw(jres90N72367);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -296,24 +296,24 @@ END m90updateLibraryPath9019090pT90rV;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90getUserHome9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N72336: Object;
-    jexc90N72336: Object;
-    jtbrk90N72336: BOOLEAN;
-    jtcont90N72336: BOOLEAN;
+    jres90N72685: Object;
+    jexc90N72685: Object;
+    jtbrk90N72685: BOOLEAN;
+    jtcont90N72685: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72336();
+  PROCEDURE jtry90N72685();
   BEGIN
             jretv := System9090s90getProperty9019090hT(jr90str("user.home")); jret := TRUE; RETURN;
-  END jtry90N72336;
+  END jtry90N72685;
 BEGIN
-        jtbrk90N72336 := FALSE; jtcont90N72336 := FALSE;
-        jtry90N72336(); jres90N72336 := jr90takeExc();
-        IF jres90N72336 # NIL THEN
-            jexc90N72336 := jr90excObj(jres90N72336);
+        jtbrk90N72685 := FALSE; jtcont90N72685 := FALSE; jres90N72685 := NIL;
+        jtry90N72685(); jres90N72685 := jr90takeExc();
+        IF jres90N72685 # NIL THEN
+            jexc90N72685 := jr90excObj(jres90N72685);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72336) THEN
-                l90e := jexc90N72336;
+            IF jisa90Exception(jexc90N72685) THEN
+                l90e := jexc90N72685;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getUserHome()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -321,7 +321,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N72336);
+                jr90throw(jres90N72685);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -332,24 +332,24 @@ END m90getUserHome9009090p90rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90getUserDir9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N72573: Object;
-    jexc90N72573: Object;
-    jtbrk90N72573: BOOLEAN;
-    jtcont90N72573: BOOLEAN;
+    jres90N729922: Object;
+    jexc90N729922: Object;
+    jtbrk90N729922: BOOLEAN;
+    jtcont90N729922: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72573();
+  PROCEDURE jtry90N729922();
   BEGIN
             jretv := System9090s90getProperty9019090hT(jr90str("user.dir")); jret := TRUE; RETURN;
-  END jtry90N72573;
+  END jtry90N729922;
 BEGIN
-        jtbrk90N72573 := FALSE; jtcont90N72573 := FALSE;
-        jtry90N72573(); jres90N72573 := jr90takeExc();
-        IF jres90N72573 # NIL THEN
-            jexc90N72573 := jr90excObj(jres90N72573);
+        jtbrk90N729922 := FALSE; jtcont90N729922 := FALSE; jres90N729922 := NIL;
+        jtry90N729922(); jres90N729922 := jr90takeExc();
+        IF jres90N729922 # NIL THEN
+            jexc90N729922 := jr90excObj(jres90N729922);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72573) THEN
-                l90e := jexc90N72573;
+            IF jisa90Exception(jexc90N729922) THEN
+                l90e := jexc90N729922;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("getUserDir()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -357,7 +357,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N72573);
+                jr90throw(jres90N729922);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -368,28 +368,28 @@ END m90getUserDir9009090p90rT;
 PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90set9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N72810: Object;
-    jexc90N72810: Object;
-    jtbrk90N72810: BOOLEAN;
-    jtcont90N72810: BOOLEAN;
-  PROCEDURE jtry90N72810();
+    jres90N731599: Object;
+    jexc90N731599: Object;
+    jtbrk90N731599: BOOLEAN;
+    jtcont90N731599: BOOLEAN;
+  PROCEDURE jtry90N731599();
   BEGIN
-  END jtry90N72810;
+  END jtry90N731599;
 BEGIN
-        jtbrk90N72810 := FALSE; jtcont90N72810 := FALSE;
-        jtry90N72810(); jres90N72810 := jr90takeExc();
-        IF jres90N72810 # NIL THEN
-            jexc90N72810 := jr90excObj(jres90N72810);
+        jtbrk90N731599 := FALSE; jtcont90N731599 := FALSE; jres90N731599 := NIL;
+        jtry90N731599(); jres90N731599 := jr90takeExc();
+        IF jres90N731599 # NIL THEN
+            jexc90N731599 := jr90excObj(jres90N731599);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N72810) THEN
-                l90e := jexc90N72810;
+            IF jisa90Exception(jexc90N731599) THEN
+                l90e := jexc90N731599;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("get()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N72810);
+                jr90throw(jres90N731599);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -403,11 +403,11 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90setVariable9029090pTT90
     l90osName: Object;
     l90windowsCommand: Object;
     l90e: Object;
-    jres90N73005: Object;
-    jexc90N73005: Object;
-    jtbrk90N73005: BOOLEAN;
-    jtcont90N73005: BOOLEAN;
-  PROCEDURE jtry90N73005();
+    jres90N73354: Object;
+    jexc90N73354: Object;
+    jtbrk90N73354: BOOLEAN;
+    jtcont90N73354: BOOLEAN;
+  PROCEDURE jtry90N73354();
   BEGIN
             
             l90operatingSystemInterface := jm90getOperatingSystemInstance9009090h9090cOperatingSystemFactory(OperatingSystemFactory9090s90getInstance9009090h());
@@ -432,22 +432,22 @@ PROCEDURE (VAR this: RuntimeEnvironmentVariablesDesc) m90setVariable9029090pTT90
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73005;
+  END jtry90N73354;
 BEGIN
-        jtbrk90N73005 := FALSE; jtcont90N73005 := FALSE;
-        jtry90N73005(); jres90N73005 := jr90takeExc();
-        IF jres90N73005 # NIL THEN
-            jexc90N73005 := jr90excObj(jres90N73005);
+        jtbrk90N73354 := FALSE; jtcont90N73354 := FALSE; jres90N73354 := NIL;
+        jtry90N73354(); jres90N73354 := jr90takeExc();
+        IF jres90N73354 # NIL THEN
+            jexc90N73354 := jr90excObj(jres90N73354);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73005) THEN
-                l90e := jexc90N73005;
+            IF jisa90Exception(jexc90N73354) THEN
+                l90e := jexc90N73354;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90OSERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("setVariable()"), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73005);
+                jr90throw(jres90N73354);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

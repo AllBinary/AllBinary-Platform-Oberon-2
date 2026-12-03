@@ -174,7 +174,7 @@ BEGIN
         l90logUtil := LogUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
         IF jm90isFeature9019090hO9090cFeatures(Features9090s90getInstance9009090h(), jgetf90SOUND9090cGameFeatureFactory(GameFeatureFactory9090s90getInstance9009090h())) THEN
-            jtbrk90N78310 := FALSE; jtcont90N78310 := FALSE;
+            jtbrk90N78310 := FALSE; jtcont90N78310 := FALSE; jres90N78310 := NIL;
             jtry90N78310(); jres90N78310 := jr90takeExc();
             IF jres90N78310 # NIL THEN
                 jexc90N78310 := jr90excObj(jres90N78310);

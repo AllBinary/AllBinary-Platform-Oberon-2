@@ -147,7 +147,7 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m90destroyApp9019090pZ90rV*(l90uncondi
 BEGIN
         l90METHOD90NAME := jr90str("AllBinaryMidlet::destroyApp");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N899638 := FALSE; jtcont90N899638 := FALSE;
+        jtbrk90N899638 := FALSE; jtcont90N899638 := FALSE; jres90N899638 := NIL;
         jtry90N899638(); jres90N899638 := jr90takeExc();
         IF jres90N899638 # NIL THEN
             jexc90N899638 := jr90excObj(jres90N899638);

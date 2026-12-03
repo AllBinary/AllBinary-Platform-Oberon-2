@@ -87,7 +87,7 @@ PROCEDURE (VAR this: NewPasswordEmailDesc) m90notifyStoreAdmin9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N711799;
 BEGIN
-        jtbrk90N711799 := FALSE; jtcont90N711799 := FALSE;
+        jtbrk90N711799 := FALSE; jtcont90N711799 := FALSE; jres90N711799 := NIL;
         jtry90N711799(); jres90N711799 := jr90takeExc();
         IF jres90N711799 # NIL THEN
             jexc90N711799 := jr90excObj(jres90N711799);
@@ -139,7 +139,7 @@ PROCEDURE (VAR this: NewPasswordEmailDesc) m90notifyUser9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N71840;
 BEGIN
-        jtbrk90N71840 := FALSE; jtcont90N71840 := FALSE;
+        jtbrk90N71840 := FALSE; jtcont90N71840 := FALSE; jres90N71840 := NIL;
         jtry90N71840(); jres90N71840 := jr90takeExc();
         IF jres90N71840 # NIL THEN
             jexc90N71840 := jr90excObj(jres90N71840);

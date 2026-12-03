@@ -61,7 +61,7 @@ PROCEDURE (VAR this: AffiliateSalesEntityDesc) m90delete9019090pT90rV*(l90value:
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N72581;
 BEGIN
-        jtbrk90N72581 := FALSE; jtcont90N72581 := FALSE;
+        jtbrk90N72581 := FALSE; jtcont90N72581 := FALSE; jres90N72581 := NIL;
         jtry90N72581(); jres90N72581 := jr90takeExc();
         IF jres90N72581 # NIL THEN
             jexc90N72581 := jr90excObj(jres90N72581);

@@ -69,7 +69,7 @@ PROCEDURE (VAR this: TransformInfoRequestHelperDesc) m90update9009090p90rT*(): O
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N71271;
 BEGIN
-        jtbrk90N71271 := FALSE; jtcont90N71271 := FALSE;
+        jtbrk90N71271 := FALSE; jtcont90N71271 := FALSE; jres90N71271 := NIL;
         jtry90N71271(); jres90N71271 := jr90takeExc();
         IF jres90N71271 # NIL THEN
             jexc90N71271 := jr90excObj(jres90N71271);
@@ -121,7 +121,7 @@ PROCEDURE (VAR this: TransformInfoRequestHelperDesc) m90insert9009090p90rT*(): O
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N717399;
 BEGIN
-        jtbrk90N717399 := FALSE; jtcont90N717399 := FALSE;
+        jtbrk90N717399 := FALSE; jtcont90N717399 := FALSE; jres90N717399 := NIL;
         jtry90N717399(); jres90N717399 := jr90takeExc();
         IF jres90N717399 # NIL THEN
             jexc90N717399 := jr90excObj(jres90N717399);
@@ -170,7 +170,7 @@ PROCEDURE (VAR this: TransformInfoRequestHelperDesc) m90delete9009090p90rT*(): O
             jretv := l90success; jret := TRUE; RETURN;
   END jtry90N72207;
 BEGIN
-        jtbrk90N72207 := FALSE; jtcont90N72207 := FALSE;
+        jtbrk90N72207 := FALSE; jtcont90N72207 := FALSE; jres90N72207 := NIL;
         jtry90N72207(); jres90N72207 := jr90takeExc();
         IF jres90N72207 # NIL THEN
             jexc90N72207 := jr90excObj(jres90N72207);

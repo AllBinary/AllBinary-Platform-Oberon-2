@@ -121,26 +121,26 @@ END m90addDomNodeInterfaces9009090p90rV;
 PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90view9009090p90rT*(): Object;
   VAR
     l90e: Object;
-    jres90N78438: Object;
-    jexc90N78438: Object;
-    jtbrk90N78438: BOOLEAN;
-    jtcont90N78438: BOOLEAN;
+    jres90N78476: Object;
+    jexc90N78476: Object;
+    jtbrk90N78476: BOOLEAN;
+    jtcont90N78476: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N78438();
+  PROCEDURE jtry90N78476();
   BEGIN
             DateRangeOrderHistoryView9090u90addDomNodeInterfaces9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
             jretv := DateRangeOrderHistoryView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
-  END jtry90N78438;
+  END jtry90N78476;
 BEGIN
-        jtbrk90N78438 := FALSE; jtcont90N78438 := FALSE;
-        jtry90N78438(); jres90N78438 := jr90takeExc();
-        IF jres90N78438 # NIL THEN
-            jexc90N78438 := jr90excObj(jres90N78438);
+        jtbrk90N78476 := FALSE; jtcont90N78476 := FALSE; jres90N78476 := NIL;
+        jtry90N78476(); jres90N78476 := jr90takeExc();
+        IF jres90N78476 # NIL THEN
+            jexc90N78476 := jr90excObj(jres90N78476);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N78438) THEN
-                l90e := jexc90N78438;
+            IF jisa90Exception(jexc90N78476) THEN
+                l90e := jexc90N78476;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90TAGHELPERERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("view()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -149,7 +149,7 @@ BEGIN
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N78438);
+                jr90throw(jres90N78476);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -166,13 +166,13 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90toXmlNode9019090pO90rO*(l
     l90orderHistory: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N78685: Object;
-    jexc90N78685: Object;
-    jtbrk90N78685: BOOLEAN;
-    jtcont90N78685: BOOLEAN;
+    jres90N78723: Object;
+    jexc90N78723: Object;
+    jtbrk90N78723: BOOLEAN;
+    jtcont90N78723: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N78685();
+  PROCEDURE jtry90N78723();
   BEGIN
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90VIEW9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 l90stringBuffer := StringMaker9090new9009090h();
@@ -316,15 +316,15 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90toXmlNode9019090pO90rO*(l
             jm90appendChild9019090hO9090cNode(l90node, ModDomHelper9090s90createNameValueNodes9039090hOTT(l90document, GLOBALS29090sget90VIEWNAME(), GLOBALS29090sget90VIEW()));
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90node; jret := TRUE; RETURN;
-  END jtry90N78685;
+  END jtry90N78723;
 BEGIN
-        jtbrk90N78685 := FALSE; jtcont90N78685 := FALSE;
-        jtry90N78685(); jres90N78685 := jr90takeExc();
-        IF jres90N78685 # NIL THEN
-            jexc90N78685 := jr90excObj(jres90N78685);
+        jtbrk90N78723 := FALSE; jtcont90N78723 := FALSE; jres90N78723 := NIL;
+        jtry90N78723(); jres90N78723 := jr90takeExc();
+        IF jres90N78723 # NIL THEN
+            jexc90N78723 := jr90excObj(jres90N78723);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N78685) THEN
-                l90e := jexc90N78685;
+            IF jisa90Exception(jexc90N78723) THEN
+                l90e := jexc90N78723;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90XSLLOGGINGERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90FAILURE9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("toXmlNode"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -332,7 +332,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NIL;
             ELSE
-                jr90throw(jres90N78685);
+                jr90throw(jres90N78723);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -354,13 +354,13 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90isValid9009090p90rO*(): O
     l90time: Object;
     l90stringBuffer: Object;
     l90e: Object;
-    jres90N82265: Object;
-    jexc90N82265: Object;
-    jtbrk90N82265: BOOLEAN;
-    jtcont90N82265: BOOLEAN;
+    jres90N82303: Object;
+    jexc90N82303: Object;
+    jtbrk90N82303: BOOLEAN;
+    jtcont90N82303: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N82265();
+  PROCEDURE jtry90N82303();
   BEGIN
             l90isValid := TRUE;
             IF ((this.f90dateType = NIL) OR (((jm90compareTo9019090hT9090cString(this.f90dateType, OrderHistoryData9090sget90TYPELONG()) # 0) & (jm90compareTo9019090hT9090cString(this.f90dateType, OrderHistoryData9090sget90TYPECAESAR()) # 0)))) THEN
@@ -448,15 +448,15 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90isValid9009090p90rO*(): O
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90isValid; jret := TRUE; RETURN;
-  END jtry90N82265;
+  END jtry90N82303;
 BEGIN
-        jtbrk90N82265 := FALSE; jtcont90N82265 := FALSE;
-        jtry90N82265(); jres90N82265 := jr90takeExc();
-        IF jres90N82265 # NIL THEN
-            jexc90N82265 := jr90excObj(jres90N82265);
+        jtbrk90N82303 := FALSE; jtcont90N82303 := FALSE; jres90N82303 := NIL;
+        jtry90N82303(); jres90N82303 := jr90takeExc();
+        IF jres90N82303 # NIL THEN
+            jexc90N82303 := jr90excObj(jres90N82303);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N82265) THEN
-                l90e := jexc90N82265;
+            IF jisa90Exception(jexc90N82303) THEN
+                l90e := jexc90N82303;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90VIEW9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Exception in validation"), this.jself, jgetf90IS90VALID9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -464,7 +464,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N82265);
+                jr90throw(jres90N82303);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -486,13 +486,13 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90validationInfo9009090p90r
   VAR
     l90result: Object;
     l90e: Object;
-    jres90N849948: Object;
-    jexc90N849948: Object;
-    jtbrk90N849948: BOOLEAN;
-    jtcont90N849948: BOOLEAN;
+    jres90N849986: Object;
+    jexc90N849986: Object;
+    jtbrk90N849986: BOOLEAN;
+    jtcont90N849986: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N849948();
+  PROCEDURE jtry90N849986();
   BEGIN
             l90result := StringMaker9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -512,15 +512,15 @@ PROCEDURE (VAR this: DateRangeOrderHistoryViewDesc) m90validationInfo9009090p90r
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90toString9009090h9090cStringMaker(l90result); jret := TRUE; RETURN;
-  END jtry90N849948;
+  END jtry90N849986;
 BEGIN
-        jtbrk90N849948 := FALSE; jtcont90N849948 := FALSE;
-        jtry90N849948(); jres90N849948 := jr90takeExc();
-        IF jres90N849948 # NIL THEN
-            jexc90N849948 := jr90excObj(jres90N849948);
+        jtbrk90N849986 := FALSE; jtcont90N849986 := FALSE; jres90N849986 := NIL;
+        jtry90N849986(); jres90N849986 := jr90takeExc();
+        IF jres90N849986 # NIL THEN
+            jexc90N849986 := jr90excObj(jres90N849986);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N849948) THEN
-                l90e := jexc90N849948;
+            IF jisa90Exception(jexc90N849986) THEN
+                l90e := jexc90N849986;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90VIEWERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Failed to generate validation error info"), this.jself, jr90str("validationInfo()"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -528,7 +528,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jr90str("Error Getting Validation Info");
             ELSE
-                jr90throw(jres90N849948);
+                jr90throw(jres90N849986);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

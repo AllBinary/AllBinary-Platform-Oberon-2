@@ -60,7 +60,7 @@ PROCEDURE (VAR this: GlobalsViewDesc) m90toXmlNode9019090pO90rO*(l90document: Ob
             jretv := jm90toXmlNode9019090hO9090cGlobalsValidation(this.f90globalsValidation, l90document); jret := TRUE; RETURN;
   END jtry90N72586;
 BEGIN
-        jtbrk90N72586 := FALSE; jtcont90N72586 := FALSE;
+        jtbrk90N72586 := FALSE; jtcont90N72586 := FALSE; jres90N72586 := NIL;
         jtry90N72586(); jres90N72586 := jr90takeExc();
         IF jres90N72586 # NIL THEN
             jexc90N72586 := jr90excObj(jres90N72586);
@@ -99,7 +99,7 @@ PROCEDURE (VAR this: GlobalsViewDesc) m90view9009090p90rT*(): Object;
             jretv := GlobalsView9090super90view9009090h(this.jself); jret := TRUE; RETURN;
   END jtry90N72857;
 BEGIN
-        jtbrk90N72857 := FALSE; jtcont90N72857 := FALSE;
+        jtbrk90N72857 := FALSE; jtcont90N72857 := FALSE; jres90N72857 := NIL;
         jtry90N72857(); jres90N72857 := jr90takeExc();
         IF jres90N72857 # NIL THEN
             jexc90N72857 := jr90excObj(jres90N72857);
