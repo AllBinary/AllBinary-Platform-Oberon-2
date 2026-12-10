@@ -47,7 +47,9 @@ cp -R "$source_dir/." "$output_dir/src/"
 # The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
 # have (a platform variant and its No*/Null*/None* stub) is only told apart there
 cp -R "$source_dir/." "$output_dir/modules/$artifact/"
-(cd "$runtime_dir" && find . -name '*.Mod' | while read -r f; do mkdir -p "$tree/runtime/$(dirname "$f")"; cp "$f" "$tree/runtime/$f"; done)
+# The runtime's .Mod files with their folders: one cp --parents per xargs batch (2026-12-09 speed: was a mkdir and a cp
+# per file, ~15 s)
+(cd "$runtime_dir" && find . -name '*.Mod' -print0 | xargs -0 -r sh -c 'mkdir -p "$0" && exec cp --parents -t "$0" "$@"' "$tree/runtime")
 if [ -d "$dependency_dir/src" ]; then
     mkdir -p "$tree/project"
     cp -R "$dependency_dir/src/." "$tree/project/"
@@ -124,7 +126,7 @@ errors="$(echo "$generated" | grep -c -E '^Oberon (missing class|unresolved|ambi
 # The Oberon-2 language: OBXMC accepts Oberon+, so the report's syntax, declaration order, identifiers and the other
 # Oberon-2 rules are checked by Oberon2LanguageChecker: every file of this project as a part of the program (the
 # generator joins and resolves them, so it must not be what makes them Oberon-2), then the program module
-find "$source_dir" -type f -name '*.Mod' | while read -r f; do cygpath -w "$f"; done > parts.txt
+find "$source_dir" -type f -name '*.Mod' -print0 | xargs -0 -r cygpath -w > parts.txt
 java "$checker" -part @parts.txt > language.log 2>&1
 java "$checker" jprogram.Mod >> language.log 2>&1
 language_errors="$(grep -c ': error: ' language.log)"
