@@ -63,7 +63,7 @@
         <module>../../../../workoberon2/j2me/media/graphics/FormJSEJavaLibraryOberon2M</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryOberon2M</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryOberon2M</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryOberon2M</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryOberon2M</module>-->
 
