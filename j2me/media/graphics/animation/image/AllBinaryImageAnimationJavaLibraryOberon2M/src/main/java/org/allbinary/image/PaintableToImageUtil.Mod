@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PaintableToImageUtil9090new9009090p;
+(*jparams PaintableToImageUtil__s_getImage_3__pOII PaintableInterface,_,_*)
 PROCEDURE PaintableToImageUtil9090s90getImage9039090pOII*(l90paintableInterface: Object; l90width: INTEGER; l90height: INTEGER): Object;
   VAR
     l90image: Object;

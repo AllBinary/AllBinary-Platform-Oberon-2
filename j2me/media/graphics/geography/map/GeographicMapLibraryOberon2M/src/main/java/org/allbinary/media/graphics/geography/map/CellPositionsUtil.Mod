@@ -53,6 +53,7 @@ BEGIN
         RETURN CellPositionsUtil9090sget90instance();
     RETURN NIL;
 END CellPositionsUtil9090s90getInstance9009090p;
+(*jparams CellPositionsUtil__m_getAll_5__pOOIIO_rO BasicGeographicMap,GeographicMapCellPosition,_,_,BasicArrayList*)
 PROCEDURE (VAR this: CellPositionsUtilDesc) m90getAll9059090pOOIIO90rO*(l90geographicMapInterface: Object; l90topRightGeographicMapCellPosition: Object; l90columns: INTEGER; l90rows: INTEGER; l90reusableList: Object): Object;
   VAR
     l90geographicMapCellPositionFactory: Object;
@@ -93,6 +94,7 @@ BEGIN
         RETURN l90reusableList;
     RETURN NIL;
 END m90getAll9059090pOOIIO90rO;
+(*jparams CellPositionsUtil__m_getAllSurrounding_3__pOOO_rO BasicGeographicMap,BasicArrayList,BasicArrayList*)
 PROCEDURE (VAR this: CellPositionsUtilDesc) m90getAllSurrounding9039090pOOO90rO*(l90geographicMapInterface: Object; l90occupyList: Object; l90reusableList: Object): Object;
   VAR
     l90layerGeographicMapCellPosition: Object;
@@ -131,6 +133,7 @@ BEGIN
         RETURN l90reusableList;
     RETURN NIL;
 END m90getAllSurrounding9039090pOOO90rO;
+(*jparams CellPositionsUtil__m_getAllSurroundingAt_3__pOOO_rO BasicGeographicMap,GeographicMapCellPosition,BasicArrayList*)
 PROCEDURE (VAR this: CellPositionsUtilDesc) m90getAllSurroundingAt9039090pOOO90rO*(l90geographicMapInterface: Object; l90layerGeographicMapCellPosition: Object; l90reusableSurroundingList: Object): Object;
   VAR
     l90geographicMapCellPositionFactory: Object;

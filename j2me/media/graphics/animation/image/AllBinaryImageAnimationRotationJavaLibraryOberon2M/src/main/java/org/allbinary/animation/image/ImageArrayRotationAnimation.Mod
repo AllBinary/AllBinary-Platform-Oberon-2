@@ -19,6 +19,7 @@ END ImageArrayRotationAnimation9090clinit;
 PROCEDURE ImageArrayRotationAnimation9090initFields*(this: ImageArrayRotationAnimation);
 BEGIN
 END ImageArrayRotationAnimation9090initFields;
+(*jparams ImageArrayRotationAnimation__s_createAnimation_2__pOO Object,AnimationBehavior*)
 PROCEDURE ImageArrayRotationAnimation9090s90createAnimation9029090pOO*(l90anyType: Object; l90animationBehavior: Object): Object;
   VAR
     l90imageRotationAnimationInfo: Object;
@@ -49,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageArrayRotationAnimation9090new9049090pAOOIO;
+(*jparams ImageArrayRotationAnimation__m_initImageArray_3__pAOOI_rV _,AngleInfo,_*)
 PROCEDURE (VAR this: ImageArrayRotationAnimationDesc) m90initImageArray9039090pAOOI90rV*(l90imageArray: JObjArray; l90angleInfo: Object; l90totalAngle: INTEGER);
 BEGIN
         this.f90expectedTotalFrames := jr90idiv(l90totalAngle, jm90getAngleIncrement9009090h9090cAngleIncrementInfo(jm90getAngleIncrementInfo9009090h9090cAngleInfo(this.f90angleInfo)));

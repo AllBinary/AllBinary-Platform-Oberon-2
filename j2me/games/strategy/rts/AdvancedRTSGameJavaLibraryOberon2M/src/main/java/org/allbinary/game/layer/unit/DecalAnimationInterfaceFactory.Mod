@@ -47,6 +47,7 @@ BEGIN
         RETURN DecalAnimationInterfaceFactory9090sget90instance();
     RETURN NIL;
 END DecalAnimationInterfaceFactory9090s90getInstance9009090p;
+(*jparams DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO_rO BasicGameResources,BasicColor*)
 PROCEDURE (VAR this: DecalAnimationInterfaceFactoryDesc) m90getAnimationFactory9029090pOO90rO*(l90basicGameResources: Object; l90basicColor: Object): Object;
   VAR
     l90animationInterfaceFactoryInterface: Object;

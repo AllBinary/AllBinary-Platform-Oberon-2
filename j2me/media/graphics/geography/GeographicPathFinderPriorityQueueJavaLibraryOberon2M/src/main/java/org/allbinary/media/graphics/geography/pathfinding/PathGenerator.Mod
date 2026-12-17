@@ -47,25 +47,29 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathGenerator9090new9009090p;
+(*jparams PathGenerator__m_init_2__pOI_rV Object,_*)
 PROCEDURE (VAR this: PathGeneratorDesc) m90init9029090pOI90rV*(l90geographicMapInterface: Object; l90totalPaths: INTEGER);
 BEGIN
 END m90init9029090pOI90rV;
-PROCEDURE (VAR this: PathGeneratorDesc) m90getInstanceNoCache9039090pOOI90rO*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER): Object;
+(*jparams PathGenerator__m_getInstanceNoCache_3__pOOI_rO BasicGeographicMap,PathFindingInfo,_*)
+PROCEDURE (VAR this: PathGeneratorDesc) m90getInstanceNoCache9039090pOOI90rO*(l90geographicMapInterface90j1: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER): Object;
   VAR
     l90geographicMapCellPositionBasicArrayList: Object;
 BEGIN
-        l90geographicMapCellPositionBasicArrayList := PathGenerator9090u90create9039090hOOI(this.jself, l90geographicMapInterface, l90pathFindingInfo, l90totalPaths);
+        l90geographicMapCellPositionBasicArrayList := PathGenerator9090u90create9039090hOOI(this.jself, l90geographicMapInterface90j1, l90pathFindingInfo, l90totalPaths);
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90geographicMapCellPositionBasicArrayList;
     RETURN NIL;
 END m90getInstanceNoCache9039090pOOI90rO;
-PROCEDURE (VAR this: PathGeneratorDesc) m90createList9049090pOOOI90rO*(l90geographicMapInterface: Object; l90geographicMapCellHistory: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER): Object;
+(*jparams PathGenerator__m_createList_4__pOOOI_rO BasicGeographicMap,GeographicMapCellHistory,PathFindingInfo,_*)
+PROCEDURE (VAR this: PathGeneratorDesc) m90createList9049090pOOOI90rO*(l90geographicMapInterface90j1: Object; l90geographicMapCellHistory: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90createList9049090pOOOI90rO;
-PROCEDURE (VAR this: PathGeneratorDesc) m90create9039090pOOI90rO*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER): Object;
+(*jparams PathGenerator__m_create_3__pOOI_rO BasicGeographicMap,PathFindingInfo,_*)
+PROCEDURE (VAR this: PathGeneratorDesc) m90create9039090pOOI90rO*(l90geographicMapInterface90j1: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER): Object;
   VAR
     l90startPathFindingNodeList: Object;
     l90endPathFindingNodeList: Object;
@@ -83,7 +87,8 @@ BEGIN
         RETURN l90geographicMapCellPositionBasicArrayList;
     RETURN NIL;
 END m90create9039090pOOI90rO;
-PROCEDURE (VAR this: PathGeneratorDesc) m90createN9049090pOOIO90rO*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER; l90multipassState: Object): Object;
+(*jparams PathGenerator__m_createN_4__pOOIO_rO BasicGeographicMap,PathFindingInfo,_,MultipassState*)
+PROCEDURE (VAR this: PathGeneratorDesc) m90createN9049090pOOIO90rO*(l90geographicMapInterface90j1: Object; l90pathFindingInfo: Object; l90totalPaths: INTEGER; l90multipassState: Object): Object;
   VAR
     l90startPathFindingNodeList: Object;
     l90endPathFindingNodeList: Object;
@@ -101,6 +106,7 @@ BEGIN
         RETURN l90geographicMapCellPositionBasicArrayList;
     RETURN NIL;
 END m90createN9049090pOOIO90rO;
+(*jparams PathGenerator__m_isValid_2__pOO_rZ BasicArrayList,GeographicMapCellHistory*)
 PROCEDURE (VAR this: PathGeneratorDesc) m90isValid9029090pOO90rZ*(l90pathList: Object; l90geographicMapCellHistory: Object): BOOLEAN;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

@@ -45,18 +45,19 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PopupMenuInputProcessor9090new9049090pOIOO;
+(*jparams PopupMenuInputProcessor__m_init_1__pO_rV Rectangle*)
 PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m90init9019090pO90rV*(l90rectangle: Object);
 BEGIN
         this.f90rectangle := l90rectangle;
 END m90init9019090pO90rV;
 PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m90processInput9019090pI90rI*(l90key: INTEGER): INTEGER;
   VAR
-    l90gameCanvas: Object;
+    l90gameCanvas90j1: Object;
 BEGIN
         IF (l90key = Canvas9090sget90KEY90STAR()) THEN
-            l90gameCanvas := jcast90AllBinaryGameCanvas(PopupMenuInputProcessor9090u90getCanvas9009090h(this.jself));
+            l90gameCanvas90j1 := jcast90AllBinaryGameCanvas(PopupMenuInputProcessor9090u90getCanvas9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN 0 END;
-            jm90toggleMenu9009090h9090cAllBinaryGameCanvas(l90gameCanvas);
+            jm90toggleMenu9009090h9090cAllBinaryGameCanvas(l90gameCanvas90j1);
             IF jr90exc # NIL THEN RETURN 0 END;
             RETURN 1;
         END;
@@ -73,13 +74,13 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m90processInputList9009090p90r
     l90gameKeyEvent: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N8399990: Object;
-    jexc90N8399990: Object;
-    jtbrk90N8399990: BOOLEAN;
-    jtcont90N8399990: BOOLEAN;
+    jres90N841299: Object;
+    jexc90N841299: Object;
+    jtbrk90N841299: BOOLEAN;
+    jtcont90N841299: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry90N8399990();
+  PROCEDURE jtry90N841299();
   BEGIN
             l90motionInputsIndex := PopupMenuInputProcessor9090u90processMotionInputs9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
@@ -114,20 +115,20 @@ PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m90processInputList9009090p90r
                 jretv := (-1); jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N8399990;
+  END jtry90N841299;
 BEGIN
-        jtbrk90N8399990 := FALSE; jtcont90N8399990 := FALSE; jres90N8399990 := NIL;
-        jtry90N8399990(); jres90N8399990 := jr90takeExc();
-        IF jres90N8399990 # NIL THEN
-            jexc90N8399990 := jr90excObj(jres90N8399990);
+        jtbrk90N841299 := FALSE; jtcont90N841299 := FALSE; jres90N841299 := NIL;
+        jtry90N841299(); jres90N841299 := jr90takeExc();
+        IF jres90N841299 # NIL THEN
+            jexc90N841299 := jr90excObj(jres90N841299);
             IF jr90exc # NIL THEN RETURN 0 END;
-            IF jisa90Exception(jexc90N8399990) THEN
-                l90e := jexc90N8399990;
+            IF jisa90Exception(jexc90N841299) THEN
+                l90e := jexc90N841299;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90PROCESS90INPUT9090cGameInputStrings(GameInputStrings9090s90getInstance9009090h()), l90e);
             IF jr90exc # NIL THEN RETURN 0 END;
             RETURN (-1);
             ELSE
-                jr90throw(jres90N8399990);
+                jr90throw(jres90N841299);
                 IF jr90exc # NIL THEN RETURN 0 END;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;
@@ -154,13 +155,14 @@ BEGIN
         RETURN l90lastIndex;
     RETURN 0;
 END m90processMotionInputs9009090p90rI;
+(*jparams PopupMenuInputProcessor__m_processMotionInput_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: PopupMenuInputProcessorDesc) m90processMotionInput9019090pO90rV*(l90motionGestureEvent: Object);
   VAR
     l90touchMotionGestureFactory: Object;
     l90motionGestureInput: Object;
     l90point: Object;
     l90rectPoint: Object;
-    l90gameCanvas: Object;
+    l90gameCanvas90j1: Object;
 BEGIN
         IF (l90motionGestureEvent = NIL) THEN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Exception: Bug"), this.jself, jgetf90PROCESS90MOTION90INPUT9090cGameInputStrings(this.f90gameInputStrings));
@@ -179,9 +181,9 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             IF jm90isInside9069090hIIIIII9090cRectangleCollisionUtil(this.f90rectangleCollisionUtil, jm90getX9009090h9090cGPoint(l90rectPoint), jm90getY9009090h9090cGPoint(l90rectPoint), (jm90getMaxX9009090h9090cRectangle(this.f90rectangle) + 20), jm90getMaxY9009090h9090cRectangle(this.f90rectangle), jm90getX9009090h9090cGPoint(l90point), jm90getY9009090h9090cGPoint(l90point)) THEN
                 IF jm90isTimeTNT9009090h9090cTimeDelayHelper(this.f90clickTimeHelper) THEN
-                    l90gameCanvas := jcast90AllBinaryGameCanvas(PopupMenuInputProcessor9090u90getCanvas9009090h(this.jself));
+                    l90gameCanvas90j1 := jcast90AllBinaryGameCanvas(PopupMenuInputProcessor9090u90getCanvas9009090h(this.jself));
                     IF jr90exc # NIL THEN RETURN END;
-                    jm90toggleMenu9009090h9090cAllBinaryGameCanvas(l90gameCanvas);
+                    jm90toggleMenu9009090h9090cAllBinaryGameCanvas(l90gameCanvas90j1);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;

@@ -44,29 +44,29 @@ PROCEDURE (VAR this: RunnableCanvasSingleThreadStartRunnableDesc) m90run9009090p
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N77250: Object;
-    jexc90N77250: Object;
-    jtbrk90N77250: BOOLEAN;
-    jtcont90N77250: BOOLEAN;
-  PROCEDURE jtry90N77250();
+    jres90N77375: Object;
+    jexc90N77375: Object;
+    jtbrk90N77375: BOOLEAN;
+    jtcont90N77375: BOOLEAN;
+  PROCEDURE jtry90N77375();
   BEGIN
             jm90run9009090h9090cRunnableCanvas(this.f90runnableCanvas);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N77250;
+  END jtry90N77375;
 BEGIN
-        jtbrk90N77250 := FALSE; jtcont90N77250 := FALSE; jres90N77250 := NIL;
-        jtry90N77250(); jres90N77250 := jr90takeExc();
-        IF jres90N77250 # NIL THEN
-            jexc90N77250 := jr90excObj(jres90N77250);
+        jtbrk90N77375 := FALSE; jtcont90N77375 := FALSE; jres90N77375 := NIL;
+        jtry90N77375(); jres90N77375 := jr90takeExc();
+        IF jres90N77375 # NIL THEN
+            jexc90N77375 := jr90excObj(jres90N77375);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N77250) THEN
-                l90e := jexc90N77250;
+            IF jisa90Exception(jexc90N77375) THEN
+                l90e := jexc90N77375;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N77250);
+                jr90throw(jres90N77375);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

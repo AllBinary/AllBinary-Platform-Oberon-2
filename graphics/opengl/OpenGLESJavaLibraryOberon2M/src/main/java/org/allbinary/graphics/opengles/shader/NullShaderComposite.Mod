@@ -74,6 +74,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullShaderComposite9019090anew;
+(*jparams NullShaderComposite_1__m_init_1__pO_rV GL10*)
 PROCEDURE (VAR this: NullShaderComposite901Desc) m90init9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90init9019090pO90rV;

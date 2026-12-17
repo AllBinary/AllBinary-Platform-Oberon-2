@@ -60,6 +60,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSLayerCostAnimation9090new9029090pOO;
+(*jparams RTSLayerCostAnimation__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -73,38 +74,40 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams RTSLayerCostAnimation__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m90onEvent9019090pO90rV*(l90event: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams RTSLayerCostAnimation__m_onTechEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m90onTechEvent9019090pO90rV*(l90event: Object);
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N752899: Object;
-    jexc90N752899: Object;
-    jtbrk90N752899: BOOLEAN;
-    jtcont90N752899: BOOLEAN;
-  PROCEDURE jtry90N752899();
+    jres90N75442: Object;
+    jexc90N75442: Object;
+    jtbrk90N75442: BOOLEAN;
+    jtcont90N75442: BOOLEAN;
+  PROCEDURE jtry90N75442();
   BEGIN
             RTSLayerCostAnimation9090u90update9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N752899;
+  END jtry90N75442;
 BEGIN
-        jtbrk90N752899 := FALSE; jtcont90N752899 := FALSE; jres90N752899 := NIL;
-        jtry90N752899(); jres90N752899 := jr90takeExc();
-        IF jres90N752899 # NIL THEN
-            jexc90N752899 := jr90excObj(jres90N752899);
+        jtbrk90N75442 := FALSE; jtcont90N75442 := FALSE; jres90N75442 := NIL;
+        jtry90N75442(); jres90N75442 := jr90takeExc();
+        IF jres90N75442 # NIL THEN
+            jexc90N75442 := jr90excObj(jres90N75442);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N752899) THEN
-                l90e := jexc90N752899;
+            IF jisa90Exception(jexc90N75442) THEN
+                l90e := jexc90N75442;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("onTechEvent"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N752899);
+                jr90throw(jres90N75442);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -118,6 +121,7 @@ BEGIN
         this.f90len := jm90getCurrentTotalDigits9009090h9090cPrimitiveLongUtil(this.f90primitiveLongUtil);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams RTSLayerCostAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: RTSLayerCostAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90adjustedCostY: INTEGER;

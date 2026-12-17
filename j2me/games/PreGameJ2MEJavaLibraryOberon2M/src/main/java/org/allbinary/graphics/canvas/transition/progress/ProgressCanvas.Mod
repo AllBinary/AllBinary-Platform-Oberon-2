@@ -87,6 +87,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ProgressCanvas9090new9039090pTOO;
+(*jparams ProgressCanvas__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -98,13 +99,16 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams ProgressCanvas__m_init_1__pO_rV AllBinaryMidlet*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90init9019090pO90rV*(l90gameMidlet: Object);
 BEGIN
         this.f90allbinaryMidlet := l90gameMidlet;
 END m90init9019090pO90rV;
+(*jparams ProgressCanvas__m_update_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90update9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90update9019090pO90rV;
+(*jparams ProgressCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
 END m90initCommands9019090pO90rV;
@@ -194,23 +198,26 @@ END m90isInGame9009090p90rZ;
 PROCEDURE (VAR this: ProgressCanvasDesc) m90endIfPaintedSinceStart9009090p90rV*();
 BEGIN
 END m90endIfPaintedSinceStart9009090p90rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m90addEarlyPortion9039090pITI90rV*(l90value: INTEGER; l90text: Object; l90index: INTEGER);
+(*jparams ProgressCanvas__m_addEarlyPortion_3__pITI_rV _,String,_*)
+PROCEDURE (VAR this: ProgressCanvasDesc) m90addEarlyPortion9039090pITI90rV*(l90value90j1: INTEGER; l90text: Object; l90index: INTEGER);
 BEGIN
         ProgressCanvas9090u90setText9019090hT(this.jself, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), l90text), jm90toString9009090h9090cInteger(jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), l90index)))));
         IF jr90exc # NIL THEN RETURN END;
-        jm90setValue9019090hU9090cABCustomGaugeItem(this.f90gauge, (jm90getValue9009090h9090cABCustomGaugeItem(this.f90gauge) + (ProgressCanvas9090u90getMaxValue9009090h(this.jself) / jr90d2f(l90value))));
+        jm90setValue9019090hF9090cABCustomGaugeItem(this.f90gauge, (jm90getValue9009090h9090cABCustomGaugeItem(this.f90gauge) + (ProgressCanvas9090u90getMaxValue9009090h(this.jself) / jr90d2f(jr90d(jr90d2f(l90value90j1))))));
         IF jr90exc # NIL THEN RETURN END;
 END m90addEarlyPortion9039090pITI90rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m90addPortion9039090pITI90rV*(l90value: INTEGER; l90text: Object; l90index: INTEGER);
+(*jparams ProgressCanvas__m_addPortion_3__pITI_rV _,String,_*)
+PROCEDURE (VAR this: ProgressCanvasDesc) m90addPortion9039090pITI90rV*(l90value90j1: INTEGER; l90text: Object; l90index: INTEGER);
 BEGIN
         ProgressCanvas9090u90setText9019090hT(this.jself, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), l90text), jm90toString9009090h9090cInteger(jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), l90index)))));
         IF jr90exc # NIL THEN RETURN END;
         PreLogUtil9090s90put9039090hTOT(this.f90text, this.jself, this.f90ADD90PORTION);
         IF jr90exc # NIL THEN RETURN END;
-        jm90setValue9019090hU9090cABCustomGaugeItem(this.f90gauge, (jm90getValue9009090h9090cABCustomGaugeItem(this.f90gauge) + (ProgressCanvas9090u90getMaxValue9009090h(this.jself) / jr90d2f(l90value))));
+        jm90setValue9019090hF9090cABCustomGaugeItem(this.f90gauge, (jm90getValue9009090h9090cABCustomGaugeItem(this.f90gauge) + (ProgressCanvas9090u90getMaxValue9009090h(this.jself) / jr90d2f(jr90d(jr90d2f(l90value90j1))))));
         IF jr90exc # NIL THEN RETURN END;
 END m90addPortion9039090pITI90rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m90addNormalPortion9029090pIT90rV*(l90value: INTEGER; l90text: Object);
+(*jparams ProgressCanvas__m_addNormalPortion_2__pIT_rV _,String*)
+PROCEDURE (VAR this: ProgressCanvasDesc) m90addNormalPortion9029090pIT90rV*(l90value90j1: INTEGER; l90text: Object);
 BEGIN
         IF (this.f90text # l90text) THEN
             PreLogUtil9090s90put9039090hTOT(l90text, this.jself, this.f90ADD90PORTION);
@@ -219,21 +226,23 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         ProgressCanvas9090u90setText9019090hT(this.jself, l90text);
         IF jr90exc # NIL THEN RETURN END;
-        jm90setValue9019090hU9090cABCustomGaugeItem(this.f90gauge, (jm90getValue9009090h9090cABCustomGaugeItem(this.f90gauge) + (ProgressCanvas9090u90getMaxValue9009090h(this.jself) / jr90d2f(l90value))));
+        jm90setValue9019090hF9090cABCustomGaugeItem(this.f90gauge, (jm90getValue9009090h9090cABCustomGaugeItem(this.f90gauge) + (ProgressCanvas9090u90getMaxValue9009090h(this.jself) / jr90d2f(jr90d(jr90d2f(l90value90j1))))));
         IF jr90exc # NIL THEN RETURN END;
 END m90addNormalPortion9029090pIT90rV;
-PROCEDURE (VAR this: ProgressCanvasDesc) m90setValue9019090pI90rV*(l90value: INTEGER);
+PROCEDURE (VAR this: ProgressCanvasDesc) m90setValue9019090pI90rV*(l90value90j1: INTEGER);
 BEGIN
-        this.f90value := jr90d2f(l90value);
+        this.f90value := jr90d2f(l90value90j1);
         IF jr90exc # NIL THEN RETURN END;
-        jm90setValue9019090hF9090cABCustomGaugeItem(this.f90gauge, jr90d2f(l90value));
+        jm90setValue9019090hF9090cABCustomGaugeItem(this.f90gauge, jr90d2f(l90value90j1));
         IF jr90exc # NIL THEN RETURN END;
 END m90setValue9019090pI90rV;
+(*jparams ProgressCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintableInterface(this.f90paintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams ProgressCanvas__m_paint2_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90paint29019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -246,6 +255,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90hasPainted := TRUE;
 END m90paint29019090pO90rV;
+(*jparams ProgressCanvas__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;
@@ -254,6 +264,7 @@ BEGIN
         RETURN this.f90value;
     RETURN 0.0E0;
 END m90getValue9009090p90rF;
+(*jparams ProgressCanvas__m_setText_1__pT_rV String*)
 PROCEDURE (VAR this: ProgressCanvasDesc) m90setText9019090pT90rV*(l90text: Object);
 BEGIN
         this.f90text := l90text;

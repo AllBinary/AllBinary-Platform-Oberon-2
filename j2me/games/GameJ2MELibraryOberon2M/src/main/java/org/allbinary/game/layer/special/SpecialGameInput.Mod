@@ -53,27 +53,35 @@ END m90strafeLeft9009090p90rV;
 PROCEDURE (VAR this: SpecialGameInputDesc) m90strafeRight9009090p90rV*();
 BEGIN
 END m90strafeRight9009090p90rV;
+(*jparams SpecialGameInput__m_fire_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90fire9029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90fire9029090pOO90rV;
+(*jparams SpecialGameInput__m_special1_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90special19029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special19029090pOO90rV;
+(*jparams SpecialGameInput__m_special2_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90special29029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special29029090pOO90rV;
+(*jparams SpecialGameInput__m_special3_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90special39029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special39029090pOO90rV;
+(*jparams SpecialGameInput__m_special4_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90special49029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special49029090pOO90rV;
+(*jparams SpecialGameInput__m_special5_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90special59029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special59029090pOO90rV;
+(*jparams SpecialGameInput__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams SpecialGameInput__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SpecialGameInputDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

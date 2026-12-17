@@ -57,11 +57,11 @@ PROCEDURE (VAR this: CheatGameInputProcessorDesc) m90update9009090p90rV*();
     l90key: INTEGER;
     l90index: INTEGER;
     l90e: Object;
-    jres90N84488: Object;
-    jexc90N84488: Object;
-    jtbrk90N84488: BOOLEAN;
-    jtcont90N84488: BOOLEAN;
-  PROCEDURE jtry90N84488();
+    jres90N84752: Object;
+    jexc90N84752: Object;
+    jtbrk90N84752: BOOLEAN;
+    jtcont90N84752: BOOLEAN;
+  PROCEDURE jtry90N84752();
   BEGIN
             l90gameLayerManager := jm90getLayerManager9009090h9090cAllBinaryGameCanvas(this.f90gameCanvas);
             IF jr90exc # NIL THEN RETURN END;
@@ -117,19 +117,19 @@ PROCEDURE (VAR this: CheatGameInputProcessorDesc) m90update9009090p90rV*();
             END;
             jm90clear9009090h9090cBasicArrayList(l90list);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84488;
+  END jtry90N84752;
 BEGIN
-        jtbrk90N84488 := FALSE; jtcont90N84488 := FALSE; jres90N84488 := NIL;
-        jtry90N84488(); jres90N84488 := jr90takeExc();
-        IF jres90N84488 # NIL THEN
-            jexc90N84488 := jr90excObj(jres90N84488);
+        jtbrk90N84752 := FALSE; jtcont90N84752 := FALSE; jres90N84752 := NIL;
+        jtry90N84752(); jres90N84752 := jr90takeExc();
+        IF jres90N84752 # NIL THEN
+            jexc90N84752 := jr90excObj(jres90N84752);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N84488) THEN
-                l90e := jexc90N84488;
+            IF jisa90Exception(jexc90N84752) THEN
+                l90e := jexc90N84752;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90UPDATE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N84488);
+                jr90throw(jres90N84752);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

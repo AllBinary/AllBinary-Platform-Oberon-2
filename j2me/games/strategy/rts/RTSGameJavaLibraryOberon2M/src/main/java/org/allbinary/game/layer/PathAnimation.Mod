@@ -54,6 +54,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathAnimation9090new9029090pOO;
+(*jparams PathAnimation__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: PathAnimationDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
 BEGIN
         this.f90allBinaryGameLayerManagerP := l90allBinaryGameLayerManager;
@@ -61,6 +62,7 @@ END m90setAllBinaryGameLayerManager9019090pO90rV;
 PROCEDURE (VAR this: PathAnimationDesc) m90nextFrame9009090p90rV*();
 BEGIN
 END m90nextFrame9009090p90rV;
+(*jparams PathAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: PathAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90waypointBehaviorBase: Object;
@@ -76,11 +78,11 @@ PROCEDURE (VAR this: PathAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: 
     l90start: INTEGER;
     l90index: INTEGER;
     l90e: Object;
-    jres90N7799994: Object;
-    jexc90N7799994: Object;
-    jtbrk90N7799994: BOOLEAN;
-    jtcont90N7799994: BOOLEAN;
-  PROCEDURE jtry90N7799994();
+    jres90N78032: Object;
+    jexc90N78032: Object;
+    jtbrk90N78032: BOOLEAN;
+    jtcont90N78032: BOOLEAN;
+  PROCEDURE jtry90N78032();
   BEGIN
             l90waypointBehaviorBase := jm90getWaypointBehavior9009090h9090cPathFindingLayerInterface(this.f90pathFindingLayer);
             IF jr90exc # NIL THEN RETURN END;
@@ -141,19 +143,19 @@ PROCEDURE (VAR this: PathAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: 
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N7799994;
+  END jtry90N78032;
 BEGIN
-        jtbrk90N7799994 := FALSE; jtcont90N7799994 := FALSE; jres90N7799994 := NIL;
-        jtry90N7799994(); jres90N7799994 := jr90takeExc();
-        IF jres90N7799994 # NIL THEN
-            jexc90N7799994 := jr90excObj(jres90N7799994);
+        jtbrk90N78032 := FALSE; jtcont90N78032 := FALSE; jres90N78032 := NIL;
+        jtry90N78032(); jres90N78032 := jr90takeExc();
+        IF jres90N78032 # NIL THEN
+            jexc90N78032 := jr90excObj(jres90N78032);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N7799994) THEN
-                l90e := jexc90N7799994;
+            IF jisa90Exception(jexc90N78032) THEN
+                l90e := jexc90N78032;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Cleared Target"), this.jself, jgetf90PAINT9090cCanvasStrings(CanvasStrings9090s90getInstance9009090h()));
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N7799994);
+                jr90throw(jres90N78032);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

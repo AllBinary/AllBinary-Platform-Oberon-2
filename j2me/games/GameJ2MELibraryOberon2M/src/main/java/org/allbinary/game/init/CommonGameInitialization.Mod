@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CommonGameInitialization9090new9029090pAOI;
+(*jparams CommonGameInitialization__m_init_3__pOOI_rV AbeClientInformationInterface,CommandListener,_*)
 PROCEDURE (VAR this: CommonGameInitializationDesc) m90init9039090pOOI90rV*(l90abeClientInformation: Object; l90commandListener: Object; l90level: INTEGER);
   VAR
     l90resourceLoadingLevelFactory: Object;
@@ -66,7 +67,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             CommonGameInitialization9090u90initGame9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-            jm90init9009090h(this.f90resourceInitializationArray.a[this.f90GAME90RESOURCES]);
+            jm90init9009090h9090cResourceInitialization(this.f90resourceInitializationArray.a[this.f90GAME90RESOURCES]);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

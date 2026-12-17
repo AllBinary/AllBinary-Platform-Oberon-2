@@ -82,6 +82,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicHud9019090new9049090pIIIO;
+(*jparams BasicHud_1__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BasicHud901Desc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90commonStrings: Object;
@@ -96,7 +97,7 @@ PROCEDURE (VAR this: BasicHud901Desc) m90updateMeasurement9019090pO90rV*(l90grap
             IF jr90exc # NIL THEN RETURN END;
             this.f90x := jm90getX9009090h9090cGPoint(jm90getPoint9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition));
             IF jr90exc # NIL THEN RETURN END;
-            BasicHud9019090u90setY9019090hU(this.jself, jm90getY9009090h9090cGPoint(jm90getPoint9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition)));
+            BasicHud9019090u90setY9019090hI(this.jself, jm90getY9009090h9090cGPoint(jm90getPoint9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition)));
             IF jr90exc # NIL THEN RETURN END;
   END jtry90N714599;
 BEGIN
@@ -193,11 +194,13 @@ BEGIN
         RETURN HudGraphicsPosition9090new9029090hOI(BasicHud9019090u90getPoint9029090hII(this.jself, l90x, l90y), l90anchor);
     RETURN NIL;
 END m90getHudGraphicsPositionWH9049090pIIII90rO;
+(*jparams BasicHud_1__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: BasicHud901Desc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams BasicHud_1__m_onDisplayChangeEvent_1__pO_rV DisplayChangeEvent*)
 PROCEDURE (VAR this: BasicHud901Desc) m90onDisplayChangeEvent9019090pO90rV*(l90displayChangeEvent: Object);
 BEGIN
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
@@ -243,6 +246,7 @@ PROCEDURE (VAR this: BasicHud901Desc) m90setX9019090pI90rV*(l90x: INTEGER);
 BEGIN
         this.f90x := l90x;
 END m90setX9019090pI90rV;
+(*jparams BasicHud_1__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: BasicHud901Desc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -261,6 +265,7 @@ BEGIN
         RETURN this.f90y;
     RETURN 0;
 END m90getY9009090p90rI;
+(*jparams BasicHud_1__m_paintSSO_4__pOTTI_rV Graphics,String,String,_*)
 PROCEDURE (VAR this: BasicHud901Desc) m90paintSSO9049090pOTTI90rV*(l90graphics: Object; l90string: Object; l90string2: Object; l90offset: INTEGER);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -272,6 +277,7 @@ BEGIN
         jm90drawString9049090hTIII9090cGraphics(l90graphics, l90string2, (this.f90x + l90offset), BasicHud9019090u90getY9009090h(this.jself), jm90getAnchor9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintSSO9049090pOTTI90rV;
+(*jparams BasicHud_1__m_paintSSOO_5__pOTTII_rV Graphics,String,String,_,_*)
 PROCEDURE (VAR this: BasicHud901Desc) m90paintSSOO9059090pOTTII90rV*(l90graphics: Object; l90string: Object; l90string2: Object; l90offset: INTEGER; l90offset2: INTEGER);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -283,6 +289,7 @@ BEGIN
         jm90drawString9049090hTIII9090cGraphics(l90graphics, l90string2, (this.f90x + l90offset2), BasicHud9019090u90getY9009090h(this.jself), jm90getAnchor9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintSSOO9059090pOTTII90rV;
+(*jparams BasicHud_1__m_paintDXY_9__pOACIIACIIII_rV Graphics,_,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: BasicHud901Desc) m90paintDXY90999090pOACIIACIIII90rV*(l90graphics: Object; l90charArray: JIntArray; l90offset: INTEGER; l90len: INTEGER; l90charArray2: JIntArray; l90offset2: INTEGER; l90len2: INTEGER; l90xOffset: INTEGER; l90xOffset2: INTEGER);
   VAR
     l90y: INTEGER;
@@ -298,6 +305,7 @@ BEGIN
         jm90drawChars9069090hACIIIII9090cGraphics(l90graphics, l90charArray2, l90offset2, l90len2, (this.f90x + l90xOffset2), l90y, jm90getAnchor9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintDXY90999090pOACIIACIIII90rV;
+(*jparams BasicHud_1__m_paintDX_8__pOACIIACIII_rV Graphics,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: BasicHud901Desc) m90paintDX9089090pOACIIACIII90rV*(l90graphics: Object; l90charArray: JIntArray; l90offset: INTEGER; l90len: INTEGER; l90charArray2: JIntArray; l90offset2: INTEGER; l90len2: INTEGER; l90xOffset: INTEGER);
   VAR
     l90y: INTEGER;
@@ -313,6 +321,7 @@ BEGIN
         jm90drawChars9069090hACIIIII9090cGraphics(l90graphics, l90charArray2, l90offset2, l90len2, (this.f90x + l90xOffset), l90y, jm90getAnchor9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintDX9089090pOACIIACIII90rV;
+(*jparams BasicHud_1__m_paintOffsetAndLength_4__pOACII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: BasicHud901Desc) m90paintOffsetAndLength9049090pOACII90rV*(l90graphics: Object; l90charArray: JIntArray; l90offset: INTEGER; l90len: INTEGER);
   VAR
     l90y: INTEGER;
@@ -326,6 +335,7 @@ BEGIN
         jm90drawChars9069090hACIIIII9090cGraphics(l90graphics, l90charArray, l90offset, l90len, this.f90x, l90y, jm90getAnchor9009090h9090cHudGraphicsPosition(this.f90hudGraphicsPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintOffsetAndLength9049090pOACII90rV;
+(*jparams BasicHud_1__m_paintString_2__pOT_rV Graphics,String*)
 PROCEDURE (VAR this: BasicHud901Desc) m90paintString9029090pOT90rV*(l90graphics: Object; l90string: Object);
   VAR
     l90y: INTEGER;

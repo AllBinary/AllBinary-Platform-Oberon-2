@@ -52,6 +52,7 @@ BEGIN
         this.f90eventListenerInterfaceList := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams BasicEventHandler__m_addListeners_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90addListeners9019090pO90rV*(l90vector: Object);
   VAR
     l90eventListenerInterface: Object;
@@ -72,6 +73,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addListeners9019090pO90rV;
+(*jparams BasicEventHandler__m_removeListeners_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90removeListeners9019090pO90rV*(l90vector: Object);
   VAR
     l90eventListenerInterface: Object;
@@ -92,6 +94,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListeners9019090pO90rV;
+(*jparams BasicEventHandler__m_addListenerSingleThreaded_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90addListenerSingleThreaded9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface)) THEN
@@ -100,6 +103,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addListenerSingleThreaded9019090pO90rV;
+(*jparams BasicEventHandler__m_addListenerInterface_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90addListenerInterface9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface)) THEN
@@ -108,16 +112,19 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addListenerInterface9019090pO90rV;
+(*jparams BasicEventHandler__m_removeListenerSingleThreaded_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90removeListenerSingleThreaded9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListenerSingleThreaded9019090pO90rV;
+(*jparams BasicEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListener9019090pO90rV;
+(*jparams BasicEventHandler__m_fireEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90fireEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90eventListenerInterface: Object;
@@ -158,6 +165,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90fireEvent9019090pO90rV;
+(*jparams BasicEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: BasicEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
 BEGIN
         jm90onEvent9019090hO9090cEventListenerInterface(l90eventListenerInterface, l90eventObject);

@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InputPersistance9090new9019090pT;
+(*jparams InputPersistance__m_loadAll_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: InputPersistanceDesc) m90loadAll9019090pO90rV*(l90abeClientInformation: Object);
   VAR
     l90recordStore: Object;
@@ -76,6 +77,7 @@ BEGIN
         jm90closeRecordStore9009090h9090cRecordStore(l90recordStore);
         IF jr90exc # NIL THEN RETURN END;
 END m90loadAll9019090pO90rV;
+(*jparams InputPersistance__m_save_2__pOO_rV AbeClientInformationInterface,ABHashtable*)
 PROCEDURE (VAR this: InputPersistanceDesc) m90save9029090pOO90rV*(l90abeClientInformation: Object; l90hashtable: Object);
   VAR
     l90recordStore: Object;

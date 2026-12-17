@@ -51,6 +51,7 @@ BEGIN
         RETURN GravityUtil9090sget90instance();
     RETURN NIL;
 END GravityUtil9090s90getInstance9009090p;
+(*jparams GravityUtil__m_process_2__pOI_rV BasicVelocityProperties,_*)
 PROCEDURE (VAR this: GravityUtilDesc) m90process9029090pOI90rV*(l90velocityProperties: Object; l90customGravity: INTEGER);
 BEGIN
         jm90addint9019090hI9090cBasicDecimal(jm90getVelocityYBasicDecimalP9009090h9090cBasicVelocityProperties(l90velocityProperties), l90customGravity);

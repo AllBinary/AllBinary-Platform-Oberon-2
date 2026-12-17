@@ -45,6 +45,7 @@ BEGIN
         RETURN this.f90layerInterface;
     RETURN NIL;
 END m90getLayerInterface9009090p90rO;
+(*jparams LayerManagerEvent__m_setLayerInterface_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerEventDesc) m90setLayerInterface9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         this.f90layerInterface := l90layerInterface;

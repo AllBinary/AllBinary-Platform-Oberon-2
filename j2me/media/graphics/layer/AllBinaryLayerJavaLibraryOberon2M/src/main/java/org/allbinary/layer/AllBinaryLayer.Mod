@@ -117,14 +117,17 @@ BEGIN
         RETURN AllBinaryLayer9090super90isVisible9009090h(this.jself);
     RETURN FALSE;
 END m90isVisible9009090p90rZ;
+(*jparams AllBinaryLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         AllBinaryLayer9090super90paint9019090hO(this.jself, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams AllBinaryLayer__m_onChangeEvent_1__pO_rV ViewPositionEvent*)
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90onChangeEvent9019090pO90rV*(l90layerManagerEvent: Object);
 BEGIN
 END m90onChangeEvent9019090pO90rV;
+(*jparams AllBinaryLayer__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;
@@ -176,6 +179,7 @@ BEGIN
         RETURN this.f90viewPosition;
     RETURN NIL;
 END m90getViewPosition9009090p90rO;
+(*jparams AllBinaryLayer__m_setViewPosition_1__pO_rV ViewPositionBase*)
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90setViewPosition9019090pO90rV*(l90viewPosition: Object);
 BEGIN
         this.f90viewPosition := l90viewPosition;
@@ -220,6 +224,7 @@ BEGIN
         RETURN (-1);
     RETURN 0;
 END m90getMultiPlayerType9009090p90rI;
+(*jparams AllBinaryLayer__m_toStringAppend_1__pO_rV StringMaker*)
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90toStringAppend9019090pO90rV*(l90stringBuffer: Object);
   VAR
     l90commonSeps: Object;

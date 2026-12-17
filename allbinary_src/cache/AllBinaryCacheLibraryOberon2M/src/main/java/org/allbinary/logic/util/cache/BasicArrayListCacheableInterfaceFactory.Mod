@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicArrayListCacheableInterfaceFactory9090new9009090p;
+(*jparams BasicArrayListCacheableInterfaceFactory__m_getInstance_1__pO_rO Object*)
 PROCEDURE (VAR this: BasicArrayListCacheableInterfaceFactoryDesc) m90getInstance9019090pO90rO*(l90key: Object): Object;
 BEGIN
         RETURN BasicArrayListCacheable9090new9009090h();

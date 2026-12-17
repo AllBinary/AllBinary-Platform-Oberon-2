@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CompleteMotionGestureInputEventHandler9090new9009090p;
+(*jparams CompleteMotionGestureInputEventHandler__m_addListener_1__pO_rV CompleteMotionGestureInputEventListener*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventHandlerDesc) m90addListener9019090pO90rV*(l90completeMotionGestureInputEventListener: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90completeMotionGestureInputEventListener)) THEN
@@ -65,6 +66,7 @@ BEGIN
         CompleteMotionGestureInputEventHandler9090super90removeAllListeners9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams CompleteMotionGestureInputEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90list, l90eventListenerInterface);
@@ -72,6 +74,7 @@ BEGIN
         CompleteMotionGestureInputEventHandler9090super90removeListener9019090hO(this.jself, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListener9019090pO90rV;
+(*jparams CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventHandlerDesc) m90fireEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90completeMotionGestureInputEventListener: Object;
@@ -113,6 +116,7 @@ BEGIN
         CompleteMotionGestureInputEventHandler9090super90fireEvent9019090hO(this.jself, l90eventObject);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireEvent9019090pO90rV;
+(*jparams CompleteMotionGestureInputEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90completeMotionGestureInputEventListenerInterface: Object;

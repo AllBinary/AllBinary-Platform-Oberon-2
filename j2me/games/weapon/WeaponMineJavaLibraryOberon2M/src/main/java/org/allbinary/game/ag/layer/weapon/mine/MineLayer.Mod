@@ -28,7 +28,7 @@ BEGIN
 END MineLayer9090initFields;
 PROCEDURE MineLayer9090init9019090pO*(this: MineLayer; l90viewPosition: Object);
 BEGIN
-        SimpleWeaponLayer9090init9089090hTOIOUOOO(this, MineLayer9090sget90NAME(), RemoteInfo9090sget90REMOTE90INFO(), (-1), jm90getMovmentInstance9009090h9090cNoMovementFactory(NoMovementFactory9090s90getInstance9009090h()), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9090cMineWeaponResources(MineWeaponResources9090s90getInstance9009090h())), 0), SimpleWeaponLayer9090s90createDestroyed9009090h(), Rectangle9090new9039090hOII(jgetf90ZERO90ZERO9090cPointFactory(PointFactory9090s90getInstance9009090h()), 10, 10), l90viewPosition);
+        SimpleWeaponLayer9090init9089090hTOIOOOOO(this, MineLayer9090sget90NAME(), RemoteInfo9090sget90REMOTE90INFO(), (-1), jm90getMovmentInstance9009090h9090cNoMovementFactory(NoMovementFactory9090s90getInstance9009090h()), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9090cMineWeaponResources(MineWeaponResources9090s90getInstance9009090h())), 0), SimpleWeaponLayer9090s90createDestroyed9009090h(), Rectangle9090new9039090hOII(jgetf90ZERO90ZERO9090cPointFactory(PointFactory9090s90getInstance9009090h()), 10, 10), l90viewPosition);
         IF jr90exc # NIL THEN RETURN END;
         MineLayer9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;

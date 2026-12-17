@@ -72,10 +72,10 @@ END UnitWaypointBehavior29090initFields;
 PROCEDURE UnitWaypointBehavior29090init9029090pOO*(this: UnitWaypointBehavior2; l90ownerAdvancedRTSGameLayer: Object; l90fakeWaypoint: Object);
   VAR
     l90features: Object;
-  PROCEDURE jif90N840990(): Object;
+  PROCEDURE jif90N84254(): Object;
   BEGIN
     IF J2MEUtil9090s90isHTML9009090h() THEN RETURN MultipassWaypointPathRunnable9090new9009090h() ELSE RETURN WaypointPathRunnable9090new9009090h() END;
-  END jif90N840990;
+  END jif90N84254;
 BEGIN
         UnitWaypointBehavior9090init9029090hOO(this, l90ownerAdvancedRTSGameLayer, l90fakeWaypoint);
         IF jr90exc # NIL THEN RETURN END;
@@ -87,7 +87,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90features := Features9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        this.f90waypointPathRunnable := jif90N840990();
+        this.f90waypointPathRunnable := jif90N84254();
         IF jr90exc # NIL THEN RETURN END;
 END UnitWaypointBehavior29090init9029090pOO;
 PROCEDURE UnitWaypointBehavior29090new9029090pOO*(l90ownerAdvancedRTSGameLayer: Object; l90fakeWaypoint: Object): Object;
@@ -125,6 +125,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isRunning9009090p90rZ;
+(*jparams UnitWaypointBehavior2__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         IF jm90isRunning9009090h9090cWaypointPathRunnableBase(this.f90waypointPathRunnable) THEN
@@ -171,6 +172,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processTick9019090pO90rV;
+(*jparams UnitWaypointBehavior2__m_onEnemyMovement_1__pO_rV AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90onEnemyMovement9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90anotherTargetDistance: INTEGER;
@@ -186,6 +188,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onEnemyMovement9019090pO90rV;
+(*jparams UnitWaypointBehavior2__m_processPossibleTarget_2__pOI_rV AdvancedRTSGameLayer,_*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90processPossibleTarget9029090pOI90rV*(l90layerInterface: Object; l90anotherTargetDistance: INTEGER);
   VAR
     l90isShorterThanCurrentTargetDistance: BOOLEAN;
@@ -230,6 +233,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90teleportIfNoProgress9009090p90rV;
+(*jparams UnitWaypointBehavior2__m_setTarget_2__pOI_rV AdvancedRTSGameLayer,_*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90setTarget9029090pOI90rV*(l90layerInterface: Object; l90anotherTargetDistance: INTEGER);
   VAR
     l90geographicMapCellPosition: Object;
@@ -297,6 +301,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setTargetPath9009090p90rV;
+(*jparams UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90setGeographicMapCellHistoryPath9019090pO90rV*(l90geographicMapCellPositionBasicArrayList: Object);
 BEGIN
         UnitWaypointBehavior29090u90setCurrentPathGeographicMapCellPosition9019090hO(this.jself, SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION());
@@ -380,7 +385,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90clear9009090h9090cBasicArrayList(this.f90wanderPathsList);
             IF jr90exc # NIL THEN RETURN END;
-            jm90add9019090hU9090cBasicArrayList(this.f90wanderPathsList, jm90getSurroundingGeographicMapCellPositionList9009090h9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer));
+            jm90add9019090hO9090cBasicArrayList(this.f90wanderPathsList, jm90getSurroundingGeographicMapCellPositionList9009090h9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer));
             IF jr90exc # NIL THEN RETURN END;
             UnitWaypointBehavior29090u90setRandomGeographicMapCellHistory9019090hO(this.jself, this.f90wanderPathsList);
             IF jr90exc # NIL THEN RETURN END;
@@ -393,6 +398,7 @@ BEGIN
         jm90trackTo9019090hT9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer, jgetf90NEXT90PATH90NODE9090cUnitWaypointStrings(this.f90unitWaypointStrings));
         IF jr90exc # NIL THEN RETURN END;
 END m90wander9009090p90rV;
+(*jparams UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO_rZ GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90visitIfAtMidPoint9019090pO90rZ*(l90geographicMapCellPosition: Object): BOOLEAN;
   VAR
     l90unitLayer: Object;
@@ -550,6 +556,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateCurrentPathGeographicMapCellPosition9009090p90rV;
+(*jparams UnitWaypointBehavior2__m_setWaypointPath_1__pO_rV AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90setWaypointPath9019090pO90rV*(l90waypointLayer: Object);
   VAR
     l90MAX: INTEGER;
@@ -573,6 +580,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setWaypointPath9019090pO90rV;
+(*jparams UnitWaypointBehavior2__m_runWaypointPathTask_1__pO_rV AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90runWaypointPathTask9019090pO90rV*(l90waypointLayer: Object);
 BEGIN
         UnitWaypointBehavior29090u90setWaypointPathsList9019090hO(this.jself, UnitWaypointBehavior29090sget90runningWaypointPathList());
@@ -591,15 +599,16 @@ BEGIN
         jm90runTask9019090hO9090cThreadPool(this.f90pathFindingThreadPool, this.f90waypointPathRunnable);
         IF jr90exc # NIL THEN RETURN END;
 END m90runWaypointPathTask9019090pO90rV;
-PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90removeWaypoint9029090pOT90rV*(l90waypointLayer: Object; l90reason: Object);
+(*jparams UnitWaypointBehavior2__m_removeWaypoint_2__pOT_rV RTSLayer,String*)
+PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90removeWaypoint9029090pOT90rV*(l90waypointLayer90j1: Object; l90reason: Object);
 BEGIN
-        jm90removeWaypoint9049090hUOOT9090cWaypoint2LogHelper(jgetf90waypoint2LogHelperP9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer), this.f90associatedAdvancedRTSGameLayer, this.jself, l90waypointLayer, l90reason);
+        jm90removeWaypoint9049090hUOOT9090cWaypoint2LogHelper(jgetf90waypoint2LogHelperP9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer), this.f90associatedAdvancedRTSGameLayer, this.jself, l90waypointLayer90j1, l90reason);
         IF jr90exc # NIL THEN RETURN END;
-        jm90remove9019090hO9090cBasicArrayList(this.f90targetList, l90waypointLayer);
+        jm90remove9019090hO9090cBasicArrayList(this.f90targetList, l90waypointLayer90j1);
         IF jr90exc # NIL THEN RETURN END;
         jm90removeWaypointList9039090hUOU9090cWaypoint2LogHelper(jgetf90waypoint2LogHelperP9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer), this.f90associatedAdvancedRTSGameLayer, this.jself, this.f90targetList);
         IF jr90exc # NIL THEN RETURN END;
-        IF (this.f90currentTargetLayerInterfaceP = l90waypointLayer) THEN
+        IF (this.f90currentTargetLayerInterfaceP = l90waypointLayer90j1) THEN
             jm90removeWaypointClear9019090hU9090cWaypoint2LogHelper(jgetf90waypoint2LogHelperP9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer), this.f90associatedAdvancedRTSGameLayer);
             IF jr90exc # NIL THEN RETURN END;
             UnitWaypointBehavior29090u90clearTarget9009090h(this.jself);
@@ -621,7 +630,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         UnitWaypointBehavior29090u90setCurrentTargetDistance9019090hI(this.jself, l90MAX);
         IF jr90exc # NIL THEN RETURN END;
-        jm90fireEvent9019090hU9090cTrackingEventHandler(TrackingEventHandler9090s90getInstance9009090h(), jm90getTrackingEvent9009090h9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer));
+        jm90fireEvent9019090hO9090cTrackingEventHandler(TrackingEventHandler9090s90getInstance9009090h(), jm90getTrackingEvent9009090h9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer));
         IF jr90exc # NIL THEN RETURN END;
 END m90clearTarget9009090p90rV;
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90isWaypointListEmptyOrOnlyTargets9009090p90rZ*(): BOOLEAN;
@@ -651,14 +660,16 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isWaypointListEmptyOrOnlyTargets9009090p90rZ;
+(*jparams UnitWaypointBehavior2__m_isCloseRange_2__pOI_rZ AdvancedRTSGameLayer,_*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90isCloseRange9029090pOI90rZ*(l90layerInterface: Object; l90targetDistance: INTEGER): BOOLEAN;
 BEGIN
         RETURN (l90targetDistance < (this.f90closeRange + jm90getHalfHeight9009090h9090cAdvancedRTSGameLayer(l90layerInterface)));
     RETURN FALSE;
 END m90isCloseRange9029090pOI90rZ;
-PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90isInSensorRange9029090pOI90rZ*(l90layerInterface: Object; l90targetDistance: INTEGER): BOOLEAN;
+(*jparams UnitWaypointBehavior2__m_isInSensorRange_2__pOI_rZ CollidableDestroyableDamageableLayer,_*)
+PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90isInSensorRange9029090pOI90rZ*(l90layerInterface90j1: Object; l90targetDistance: INTEGER): BOOLEAN;
 BEGIN
-        RETURN (l90targetDistance < (this.f90sensorRange + jm90getHalfHeight9009090h9090cCollidableDestroyableDamageableLayer(l90layerInterface)));
+        RETURN (l90targetDistance < (this.f90sensorRange + jm90getHalfHeight9009090h9090cCollidableDestroyableDamageableLayer(l90layerInterface90j1)));
     RETURN FALSE;
 END m90isInSensorRange9029090pOI90rZ;
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90getCurrentTargetingStateString9009090p90rT*(): Object;
@@ -687,6 +698,7 @@ BEGIN
         RETURN jm90toString9009090h9090cStringMaker(l90stringBuffer);
     RETURN NIL;
 END m90getCurrentTargetingStateString9009090p90rT;
+(*jparams UnitWaypointBehavior2__m_addWaypointFromUser_1__pO_rV AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90addWaypointFromUser9019090pO90rV*(l90advancedRTSGameLayer: Object);
 BEGIN
         IF jm90isDestroyed9009090h9090cAdvancedRTSGameLayer(l90advancedRTSGameLayer) THEN
@@ -703,6 +715,7 @@ BEGIN
         UnitWaypointBehavior29090u90clearTarget9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90addWaypointFromUser9019090pO90rV;
+(*jparams UnitWaypointBehavior2__m_addBuildingChase_2__pOO_rV AllBinaryLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90addBuildingChase9029090pOO90rV*(l90allbinaryLayer: Object; l90cellPosition: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(jm90getList9009090h9090cBuildingSteeringVisitor(this.f90buildingSteeringVisitor), l90allbinaryLayer)) THEN
@@ -718,6 +731,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addBuildingChase9029090pOO90rV;
+(*jparams UnitWaypointBehavior2__m_buildingChase_2__pOO_rZ AllBinaryLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitWaypointBehavior2Desc) m90buildingChase9029090pOO90rZ*(l90allbinaryLayer: Object; l90cellPosition: Object): BOOLEAN;
 BEGIN
         RETURN jm90buildingChase9029090hOO9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer, l90allbinaryLayer, l90cellPosition);
@@ -764,6 +778,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BuildingSteeringVisitor9090new9019090pO;
+(*jparams BuildingSteeringVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90logUtil: Object;
@@ -772,13 +787,13 @@ PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyT
     l90clear: BOOLEAN;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N995173: Object;
-    jexc90N995173: Object;
-    jtbrk90N995173: BOOLEAN;
-    jtcont90N995173: BOOLEAN;
+    jres90N995337: Object;
+    jexc90N995337: Object;
+    jtbrk90N995337: BOOLEAN;
+    jtcont90N995337: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N995173();
+  PROCEDURE jtry90N995337();
   BEGIN
                 IF (jm90size9009090h9090cBasicArrayList(BuildingSteeringVisitor9090u90getList9009090h(this.jself)) > 0) THEN
                     l90allbinaryLayer := jcast90AllBinaryLayer(jm90get9019090hI9090cBasicArrayList(BuildingSteeringVisitor9090u90getList9009090h(this.jself), 0));
@@ -798,24 +813,24 @@ PROCEDURE (VAR this: BuildingSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyT
                 END;
                 IF jr90exc # NIL THEN RETURN END;
                 jretv := jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()); jret := TRUE; RETURN;
-  END jtry90N995173;
+  END jtry90N995337;
 BEGIN
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N995173 := FALSE; jtcont90N995173 := FALSE; jres90N995173 := NIL;
-            jtry90N995173(); jres90N995173 := jr90takeExc();
-            IF jres90N995173 # NIL THEN
-                jexc90N995173 := jr90excObj(jres90N995173);
+            jtbrk90N995337 := FALSE; jtcont90N995337 := FALSE; jres90N995337 := NIL;
+            jtry90N995337(); jres90N995337 := jr90takeExc();
+            IF jres90N995337 # NIL THEN
+                jexc90N995337 := jr90excObj(jres90N995337);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90Exception(jexc90N995173) THEN
-                    l90e := jexc90N995173;
+                IF jisa90Exception(jexc90N995337) THEN
+                    l90e := jexc90N995337;
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("visit"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 RETURN jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h());
                 ELSE
-                    jr90throw(jres90N995173);
+                    jr90throw(jres90N995337);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;

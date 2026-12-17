@@ -35,12 +35,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerManagerEventListener9090new9009090p;
+(*jparams LayerManagerEventListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: LayerManagerEventListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
 END m90onEvent9019090pO90rV;
+(*jparams LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO_rV LayerManagerEvent*)
 PROCEDURE (VAR this: LayerManagerEventListenerDesc) m90onCreateLayerManagerEvent9019090pO90rV*(l90layerManagerEvent: Object);
 BEGIN
 END m90onCreateLayerManagerEvent9019090pO90rV;
+(*jparams LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO_rV LayerManagerEvent*)
 PROCEDURE (VAR this: LayerManagerEventListenerDesc) m90onDeleteLayerManagerEvent9019090pO90rV*(l90layerManagerEvent: Object);
 BEGIN
 END m90onDeleteLayerManagerEvent9019090pO90rV;

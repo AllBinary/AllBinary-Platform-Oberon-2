@@ -28,7 +28,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     this.f90RED := jgetf90RED9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h());
     IF jr90exc # NIL THEN RETURN END;
-    this.f90paintable := AllBinaryGameLayer9090u90createPaintable9009090h(this);
+    this.f90paintable := AllBinaryGameLayer9090s90createPaintable9009090h();
     IF jr90exc # NIL THEN RETURN END;
     this.f90gameKeyEventList := BasicArrayListD9090new9009090h();
     IF jr90exc # NIL THEN RETURN END;
@@ -61,6 +61,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryGameLayer9090new9039090pTOO;
+(*jparams AllBinaryGameLayer__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90set9019090pO90rV*(l90gl: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
@@ -74,16 +75,19 @@ BEGIN
         RETURN this.f90gameKeyEventList;
     RETURN NIL;
 END m90getGameKeyEventList9009090p90rO;
+(*jparams AllBinaryGameLayer__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90processInput9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN END;
 END m90processInput9019090pO90rV;
+(*jparams AllBinaryGameLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN END;
 END m90processTick9019090pO90rV;
+(*jparams AllBinaryGameLayer__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
@@ -94,6 +98,7 @@ BEGIN
         AllBinaryGameLayer9090u90onChangeEvent9019090hU(this.jself, this.f90viewPositionEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onViewPositionChangeEvent9009090p90rV;
+(*jparams AllBinaryGameLayer__m_onChangeEvent_1__pO_rV ViewPositionEvent*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90onChangeEvent9019090pO90rV*(l90layerManagerEvent: Object);
 BEGIN
         IF GameLayerUtil9090s90isOnScreen9019090hO(this.jself) THEN
@@ -105,11 +110,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onChangeEvent9019090pO90rV;
+(*jparams AllBinaryGameLayer__m_paintFirst_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90paintFirst9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintable(this.f90paintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintFirst9019090pO90rV;
+(*jparams AllBinaryGameLayer__m_paintDebug_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameLayerDesc) m90paintDebug9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;

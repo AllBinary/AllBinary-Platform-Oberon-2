@@ -85,6 +85,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isComplete9009090p90rZ;
+(*jparams ImageArraySpecialAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ImageArraySpecialAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         l90x := (jm90getLastHalfWidth9009090h9090cDisplayInfoSingleton(DisplayInfoSingleton9090s90getInstance9009090h()) - (jr90ishr(jm90getWidth9009090h9090cImage(ImageArraySpecialAnimation9090u90getImage9019090hI(this.jself, jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil))), 1)));

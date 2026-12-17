@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullAI9090new9009090p;
+(*jparams NullAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NullAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
 END m90processAI9019090pO90rV;

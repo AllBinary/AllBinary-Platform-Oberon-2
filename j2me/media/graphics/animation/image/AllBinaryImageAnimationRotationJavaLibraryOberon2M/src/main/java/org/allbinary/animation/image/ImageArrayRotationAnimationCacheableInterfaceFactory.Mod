@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageArrayRotationAnimationCacheableInterfaceFactory9090new9009090p;
+(*jparams ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO_rO Object*)
 PROCEDURE (VAR this: ImageArrayRotationAnimationCacheableInterfaceFactoryDesc) m90getInstance9019090pO90rO*(l90key: Object): Object;
 BEGIN
         RETURN ImageArrayRotationAnimationCacheable9090new9029090hOO(l90key, AnimationBehavior9090s90getInstance9009090h());

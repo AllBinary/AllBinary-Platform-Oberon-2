@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SWTRunnableProcessor9090new9009090p;
+(*jparams SWTRunnableProcessor__m_process_1__pO_rV EclipseDisplay*)
 PROCEDURE (VAR this: SWTRunnableProcessorDesc) m90process9019090pO90rV*(l90display: Object);
 BEGIN
         jm90run9009090h9090cRunnable(this.f90runnable);

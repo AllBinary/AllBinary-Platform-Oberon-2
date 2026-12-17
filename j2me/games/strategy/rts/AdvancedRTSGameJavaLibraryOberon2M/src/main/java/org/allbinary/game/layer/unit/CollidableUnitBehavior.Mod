@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableUnitBehavior9090new9019090pZ;
+(*jparams CollidableUnitBehavior__m_collideNone_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableUnitBehaviorDesc) m90collideNone9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90rtsLayer: Object;
@@ -55,6 +56,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90collideNone9029090pOO90rV;
+(*jparams CollidableUnitBehavior__m_steer_2__pOO_rZ CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableUnitBehaviorDesc) m90steer9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object): BOOLEAN;
   VAR
     l90ownerUnitLayer: Object;
@@ -85,6 +87,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90steer9029090pOO90rZ;
+(*jparams CollidableUnitBehavior__m_chase_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableUnitBehaviorDesc) m90chase9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90rtsLayer: Object;
@@ -111,6 +114,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90chase9029090pOO90rV;
+(*jparams CollidableUnitBehavior__m_collideUnit_2__pOO_rV CollidableCompositeLayer,UnitLayer*)
 PROCEDURE (VAR this: CollidableUnitBehaviorDesc) m90collideUnit9029090pOO90rV*(l90ownerLayer: Object; l90unitLayer: Object);
   VAR
     l90ownerUnitLayer: Object;
@@ -249,6 +253,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SimpleSteeringVisitor9090new9019090pO;
+(*jparams SimpleSteeringVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: SimpleSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90logUtil: Object;
@@ -257,13 +262,13 @@ PROCEDURE (VAR this: SimpleSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyTyp
     l90clear: BOOLEAN;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N88406: Object;
-    jexc90N88406: Object;
-    jtbrk90N88406: BOOLEAN;
-    jtcont90N88406: BOOLEAN;
+    jres90N88672: Object;
+    jexc90N88672: Object;
+    jtbrk90N88672: BOOLEAN;
+    jtcont90N88672: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N88406();
+  PROCEDURE jtry90N88672();
   BEGIN
                 l90ownerLayer := jcast90CollidableCompositeLayer(l90anyType);
                 IF jr90exc # NIL THEN RETURN END;
@@ -281,24 +286,24 @@ PROCEDURE (VAR this: SimpleSteeringVisitorDesc) m90visit9019090pO90rO*(l90anyTyp
                 END;
                 IF jr90exc # NIL THEN RETURN END;
                 jretv := jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()); jret := TRUE; RETURN;
-  END jtry90N88406;
+  END jtry90N88672;
 BEGIN
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N88406 := FALSE; jtcont90N88406 := FALSE; jres90N88406 := NIL;
-            jtry90N88406(); jres90N88406 := jr90takeExc();
-            IF jres90N88406 # NIL THEN
-                jexc90N88406 := jr90excObj(jres90N88406);
+            jtbrk90N88672 := FALSE; jtcont90N88672 := FALSE; jres90N88672 := NIL;
+            jtry90N88672(); jres90N88672 := jr90takeExc();
+            IF jres90N88672 # NIL THEN
+                jexc90N88672 := jr90excObj(jres90N88672);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90Exception(jexc90N88406) THEN
-                    l90e := jexc90N88406;
+                IF jisa90Exception(jexc90N88672) THEN
+                    l90e := jexc90N88672;
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("visit"), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 RETURN jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h());
                 ELSE
-                    jr90throw(jres90N88406);
+                    jr90throw(jres90N88672);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;

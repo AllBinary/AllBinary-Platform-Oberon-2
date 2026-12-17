@@ -89,6 +89,7 @@ BEGIN
         InputToGameKeyMapping9090u90clear9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAll9009090p90rV;
+(*jparams InputToGameKeyMapping__m_addMapping_1__pO_rV InputToGameKeyMapping*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90addMapping9019090pO90rV*(l90inputToGameKeyMapping: Object);
   VAR
     l90input: Object;
@@ -109,6 +110,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addMapping9019090pO90rV;
+(*jparams InputToGameKeyMapping__m_addAll_2__pOO_rV Input,BasicArrayList*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90addAll9029090pOO90rV*(l90input: Object; l90list: Object);
   VAR
     l90mappedToInput: Object;
@@ -126,6 +128,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addAll9029090pOO90rV;
+(*jparams InputToGameKeyMapping__m_add_2__pOO_rV Input,Input*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90add9029090pOO90rV*(l90input: Object; l90mappedToInput: Object);
 BEGIN
         InputToGameKeyMapping9090super90add9029090hOO(this.jself, l90input, l90mappedToInput);
@@ -133,6 +136,7 @@ BEGIN
         InputToGameKeyMapping9090u90set9029090hOO(this.jself, l90input, l90mappedToInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9029090pOO90rV;
+(*jparams InputToGameKeyMapping__m_remove_2__pOO_rV Input,Input*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90remove9029090pOO90rV*(l90input: Object; l90mappedToInput: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90input)), jr90str(" == ")), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90mappedToInput))), this.jself, jr90str("InputToGameKeyMapping::remove"));
@@ -142,6 +146,7 @@ BEGIN
         InputToGameKeyMapping9090u90set9029090hOO(this.jself, l90input, jgetf90NONE9090cGameKeyFactory(this.f90gameKeyFactory));
         IF jr90exc # NIL THEN RETURN END;
 END m90remove9029090pOO90rV;
+(*jparams InputToGameKeyMapping__m_set_2__pOO_rV Input,Input*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90set9029090pOO90rV*(l90input: Object; l90mappedToInput: Object);
   VAR
     l90id: INTEGER;
@@ -173,7 +178,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < jr90alen(this.f90platformToGameKeyMapping)) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF (jm90getId9009090h(this.f90platformToGameKeyMapping.a[l90index]) = l90id) THEN
+            IF (jm90getId9009090h9090cGameKey(this.f90platformToGameKeyMapping.a[l90index]) = l90id) THEN
                 l90input := jm90getInstanceById9019090hI9090cInputFactory(l90inputFactory, l90index);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 IF (l90input # NIL) THEN
@@ -189,6 +194,7 @@ BEGIN
         RETURN l90list;
     RETURN NIL;
 END m90getReverseInstance9019090pI90rO;
+(*jparams InputToGameKeyMapping__m_initGameKey_2__pOO_rV Canvas,GameKey*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90initGameKey9029090pOO90rV*(l90canvas: Object; l90gameKey: Object);
   VAR
     l90key: INTEGER;
@@ -209,6 +215,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90initGameKey9029090pOO90rV;
+(*jparams InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO_rI Canvas*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90getSmallestCanvasGameKeyCode9019090pO90rI*(l90canvas: Object): INTEGER;
   VAR
     l90nextKey: INTEGER;
@@ -221,7 +228,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN 0 END;
-            l90nextKey := jm90getKeyCode9019090hI9090cCanvas(l90canvas, jm90getId9009090h(this.f90mappedGameKeys.a[l90index]));
+            l90nextKey := jm90getKeyCode9019090hI9090cCanvas(l90canvas, jm90getId9009090h9090cGameKey(this.f90mappedGameKeys.a[l90index]));
             IF jr90exc # NIL THEN RETURN 0 END;
             IF (l90nextKey < l90smallestKey) THEN
                 l90smallestKey := l90nextKey;
@@ -232,17 +239,18 @@ BEGIN
         RETURN l90smallestKey;
     RETURN 0;
 END m90getSmallestCanvasGameKeyCode9019090pO90rI;
+(*jparams InputToGameKeyMapping__m_init_1__pO_rV Canvas*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90init9019090pO90rV*(l90canvas: Object);
   VAR
     l90negativePlatformToGameKeyMapping: JObjArray;
     l90smallestKey: INTEGER;
     l90index: INTEGER;
     l90t: Object;
-    jres90N799684: Object;
-    jexc90N799684: Object;
-    jtbrk90N799684: BOOLEAN;
-    jtcont90N799684: BOOLEAN;
-  PROCEDURE jtry90N799684();
+    jres90N7999918: Object;
+    jexc90N7999918: Object;
+    jtbrk90N7999918: BOOLEAN;
+    jtcont90N7999918: BOOLEAN;
+  PROCEDURE jtry90N7999918();
   BEGIN
             l90negativePlatformToGameKeyMapping := jr90newObjArray(0);
             IF jr90exc # NIL THEN RETURN END;
@@ -276,24 +284,25 @@ PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90init9019090pO90rV*(l90canvas:
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N799684;
+  END jtry90N7999918;
 BEGIN
-        jtbrk90N799684 := FALSE; jtcont90N799684 := FALSE; jres90N799684 := NIL;
-        jtry90N799684(); jres90N799684 := jr90takeExc();
-        IF jres90N799684 # NIL THEN
-            jexc90N799684 := jr90excObj(jres90N799684);
+        jtbrk90N7999918 := FALSE; jtcont90N7999918 := FALSE; jres90N7999918 := NIL;
+        jtry90N7999918(); jres90N7999918 := jr90takeExc();
+        IF jres90N7999918 # NIL THEN
+            jexc90N7999918 := jr90excObj(jres90N7999918);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Throwable(jexc90N799684) THEN
-                l90t := jexc90N799684;
+            IF jisa90Throwable(jexc90N7999918) THEN
+                l90t := jexc90N7999918;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings), l90t);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N799684);
+                jr90throw(jres90N7999918);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90init9019090pO90rV;
+(*jparams InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI_rO Canvas,_*)
 PROCEDURE (VAR this: InputToGameKeyMappingDesc) m90getInstanceForCanvas9029090pOI90rO*(l90canvas: Object; l90id: INTEGER): Object;
 BEGIN
         IF ((l90id >= 0) & (l90id < jr90alen(this.f90platformToGameKeyMapping))) THEN

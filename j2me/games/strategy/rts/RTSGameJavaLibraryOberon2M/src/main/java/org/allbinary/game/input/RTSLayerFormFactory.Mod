@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSLayerFormFactory9090new9009090p;
+(*jparams RTSLayerFormFactory__m_getInstance_1__pO_rO RTSLayer*)
 PROCEDURE (VAR this: RTSLayerFormFactoryDesc) m90getInstance9019090pO90rO*(l90rtsLayer: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

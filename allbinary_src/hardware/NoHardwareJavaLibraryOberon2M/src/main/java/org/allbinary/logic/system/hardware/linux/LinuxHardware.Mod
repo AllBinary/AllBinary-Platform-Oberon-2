@@ -112,16 +112,19 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90toString9009090p90rT;
+(*jparams LinuxHardware__m_compareTo_1__pO_rZ HardwareInterface*)
 PROCEDURE (VAR this: LinuxHardwareDesc) m90compareTo9019090pO90rZ*(l90hardwareInterface: Object): BOOLEAN;
 BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90compareTo9019090pO90rZ;
+(*jparams LinuxHardware__m_difference_1__pO_rO HardwareInterface*)
 PROCEDURE (VAR this: LinuxHardwareDesc) m90difference9019090pO90rO*(l90hardwareInterface: Object): Object;
 BEGIN
         RETURN jgetf90NULL90TABLE9090cStdUtil(StdUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90difference9019090pO90rO;
+(*jparams LinuxHardware__m_isNextHardware_1__pT_rZ String*)
 PROCEDURE (VAR this: LinuxHardwareDesc) m90isNextHardware9019090pT90rZ*(l90nextLine: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;

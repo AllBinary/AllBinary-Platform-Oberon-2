@@ -37,11 +37,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AnimationCompositePaintable9090new9019090pO;
+(*jparams AnimationCompositePaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AnimationCompositePaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90animationInterface, l90graphics, 0, 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams AnimationCompositePaintable__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AnimationCompositePaintableDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintThreedXYZ9049090hOIII9090cAnimation(this.f90animationInterface, l90graphics, 0, 0, 0);

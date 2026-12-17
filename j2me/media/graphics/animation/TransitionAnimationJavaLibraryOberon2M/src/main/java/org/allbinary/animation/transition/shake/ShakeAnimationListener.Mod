@@ -44,6 +44,7 @@ END m90onMediumShakeEvent9009090p90rV;
 PROCEDURE (VAR this: ShakeAnimationListenerDesc) m90onLargeShakeEvent9009090p90rV*();
 BEGIN
 END m90onLargeShakeEvent9009090p90rV;
+(*jparams ShakeAnimationListener__m_onShakeEvent_1__pO_rV ShakeEvent*)
 PROCEDURE (VAR this: ShakeAnimationListenerDesc) m90onShakeEvent9019090pO90rV*(l90shakeEvent: Object);
 BEGIN
 END m90onShakeEvent9019090pO90rV;

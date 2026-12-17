@@ -47,6 +47,7 @@ BEGIN
         RETURN InputMappingEventHandler9090sget90gameKeyEventHandler();
     RETURN NIL;
 END InputMappingEventHandler9090s90getInstance9009090p;
+(*jparams InputMappingEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: InputMappingEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90inputMappingEventListenerInterface: Object;

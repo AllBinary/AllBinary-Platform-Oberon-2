@@ -53,23 +53,23 @@ BEGIN
 END m90reverse9009090p90rV;
 PROCEDURE (VAR this: LurchRotationAIDesc) m90update9009090p90rV*();
   VAR
-    l90rotationAnimationInterface: Object;
+    l90rotationAnimationInterface90j1: Object;
     l90angleIncrementInfo: Object;
     l90rotationAnimationInterfaceCompositeInterface: Object;
 BEGIN
         IF (this.f90currentRelativeAngle = 0) THEN
-            l90rotationAnimationInterface := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
+            l90rotationAnimationInterface90j1 := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
             IF jr90exc # NIL THEN RETURN END;
-            l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface));
+            l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface90j1));
             IF jr90exc # NIL THEN RETURN END;
             l90rotationAnimationInterfaceCompositeInterface := jcast90RotationAnimationInterfaceCompositeInterface(LurchRotationAI9090u90getOwnerLayerInterface9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
             jm90setFrame9019090hI9090cRotationAnimationInterfaceCompositeInterface(l90rotationAnimationInterfaceCompositeInterface, jm90intValue9009090h9090cInteger(jgetf90RIGHT90FRAME9090cAngleIncrementInfo(l90angleIncrementInfo)));
             IF jr90exc # NIL THEN RETURN END;
         ELSIF (this.f90currentRelativeAngle = 180) THEN
-            l90rotationAnimationInterface := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
+            l90rotationAnimationInterface90j1 := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
             IF jr90exc # NIL THEN RETURN END;
-            l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface));
+            l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface90j1));
             IF jr90exc # NIL THEN RETURN END;
             l90rotationAnimationInterfaceCompositeInterface := jcast90RotationAnimationInterfaceCompositeInterface(LurchRotationAI9090u90getOwnerLayerInterface9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;

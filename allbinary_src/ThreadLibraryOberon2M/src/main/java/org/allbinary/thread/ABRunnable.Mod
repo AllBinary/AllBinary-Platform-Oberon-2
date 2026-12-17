@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ABRunnable9090new9009090p;
+(*jparams ABRunnable__m_setThread_1__pO_rV Thread*)
 PROCEDURE (VAR this: ABRunnableDesc) m90setThread9019090pO90rV*(l90thread: Object);
 BEGIN
 END m90setThread9019090pO90rV;

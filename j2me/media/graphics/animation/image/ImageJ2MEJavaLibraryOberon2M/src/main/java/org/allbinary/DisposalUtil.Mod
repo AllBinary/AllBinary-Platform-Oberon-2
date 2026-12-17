@@ -47,9 +47,11 @@ BEGIN
         RETURN DisposalUtil9090sget90instance();
     RETURN NIL;
 END DisposalUtil9090s90getInstance9009090p;
+(*jparams DisposalUtil__m_disposeImage_1__pO_rV Image*)
 PROCEDURE (VAR this: DisposalUtilDesc) m90disposeImage9019090pO90rV*(l90image: Object);
 BEGIN
 END m90disposeImage9019090pO90rV;
+(*jparams DisposalUtil__m_disposeResource_1__pO_rV Resource*)
 PROCEDURE (VAR this: DisposalUtilDesc) m90disposeResource9019090pO90rV*(l90resource: Object);
 BEGIN
         IF (~jm90isDisposed9009090h9090cResource(l90resource)) THEN

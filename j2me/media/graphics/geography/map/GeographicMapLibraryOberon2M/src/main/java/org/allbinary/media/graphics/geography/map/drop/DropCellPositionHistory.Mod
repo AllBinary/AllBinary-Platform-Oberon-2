@@ -56,6 +56,7 @@ BEGIN
         RETURN DropCellPositionHistory9090sget90SINGLETON();
     RETURN NIL;
 END DropCellPositionHistory9090s90getInstance9009090p;
+(*jparams DropCellPositionHistory__m_add_2__pOO_rV CellPosition,AllBinaryLayer*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90add9029090pOO90rV*(l90cellPosition: Object; l90layerInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90positionList, l90cellPosition);
@@ -63,6 +64,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90layerList, l90layerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9029090pOO90rV;
+(*jparams DropCellPositionHistory__m_addAll_2__pOO_rV BasicArrayList,AllBinaryLayer*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90addAll9029090pOO90rV*(l90list: Object; l90layerInterface: Object);
   VAR
     l90index: INTEGER;
@@ -77,6 +79,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addAll9029090pOO90rV;
+(*jparams DropCellPositionHistory__m_remove_1__pO_rV CellPosition*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90remove9019090pO90rV*(l90cellPosition: Object);
   VAR
     l90index: INTEGER;
@@ -91,6 +94,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90remove9019090pO90rV;
+(*jparams DropCellPositionHistory__m_removeAll_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90removeAll9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90index: INTEGER;
@@ -117,11 +121,13 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90layerList);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams DropCellPositionHistory__m_isCellPositionWithDrop_1__pO_rZ CellPosition*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90isCellPositionWithDrop9019090pO90rZ*(l90cellPosition: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90positionList, l90cellPosition);
     RETURN FALSE;
 END m90isCellPositionWithDrop9019090pO90rZ;
+(*jparams DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90anyCellPositionWithDrop9019090pO90rZ*(l90list: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -140,6 +146,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90anyCellPositionWithDrop9019090pO90rZ;
+(*jparams DropCellPositionHistory__m_getCellPositionWithDrop_1__pO_rO BasicArrayList*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90getCellPositionWithDrop9019090pO90rO*(l90list: Object): Object;
   VAR
     l90cellPosition: Object;
@@ -162,6 +169,7 @@ BEGIN
         RETURN jgetf90NONE9090cCellPositionFactory(this.f90cellPositionFactory);
     RETURN NIL;
 END m90getCellPositionWithDrop9019090pO90rO;
+(*jparams DropCellPositionHistory__m_getLayerInterface_1__pO_rO CellPosition*)
 PROCEDURE (VAR this: DropCellPositionHistoryDesc) m90getLayerInterface9019090pO90rO*(l90cellPosition: Object): Object;
   VAR
     l90index: INTEGER;

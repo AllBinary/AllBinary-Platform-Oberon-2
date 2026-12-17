@@ -142,11 +142,13 @@ BEGIN
         RETURN BasicColor9090new9039090hIIT(l90alphaValue, l90value, jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()));
     RETURN NIL;
 END m90createInstanceA9029090pII90rO;
+(*jparams BasicColorFactory__m_createInstanceAN_3__pIIT_rO _,_,String*)
 PROCEDURE (VAR this: BasicColorFactoryDesc) m90createInstanceAN9039090pIIT90rO*(l90alphaValue: INTEGER; l90value: INTEGER; l90name: Object): Object;
 BEGIN
         RETURN BasicColor9090new9039090hIIT(l90alphaValue, l90value, l90name);
     RETURN NIL;
 END m90createInstanceAN9039090pIIT90rO;
+(*jparams BasicColorFactory__m_createInstanceARGB_5__pIIIIT_rO _,_,_,_,String*)
 PROCEDURE (VAR this: BasicColorFactoryDesc) m90createInstanceARGB9059090pIIIIT90rO*(l90alphaValue: INTEGER; l90r: INTEGER; l90g: INTEGER; l90b: INTEGER; l90name: Object): Object;
   VAR
     l90ALPHA90MASK: INTEGER;

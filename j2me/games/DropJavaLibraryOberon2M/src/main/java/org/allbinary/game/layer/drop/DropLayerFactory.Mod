@@ -68,6 +68,7 @@ BEGIN
         RETURN jcast90PickedUpLayerInterfaceFactoryInterface(jm90getRandom9019090hO9090cBasicArrayListUtil(this.f90basicArrayListUtil, this.f90list));
     RETURN NIL;
 END m90getRandomInstance9009090p90rO;
+(*jparams DropLayerFactory__m_add_1__pO_rV PickedUpLayerInterfaceFactoryInterface*)
 PROCEDURE (VAR this: DropLayerFactoryDesc) m90add9019090pO90rV*(l90layerInterfaceFactoryInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90layerInterfaceFactoryInterface);

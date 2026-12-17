@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultipassNoCacheWaypoint9090new9029090pOO;
+(*jparams MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
 BEGIN
         MultipassNoCacheWaypoint9090super90setAllBinaryGameLayerManager9019090hO(this.jself, l90allBinaryGameLayerManager);
@@ -48,6 +49,7 @@ END m90setAllBinaryGameLayerManager9019090pO90rV;
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90releaseCachedPaths9009090p90rV*();
 BEGIN
 END m90releaseCachedPaths9009090p90rV;
+(*jparams MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90getPathFindingInfo9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
   VAR
     l90startGeographicMapCellPosition: Object;
@@ -100,6 +102,7 @@ BEGIN
         RETURN l90pathFindingInfo;
     RETURN NIL;
 END m90getPathFindingInfo9019090pO90rO;
+(*jparams MultipassNoCacheWaypoint__m_getPathsList_3__pOOO_rO GeographicMapCellPosition,PathFindingInfo,MultipassState*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90getPathsList9039090pOOO90rO*(l90geographicMapCellPosition: Object; l90pathFindingInfo: Object; l90multipassState: Object): Object;
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -107,13 +110,13 @@ PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90getPathsList9039090pOOO90r
     l90list: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N82700: Object;
-    jexc90N82700: Object;
-    jtbrk90N82700: BOOLEAN;
-    jtcont90N82700: BOOLEAN;
+    jres90N82738: Object;
+    jexc90N82738: Object;
+    jtbrk90N82738: BOOLEAN;
+    jtcont90N82738: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N82700();
+  PROCEDURE jtry90N82738();
   BEGIN
             IF (l90pathFindingInfo = NIL) THEN
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("pathFindingInfo: "), jr90strO(l90pathFindingInfo)), this.jself, jr90str("getPathsList"));
@@ -137,22 +140,22 @@ PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90getPathsList9039090pOOO90r
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h()); jret := TRUE; RETURN;
-  END jtry90N82700;
+  END jtry90N82738;
 BEGIN
-        jtbrk90N82700 := FALSE; jtcont90N82700 := FALSE; jres90N82700 := NIL;
-        jtry90N82700(); jres90N82700 := jr90takeExc();
-        IF jres90N82700 # NIL THEN
-            jexc90N82700 := jr90excObj(jres90N82700);
+        jtbrk90N82738 := FALSE; jtcont90N82738 := FALSE; jres90N82738 := NIL;
+        jtry90N82738(); jres90N82738 := jr90takeExc();
+        IF jres90N82738 # NIL THEN
+            jexc90N82738 := jr90excObj(jres90N82738);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N82700) THEN
-                l90e := jexc90N82700;
+            IF jisa90Exception(jexc90N82738) THEN
+                l90e := jexc90N82738;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("getPathsList"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h());
             ELSE
-                jr90throw(jres90N82700);
+                jr90throw(jres90N82738);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -160,6 +163,7 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END m90getPathsList9039090pOOO90rO;
+(*jparams MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90getEndGeographicMapCellPosition9019090pO90rO*(l90startGeographicMapCellPosition: Object): Object;
   VAR
     l90endList: Object;
@@ -189,11 +193,13 @@ BEGIN
         RETURN l90endGeographicMapCellPosition;
     RETURN NIL;
 END m90getEndGeographicMapCellPosition9019090pO90rO;
+(*jparams MultipassNoCacheWaypoint__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO_rV RTSLayerEvent*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90onBuildingEvent9019090pO90rV*(l90event: Object);
 BEGIN
 END m90onBuildingEvent9019090pO90rV;
@@ -202,6 +208,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(MultipassNoCacheWaypoint9090u90getConnectedWaypointList9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90reset9009090p90rV;
+(*jparams MultipassNoCacheWaypoint__m_visit_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: MultipassNoCacheWaypointDesc) m90visit9019090pO90rV*(l90unitLayer: Object);
   VAR
     l90size: INTEGER;

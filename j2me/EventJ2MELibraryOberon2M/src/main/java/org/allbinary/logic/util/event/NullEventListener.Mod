@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullEventListener9090new9009090p;
+(*jparams NullEventListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: NullEventListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
 END m90onEvent9019090pO90rV;

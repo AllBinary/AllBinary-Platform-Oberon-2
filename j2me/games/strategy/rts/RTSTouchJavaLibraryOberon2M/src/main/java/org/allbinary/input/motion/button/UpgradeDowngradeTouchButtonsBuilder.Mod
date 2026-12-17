@@ -48,13 +48,13 @@ PROCEDURE (VAR this: UpgradeDowngradeTouchButtonsBuilderDesc) m90getList9009090p
     l90UP: Object;
     l90DOWN: Object;
     l90e: Object;
-    jres90N6994599: Object;
-    jexc90N6994599: Object;
-    jtbrk90N6994599: BOOLEAN;
-    jtcont90N6994599: BOOLEAN;
+    jres90N699486: Object;
+    jexc90N699486: Object;
+    jtbrk90N699486: BOOLEAN;
+    jtcont90N699486: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N6994599();
+  PROCEDURE jtry90N699486();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -80,20 +80,20 @@ PROCEDURE (VAR this: UpgradeDowngradeTouchButtonsBuilderDesc) m90getList9009090p
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90list; jret := TRUE; RETURN;
-  END jtry90N6994599;
+  END jtry90N699486;
 BEGIN
-        jtbrk90N6994599 := FALSE; jtcont90N6994599 := FALSE; jres90N6994599 := NIL;
-        jtry90N6994599(); jres90N6994599 := jr90takeExc();
-        IF jres90N6994599 # NIL THEN
-            jexc90N6994599 := jr90excObj(jres90N6994599);
+        jtbrk90N699486 := FALSE; jtcont90N699486 := FALSE; jres90N699486 := NIL;
+        jtry90N699486(); jres90N699486 := jr90takeExc();
+        IF jres90N699486 # NIL THEN
+            jexc90N699486 := jr90excObj(jres90N699486);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N6994599) THEN
-                l90e := jexc90N6994599;
+            IF jisa90Exception(jexc90N699486) THEN
+                l90e := jexc90N699486;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h());
             ELSE
-                jr90throw(jres90N6994599);
+                jr90throw(jres90N699486);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

@@ -64,16 +64,19 @@ BEGIN
         RETURN this.f90pathFinder;
     RETURN NIL;
 END m90getPathFinder9009090p90rO;
+(*jparams PathFindingInfo__m_addStartPathFindingNode_1__pO_rV PathFindingNode*)
 PROCEDURE (VAR this: PathFindingInfoDesc) m90addStartPathFindingNode9019090pO90rV*(l90startPathFindingNode: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90startPathFindingNodeList, l90startPathFindingNode);
         IF jr90exc # NIL THEN RETURN END;
 END m90addStartPathFindingNode9019090pO90rV;
+(*jparams PathFindingInfo__m_addEndPathFindingNode_1__pO_rV PathFindingNode*)
 PROCEDURE (VAR this: PathFindingInfoDesc) m90addEndPathFindingNode9019090pO90rV*(l90endPathFindingNode: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90endPathFindingNodeList, l90endPathFindingNode);
         IF jr90exc # NIL THEN RETURN END;
 END m90addEndPathFindingNode9019090pO90rV;
+(*jparams PathFindingInfo__m_setPathFinder_1__pO_rV GeographicPathFinderBase*)
 PROCEDURE (VAR this: PathFindingInfoDesc) m90setPathFinder9019090pO90rV*(l90pathFinder: Object);
 BEGIN
         this.f90pathFinder := l90pathFinder;

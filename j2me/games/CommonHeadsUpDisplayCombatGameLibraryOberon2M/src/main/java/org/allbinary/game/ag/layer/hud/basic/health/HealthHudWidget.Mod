@@ -112,6 +112,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onHealthChange9009090p90rV;
+(*jparams HealthHudWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HealthHudWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90index: INTEGER;
@@ -130,6 +131,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams HealthHudWidget__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HealthHudWidgetDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

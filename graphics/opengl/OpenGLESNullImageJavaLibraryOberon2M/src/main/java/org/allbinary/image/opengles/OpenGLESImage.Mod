@@ -66,20 +66,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESImage9090new9039090pOOO;
+(*jparams OpenGLESImage__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: OpenGLESImageDesc) m90set9019090pO90rV*(l90gl: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN END;
 END m90set9019090pO90rV;
-PROCEDURE (VAR this: OpenGLESImageDesc) m90initTexture9019090pO90rZ*(l90gl: Object): BOOLEAN;
+(*jparams OpenGLESImage__m_initTexture_1__pO_rZ GL10*)
+PROCEDURE (VAR this: OpenGLESImageDesc) m90initTexture9019090pO90rZ*(l90gl90j1: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90initTexture9019090pO90rZ;
-PROCEDURE (VAR this: OpenGLESImageDesc) m90drawRegion90999090pOIFFFFIII90rV*(l90gl: Object; l90viewHeight: INTEGER; l90x90src: REAL; l90y90src: REAL; l90width: REAL; l90height: REAL; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+(*jparams OpenGLESImage__m_drawRegion_9__pOIFFFFIII_rV GL10,_,_,_,_,_,_,_,_*)
+PROCEDURE (VAR this: OpenGLESImageDesc) m90drawRegion90999090pOIFFFFIII90rV*(l90gl90j1: Object; l90viewHeight: INTEGER; l90x90src: REAL; l90y90src: REAL; l90width: REAL; l90height: REAL; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
 END m90drawRegion90999090pOIFFFFIII90rV;
-PROCEDURE (VAR this: OpenGLESImageDesc) m90draw9049090pOIII90rV*(l90gl: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+(*jparams OpenGLESImage__m_draw_4__pOIII_rV GL10,_,_,_*)
+PROCEDURE (VAR this: OpenGLESImageDesc) m90draw9049090pOIII90rV*(l90gl90j1: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
 END m90draw9049090pOIII90rV;
 PROCEDURE (VAR this: OpenGLESImageDesc) m90getType9009090p90rI*(): INTEGER;

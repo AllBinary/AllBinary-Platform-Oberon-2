@@ -51,11 +51,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlayerComposite9090new9029090pOI;
+(*jparams PlayerComposite__m_addPlayerListener_1__pO_rV PlayerListener*)
 PROCEDURE (VAR this: PlayerCompositeDesc) m90addPlayerListener9019090pO90rV*(l90playerListener: Object);
 BEGIN
         jm90addPlayerListener9019090hO9090cPlayer(this.f90player, l90playerListener);
         IF jr90exc # NIL THEN RETURN END;
 END m90addPlayerListener9019090pO90rV;
+(*jparams PlayerComposite__m_removePlayerListener_1__pO_rV PlayerListener*)
 PROCEDURE (VAR this: PlayerCompositeDesc) m90removePlayerListener9019090pO90rV*(l90playerListener: Object);
 BEGIN
         jm90removePlayerListener9019090hO9090cPlayer(this.f90player, l90playerListener);
@@ -89,27 +91,27 @@ END m90getMediaTime9009090p90rJ;
 PROCEDURE (VAR this: PlayerCompositeDesc) m90prefetch9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N80550: Object;
-    jexc90N80550: Object;
-    jtbrk90N80550: BOOLEAN;
-    jtcont90N80550: BOOLEAN;
-  PROCEDURE jtry90N80550();
+    jres90N80620: Object;
+    jexc90N80620: Object;
+    jtbrk90N80620: BOOLEAN;
+    jtcont90N80620: BOOLEAN;
+  PROCEDURE jtry90N80620();
   BEGIN
             jm90prefetch9009090h9090cPlayer(this.f90player);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N80550;
+  END jtry90N80620;
 BEGIN
-        jtbrk90N80550 := FALSE; jtcont90N80550 := FALSE; jres90N80550 := NIL;
-        jtry90N80550(); jres90N80550 := jr90takeExc();
-        IF jres90N80550 # NIL THEN
-            jexc90N80550 := jr90excObj(jres90N80550);
+        jtbrk90N80620 := FALSE; jtcont90N80620 := FALSE; jres90N80620 := NIL;
+        jtry90N80620(); jres90N80620 := jr90takeExc();
+        IF jres90N80620 # NIL THEN
+            jexc90N80620 := jr90excObj(jres90N80620);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N80550) THEN
-                l90e := jexc90N80550;
+            IF jisa90Exception(jexc90N80620) THEN
+                l90e := jexc90N80620;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("prefetch"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N80550);
+                jr90throw(jres90N80620);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -118,27 +120,27 @@ END m90prefetch9009090p90rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m90realize9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N80715: Object;
-    jexc90N80715: Object;
-    jtbrk90N80715: BOOLEAN;
-    jtcont90N80715: BOOLEAN;
-  PROCEDURE jtry90N80715();
+    jres90N80785: Object;
+    jexc90N80785: Object;
+    jtbrk90N80785: BOOLEAN;
+    jtcont90N80785: BOOLEAN;
+  PROCEDURE jtry90N80785();
   BEGIN
             jm90realize9009090h9090cPlayer(this.f90player);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N80715;
+  END jtry90N80785;
 BEGIN
-        jtbrk90N80715 := FALSE; jtcont90N80715 := FALSE; jres90N80715 := NIL;
-        jtry90N80715(); jres90N80715 := jr90takeExc();
-        IF jres90N80715 # NIL THEN
-            jexc90N80715 := jr90excObj(jres90N80715);
+        jtbrk90N80785 := FALSE; jtcont90N80785 := FALSE; jres90N80785 := NIL;
+        jtry90N80785(); jres90N80785 := jr90takeExc();
+        IF jres90N80785 # NIL THEN
+            jexc90N80785 := jr90excObj(jres90N80785);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N80715) THEN
-                l90e := jexc90N80715;
+            IF jisa90Exception(jexc90N80785) THEN
+                l90e := jexc90N80785;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("realize"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N80715);
+                jr90throw(jres90N80785);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -157,29 +159,29 @@ END m90setLoopCount9019090pI90rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m90setMediaTime9019090pJ90rJ*(l90now: LONGINT): LONGINT;
   VAR
     l90e: Object;
-    jres90N81022: Object;
-    jexc90N81022: Object;
-    jtbrk90N81022: BOOLEAN;
-    jtcont90N81022: BOOLEAN;
+    jres90N810992: Object;
+    jexc90N810992: Object;
+    jtbrk90N810992: BOOLEAN;
+    jtcont90N810992: BOOLEAN;
     jret: BOOLEAN;
     jretv: LONGINT;
-  PROCEDURE jtry90N81022();
+  PROCEDURE jtry90N810992();
   BEGIN
             jretv := jm90setMediaTime9019090hJ9090cPlayer(this.f90player, l90now); jret := TRUE; RETURN;
-  END jtry90N81022;
+  END jtry90N810992;
 BEGIN
-        jtbrk90N81022 := FALSE; jtcont90N81022 := FALSE; jres90N81022 := NIL;
-        jtry90N81022(); jres90N81022 := jr90takeExc();
-        IF jres90N81022 # NIL THEN
-            jexc90N81022 := jr90excObj(jres90N81022);
+        jtbrk90N810992 := FALSE; jtcont90N810992 := FALSE; jres90N810992 := NIL;
+        jtry90N810992(); jres90N810992 := jr90takeExc();
+        IF jres90N810992 # NIL THEN
+            jexc90N810992 := jr90excObj(jres90N810992);
             IF jr90exc # NIL THEN RETURN 0 END;
-            IF jisa90Exception(jexc90N81022) THEN
-                l90e := jexc90N81022;
+            IF jisa90Exception(jexc90N810992) THEN
+                l90e := jexc90N810992;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("setMediaTime"), l90e);
             IF jr90exc # NIL THEN RETURN 0 END;
             RETURN (-1);
             ELSE
-                jr90throw(jres90N81022);
+                jr90throw(jres90N810992);
                 IF jr90exc # NIL THEN RETURN 0 END;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;
@@ -190,30 +192,30 @@ END m90setMediaTime9019090pJ90rJ;
 PROCEDURE (VAR this: PlayerCompositeDesc) m90start9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N81278: Object;
-    jexc90N81278: Object;
-    jtbrk90N81278: BOOLEAN;
-    jtcont90N81278: BOOLEAN;
-  PROCEDURE jtry90N81278();
+    jres90N81348: Object;
+    jexc90N81348: Object;
+    jtbrk90N81348: BOOLEAN;
+    jtcont90N81348: BOOLEAN;
+  PROCEDURE jtry90N81348();
   BEGIN
             IF jm90isTime9019090hJ9090cTimeDelayHelper(this.f90timeElapsedHelper, jgetf90startTime9090cGameTickTimeDelayHelper(this.f90gameTickTimeDelayHelper)) THEN
                 jm90start9009090h9090cPlayer(this.f90player);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N81278;
+  END jtry90N81348;
 BEGIN
-        jtbrk90N81278 := FALSE; jtcont90N81278 := FALSE; jres90N81278 := NIL;
-        jtry90N81278(); jres90N81278 := jr90takeExc();
-        IF jres90N81278 # NIL THEN
-            jexc90N81278 := jr90excObj(jres90N81278);
+        jtbrk90N81348 := FALSE; jtcont90N81348 := FALSE; jres90N81348 := NIL;
+        jtry90N81348(); jres90N81348 := jr90takeExc();
+        IF jres90N81348 # NIL THEN
+            jexc90N81348 := jr90excObj(jres90N81348);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N81278) THEN
-                l90e := jexc90N81278;
+            IF jisa90Exception(jexc90N81348) THEN
+                l90e := jexc90N81348;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90START90METHOD90NAME9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N81278);
+                jr90throw(jres90N81348);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -222,32 +224,33 @@ END m90start9009090p90rV;
 PROCEDURE (VAR this: PlayerCompositeDesc) m90stop9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N81510: Object;
-    jexc90N81510: Object;
-    jtbrk90N81510: BOOLEAN;
-    jtcont90N81510: BOOLEAN;
-  PROCEDURE jtry90N81510();
+    jres90N81580: Object;
+    jexc90N81580: Object;
+    jtbrk90N81580: BOOLEAN;
+    jtcont90N81580: BOOLEAN;
+  PROCEDURE jtry90N81580();
   BEGIN
             jm90stop9009090h9090cPlayer(this.f90player);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N81510;
+  END jtry90N81580;
 BEGIN
-        jtbrk90N81510 := FALSE; jtcont90N81510 := FALSE; jres90N81510 := NIL;
-        jtry90N81510(); jres90N81510 := jr90takeExc();
-        IF jres90N81510 # NIL THEN
-            jexc90N81510 := jr90excObj(jres90N81510);
+        jtbrk90N81580 := FALSE; jtcont90N81580 := FALSE; jres90N81580 := NIL;
+        jtry90N81580(); jres90N81580 := jr90takeExc();
+        IF jres90N81580 # NIL THEN
+            jexc90N81580 := jr90excObj(jres90N81580);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N81510) THEN
-                l90e := jexc90N81510;
+            IF jisa90Exception(jexc90N81580) THEN
+                l90e := jexc90N81580;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("stop"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N81510);
+                jr90throw(jres90N81580);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90stop9009090p90rV;
+(*jparams PlayerComposite__m_getControl_1__pT_rO String*)
 PROCEDURE (VAR this: PlayerCompositeDesc) m90getControl9019090pT90rO*(l90controlType: Object): Object;
 BEGIN
         RETURN jm90getControl9019090hT9090cPlayer(this.f90player, l90controlType);

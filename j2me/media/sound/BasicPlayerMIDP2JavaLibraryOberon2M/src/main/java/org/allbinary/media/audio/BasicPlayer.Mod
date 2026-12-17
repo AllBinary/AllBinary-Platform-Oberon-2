@@ -55,6 +55,7 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getContentType9009090p90rT;
+(*jparams BasicPlayer__m_getControl_1__pT_rO String*)
 PROCEDURE (VAR this: BasicPlayerDesc) m90getControl9019090pT90rO*(l90controlType: Object): Object;
 BEGIN
         RETURN NullControl9090new9009090h();
@@ -68,6 +69,7 @@ END m90getControls9009090p90rAO;
 PROCEDURE (VAR this: BasicPlayerDesc) m90close9009090p90rV*();
 BEGIN
 END m90close9009090p90rV;
+(*jparams BasicPlayer__m_addPlayerListener_1__pO_rV PlayerListener*)
 PROCEDURE (VAR this: BasicPlayerDesc) m90addPlayerListener9019090pO90rV*(l90playerListener: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90listenersList, l90playerListener)) THEN
@@ -76,6 +78,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addPlayerListener9019090pO90rV;
+(*jparams BasicPlayer__m_removePlayerListener_1__pO_rV PlayerListener*)
 PROCEDURE (VAR this: BasicPlayerDesc) m90removePlayerListener9019090pO90rV*(l90playerListener: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90listenersList, l90playerListener);
@@ -105,6 +108,7 @@ BEGIN
         RETURN this.f90timeBase;
     RETURN NIL;
 END m90getTimeBase9009090p90rO;
+(*jparams BasicPlayer__m_setTimeBase_1__pO_rV TimeBase*)
 PROCEDURE (VAR this: BasicPlayerDesc) m90setTimeBase9019090pO90rV*(l90timeBase: Object);
 BEGIN
         this.f90timeBase := l90timeBase;

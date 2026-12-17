@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableInterfaceLayerProcessor9090new9009090p;
+(*jparams CollidableInterfaceLayerProcessor__m_processAt_3__pOOI_rV AllBinaryLayerManager,AllBinaryLayer,_*)
 PROCEDURE (VAR this: CollidableInterfaceLayerProcessorDesc) m90processAt9039090pOOI90rV*(l90allBinaryLayerManager: Object; l90layerInterface: Object; l90index: INTEGER);
   VAR
     l90collidableInterfaceCompositeInterface: Object;
@@ -47,6 +48,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processAt9039090pOOI90rV;
+(*jparams CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO_rZ AllBinaryLayer*)
 PROCEDURE (VAR this: CollidableInterfaceLayerProcessorDesc) m90isProcessorLayer9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         IF jm90implmentsCollidableInterface9009090h9090cAllBinaryLayer(l90layerInterface) THEN

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UniformTextureOpenGLProcessor9090new9029090pOI;
+(*jparams UniformTextureOpenGLProcessor__m_process_3__pOOI_rV GL10,Object,_*)
 PROCEDURE (VAR this: UniformTextureOpenGLProcessorDesc) m90process9039090pOOI90rV*(l90gl: Object; l90unused: Object; l90index: INTEGER);
 BEGIN
 END m90process9039090pOOI90rV;

@@ -52,6 +52,7 @@ BEGIN
         RETURN TimeUtil9090sget90instance();
     RETURN NIL;
 END TimeUtil9090s90getInstance9009090p;
+(*jparams TimeUtil__m_setCalendar_5__pOTTTT_rV Calendar,String,String,String,String*)
 PROCEDURE (VAR this: TimeUtilDesc) m90setCalendar9059090pOTTTT90rV*(l90calendar: Object; l90yearString: Object; l90monthString: Object; l90dayString: Object; l90hourString: Object);
   VAR
     l90year: INTEGER;
@@ -70,6 +71,7 @@ BEGIN
         jm90set9059090hIIIII9090cCalendar(l90calendar, l90year, l90month, l90day, l90hour, 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90setCalendar9059090pOTTTT90rV;
+(*jparams TimeUtil__m_setCalendarWithTime_7__pOTTTTTT_rV Calendar,String,String,String,String,String,String*)
 PROCEDURE (VAR this: TimeUtilDesc) m90setCalendarWithTime9079090pOTTTTTT90rV*(l90calendar: Object; l90yearString: Object; l90monthString: Object; l90dayString: Object; l90hourString: Object; l90minuteString: Object; l90secondString: Object);
   VAR
     l90year: INTEGER;
@@ -94,6 +96,7 @@ BEGIN
         jm90set9069090hIIIIII9090cCalendar(l90calendar, l90year, l90month, l90day, l90hour, l90minute, l90second);
         IF jr90exc # NIL THEN RETURN END;
 END m90setCalendarWithTime9079090pOTTTTTT90rV;
+(*jparams TimeUtil__m_setExpirationCalendar_7__pOTTTTTT_rV Calendar,String,String,String,String,String,String*)
 PROCEDURE (VAR this: TimeUtilDesc) m90setExpirationCalendar9079090pOTTTTTT90rV*(l90calendar: Object; l90yearsString: Object; l90monthsString: Object; l90daysString: Object; l90hoursString: Object; l90minutesString: Object; l90secondsString: Object);
   VAR
     l90year: INTEGER;
@@ -118,6 +121,7 @@ BEGIN
         jm90set9069090hIIIIII9090cCalendar(l90calendar, l90year, l90month, l90day, l90hour, l90minute, l90second);
         IF jr90exc # NIL THEN RETURN END;
 END m90setExpirationCalendar9079090pOTTTTTT90rV;
+(*jparams TimeUtil__m_getTotalTime_6__pTTTTTT_rJ String,String,String,String,String,String*)
 PROCEDURE (VAR this: TimeUtilDesc) m90getTotalTime9069090pTTTTTT90rJ*(l90yearString: Object; l90monthString: Object; l90dayString: Object; l90hourString: Object; l90minuteString: Object; l90secondString: Object): LONGINT;
   VAR
     l90time: LONGINT;

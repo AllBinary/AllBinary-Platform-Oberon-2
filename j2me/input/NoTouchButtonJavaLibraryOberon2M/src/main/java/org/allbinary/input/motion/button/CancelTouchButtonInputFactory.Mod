@@ -77,6 +77,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CancelTouchButtonInputFactory9090new9009090p;
+(*jparams CancelTouchButtonInputFactory__m_getCancel_1__pO_rO TouchButtonInput*)
 PROCEDURE (VAR this: CancelTouchButtonInputFactoryDesc) m90getCancel9019090pO90rO*(l90touchButtonInput: Object): Object;
 BEGIN
         RETURN this.f90cancelInputArray.a[jm90getId9009090h9090cTouchButtonInput(l90touchButtonInput)];

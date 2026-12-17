@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButtonVisitor9090new9009090p;
+(*jparams TouchButtonVisitor__m_process_2__pOT_rV TouchButtonInput,String*)
 PROCEDURE (VAR this: TouchButtonVisitorDesc) m90process9029090pOT90rV*(l90touchButtonInput: Object; l90string: Object);
 BEGIN
 END m90process9029090pOT90rV;

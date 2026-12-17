@@ -64,6 +64,7 @@ BEGIN
         RETURN jm90toString9009090h9090cStringMaker(jm90append9019090hO9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Registration Code: ")), RegistrationConfiguration9090u90getRegistrationCode9009090h(this.jself)));
     RETURN NIL;
 END m90toString9009090p90rT;
+(*jparams RegistrationConfiguration__m_setRegistrationCode_1__pT_rV String*)
 PROCEDURE (VAR this: RegistrationConfigurationDesc) m90setRegistrationCode9019090pT90rV*(l90registrationCode: Object);
 BEGIN
         this.f90registrationCode := l90registrationCode;

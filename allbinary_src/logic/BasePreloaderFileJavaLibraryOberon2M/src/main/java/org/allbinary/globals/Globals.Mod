@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Globals9090new9009090p;
+(*jparams Globals__m_init_2__pOT_rV ClassLoader,String*)
 PROCEDURE (VAR this: GlobalsDesc) m90init9029090pOT90rV*(l90classLoader: Object; l90pathString: Object);
   VAR
     l90commonStrings: Object;

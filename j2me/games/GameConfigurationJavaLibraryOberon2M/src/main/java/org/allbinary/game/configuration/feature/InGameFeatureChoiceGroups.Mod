@@ -67,6 +67,7 @@ BEGIN
         RETURN this.f90hashtable;
     RETURN NIL;
 END m90get9009090p90rO;
+(*jparams InGameFeatureChoiceGroups__m_add_2__pTO_rV String,BasicArrayList*)
 PROCEDURE (VAR this: InGameFeatureChoiceGroupsDesc) m90add9029090pTO90rV*(l90name: Object; l90list: Object);
 BEGIN
         jm90put9029090hTO9090cABHashtable(this.f90hashtable, l90name, l90list);

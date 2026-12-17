@@ -72,6 +72,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Unit2DecalGameResources9090new9009090p;
+(*jparams Unit2DecalGameResources__m_append_2__pTT_rV String,String*)
 PROCEDURE (VAR this: Unit2DecalGameResourcesDesc) m90append9029090pTT90rV*(l90ROOT: Object; l90sizeString: Object);
 BEGIN
         Unit2DecalGameResources9090super90append9029090hTT(this.jself, l90ROOT, l90sizeString);

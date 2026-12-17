@@ -47,16 +47,19 @@ BEGIN
         RETURN ImageFactory9090sget90instance();
     RETURN NIL;
 END ImageFactory9090s90getInstance9009090p;
+(*jparams ImageFactory__m_createImageUrl_1__pT_rO String*)
 PROCEDURE (VAR this: ImageFactoryDesc) m90createImageUrl9019090pT90rO*(l90url: Object): Object;
 BEGIN
         RETURN Image9090s90createImage9019090hT(l90url);
     RETURN NIL;
 END m90createImageUrl9019090pT90rO;
+(*jparams ImageFactory__m_createImage_3__pTII_rO String,_,_*)
 PROCEDURE (VAR this: ImageFactoryDesc) m90createImage9039090pTII90rO*(l90caller: Object; l90width: INTEGER; l90height: INTEGER): Object;
 BEGIN
         RETURN jm90createImageWH9029090hII9090cMIDPUtil(MIDPUtil9090s90getInstance9009090h(), l90width, l90height);
     RETURN NIL;
 END m90createImage9039090pTII90rO;
+(*jparams ImageFactory__m_createImageFromInputStream_2__pOO_rO Object,InputStream*)
 PROCEDURE (VAR this: ImageFactoryDesc) m90createImageFromInputStream9029090pOO90rO*(l90key: Object; l90inputStream: Object): Object;
   VAR
     l90image: Object;
@@ -66,6 +69,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90createImageFromInputStream9029090pOO90rO;
+(*jparams ImageFactory__m_createImageFromInputStream_1__pO_rO InputStream*)
 PROCEDURE (VAR this: ImageFactoryDesc) m90createImageFromInputStream9019090pO90rO*(l90inputStream: Object): Object;
 BEGIN
         RETURN jm90createImageFromInputStream9019090hO9090cMIDPUtil(MIDPUtil9090s90getInstance9009090h(), l90inputStream);

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ItemPaintable9090new9009090p;
+(*jparams ItemPaintable__m_paint_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: ItemPaintableDesc) m90paint9049090pOIII90rV*(l90graphics: Object; l90currentIndex: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paint9049090pOIII90rV;

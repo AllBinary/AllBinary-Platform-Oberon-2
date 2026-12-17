@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameKeyEventUtil9090new9009090p;
+(*jparams GameKeyEventUtil__s_getKey_1__pO Object*)
 PROCEDURE GameKeyEventUtil9090s90getKey9019090pO*(l90anyType: Object): INTEGER;
   VAR
     l90gameKeyEvent: Object;

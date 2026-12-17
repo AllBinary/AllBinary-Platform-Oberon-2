@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScreenRepaintProcessorFactory9090new9009090p;
+(*jparams ScreenRepaintProcessorFactory__m_create_1__pO_rO Displayable*)
 PROCEDURE (VAR this: ScreenRepaintProcessorFactoryDesc) m90create9019090pO90rO*(l90displayable: Object): Object;
 BEGIN
         IF (~J2MEUtil9090s90isJ2ME9009090h()) THEN

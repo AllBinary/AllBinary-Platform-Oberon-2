@@ -53,6 +53,7 @@ BEGIN
         this.f90image := PaintableToImageUtil9090s90getImage9039090hUII(this.f90allBinaryTiledLayer, l90aWidth, l90aHeight);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams ImageMiniMapLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ImageMiniMapLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90drawImage9049090hOUUI9090cGraphics(l90graphics, this.f90image, this.f90x, this.f90y, this.f90anchor);

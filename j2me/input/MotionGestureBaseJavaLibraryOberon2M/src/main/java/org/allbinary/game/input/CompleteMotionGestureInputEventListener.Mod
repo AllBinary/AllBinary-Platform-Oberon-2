@@ -35,9 +35,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CompleteMotionGestureInputEventListener9090new9009090p;
+(*jparams CompleteMotionGestureInputEventListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
 END m90onEvent9019090pO90rV;
+(*jparams CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO_rV CompleteMotionGestureInputEvent*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventListenerDesc) m90onCompleteMotionGestureInputEvent9019090pO90rV*(l90completeMotionGestureInputEvent: Object);
 BEGIN
 END m90onCompleteMotionGestureInputEvent9019090pO90rV;

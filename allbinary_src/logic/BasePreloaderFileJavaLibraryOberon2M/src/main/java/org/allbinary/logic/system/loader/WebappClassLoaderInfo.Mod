@@ -40,11 +40,12 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WebappClassLoaderInfo9090new9009090p;
-PROCEDURE WebappClassLoaderInfo9090s90setLoader9019090pO*(l90classLoader: Object);
+(*jparams WebappClassLoaderInfo__s_setLoader_1__pO ClassLoader*)
+PROCEDURE WebappClassLoaderInfo9090s90setLoader9019090pO*(l90classLoader90j1: Object);
 BEGIN
     WebappClassLoaderInfo9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jr90setget(WebappClassLoaderInfo9090sget90classLoader(), l90classLoader);
+        jr90setget(WebappClassLoaderInfo9090sget90classLoader(), l90classLoader90j1);
         IF jr90exc # NIL THEN RETURN END;
 END WebappClassLoaderInfo9090s90setLoader9019090pO;
 PROCEDURE WebappClassLoaderInfo9090s90getLoader9009090p*(): Object;

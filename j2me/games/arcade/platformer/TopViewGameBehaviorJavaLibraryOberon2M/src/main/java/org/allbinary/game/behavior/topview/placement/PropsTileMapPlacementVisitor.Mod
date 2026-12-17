@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PropsTileMapPlacementVisitor9090new9009090p;
+(*jparams PropsTileMapPlacementVisitor__m_visit_2__pOAI2_rV TiledMap,_*)
 PROCEDURE (VAR this: PropsTileMapPlacementVisitorDesc) m90visit9029090pOAI290rV*(l90lastMap: Object; l90mapData: JObjArray);
   VAR
     l90layerIndex: INTEGER;

@@ -47,6 +47,7 @@ BEGIN
         RETURN LocationPaintable9090sget90instance();
     RETURN NIL;
 END LocationPaintable9090s90getInstance9009090p;
+(*jparams LocationPaintable__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: LocationPaintableDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintXY9039090pOII90rV;

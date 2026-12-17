@@ -90,9 +90,9 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     this.f90FIRE := GameKey9090new9029090hIT(Canvas9090sget90FIRE(), jgetf90FIRE9090cCommonPhoneStrings(CommonPhoneStrings9090s90getInstance9009090h()));
     IF jr90exc # NIL THEN RETURN END;
-    this.f90LEVEL90DOWN := GameKey9090new9029090hUT((Canvas9090sget90KEY90NUM99() + 1), jr90str("Cheat Level Up"));
+    this.f90LEVEL90DOWN := GameKey9090new9029090hIT((Canvas9090sget90KEY90NUM99() + 1), jr90str("Cheat Level Up"));
     IF jr90exc # NIL THEN RETURN END;
-    this.f90LEVEL90UP := GameKey9090new9029090hUT((Canvas9090sget90KEY90NUM99() + 2), jr90str("Cheat Level Down"));
+    this.f90LEVEL90UP := GameKey9090new9029090hIT((Canvas9090sget90KEY90NUM99() + 2), jr90str("Cheat Level Down"));
     IF jr90exc # NIL THEN RETURN END;
 END GameKeyFactory9090initFields;
 PROCEDURE GameKeyFactory9090init9009090p*(this: GameKeyFactory);

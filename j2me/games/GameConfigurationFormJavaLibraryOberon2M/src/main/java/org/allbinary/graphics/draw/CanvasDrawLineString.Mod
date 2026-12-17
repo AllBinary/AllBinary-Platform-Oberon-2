@@ -52,6 +52,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CanvasDrawLineString9090new9029090pII;
+(*jparams CanvasDrawLineString__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CanvasDrawLineStringDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -63,6 +64,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams CanvasDrawLineString__m_paint_3__pOTI_rV Graphics,String,_*)
 PROCEDURE (VAR this: CanvasDrawLineStringDesc) m90paint9039090pOTI90rV*(l90graphics: Object; l90string: Object; l90line: INTEGER);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);

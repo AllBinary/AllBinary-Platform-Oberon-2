@@ -35,24 +35,28 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLImageUtilBase9090new9009090p;
+(*jparams OpenGLImageUtilBase__m_paint_3__pOOI_rO OpenGLBitmap,OpenGLBitmap,_*)
 PROCEDURE (VAR this: OpenGLImageUtilBaseDesc) m90paint9039090pOOI90rO*(l90alphaBitmap: Object; l90originalBitmap: Object; l90index: INTEGER): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90paint9039090pOOI90rO;
+(*jparams OpenGLImageUtilBase__m_paint_4__pOOIO_rO OpenGLBitmap,OpenGLBitmap,_,BasicColor*)
 PROCEDURE (VAR this: OpenGLImageUtilBaseDesc) m90paint9049090pOOIO90rO*(l90colorBitmap: Object; l90originalBitmap: Object; l90alpha: INTEGER; l90basicColor: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90paint9049090pOOIO90rO;
+(*jparams OpenGLImageUtilBase__m_createImage_1__pT_rO String*)
 PROCEDURE (VAR this: OpenGLImageUtilBaseDesc) m90createImage9019090pT90rO*(l90name: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90createImage9019090pT90rO;
+(*jparams OpenGLImageUtilBase__m_createImageFromInputStream_1__pO_rO InputStream*)
 PROCEDURE (VAR this: OpenGLImageUtilBaseDesc) m90createImageFromInputStream9019090pO90rO*(l90inputStream: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

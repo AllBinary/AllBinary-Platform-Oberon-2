@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SpecialAnalogLeftTriggerGameInputProcessor9090new9019090pO;
+(*jparams SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI_rV AllBinaryLayerManager,GameKeyEvent,_*)
 PROCEDURE (VAR this: SpecialAnalogLeftTriggerGameInputProcessorDesc) m90processAnalog9039090pOOI90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object; l90yAnalogValue: INTEGER);
 BEGIN
         jm90leftTrigger9039090hOOI9090cCollidableDestroyableDamageableLayer(this.f90collidableDestroyableDamageableLayer, l90allbinaryLayerManager, l90gameKeyEvent, l90yAnalogValue);

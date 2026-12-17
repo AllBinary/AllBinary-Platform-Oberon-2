@@ -59,6 +59,7 @@ BEGIN
         RETURN RTSLayerSelectedLogHelper9090sget90instanceC();
     RETURN NIL;
 END RTSLayerSelectedLogHelper9090s90getInstance9009090p;
+(*jparams RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO_rV PathFindingLayerInterface,BasicArrayList*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90setClosestGeographicMapCellHistory9029090pOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90pathsList: Object);
   VAR
     l90stringBuffer: Object;
@@ -80,6 +81,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: setClosestGeographicMapCellHistory"));
         IF jr90exc # NIL THEN RETURN END;
 END m90setClosestGeographicMapCellHistory9029090pOO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIT_rV PathFindingLayerInterface,GeographicMapCellPosition,_,_,String*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90trackTo9059090pOOIIT90rV*(l90associatedAdvancedRTSGameLayer: Object; l90nextUnvisitedPathGeographicMapCellPosition: Object; l90dx: INTEGER; l90dy: INTEGER; l90reason: Object);
   VAR
     l90stringBuffer: Object;
@@ -109,6 +111,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: trackTo"));
         IF jr90exc # NIL THEN RETURN END;
 END m90trackTo9059090pOOIIT90rV;
+(*jparams RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI_rV PathFindingLayerInterface,_,_,AngleInfo,_,NamedAngle,_,_*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90turnTo9089090pOIIOIOZI90rV*(l90associatedAdvancedRTSGameLayer: Object; l90dx: INTEGER; l90dy: INTEGER; l90angleInfo: Object; l90angle: INTEGER; l90movementAngle: Object; l90evading: BOOLEAN; l90targetAngle: INTEGER);
   VAR
     l90stringBuffer: Object;
@@ -158,66 +161,79 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90turnTo9089090pOIIOIOZI90rV;
+(*jparams RTSLayerSelectedLogHelper__m_doneMoving_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90doneMoving9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - done moving 0,0"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90doneMoving9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_closeEnough_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90closeEnough9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - close enough"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90closeEnough9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_movingLeft_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90movingLeft9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - allow movingLeft"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90movingLeft9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_movingRight_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90movingRight9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - allow movingRight"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90movingRight9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_movingUp_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90movingUp9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - allow movingUp"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90movingUp9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_movingDown_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90movingDown9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - allow movingDown"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90movingDown9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90currentMoveEnded9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - correct angle, but movement not needed for current deltas so reseting movement angle"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90currentMoveEnded9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_evade_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90evade9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - evade"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90evade9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_rotateLeft_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90rotateLeft9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - rotating left"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90rotateLeft9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_rotateRight_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90rotateRight9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - rotating right"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90rotateRight9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_handle_2__pOO_rV PathFindingLayerInterface,NamedAngle*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90handle9029090pOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90movementAngle: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendshort9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - movementAngle: ")), jgetf90name9090cNamedAngle(l90movementAngle)), jgetf90FORWARD90SLASH9090cCommonSeps(this.f90commonSeps)), jm90getValue9009090h9090cNamedAngle(l90movementAngle))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90handle9029090pOO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_noRotation_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90noRotation9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" steering - Do not rotate"))), this.jself, this.f90TRACKTO90TURNTO);
         IF jr90exc # NIL THEN RETURN END;
 END m90noRotation9019090pO90rV;
+(*jparams RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO_rV PathFindingLayerInterface,GeographicMapCellHistory,GeographicMapCellPosition,BasicArrayList*)
 PROCEDURE (VAR this: RTSLayerSelectedLogHelperDesc) m90notOnPath9049090pOOOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90geographicMapCellHistory: Object; l90currentGeographicMapCellPosition: Object; l90pathList: Object);
   VAR
     l90stringUtil: Object;

@@ -50,11 +50,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ResourceUtil9090new9009090p;
+(*jparams ResourceUtil__m_setLoadingPaths_2__pTT_rV String,String*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90setLoadingPaths9029090pTT90rV*(l90path: Object; l90ext: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90NOT90IMPLEMENTED9090cCommonStrings(CommonStrings9090s90getInstance9009090h()), this.jself, jr90str("setLoadingPaths"));
         IF jr90exc # NIL THEN RETURN END;
 END m90setLoadingPaths9029090pTT90rV;
+(*jparams ResourceUtil__m_getResourceAsStream_1__pT_rO String*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90getResourceAsStream9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90inputStream: Object;
@@ -163,6 +165,7 @@ BEGIN
         RETURN l90inputStream;
     RETURN NIL;
 END m90getResourceAsStream9019090pT90rO;
+(*jparams ResourceUtil__m_getResourceAsStreamAtStart_2__pTI_rO String,_*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90getResourceAsStreamAtStart9029090pTI90rO*(l90resource: Object; l90startIndex: INTEGER): Object;
   VAR
     l90stringMaker: Object;
@@ -185,6 +188,7 @@ BEGIN
         RETURN l90inputStream;
     RETURN NIL;
 END m90getResourceAsStreamAtStart9029090pTI90rO;
+(*jparams ResourceUtil__m_addResource_2__pTO_rV String,Integer*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90addResource9029090pTO90rV*(l90resource: Object; l90value: Object);
 BEGIN
 END m90addResource9029090pTO90rV;

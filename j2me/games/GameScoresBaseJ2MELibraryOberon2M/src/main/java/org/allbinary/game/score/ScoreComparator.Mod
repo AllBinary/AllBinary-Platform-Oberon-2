@@ -41,12 +41,12 @@ BEGIN
     RETURN this;
 END ScoreComparator9090new9019090pZ;
 PROCEDURE (VAR this: ScoreComparatorDesc) m90getBestScore9009090p90rJ*(): LONGINT;
-  PROCEDURE jif90N699622(): LONGINT;
+  PROCEDURE jif90N699850(): LONGINT;
   BEGIN
     IF this.f90isHighestBest THEN RETURN Long9090sget90MAX90VALUE() ELSE RETURN 0 END;
-  END jif90N699622;
+  END jif90N699850;
 BEGIN
-        RETURN jif90N699622();
+        RETURN jif90N699850();
     RETURN 0;
 END m90getBestScore9009090p90rJ;
 PROCEDURE (VAR this: ScoreComparatorDesc) m90compare9029090pABAB90rI*(l90recordOne: JIntArray; l90recordTwo: JIntArray): INTEGER;
@@ -59,11 +59,13 @@ PROCEDURE (VAR this: ScoreComparatorDesc) m90compare9029090pABAB90rI*(l90recordO
     l90scoreTwo: LONGINT;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N6999966: Object;
-    jexc90N6999966: Object;
-    jtbrk90N6999966: BOOLEAN;
-    jtcont90N6999966: BOOLEAN;
-  PROCEDURE jtry90N6999966();
+    l90e90j1: Object;
+    l90e90j2: Object;
+    jres90N701994: Object;
+    jexc90N701994: Object;
+    jtbrk90N701994: BOOLEAN;
+    jtcont90N701994: BOOLEAN;
+  PROCEDURE jtry90N701994();
   BEGIN
             jm90readUTF9009090h9090cDataInputStream(l90inputStreamOne);
             IF jr90exc # NIL THEN RETURN END;
@@ -73,7 +75,7 @@ PROCEDURE (VAR this: ScoreComparatorDesc) m90compare9029090pABAB90rI*(l90recordO
             IF jr90exc # NIL THEN RETURN END;
             l90scoreTwo := jm90readLong9009090h9090cDataInputStream(l90inputStreamTwo);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N6999966;
+  END jtry90N701994;
 BEGIN
         l90byteArrayInputStreamOne := ByteArrayInputStream9090new9019090hAB(l90recordOne);
         IF jr90exc # NIL THEN RETURN 0 END;
@@ -85,31 +87,31 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
         l90scoreOne := 0;
         l90scoreTwo := 0;
-        jtbrk90N6999966 := FALSE; jtcont90N6999966 := FALSE; jres90N6999966 := NIL;
-        jtry90N6999966(); jres90N6999966 := jr90takeExc();
-        IF jres90N6999966 # NIL THEN
-            jexc90N6999966 := jr90excObj(jres90N6999966);
+        jtbrk90N701994 := FALSE; jtcont90N701994 := FALSE; jres90N701994 := NIL;
+        jtry90N701994(); jres90N701994 := jr90takeExc();
+        IF jres90N701994 # NIL THEN
+            jexc90N701994 := jr90excObj(jres90N701994);
             IF jr90exc # NIL THEN RETURN 0 END;
-            IF jisa90EOFException(jexc90N6999966) THEN
-                l90e := jexc90N6999966;
+            IF jisa90EOFException(jexc90N701994) THEN
+                l90e := jexc90N701994;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN 0 END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("compare"), l90e);
             IF jr90exc # NIL THEN RETURN 0 END;
-            ELSIF jisa90IOException(jexc90N6999966) THEN
-                l90e := jexc90N6999966;
+            ELSIF jisa90IOException(jexc90N701994) THEN
+                l90e90j1 := jexc90N701994;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN 0 END;
-            jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("compare"), l90e);
+            jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("compare"), l90e90j1);
             IF jr90exc # NIL THEN RETURN 0 END;
-            ELSIF jisa90Exception(jexc90N6999966) THEN
-                l90e := jexc90N6999966;
+            ELSIF jisa90Exception(jexc90N701994) THEN
+                l90e90j2 := jexc90N701994;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN 0 END;
-            jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("compare"), l90e);
+            jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("compare"), l90e90j2);
             IF jr90exc # NIL THEN RETURN 0 END;
             ELSE
-                jr90throw(jres90N6999966);
+                jr90throw(jres90N701994);
                 IF jr90exc # NIL THEN RETURN 0 END;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;

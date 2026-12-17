@@ -58,6 +58,7 @@ END TestingInputSingleton9090new9009090p;
 PROCEDURE (VAR this: TestingInputSingletonDesc) m90initInputProcessors9009090p90rV*();
 BEGIN
 END m90initInputProcessors9009090p90rV;
+(*jparams TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO_rV TestInputInterface*)
 PROCEDURE (VAR this: TestingInputSingletonDesc) m90initInputProcessorsForTestInput9019090pO90rV*(l90aTestInputInterface: Object);
   VAR
     l90testInputInterface: Object;
@@ -79,6 +80,7 @@ BEGIN
         GameInputProcessorUtil9090s90init9019090hAO(this.f90inputProcessorArray);
         IF jr90exc # NIL THEN RETURN END;
 END m90initInputProcessorsForTestInput9019090pO90rV;
+(*jparams TestingInputSingleton__m_processInputList_2__pOO_rV AllBinaryLayerManager,BasicArrayList*)
 PROCEDURE (VAR this: TestingInputSingletonDesc) m90processInputList9029090pOO90rV*(l90allbinaryLayerManager: Object; l90list: Object);
   VAR
     l90key: INTEGER;
@@ -97,12 +99,13 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90key := jm90getKey9009090h9090cGameKeyEvent(l90gameKeyEvent);
             IF jr90exc # NIL THEN RETURN END;
-            jm90processEvent9029090hOO(this.f90inputProcessorArray.a[l90key], l90allbinaryLayerManager, GameKeyEvent9090sget90NONE());
+            jm90processEvent9029090hOO9090cGameInputProcessor(this.f90inputProcessorArray.a[l90key], l90allbinaryLayerManager, GameKeyEvent9090sget90NONE());
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processInputList9029090pOO90rV;
+(*jparams TestingInputSingleton__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: TestingInputSingletonDesc) m90processInput9019090pO90rV*(l90allbinaryLayerManager: Object);
 BEGIN
         TestingInputSingleton9090u90processInputList9029090hOO(this.jself, l90allbinaryLayerManager, TestingInputSingleton9090u90getGameKeyEventList9009090h(this.jself));
@@ -110,6 +113,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(TestingInputSingleton9090u90getGameKeyEventList9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90processInput9019090pO90rV;
+(*jparams TestingInputSingleton__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TestingInputSingletonDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintableInterface(this.f90testInputPaintable, l90graphics);
@@ -147,6 +151,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TestingInputSingleton9019090anew;
+(*jparams TestingInputSingleton_1__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: TestingInputSingleton901Desc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
                 jm90up9009090h9090cTestInputInterface(this.f90c90testInputInterface);
@@ -179,6 +184,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TestingInputSingleton9029090anew;
+(*jparams TestingInputSingleton_2__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: TestingInputSingleton902Desc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
                 jm90down9009090h9090cTestInputInterface(this.f90c90testInputInterface);
@@ -211,6 +217,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TestingInputSingleton9039090anew;
+(*jparams TestingInputSingleton_3__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: TestingInputSingleton903Desc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
                 jm90left9009090h9090cTestInputInterface(this.f90c90testInputInterface);
@@ -243,6 +250,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TestingInputSingleton9049090anew;
+(*jparams TestingInputSingleton_4__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: TestingInputSingleton904Desc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
                 jm90right9009090h9090cTestInputInterface(this.f90c90testInputInterface);
@@ -275,6 +283,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TestingInputSingleton9059090anew;
+(*jparams TestingInputSingleton_5__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: TestingInputSingleton905Desc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
                 jm90strafeLeft9009090h9090cTestInputInterface(this.f90c90testInputInterface);
@@ -307,6 +316,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TestingInputSingleton9069090anew;
+(*jparams TestingInputSingleton_6__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: TestingInputSingleton906Desc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
                 jm90strafeRight9009090h9090cTestInputInterface(this.f90c90testInputInterface);

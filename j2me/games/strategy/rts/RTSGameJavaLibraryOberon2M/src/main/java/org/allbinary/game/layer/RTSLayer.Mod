@@ -97,6 +97,7 @@ BEGIN
     this.f90layerDistanceUtil := LayerDistanceUtil9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END RTSLayer9090initFields;
+(*jparams RTSLayer__s_createSimulatedInstance_1__pO RemoteInfo*)
 PROCEDURE RTSLayer9090s90createSimulatedInstance9019090pO*(l90remoteInfo: Object): Object;
   VAR
     l90nullAnimationInterfaceFactoryInterface: Object;
@@ -159,6 +160,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSLayer9090new90169090pOAOTTOOOOOOOOOIIO;
+(*jparams RTSLayer__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: RTSLayerDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -181,11 +183,13 @@ BEGIN
         RTSLayer9090u90updateWaypointBehavior9019090hO(this.jself, l90geographicMapInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams RTSLayer__m_updateWaypointBehavior_1__pO_rV BasicGeographicMap*)
 PROCEDURE (VAR this: RTSLayerDesc) m90updateWaypointBehavior9019090pO90rV*(l90geographicMapInterface: Object);
 BEGIN
         jm90update9019090hO9090cGeographicMapCellPositionAreaBase(this.f90geographicMapCellPositionAreaBase, l90geographicMapInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateWaypointBehavior9019090pO90rV;
+(*jparams RTSLayer__m_construct_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: RTSLayerDesc) m90construct9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
 BEGIN
         jm90addListener9019090hO9090cViewPositionEventHandler(ViewPositionEventHandler9090s90getInstance9009090h(), jcast90AllBinaryLayer(this.jself));
@@ -235,18 +239,20 @@ BEGIN
         GameInputProcessorUtil9090s90init9019090hAO(this.f90inputProcessorArray);
         IF jr90exc # NIL THEN RETURN END;
 END m90initInputProcessors9009090p90rV;
+(*jparams RTSLayer__m_processBuiltTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: RTSLayerDesc) m90processBuiltTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         this.f90animationInterface := this.f90indexedButShouldBeRotationAnimationInterface;
 END m90processBuiltTick9019090pO90rV;
+(*jparams RTSLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: RTSLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90e: Object;
-    jres90N9911991: Object;
-    jexc90N9911991: Object;
-    jtbrk90N9911991: BOOLEAN;
-    jtcont90N9911991: BOOLEAN;
-  PROCEDURE jtry90N9911991();
+    jres90N991441: Object;
+    jexc90N991441: Object;
+    jtbrk90N991441: BOOLEAN;
+    jtcont90N991441: BOOLEAN;
+  PROCEDURE jtry90N991441();
   BEGIN
             IF RTSLayer9090u90isCompleted9009090h(this.jself) THEN
                 RTSLayer9090u90processBuiltTick9019090hO(this.jself, l90allBinaryLayerManager);
@@ -256,36 +262,40 @@ PROCEDURE (VAR this: RTSLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLaye
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N9911991;
+  END jtry90N991441;
 BEGIN
-        jtbrk90N9911991 := FALSE; jtcont90N9911991 := FALSE; jres90N9911991 := NIL;
-        jtry90N9911991(); jres90N9911991 := jr90takeExc();
-        IF jres90N9911991 # NIL THEN
-            jexc90N9911991 := jr90excObj(jres90N9911991);
+        jtbrk90N991441 := FALSE; jtcont90N991441 := FALSE; jres90N991441 := NIL;
+        jtry90N991441(); jres90N991441 := jr90takeExc();
+        IF jres90N991441 # NIL THEN
+            jexc90N991441 := jr90excObj(jres90N991441);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9911991) THEN
-                l90e := jexc90N9911991;
+            IF jisa90Exception(jexc90N991441) THEN
+                l90e := jexc90N991441;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("processTick"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9911991);
+                jr90throw(jres90N991441);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90processTick9019090pO90rV;
+(*jparams RTSLayer__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: RTSLayerDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
 BEGIN
 END m90processInput9019090pO90rV;
 PROCEDURE (VAR this: RTSLayerDesc) m90reload9009090p90rV*();
 BEGIN
 END m90reload9009090p90rV;
+(*jparams RTSLayer__m_onMovement_1__pO_rV TrackingEvent*)
 PROCEDURE (VAR this: RTSLayerDesc) m90onMovement9019090pO90rV*(l90trackingEvent: Object);
 BEGIN
 END m90onMovement9019090pO90rV;
+(*jparams RTSLayer__m_onMovementFound_1__pO_rV TrackingEvent*)
 PROCEDURE (VAR this: RTSLayerDesc) m90onMovementFound9019090pO90rV*(l90trackingEvent: Object);
 BEGIN
 END m90onMovementFound9019090pO90rV;
+(*jparams RTSLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -404,10 +414,12 @@ BEGIN
         RETURN this.f90animationInterface;
     RETURN NIL;
 END m90getAnimationInterface9009090p90rO;
+(*jparams RTSLayer__m_setAnimationInterface_1__pO_rV Animation*)
 PROCEDURE (VAR this: RTSLayerDesc) m90setAnimationInterface9019090pO90rV*(l90animationInterface: Object);
 BEGIN
         this.f90animationInterface := l90animationInterface;
 END m90setAnimationInterface9019090pO90rV;
+(*jparams RTSLayer__m_setTarget_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerDesc) m90setTarget9019090pO90rV*(l90targetGameLayer: Object);
   VAR
     l90anotherTargetDistance: INTEGER;
@@ -446,6 +458,7 @@ BEGIN
         RETURN this.f90healthInterface;
     RETURN NIL;
 END m90getHealthInterface9009090p90rO;
+(*jparams RTSLayer__m_setHealthInterface_1__pO_rV Health*)
 PROCEDURE (VAR this: RTSLayerDesc) m90setHealthInterface9019090pO90rV*(l90healthInterface: Object);
 BEGIN
         this.f90healthInterface := l90healthInterface;
@@ -486,6 +499,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90shouldHandleStartSameAsEnd9009090p90rZ;
+(*jparams RTSLayer__m_handleCost_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerDesc) m90handleCost9019090pO90rV*(l90ownerLayer: Object);
 BEGIN
 END m90handleCost9019090pO90rV;
@@ -537,6 +551,7 @@ BEGIN
         RETURN this.f90showMoreCaptionStates;
     RETURN FALSE;
 END m90isShowMoreCaptionStates9009090p90rZ;
+(*jparams RTSLayer__m_init_2__pOO_rV GeographicMapCellHistory,BasicArrayList*)
 PROCEDURE (VAR this: RTSLayerDesc) m90init9029090pOO90rV*(l90geographicMapCellHistory: Object; l90geographicMapCellPositionBasicArrayList: Object);
 BEGIN
 END m90init9029090pOO90rV;
@@ -552,15 +567,18 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getTopLeftGeographicMapCellPosition9009090p90rO;
+(*jparams RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: RTSLayerDesc) m90getMoveOutOfBuildAreaPath9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getMoveOutOfBuildAreaPath9019090pO90rO;
+(*jparams RTSLayer__m_setClosestGeographicMapCellHistory_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: RTSLayerDesc) m90setClosestGeographicMapCellHistory9019090pO90rV*(l90pathsList: Object);
 BEGIN
 END m90setClosestGeographicMapCellHistory9019090pO90rV;
+(*jparams RTSLayer__m_teleportTo_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: RTSLayerDesc) m90teleportTo9019090pO90rV*(l90geographicMapCellPosition: Object);
 BEGIN
 END m90teleportTo9019090pO90rV;
@@ -573,6 +591,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getSurroundingGeographicMapCellPositionList9009090p90rO;
+(*jparams RTSLayer__m_trackTo_1__pT_rV String*)
 PROCEDURE (VAR this: RTSLayerDesc) m90trackTo9019090pT90rV*(l90reason: Object);
 BEGIN
 END m90trackTo9019090pT90rV;
@@ -590,6 +609,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getTrackingEvent9009090p90rO;
+(*jparams RTSLayer__m_buildingChase_2__pOO_rZ AllBinaryLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: RTSLayerDesc) m90buildingChase9029090pOO90rZ*(l90allbinaryLayer: Object; l90cellPosition: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
@@ -612,6 +632,7 @@ BEGIN
         RETURN 4;
     RETURN 0;
 END RTSLayer9090s90getMaxStaticType9009090p;
+(*jparams RTSLayer__s_isRTSLayer_1__pO AllBinaryLayer*)
 PROCEDURE RTSLayer9090s90isRTSLayer9019090pO*(l90layerInterface: Object): BOOLEAN;
 BEGIN
     RTSLayer9090clinit();
@@ -648,6 +669,7 @@ BEGIN
         jm90setFrame9019090hI9090cRotationAnimation(RTSLayer9090u90getRotationAnimationInterface9009090h(this.jself), l90index);
         IF jr90exc # NIL THEN RETURN END;
 END m90setFrame9019090pI90rV;
+(*jparams RTSLayer__m_setRotationAnimationInterface_1__pO_rV RotationAnimation*)
 PROCEDURE (VAR this: RTSLayerDesc) m90setRotationAnimationInterface9019090pO90rV*(l90rotationAnimationInterface: Object);
 BEGIN
         this.f90indexedButShouldBeRotationAnimationInterface := l90rotationAnimationInterface;

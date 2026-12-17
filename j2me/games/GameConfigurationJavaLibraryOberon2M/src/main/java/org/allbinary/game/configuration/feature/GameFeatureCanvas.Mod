@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameFeatureCanvas9090new9009090p;
+(*jparams GameFeatureCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GameFeatureCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

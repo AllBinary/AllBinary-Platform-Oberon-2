@@ -18,6 +18,7 @@ END AbFileOutputStream9090clinit;
 PROCEDURE AbFileOutputStream9090initFields*(this: AbFileOutputStream);
 BEGIN
 END AbFileOutputStream9090initFields;
+(*jparams AbFileOutputStream__s_createFromAbFile_1__pO AbFile*)
 PROCEDURE AbFileOutputStream9090s90createFromAbFile9019090pO*(l90file: Object): Object;
 BEGIN
     AbFileOutputStream9090clinit();
@@ -25,6 +26,7 @@ BEGIN
         RETURN AbFileOutputStream9090new9029090hTZ(jm90getPath9009090h9090cAbFile(l90file), FALSE);
     RETURN NIL;
 END AbFileOutputStream9090s90createFromAbFile9019090pO;
+(*jparams AbFileOutputStream__s_createFromAbFileAppend_2__pOZ AbFile,_*)
 PROCEDURE AbFileOutputStream9090s90createFromAbFileAppend9029090pOZ*(l90file: Object; l90append: BOOLEAN): Object;
 BEGIN
     AbFileOutputStream9090clinit();
@@ -32,6 +34,7 @@ BEGIN
         RETURN AbFileOutputStream9090new9029090hTZ(jm90getPath9009090h9090cAbFile(l90file), l90append);
     RETURN NIL;
 END AbFileOutputStream9090s90createFromAbFileAppend9029090pOZ;
+(*jparams AbFileOutputStream__s_createFromFilePath_1__pT String*)
 PROCEDURE AbFileOutputStream9090s90createFromFilePath9019090pT*(l90name: Object): Object;
 BEGIN
     AbFileOutputStream9090clinit();
@@ -39,6 +42,7 @@ BEGIN
         RETURN AbFileOutputStream9090new9029090hTZ(l90name, FALSE);
     RETURN NIL;
 END AbFileOutputStream9090s90createFromFilePath9019090pT;
+(*jparams AbFileOutputStream__s_createFromFilePathAppend_2__pTZ String,_*)
 PROCEDURE AbFileOutputStream9090s90createFromFilePathAppend9029090pTZ*(l90name: Object; l90append: BOOLEAN): Object;
 BEGIN
     AbFileOutputStream9090clinit();

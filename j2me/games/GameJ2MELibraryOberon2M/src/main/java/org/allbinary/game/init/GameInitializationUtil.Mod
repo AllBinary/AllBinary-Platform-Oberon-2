@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInitializationUtil9090new9009090p;
+(*jparams GameInitializationUtil__m_initDemo_3__pOOO_rV AbeClientInformationInterface,MyCanvas,BasicBuildGameInitializerFactory*)
 PROCEDURE (VAR this: GameInitializationUtilDesc) m90initDemo9039090pOOO90rV*(l90abeClientInformation: Object; l90canvas: Object; l90gameInitializationInterfaceFactoryInterface: Object);
   VAR
     l90mainFeatureFactory: Object;
@@ -77,6 +78,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90initDemo9039090pOOO90rV;
+(*jparams GameInitializationUtil__m_initGame_3__pOOO_rV AbeClientInformationInterface,MyCanvas,BasicBuildGameInitializerFactory*)
 PROCEDURE (VAR this: GameInitializationUtilDesc) m90initGame9039090pOOO90rV*(l90abeClientInformation: Object; l90canvas: Object; l90gameInitializationInterfaceFactoryInterface: Object);
   VAR
     l90gameInitializationInterface: Object;

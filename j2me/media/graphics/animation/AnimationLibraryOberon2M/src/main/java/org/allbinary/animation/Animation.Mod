@@ -54,11 +54,13 @@ END m90setAlpha9019090pI90rV;
 PROCEDURE (VAR this: AnimationDesc) m90nextFrame9009090p90rV*();
 BEGIN
 END m90nextFrame9009090p90rV;
+(*jparams Animation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: AnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setBasicColorP39039090hOOI9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, Animation9090u90getBasicColorP9009090h(this.jself), Animation9090u90getColor9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams Animation__m_paintThreedXYZ_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: AnimationDesc) m90paintThreedXYZ9049090pOIII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
 END m90paintThreedXYZ9049090pOIII90rV;
@@ -72,12 +74,14 @@ BEGIN
         RETURN this.f90basicColor;
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams Animation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: AnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
         this.f90colorP := jm90intValue9009090h9090cBasicColor(this.f90basicColor);
         IF jr90exc # NIL THEN RETURN END;
 END m90setBasicColorP9019090pO90rV;
+(*jparams Animation__m_setBackgroundBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: AnimationDesc) m90setBackgroundBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
 END m90setBackgroundBasicColorP9019090pO90rV;
@@ -86,6 +90,7 @@ BEGIN
         RETURN this.f90changeBasicColorP;
     RETURN NIL;
 END m90getChangeBasicColor9009090p90rO;
+(*jparams Animation__m_changeBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: AnimationDesc) m90changeBasicColor9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90changeBasicColorP := l90basicColor;
@@ -108,6 +113,7 @@ END m90setScale9029090pFF90rV;
 PROCEDURE (VAR this: AnimationDesc) m90setMaxScale9029090pFF90rV*(l90maxScaleX: REAL; l90maxScaleY: REAL);
 BEGIN
 END m90setMaxScale9029090pFF90rV;
+(*jparams Animation__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: AnimationDesc) m90set9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90set9019090pO90rV;

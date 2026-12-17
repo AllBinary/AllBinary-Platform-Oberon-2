@@ -47,6 +47,7 @@ BEGIN
         RETURN ColorFillPaintableFactory9090sget90instance();
     RETURN NIL;
 END ColorFillPaintableFactory9090s90getInstance9009090p;
+(*jparams ColorFillPaintableFactory__m_getInstance_2__pOZ_rO BasicColor,_*)
 PROCEDURE (VAR this: ColorFillPaintableFactoryDesc) m90getInstance9029090pOZ90rO*(l90basicColor: Object; l90forThreedCanvas: BOOLEAN): Object;
   VAR
     l90operatingSystem: Object;

@@ -69,6 +69,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90mappedList);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAll9009090p90rV;
+(*jparams InputMapping__m_remove_2__pOO_rV Input,Input*)
 PROCEDURE (VAR this: InputMappingDesc) m90remove9029090pOO90rV*(l90input: Object; l90mappedToInput: Object);
   VAR
     l90stringBuffer: Object;
@@ -124,11 +125,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90remove9029090pOO90rV;
+(*jparams InputMapping__m_addMapping_1__pO_rV InputToGameKeyMapping*)
 PROCEDURE (VAR this: InputMappingDesc) m90addMapping9019090pO90rV*(l90inputToGameKeyMapping: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN END;
 END m90addMapping9019090pO90rV;
+(*jparams InputMapping__m_add_2__pOO_rV Input,Input*)
 PROCEDURE (VAR this: InputMappingDesc) m90add9029090pOO90rV*(l90input: Object; l90mappedToInput: Object);
   VAR
     l90list: Object;
@@ -143,11 +146,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90add9029090pOO90rV;
+(*jparams InputMapping__m_isMapped_1__pO_rZ Input*)
 PROCEDURE (VAR this: InputMappingDesc) m90isMapped9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90mappedList, l90input);
     RETURN FALSE;
 END m90isMapped9019090pO90rZ;
+(*jparams InputMapping__m_getMappedInput_1__pO_rO Input*)
 PROCEDURE (VAR this: InputMappingDesc) m90getMappedInput9019090pO90rO*(l90id: Object): Object;
   VAR
     l90mappingInputCanBeNullList: Object;

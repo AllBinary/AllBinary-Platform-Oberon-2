@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImmutableBasicArrayList9090new9029090pTI;
+(*jparams ImmutableBasicArrayList__m_add_1__pO_rZ Object*)
 PROCEDURE (VAR this: ImmutableBasicArrayListDesc) m90add9019090pO90rZ*(l90e: Object): BOOLEAN;
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(this.f90name, this.jself);
@@ -44,6 +45,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90add9019090pO90rZ;
+(*jparams ImmutableBasicArrayList__m_addAt_2__pIO_rV _,Object*)
 PROCEDURE (VAR this: ImmutableBasicArrayListDesc) m90addAt9029090pIO90rV*(l90index: INTEGER; l90element: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(this.f90name, this.jself);

@@ -53,6 +53,7 @@ BEGIN
         RETURN ShaderUpdater9090sget90instance();
     RETURN NIL;
 END ShaderUpdater9090s90getInstance9009090p;
+(*jparams ShaderUpdater__m_onSurfaceCreated_2__pOO_rV GL10,EGLConfig*)
 PROCEDURE (VAR this: ShaderUpdaterDesc) m90onSurfaceCreated9029090pOO90rV*(l90gl: Object; l90eglConfig: Object);
 BEGIN
 END m90onSurfaceCreated9029090pOO90rV;

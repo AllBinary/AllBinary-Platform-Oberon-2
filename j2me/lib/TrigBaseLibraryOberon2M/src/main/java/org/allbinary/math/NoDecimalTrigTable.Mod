@@ -1816,11 +1816,11 @@ PROCEDURE (VAR this: NoDecimalTrigTableDesc) m90antiTanDebug9049090pIIII90rI*(l9
     l90targetY2: INTEGER;
     l90screenX2: INTEGER;
     l90screenY2: INTEGER;
-    l90dx: JIntArray;
-    l90dy: JIntArray;
+    l90dx90j1: JIntArray;
+    l90dy90j1: JIntArray;
     l90angleOfTarget: INTEGER;
     l90angleFactory: Object;
-    l90angle: Object;
+    l90angle90j1: Object;
     l90index2: INTEGER;
     l90index: INTEGER;
 BEGIN
@@ -1840,43 +1840,43 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
         l90screenY2 := (-l90screenY);
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dx := jr90newIntArray(4);
+        l90dx90j1 := jr90newIntArray(4);
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dx.a[0] := ((l90screenX - l90targetX));
+        l90dx90j1.a[0] := ((l90screenX - l90targetX));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dx.a[1] := ((l90screenX - l90targetX2));
+        l90dx90j1.a[1] := ((l90screenX - l90targetX2));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dx.a[2] := ((l90screenX2 - l90targetX));
+        l90dx90j1.a[2] := ((l90screenX2 - l90targetX));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dx.a[3] := ((l90screenX2 - l90targetX2));
+        l90dx90j1.a[3] := ((l90screenX2 - l90targetX2));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dy := jr90newIntArray(4);
+        l90dy90j1 := jr90newIntArray(4);
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dy.a[0] := ((l90screenY - l90targetY));
+        l90dy90j1.a[0] := ((l90screenY - l90targetY));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dy.a[1] := ((l90screenY - l90targetY2));
+        l90dy90j1.a[1] := ((l90screenY - l90targetY2));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dy.a[2] := ((l90screenY2 - l90targetY));
+        l90dy90j1.a[2] := ((l90screenY2 - l90targetY));
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90dy.a[3] := ((l90screenY2 - l90targetY2));
+        l90dy90j1.a[3] := ((l90screenY2 - l90targetY2));
         IF jr90exc # NIL THEN RETURN 0 END;
         
         l90angleFactory := AngleFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN 0 END;
         
         l90index := 0;
-        WHILE (l90index < jr90alen(l90dx)) DO
+        WHILE (l90index < jr90alen(l90dx90j1)) DO
             IF jr90exc # NIL THEN RETURN 0 END;
             l90index2 := 0;
-        WHILE (l90index2 < jr90alen(l90dy)) DO
+        WHILE (l90index2 < jr90alen(l90dy90j1)) DO
             IF jr90exc # NIL THEN RETURN 0 END;
-                l90angleOfTarget := NoDecimalTrigTable9090u90antiTan9029090hII(this.jself, l90dx.a[l90index], l90dy.a[l90index2]);
+                l90angleOfTarget := NoDecimalTrigTable9090u90antiTan9029090hII(this.jself, l90dx90j1.a[l90index], l90dy90j1.a[l90index2]);
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90angle := jm90getAt9019090hI9090cAngleFactory(l90angleFactory, l90angleOfTarget);
+                l90angle90j1 := jm90getAt9019090hI9090cAngleFactory(l90angleFactory, l90angleOfTarget);
                 IF jr90exc # NIL THEN RETURN 0 END;
                 jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendshort9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendshort9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, jgetf90INDEX90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), l90index), jr90str(" index2: ")), l90index2), jgetf90DX90LABEL9090cPositionStrings(PositionStrings9090s90getInstance9009090h())), l90dx.a[l90index]), jgetf90DY90LABEL9090cPositionStrings(PositionStrings9090s90getInstance9009090h())), l90dy.a[l90index2]), l90TARGET90ANGLE), l90angleOfTarget), jgetf90EQUALS9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jm90getValue9009090h9090cAngle(l90angle))), this.jself, l90METHOD90NAME);
+                PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendshort9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendshort9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, jgetf90INDEX90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), l90index), jr90str(" index2: ")), l90index2), jgetf90DX90LABEL9090cPositionStrings(PositionStrings9090s90getInstance9009090h())), l90dx90j1.a[l90index]), jgetf90DY90LABEL9090cPositionStrings(PositionStrings9090s90getInstance9009090h())), l90dy90j1.a[l90index2]), l90TARGET90ANGLE), l90angleOfTarget), jgetf90EQUALS9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jm90getValue9009090h9090cAngle(l90angle90j1))), this.jself, l90METHOD90NAME);
                 IF jr90exc # NIL THEN RETURN 0 END;
             l90index2 := l90index2 + 1;
             END;
@@ -1884,7 +1884,7 @@ BEGIN
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN 0 END;
-        l90angleOfTarget := NoDecimalTrigTable9090u90antiTan9029090hII(this.jself, l90dx.a[0], l90dy.a[0]);
+        l90angleOfTarget := NoDecimalTrigTable9090u90antiTan9029090hII(this.jself, l90dx90j1.a[0], l90dy90j1.a[0]);
         IF jr90exc # NIL THEN RETURN 0 END;
         RETURN l90angleOfTarget;
     RETURN 0;

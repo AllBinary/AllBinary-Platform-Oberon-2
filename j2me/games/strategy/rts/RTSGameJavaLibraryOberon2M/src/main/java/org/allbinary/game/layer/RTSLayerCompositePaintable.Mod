@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSLayerCompositePaintable9090new9019090pO;
+(*jparams RTSLayerCompositePaintable__m_update_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: RTSLayerCompositePaintableDesc) m90update9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         IF jm90isUpgradeable9009090h9090cRTSLayer(l90rtsLayer) THEN
@@ -68,6 +69,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
+(*jparams RTSLayerCompositePaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerCompositePaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90drawString9049090hOIII9090cGraphics(l90graphics, RTSLayerCompositePaintable9090u90getDownGradeCost9009090h(this.jself), jgetf90textX9090cUpgradableRTSLayerHudPaintable(this.f90upgradableRTSLayerHudPaintable), jgetf90costY19090cUpgradableRTSLayerHudPaintable(this.f90upgradableRTSLayerHudPaintable), 0);
@@ -75,6 +77,7 @@ BEGIN
         jm90drawString9049090hOIII9090cGraphics(l90graphics, RTSLayerCompositePaintable9090u90getUpgradeCost9009090h(this.jself), jgetf90textX9090cUpgradableRTSLayerHudPaintable(this.f90upgradableRTSLayerHudPaintable), jgetf90costY9090cUpgradableRTSLayerHudPaintable(this.f90upgradableRTSLayerHudPaintable), 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams RTSLayerCompositePaintable__m_setUpgradeCost_1__pT_rV String*)
 PROCEDURE (VAR this: RTSLayerCompositePaintableDesc) m90setUpgradeCost9019090pT90rV*(l90upgradeCost: Object);
 BEGIN
         this.f90upgradeCost := l90upgradeCost;
@@ -84,6 +87,7 @@ BEGIN
         RETURN this.f90upgradeCost;
     RETURN NIL;
 END m90getUpgradeCost9009090p90rT;
+(*jparams RTSLayerCompositePaintable__m_setDownGradeCost_1__pT_rV String*)
 PROCEDURE (VAR this: RTSLayerCompositePaintableDesc) m90setDownGradeCost9019090pT90rV*(l90downGradeCost: Object);
 BEGIN
         this.f90downGradeCost := l90downGradeCost;

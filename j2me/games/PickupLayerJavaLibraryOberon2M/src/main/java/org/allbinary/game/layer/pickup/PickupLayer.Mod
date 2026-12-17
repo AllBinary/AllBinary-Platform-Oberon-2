@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PickupLayer9090new9079090pTOIOOOO;
+(*jparams PickupLayer__m_init_2__pOO_rV PickedUpLayerInterfaceFactoryInterface,Animation*)
 PROCEDURE (VAR this: PickupLayerDesc) m90init9029090pOO90rV*(l90pickedUpLayerInterfaceFactoryInterface: Object; l90animationInterface: Object);
 BEGIN
         this.f90pickedUpLayerInterfaceFactoryInterface := l90pickedUpLayerInterfaceFactoryInterface;
@@ -62,6 +63,7 @@ BEGIN
         PickupLayer9090u90setPosition9039090hIII(this.jself, l90x, l90y, l90z);
         IF jr90exc # NIL THEN RETURN END;
 END m90initXYZ9039090pIII90rV;
+(*jparams PickupLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PickupLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -77,6 +79,7 @@ BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90animationInterface, l90graphics, l90viewX, l90viewY);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams PickupLayer__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PickupLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -124,6 +127,7 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m90getDamage9019090pI90rI;
+(*jparams PickupLayer__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: PickupLayerDesc) m90set9019090pO90rV*(l90gl: Object);
   VAR
     l90openGLSurfaceChangedInterface: Object;

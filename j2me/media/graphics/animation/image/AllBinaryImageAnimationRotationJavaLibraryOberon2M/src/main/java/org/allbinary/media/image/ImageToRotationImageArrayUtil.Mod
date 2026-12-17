@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageToRotationImageArrayUtil9090new9009090p;
+(*jparams ImageToRotationImageArrayUtil__m_generate_3__pOII_rAO Image,_,_*)
 PROCEDURE (VAR this: ImageToRotationImageArrayUtilDesc) m90generate9039090pOII90rAO*(l90image: Object; l90angleIncrement: INTEGER; l90totalAngle: INTEGER): JObjArray;
   VAR
     l90imageRotationUtil: Object;

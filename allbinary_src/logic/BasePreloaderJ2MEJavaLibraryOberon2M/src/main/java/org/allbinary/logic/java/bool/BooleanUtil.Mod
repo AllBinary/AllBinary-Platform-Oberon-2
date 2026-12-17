@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BooleanUtil9090new9009090p;
+(*jparams BooleanUtil__m_getFromString_1__pT_rZ String*)
 PROCEDURE (VAR this: BooleanUtilDesc) m90getFromString9019090pT90rZ*(l90booleanString: Object): BOOLEAN;
   VAR
     l90stringValidationUtil: Object;
@@ -77,6 +78,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90getFromString9019090pT90rZ;
+(*jparams BooleanUtil__m_isStringBoolean_1__pT_rZ String*)
 PROCEDURE (VAR this: BooleanUtilDesc) m90isStringBoolean9019090pT90rZ*(l90booleanString: Object): BOOLEAN;
   VAR
     l90booleanFactory: Object;

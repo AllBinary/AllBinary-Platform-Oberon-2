@@ -26,6 +26,7 @@ BEGIN
     this.f90meUtil := MIDPUtil9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END SaveGameForm9090initFields;
+(*jparams SaveGameForm__s_createForm_4__pOTOO CommandListener,String,BasicColor,BasicColor*)
 PROCEDURE SaveGameForm9090s90createForm9049090pOTOO*(l90commandListener: Object; l90title: Object; l90backgrounBasicColor: Object; l90foregroundBasicColor: Object): Object;
 BEGIN
     SaveGameForm9090clinit();
@@ -69,6 +70,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SaveGameForm9090new9049090pOTOO;
+(*jparams SaveGameForm__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: SaveGameFormDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
   VAR
     l90gameCommandsFactory: Object;

@@ -58,6 +58,7 @@ BEGIN
         RETURN this.f90rtsLayer;
     RETURN NIL;
 END m90getRtsLayer9009090p90rO;
+(*jparams RTSLayerEvent__m_setRtsLayer_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayerEventDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         this.f90rtsLayer := l90rtsLayer;

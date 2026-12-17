@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RaceTrackStartPointUtil9090new9009090p;
+(*jparams RaceTrackStartPointUtil__s_get_3__pOOI BasicGeographicMap,PathFindingInfo,_*)
 PROCEDURE RaceTrackStartPointUtil9090s90get9039090pOOI*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90index: INTEGER): Object;
   VAR
     l90list: Object;

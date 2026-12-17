@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RandomTranslation9090new9009090p;
+(*jparams RandomTranslation__s_getInstance_2__pOI BasicArrayList,_*)
 PROCEDURE RandomTranslation9090s90getInstance9029090pOI*(l90vector: Object; l90howMuch: INTEGER): Object;
   VAR
     l90myRandomFactory: Object;

@@ -56,6 +56,7 @@ BEGIN
         RETURN RTSLayerUtil9090sget90instance();
     RETURN NIL;
 END RTSLayerUtil9090s90getInstance9009090p;
+(*jparams RTSLayerUtil__m_createWeaponProperties_3__pOII_rO WeaponProperties,_,_*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90createWeaponProperties9039090pOII90rO*(l90weaponProperties: Object; l90currentLevel: INTEGER; l90lastLevel: INTEGER): Object;
   VAR
     l90reloadTime: LONGINT;
@@ -76,6 +77,7 @@ BEGIN
         RETURN l90newWeaponProperties;
     RETURN NIL;
 END m90createWeaponProperties9039090pOII90rO;
+(*jparams RTSLayerUtil__m_downgrade_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90downgrade9019090pO90rV*(l90rtsLayer: Object);
   VAR
     l90partInterfaceArray: JObjArray;
@@ -102,6 +104,7 @@ BEGIN
         jm90select9009090h9090cRTSLayer(l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90downgrade9019090pO90rV;
+(*jparams RTSLayerUtil__m_upgrade_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90upgrade9019090pO90rV*(l90rtsLayer: Object);
   VAR
     l90partInterfaceArray: JObjArray;
@@ -133,6 +136,7 @@ BEGIN
         RETURN (jr90ldiv((((l90cost * l90cost) * l90cost)), ((l90cost * 1000))));
     RETURN 0;
 END m90getCostExponential9019090pJ90rJ;
+(*jparams RTSLayerUtil__m_getWeaponPropertiesCost_1__pO_rI WeaponProperties*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90getWeaponPropertiesCost9019090pO90rI*(l90weaponProperties: Object): INTEGER;
   VAR
     l90cost: LONGINT;
@@ -144,6 +148,7 @@ BEGIN
         RETURN jr90l2i(l90cost);
     RETURN 0;
 END m90getWeaponPropertiesCost9019090pO90rI;
+(*jparams RTSLayerUtil__m_getCost_1__pO_rI RTSLayer*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90getCost9019090pO90rI*(l90rtsLayer: Object): INTEGER;
   VAR
     l90total: INTEGER;
@@ -176,6 +181,7 @@ BEGIN
         RETURN l90total;
     RETURN 0;
 END m90getCost9019090pO90rI;
+(*jparams RTSLayerUtil__m_getDowngradeCost_1__pO_rI RTSLayer*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90getDowngradeCost9019090pO90rI*(l90rtsLayer: Object): INTEGER;
   VAR
     l90partInterfaceArray: JObjArray;
@@ -220,6 +226,7 @@ BEGIN
         RETURN l90downgradeCost;
     RETURN 0;
 END m90getDowngradeCost9019090pO90rI;
+(*jparams RTSLayerUtil__m_getUpgradeCost_1__pO_rI RTSLayer*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90getUpgradeCost9019090pO90rI*(l90rtsLayer: Object): INTEGER;
   VAR
     l90upgradeCost: INTEGER;
@@ -262,6 +269,7 @@ BEGIN
         RETURN l90upgradeCost;
     RETURN 0;
 END m90getUpgradeCost9019090pO90rI;
+(*jparams RTSLayerUtil__m_destroyAndClear_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90destroyAndClear9019090pO90rV*(l90list: Object);
   VAR
     l90rtsLayer: Object;
@@ -282,6 +290,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(l90list);
         IF jr90exc # NIL THEN RETURN END;
 END m90destroyAndClear9019090pO90rV;
+(*jparams RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO_rO BaseRaceTrackGeographicMap*)
 PROCEDURE (VAR this: RTSLayerUtilDesc) m90createFakeRTSLayerHashtable9019090pO90rO*(l90baseRaceTrackGeographicMap: Object): Object;
   VAR
     l90hashtable: Object;

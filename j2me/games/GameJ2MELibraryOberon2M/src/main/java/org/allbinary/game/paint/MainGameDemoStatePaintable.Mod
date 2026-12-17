@@ -39,6 +39,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MainGameDemoStatePaintable9090new9029090pOO;
+(*jparams MainGameDemoStatePaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MainGameDemoStatePaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintable(this.f90menuPaintableInterface, l90graphics);

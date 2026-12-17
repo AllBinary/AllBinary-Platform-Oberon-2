@@ -44,6 +44,7 @@ BEGIN
         RETURN HackRotationSpriteIndexedAnimation9090u90getSize9009090h(this.jself);
     RETURN 0;
 END m90getAnimationSize9009090p90rI;
+(*jparams HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: HackRotationSpriteIndexedAnimationDesc) m90paintFrame9049090pOIII90rV*(l90g: Object; l90frame: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         HackRotationSpriteIndexedAnimation9090u90setFrame9019090hI(this.jself, l90frame);
@@ -51,6 +52,7 @@ BEGIN
         HackRotationSpriteIndexedAnimation9090u90paintXY9039090hOII(this.jself, l90g, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintFrame9049090pOIII90rV;
+(*jparams HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: HackRotationSpriteIndexedAnimationDesc) m90paintXY9039090pOII90rV*(l90g: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setPosition9029090hII9090cSprite(this.f90sprite, l90x, l90y);
@@ -58,6 +60,7 @@ BEGIN
         HackRotationSpriteIndexedAnimation9090u90paint9019090hO(this.jself, l90g);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams HackRotationSpriteIndexedAnimation__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HackRotationSpriteIndexedAnimationDesc) m90paint9019090pO90rV*(l90g: Object);
 BEGIN
         jm90paint9019090hO9090cSprite(this.f90sprite, l90g);

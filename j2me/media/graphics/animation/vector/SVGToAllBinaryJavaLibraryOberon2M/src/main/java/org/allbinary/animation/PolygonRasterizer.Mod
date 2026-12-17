@@ -47,6 +47,7 @@ BEGIN
         RETURN PolygonRasterizer9090sget90instance();
     RETURN NIL;
 END PolygonRasterizer9090s90getInstance9009090p;
+(*jparams PolygonRasterizer__m_getPixelBuffer_6__pTAIAIAIII_rAI String,_,_,_,_,_*)
 PROCEDURE (VAR this: PolygonRasterizerDesc) m90getPixelBuffer9069090pTAIAIAIII90rAI*(l90svgPath: Object; l90pathX: JIntArray; l90pathY: JIntArray; l90pixelBuffer: JIntArray; l90width: INTEGER; l90height: INTEGER): JIntArray;
   VAR
     l90pointCount: INTEGER;

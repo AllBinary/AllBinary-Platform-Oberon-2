@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BoundBounceAI9090new9049090pOOOO;
+(*jparams BoundBounceAI__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BoundBounceAIDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90rectange: Object;
@@ -50,6 +51,7 @@ BEGIN
         jm90drawRect9049090hIIII9090cGraphics(l90graphics, jm90getX9009090h9090cGPoint(jm90getPoint9009090h9090cRectangle(l90rectange)), jm90getY9009090h9090cGPoint(jm90getPoint9009090h9090cRectangle(l90rectange)), jm90getWidth9009090h9090cRectangle(l90rectange), jm90getHeight9009090h9090cRectangle(l90rectange));
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams BoundBounceAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: BoundBounceAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         jm90visit9019090hO9090cLayerBounds(this.f90layerBounds, this.f90boundsVisitorInterface);

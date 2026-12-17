@@ -45,9 +45,9 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90gameFeatureFormUtil := GameFeatureFormUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jm90addChoiceGroup9039090hOUI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cInGameFeatureChoiceGroups(InGameFeatureChoiceGroups9090s90getExclusiveInstance9009090h()), Choice9090sget90EXCLUSIVE());
+        jm90addChoiceGroup9039090hOOI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cInGameFeatureChoiceGroups(InGameFeatureChoiceGroups9090s90getExclusiveInstance9009090h()), Choice9090sget90EXCLUSIVE());
         IF jr90exc # NIL THEN RETURN END;
-        jm90addChoiceGroup9039090hOUI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cInGameFeatureChoiceGroups(InGameFeatureChoiceGroups9090s90getMultipleInstance9009090h()), Choice9090sget90MULTIPLE());
+        jm90addChoiceGroup9039090hOOI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cInGameFeatureChoiceGroups(InGameFeatureChoiceGroups9090s90getMultipleInstance9009090h()), Choice9090sget90MULTIPLE());
         IF jr90exc # NIL THEN RETURN END;
         InGameOptionsForm9090u90initCommands9019090hO(this, l90commandListener);
         IF jr90exc # NIL THEN RETURN END;
@@ -62,6 +62,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InGameOptionsForm9090new9049090pOTOO;
+(*jparams InGameOptionsForm__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: InGameOptionsFormDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         InGameOptionsForm9090u90removeAllCommands9009090h(this.jself);

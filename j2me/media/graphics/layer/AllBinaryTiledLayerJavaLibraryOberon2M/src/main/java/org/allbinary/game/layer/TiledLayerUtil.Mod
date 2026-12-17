@@ -47,6 +47,7 @@ BEGIN
         RETURN TiledLayerUtil9090sget90instance();
     RETURN NIL;
 END TiledLayerUtil9090s90getInstance9009090p;
+(*jparams TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII_rI AllBinaryTiledLayer,_,_,_*)
 PROCEDURE (VAR this: TiledLayerUtilDesc) m90keepOnBorderdMapX9049090pOIII90rI*(l90terrainTiledLayer: Object; l90x: INTEGER; l90width: INTEGER; l90mapBorderBufferWidth: INTEGER): INTEGER;
   VAR
     l90newX: INTEGER;
@@ -66,6 +67,7 @@ BEGIN
         RETURN l90newX;
     RETURN 0;
 END m90keepOnBorderdMapX9049090pOIII90rI;
+(*jparams TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII_rI AllBinaryTiledLayer,_,_,_*)
 PROCEDURE (VAR this: TiledLayerUtilDesc) m90keepOnBorderdMapY9049090pOIII90rI*(l90terrainTiledLayer: Object; l90y: INTEGER; l90height: INTEGER; l90mapBorderBufferHeight: INTEGER): INTEGER;
   VAR
     l90newY: INTEGER;
@@ -85,6 +87,7 @@ BEGIN
         RETURN l90newY;
     RETURN 0;
 END m90keepOnBorderdMapY9049090pOIII90rI;
+(*jparams TiledLayerUtil__m_keepOnMapX_3__pOII_rI AllBinaryTiledLayer,_,_*)
 PROCEDURE (VAR this: TiledLayerUtilDesc) m90keepOnMapX9039090pOII90rI*(l90terrainTiledLayer: Object; l90x: INTEGER; l90width: INTEGER): INTEGER;
   VAR
     l90newX: INTEGER;
@@ -104,6 +107,7 @@ BEGIN
         RETURN l90newX;
     RETURN 0;
 END m90keepOnMapX9039090pOII90rI;
+(*jparams TiledLayerUtil__m_keepOnMapY_3__pOII_rI AllBinaryTiledLayer,_,_*)
 PROCEDURE (VAR this: TiledLayerUtilDesc) m90keepOnMapY9039090pOII90rI*(l90terrainTiledLayer: Object; l90y: INTEGER; l90height: INTEGER): INTEGER;
   VAR
     l90newY: INTEGER;

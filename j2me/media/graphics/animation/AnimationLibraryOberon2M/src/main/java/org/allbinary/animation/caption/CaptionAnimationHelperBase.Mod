@@ -48,9 +48,11 @@ END m90isShowing9009090p90rZ;
 PROCEDURE (VAR this: CaptionAnimationHelperBaseDesc) m90tick9009090p90rV*();
 BEGIN
 END m90tick9009090p90rV;
+(*jparams CaptionAnimationHelperBase__m_update_2__pTO_rV String,BasicColor*)
 PROCEDURE (VAR this: CaptionAnimationHelperBaseDesc) m90update9029090pTO90rV*(l90message: Object; l90basicColor: Object);
 BEGIN
 END m90update9029090pTO90rV;
+(*jparams CaptionAnimationHelperBase__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: CaptionAnimationHelperBaseDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintXY9039090pOII90rV;

@@ -42,35 +42,35 @@ PROCEDURE ReleaseTouchInputToGameKeyEventAction9090init9009090p*(this: ReleaseTo
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N68364: Object;
-    jexc90N68364: Object;
-    jtbrk90N68364: BOOLEAN;
-    jtcont90N68364: BOOLEAN;
-  PROCEDURE jtry90N68364();
+    jres90N68484: Object;
+    jexc90N68484: Object;
+    jtbrk90N68484: BOOLEAN;
+    jtcont90N68484: BOOLEAN;
+  PROCEDURE jtry90N68484();
   BEGIN
             ReleaseTouchInputToGameKeyEventAction9090u90setGameKey9019090hO(this, this.f90NONE);
             IF jr90exc # NIL THEN RETURN END;
             ReleaseTouchInputToGameKeyEventAction9090u90setGameKeyEvent9019090hO(this, jm90getInstanceForInput9029090hOO9090cGameKeyEventFactory(GameKeyEventFactory9090s90getInstance9009090h(), this, this.f90NONE));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N68364;
+  END jtry90N68484;
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOU(this, jr90str("Release Action"), jgetf90RELEASED9090cTouchMotionGestureFactory(TouchMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
+        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOO(this, jr90str("Release Action"), jgetf90RELEASED9090cTouchMotionGestureFactory(TouchMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
         IF jr90exc # NIL THEN RETURN END;
         ReleaseTouchInputToGameKeyEventAction9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68364 := FALSE; jtcont90N68364 := FALSE; jres90N68364 := NIL;
-        jtry90N68364(); jres90N68364 := jr90takeExc();
-        IF jres90N68364 # NIL THEN
-            jexc90N68364 := jr90excObj(jres90N68364);
+        jtbrk90N68484 := FALSE; jtcont90N68484 := FALSE; jres90N68484 := NIL;
+        jtry90N68484(); jres90N68484 := jr90takeExc();
+        IF jres90N68484 # NIL THEN
+            jexc90N68484 := jr90excObj(jres90N68484);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N68364) THEN
-                l90e := jexc90N68364;
+            IF jisa90Exception(jexc90N68484) THEN
+                l90e := jexc90N68484;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N68364);
+                jr90throw(jres90N68484);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

@@ -87,6 +87,7 @@ BEGIN
         RETURN this.f90scoreString;
     RETURN NIL;
 END m90getScoreString9009090p90rT;
+(*jparams HighScore__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: HighScoreDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;

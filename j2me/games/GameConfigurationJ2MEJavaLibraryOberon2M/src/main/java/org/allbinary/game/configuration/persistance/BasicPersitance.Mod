@@ -55,11 +55,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicPersitance9090new9019090pT;
+(*jparams BasicPersitance__m_deleteRecoreStore_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: BasicPersitanceDesc) m90deleteRecoreStore9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         RecordStore9090s90deleteRecordStore9019090hO(BasicPersitance9090u90getRecordId9019090hO(this.jself, l90abeClientInformation));
         IF jr90exc # NIL THEN RETURN END;
 END m90deleteRecoreStore9019090pO90rV;
+(*jparams BasicPersitance__m_deleteAll_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: BasicPersitanceDesc) m90deleteAll9019090pO90rV*(l90abeClientInformation: Object);
   VAR
     l90size: INTEGER;
@@ -81,15 +83,16 @@ BEGIN
         BasicPersitance9090u90clear9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90deleteAll9019090pO90rV;
+(*jparams BasicPersitance__m_delete_2__pOI_rV AbeClientInformationInterface,_*)
 PROCEDURE (VAR this: BasicPersitanceDesc) m90delete9029090pOI90rV*(l90abeClientInformation: Object; l90deleteId: INTEGER);
   VAR
     l90recordStore: Object;
     l90e: Object;
-    jres90N701699: Object;
-    jexc90N701699: Object;
-    jtbrk90N701699: BOOLEAN;
-    jtcont90N701699: BOOLEAN;
-  PROCEDURE jtry90N701699();
+    jres90N70403: Object;
+    jexc90N70403: Object;
+    jtbrk90N70403: BOOLEAN;
+    jtcont90N70403: BOOLEAN;
+  PROCEDURE jtry90N70403();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90DELETING90WITH90ID9090cPersistanceStrings(this.f90persistanceStrings)), l90deleteId)), this.jself, jgetf90delete9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -97,17 +100,17 @@ PROCEDURE (VAR this: BasicPersitanceDesc) m90delete9029090pOI90rV*(l90abeClientI
             IF jr90exc # NIL THEN RETURN END;
             jm90deleteRecord9019090hI9090cRecordStore(l90recordStore, l90deleteId);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N701699;
+  END jtry90N70403;
 BEGIN
         l90recordStore := NullRecordStore9090sget90NULL90RECORD90STORE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N701699 := FALSE; jtcont90N701699 := FALSE; jres90N701699 := NIL;
-        jtry90N701699(); jres90N701699 := jr90takeExc();
-        IF jres90N701699 # NIL THEN
-            jexc90N701699 := jr90excObj(jres90N701699);
+        jtbrk90N70403 := FALSE; jtcont90N70403 := FALSE; jres90N70403 := NIL;
+        jtry90N70403(); jres90N70403 := jr90takeExc();
+        IF jres90N70403 # NIL THEN
+            jexc90N70403 := jr90excObj(jres90N70403);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N701699) THEN
-                l90e := jexc90N701699;
+            IF jisa90Exception(jexc90N70403) THEN
+                l90e := jexc90N70403;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
@@ -118,7 +121,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N701699);
+                jr90throw(jres90N70403);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -131,6 +134,7 @@ BEGIN
             END;
             IF jr90exc # NIL THEN RETURN END;
 END m90delete9029090pOI90rV;
+(*jparams BasicPersitance__m_getRecordId_1__pO_rT AbeClientInformationInterface*)
 PROCEDURE (VAR this: BasicPersitanceDesc) m90getRecordId9019090pO90rT*(l90abeClientInformation: Object): Object;
 BEGIN
         RETURN jm90getRecordId9029090hOT9090cPlatformRecordIdUtil(this.f90platformRecordIdUtil, l90abeClientInformation, this.f90recordId);

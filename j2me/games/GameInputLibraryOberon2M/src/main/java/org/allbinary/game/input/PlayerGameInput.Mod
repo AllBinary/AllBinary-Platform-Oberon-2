@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlayerGameInput9090new9039090pOOI;
+(*jparams PlayerGameInput__m_onPressGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: PlayerGameInputDesc) m90onPressGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         PlayerGameInput9090u90add9019090hO(this.jself, l90gameKeyEvent);
@@ -47,11 +48,13 @@ BEGIN
         PlayerGameInput9090u90addForRemoval9019090hO(this.jself, l90gameKeyEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onPressGameKeyEvent9019090pO90rV;
+(*jparams PlayerGameInput__m_onDownGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: PlayerGameInputDesc) m90onDownGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         PlayerGameInput9090u90add9019090hO(this.jself, l90gameKeyEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDownGameKeyEvent9019090pO90rV;
+(*jparams PlayerGameInput__m_onDownKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: PlayerGameInputDesc) m90onDownKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         PlayerGameInput9090u90add9019090hO(this.jself, l90gameKeyEvent);
@@ -59,19 +62,23 @@ BEGIN
         PlayerGameInput9090u90addForRemoval9019090hO(this.jself, l90gameKeyEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDownKeyEvent9019090pO90rV;
-PROCEDURE (VAR this: PlayerGameInputDesc) m90onDownKey9019090pO90rV*(l90gameKeyEvent: Object);
+(*jparams PlayerGameInput__m_onDownKey_1__pO_rV Integer*)
+PROCEDURE (VAR this: PlayerGameInputDesc) m90onDownKey9019090pO90rV*(l90gameKeyEvent90j1: Object);
 BEGIN
-        PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jm90toString9009090h9090cInteger(l90gameKeyEvent))), this.jself, jgetf90ON90DOWN90GAME90KEY9090cGameInputStrings(this.f90gameInputStrings));
+        PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jm90toString9009090h9090cInteger(l90gameKeyEvent90j1))), this.jself, jgetf90ON90DOWN90GAME90KEY9090cGameInputStrings(this.f90gameInputStrings));
         IF jr90exc # NIL THEN RETURN END;
 END m90onDownKey9019090pO90rV;
+(*jparams PlayerGameInput__m_onUpGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: PlayerGameInputDesc) m90onUpGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         PlayerGameInput9090u90addForRemoval9019090hO(this.jself, l90gameKeyEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onUpGameKeyEvent9019090pO90rV;
-PROCEDURE (VAR this: PlayerGameInputDesc) m90onUpKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
+(*jparams PlayerGameInput__m_onUpKeyEvent_1__pO_rV Integer*)
+PROCEDURE (VAR this: PlayerGameInputDesc) m90onUpKeyEvent9019090pO90rV*(l90gameKeyEvent90j1: Object);
 BEGIN
 END m90onUpKeyEvent9019090pO90rV;
+(*jparams PlayerGameInput__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: PlayerGameInputDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);

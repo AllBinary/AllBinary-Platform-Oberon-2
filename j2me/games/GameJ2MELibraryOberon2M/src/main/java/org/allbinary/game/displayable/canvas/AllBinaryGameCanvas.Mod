@@ -282,18 +282,19 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryGameCanvas9090new9059090pOOOOZ;
+(*jparams AllBinaryGameCanvas__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
     l90popupMenuRectangle: Object;
     l90basicPopupMenuPaintable: Object;
-    l90popupMenuInputProcessor: Object;
+    l90popupMenuInputProcessor90j1: Object;
     l90e: Object;
-    jres90N108853: Object;
-    jexc90N108853: Object;
-    jtbrk90N108853: BOOLEAN;
-    jtcont90N108853: BOOLEAN;
-  PROCEDURE jtry90N108853();
+    jres90N1099537: Object;
+    jexc90N1099537: Object;
+    jtbrk90N1099537: BOOLEAN;
+    jtcont90N1099537: BOOLEAN;
+  PROCEDURE jtry90N1099537();
   BEGIN
             l90font := jm90getFont9009090h9090cGraphics(l90graphics);
             IF jr90exc # NIL THEN RETURN END;
@@ -310,27 +311,27 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateMeasurement9019090pO90rV*
             jm90init9019090hO9090cBasicPopupMenuPaintable(l90basicPopupMenuPaintable, l90popupMenuRectangle);
             IF jr90exc # NIL THEN RETURN END;
             IF (AllBinaryGameCanvas9090u90getPopupMenuInputProcessor9009090h(this.jself) # NoMenuInputProcessor9090s90getInstance9009090h()) THEN
-                l90popupMenuInputProcessor := (jcast90PopupMenuInputProcessor(AllBinaryGameCanvas9090u90getPopupMenuInputProcessor9009090h(this.jself)));
+                l90popupMenuInputProcessor90j1 := (jcast90PopupMenuInputProcessor(AllBinaryGameCanvas9090u90getPopupMenuInputProcessor9009090h(this.jself)));
                 IF jr90exc # NIL THEN RETURN END;
-                jm90init9019090hO9090cPopupMenuInputProcessor(l90popupMenuInputProcessor, l90popupMenuRectangle);
+                jm90init9019090hO9090cPopupMenuInputProcessor(l90popupMenuInputProcessor90j1, l90popupMenuRectangle);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N108853;
+  END jtry90N1099537;
 BEGIN
-        jtbrk90N108853 := FALSE; jtcont90N108853 := FALSE; jres90N108853 := NIL;
-        jtry90N108853(); jres90N108853 := jr90takeExc();
-        IF jres90N108853 # NIL THEN
-            jexc90N108853 := jr90excObj(jres90N108853);
+        jtbrk90N1099537 := FALSE; jtcont90N1099537 := FALSE; jres90N1099537 := NIL;
+        jtry90N1099537(); jres90N1099537 := jr90takeExc();
+        IF jres90N1099537 # NIL THEN
+            jexc90N1099537 := jr90excObj(jres90N1099537);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N108853) THEN
-                l90e := jexc90N108853;
+            IF jisa90Exception(jexc90N1099537) THEN
+                l90e := jexc90N1099537;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90DISPLAY90CHANGE90EVENT9090cCanvasStrings(this.f90canvasStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N108853);
+                jr90throw(jres90N1099537);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -352,43 +353,46 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setCurrentThread9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO_rV DisplayChangeEvent*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90onDisplayChangeEvent9019090pO90rV*(l90displayChangeEvent: Object);
   VAR
     l90e: Object;
-    jres90N109999599: Object;
-    jexc90N109999599: Object;
-    jtbrk90N109999599: BOOLEAN;
-    jtcont90N109999599: BOOLEAN;
-  PROCEDURE jtry90N109999599();
+    jres90N110643: Object;
+    jexc90N110643: Object;
+    jtbrk90N110643: BOOLEAN;
+    jtcont90N110643: BOOLEAN;
+  PROCEDURE jtry90N110643();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START9090cCommonStrings(this.f90commonStrings)), jm90toString9009090h9090cDisplayInfoSingleton(DisplayInfoSingleton9090s90getInstance9009090h()))), this.jself, jgetf90UPDATE90MEASUREMENT9090cCanvasStrings(this.f90canvasStrings));
             IF jr90exc # NIL THEN RETURN END;
             this.f90myFontProcessor := this.f90updateMyFontProcessor;
             jm90onDisplayChangeEvent9029090hOO9090cBaseMenuBehavior(this.f90menuBehavior, this.jself, l90displayChangeEvent);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N109999599;
+  END jtry90N110643;
 BEGIN
-        jtbrk90N109999599 := FALSE; jtcont90N109999599 := FALSE; jres90N109999599 := NIL;
-        jtry90N109999599(); jres90N109999599 := jr90takeExc();
-        IF jres90N109999599 # NIL THEN
-            jexc90N109999599 := jr90excObj(jres90N109999599);
+        jtbrk90N110643 := FALSE; jtcont90N110643 := FALSE; jres90N110643 := NIL;
+        jtry90N110643(); jres90N110643 := jr90takeExc();
+        IF jres90N110643 # NIL THEN
+            jexc90N110643 := jr90excObj(jres90N110643);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N109999599) THEN
-                l90e := jexc90N109999599;
+            IF jisa90Exception(jexc90N110643) THEN
+                l90e := jexc90N110643;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90DISPLAY90CHANGE90EVENT9090cCanvasStrings(this.f90canvasStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N109999599);
+                jr90throw(jres90N110643);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onDisplayChangeEvent9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO_rV DisplayChangeEvent*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateMenuFromEvent9019090pO90rV*(l90displayChangeEvent: Object);
   VAR
     l90formType: Object;
@@ -449,27 +453,27 @@ END m90initPopupMenu9009090p90rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90initMenu9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N111314: Object;
-    jexc90N111314: Object;
-    jtbrk90N111314: BOOLEAN;
-    jtcont90N111314: BOOLEAN;
-  PROCEDURE jtry90N111314();
+    jres90N11199998: Object;
+    jexc90N11199998: Object;
+    jtbrk90N11199998: BOOLEAN;
+    jtcont90N11199998: BOOLEAN;
+  PROCEDURE jtry90N11199998();
   BEGIN
             jm90initMenu9019090hO9090cBaseMenuBehavior(this.f90menuBehavior, this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N111314;
+  END jtry90N11199998;
 BEGIN
-        jtbrk90N111314 := FALSE; jtcont90N111314 := FALSE; jres90N111314 := NIL;
-        jtry90N111314(); jres90N111314 := jr90takeExc();
-        IF jres90N111314 # NIL THEN
-            jexc90N111314 := jr90excObj(jres90N111314);
+        jtbrk90N11199998 := FALSE; jtcont90N11199998 := FALSE; jres90N11199998 := NIL;
+        jtry90N11199998(); jres90N11199998 := jr90takeExc();
+        IF jres90N11199998 # NIL THEN
+            jexc90N11199998 := jr90excObj(jres90N11199998);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N111314) THEN
-                l90e := jexc90N111314;
+            IF jisa90Exception(jexc90N11199998) THEN
+                l90e := jexc90N11199998;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("initMenu"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N111314);
+                jr90throw(jres90N11199998);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -523,27 +527,27 @@ END m90initMenu29009090p90rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateMenu9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N112355: Object;
-    jexc90N112355: Object;
-    jtbrk90N112355: BOOLEAN;
-    jtcont90N112355: BOOLEAN;
-  PROCEDURE jtry90N112355();
+    jres90N1130399: Object;
+    jexc90N1130399: Object;
+    jtbrk90N1130399: BOOLEAN;
+    jtcont90N1130399: BOOLEAN;
+  PROCEDURE jtry90N1130399();
   BEGIN
             jm90updateMenu9019090hO9090cBaseMenuBehavior(this.f90menuBehavior, this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N112355;
+  END jtry90N1130399;
 BEGIN
-        jtbrk90N112355 := FALSE; jtcont90N112355 := FALSE; jres90N112355 := NIL;
-        jtry90N112355(); jres90N112355 := jr90takeExc();
-        IF jres90N112355 # NIL THEN
-            jexc90N112355 := jr90excObj(jres90N112355);
+        jtbrk90N1130399 := FALSE; jtcont90N1130399 := FALSE; jres90N1130399 := NIL;
+        jtry90N1130399(); jres90N1130399 := jr90takeExc();
+        IF jres90N1130399 # NIL THEN
+            jexc90N1130399 := jr90excObj(jres90N1130399);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N112355) THEN
-                l90e := jexc90N112355;
+            IF jisa90Exception(jexc90N1130399) THEN
+                l90e := jexc90N1130399;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("initMenu"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N112355);
+                jr90throw(jres90N1130399);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -713,6 +717,7 @@ BEGIN
         jm90initSpecialPaint9019090hO9090cBaseMenuBehavior(this.f90menuBehavior, this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90initSpecialPaint9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_init_2__pOZ_rV AllBinaryGameLayerManager,_*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90init9029090pOZ90rV*(l90gameLayerManager: Object; l90buffered: BOOLEAN);
   VAR
     l90BUFF90MESSAGE: Object;
@@ -788,6 +793,7 @@ BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90mediaInit9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_initConfigurable_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90initConfigurable9019090pO90rV*(l90abeClientInformation: Object);
   VAR
     l90progressCanvas: Object;
@@ -834,6 +840,7 @@ BEGIN
         AllBinaryGameCanvas9090u90loadResourceLoadingLevel9019090hO(this.jself, jgetf90LOAD90GAME9090cResourceLoadingLevelFactory(l90resourceLoadingLevelFactory));
         IF jr90exc # NIL THEN RETURN END;
 END m90initConfigurable9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_initApp_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90initApp9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         AllBinaryGameCanvas9090u90initConfigurable9019090hO(this.jself, l90abeClientInformation);
@@ -867,6 +874,7 @@ BEGIN
         AllBinaryGameCanvas9090u90postInitTouch9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90initTouch9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO_rV BaseTouchInput*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateCurrentTouchInputFactory9019090pO90rV*(l90nextTouchInput: Object);
 BEGIN
         IF (l90nextTouchInput # this.f90currentTouchInputFactory) THEN
@@ -905,6 +913,7 @@ BEGIN
         AllBinaryGameCanvas9090u90updateScreenButtonPaintable9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90postInitTouch9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         AllBinaryGameCanvas9090u90removeAllCommands9009090h(this.jself);
@@ -952,16 +961,17 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addCommands9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_itemStateChanged_1__pO_rV LcduiItem*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90itemStateChanged9019090pO90rV*(l90item: Object);
   VAR
     l90itemLabel: Object;
     l90gameFeatureUtil: Object;
     l90e: Object;
-    jres90N1189968: Object;
-    jexc90N1189968: Object;
-    jtbrk90N1189968: BOOLEAN;
-    jtcont90N1189968: BOOLEAN;
-  PROCEDURE jtry90N1189968();
+    jres90N1199652: Object;
+    jexc90N1199652: Object;
+    jtbrk90N1199652: BOOLEAN;
+    jtcont90N1199652: BOOLEAN;
+  PROCEDURE jtry90N1199652();
   BEGIN
             l90itemLabel := jm90getLabel9009090h9090cLcduiItem(l90item);
             IF jr90exc # NIL THEN RETURN END;
@@ -988,19 +998,19 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90itemStateChanged9019090pO90rV*(
             IF jr90exc # NIL THEN RETURN END;
             jm90sendNotifications9019090hO9090cSensorGameUpdateProcessor(this.f90sensorGameUpdateProcessor, this.f90gameLayerManager);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N1189968;
+  END jtry90N1199652;
 BEGIN
-        jtbrk90N1189968 := FALSE; jtcont90N1189968 := FALSE; jres90N1189968 := NIL;
-        jtry90N1189968(); jres90N1189968 := jr90takeExc();
-        IF jres90N1189968 # NIL THEN
-            jexc90N1189968 := jr90excObj(jres90N1189968);
+        jtbrk90N1199652 := FALSE; jtcont90N1199652 := FALSE; jres90N1199652 := NIL;
+        jtry90N1199652(); jres90N1199652 := jr90takeExc();
+        IF jres90N1199652 # NIL THEN
+            jexc90N1199652 := jr90excObj(jres90N1199652);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N1189968) THEN
-                l90e := jexc90N1189968;
+            IF jisa90Exception(jexc90N1199652) THEN
+                l90e := jexc90N1199652;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("itemStateChanged"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N1189968);
+                jr90throw(jres90N1199652);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -1039,6 +1049,7 @@ BEGIN
         RETURN this.f90gameLayerManager;
     RETURN NIL;
 END m90getLayerManager9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setLayerManager9019090pO90rV*(l90layerManager: Object);
 BEGIN
         this.f90gameLayerManager := l90layerManager;
@@ -1085,6 +1096,7 @@ BEGIN
         RETURN this.f90gameState;
     RETURN NIL;
 END m90getGameState9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setGameState_1__pO_rV GameState*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setGameState9019090pO90rV*(l90gameState: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90GAME90STATE9090cGameStrings(this.f90gameStrings)), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90gameState))), this.jself, jgetf90SET90GAME90STATE9090cGameStrings(this.f90gameStrings));
@@ -1105,7 +1117,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90updateGameState9009090p90rV*();
 BEGIN
         l90gameAdState := jm90getCurrentInstance9009090h9090cGameAdStateFactory(this.f90gameAdStateFactory);
         IF jr90exc # NIL THEN RETURN END;
-        jm90processAdState9029090hOU9090cGameAdState(l90gameAdState, this.f90gameState, jm90getGameType9009090h9090cGameInfo(jm90getGameInfo9009090h9090cAllBinaryGameLayerManager(this.f90gameLayerManager)));
+        jm90processAdState9029090hOO9090cGameAdState(l90gameAdState, this.f90gameState, jm90getGameType9009090h9090cGameInfo(jm90getGameInfo9009090h9090cAllBinaryGameLayerManager(this.f90gameLayerManager)));
         IF jr90exc # NIL THEN RETURN END;
         IF (this.f90gameState # jgetf90PLAYING90GAME90STATE9090cGameStateFactory(this.f90gameStateFactory)) THEN
             jm90processPageAdState9009090h9090cGameAdState(l90gameAdState);
@@ -1151,6 +1163,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllGameKeyInputListeners29009090p90rV;
+(*jparams AllBinaryGameCanvas__m_removeKeyInputListener_1__pO_rV PlayerGameInput*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90removeKeyInputListener9019090pO90rV*(l90playerGameInput: Object);
 BEGIN
         jm90removeListener9019090hO9090cGameKeyEventHandler(this.f90gameKeyEventHandler, l90playerGameInput);
@@ -1192,6 +1205,7 @@ BEGIN
         jm90clear9009090h9090cGameLevelDisplayChangeEventListenersFactory(GameLevelDisplayChangeEventListenersFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90cleanupGame9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO_rV ResourceLoadingLevel*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90loadResourceLoadingLevel9019090pO90rV*(l90resourceLoadingLevel: Object);
   VAR
     l90gameInitializedEvent: Object;
@@ -1317,11 +1331,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90buildGame29009090p90rV;
+(*jparams AllBinaryGameCanvas__m_addKeyInputListener_1__pO_rV PlayerGameInput*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90addKeyInputListener9019090pO90rV*(l90playerGameInput: Object);
 BEGIN
         jm90addListenerForPlayer9029090hOI9090cGameKeyEventHandler(GameKeyEventHandler9090s90getInstance9009090h(), l90playerGameInput, jm90getPlayerInputId9009090h9090cPlayerGameInput(l90playerGameInput));
         IF jr90exc # NIL THEN RETURN END;
 END m90addKeyInputListener9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO_rV DemoPaintableInterface*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setGameCanvasStartListener9019090pO90rV*(l90gameCanvasStartListener: Object);
 BEGIN
         this.f90gameCanvasStartListener := l90gameCanvasStartListener;
@@ -1356,6 +1372,7 @@ BEGIN
         RETURN this.f90hashtable;
     RETURN NIL;
 END m90getLoadStateHashtable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO_rV ABHashtable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setLoadStateHashtable9019090pO90rV*(l90hashtable: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(this.f90commonLabels)), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90hashtable))), this.jself, jr90str("setLoadStateHashtable"));
@@ -1378,11 +1395,13 @@ BEGIN
         RETURN l90hashtable;
     RETURN NIL;
 END m90getCurrentStateHashtable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_paintGameOver_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90paintGameOver9019090pO90rV*(l90graphics: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintGameOver9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_draw_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90draw9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cColorFillBasePaintable(this.f90colorFillPaintable, l90graphics);
@@ -1392,11 +1411,13 @@ BEGIN
         jm90paint9019090hO9090cPaintable(this.f90gameSpecificPaintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90draw9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_clear_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90clear9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cColorFillBasePaintable(this.f90colorFillPaintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -1410,12 +1431,14 @@ BEGIN
         jm90paint9019090hO9090cPaintableInterface(this.f90progressPaintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90processEndLevelIntermissionGameState9009090p90rV*();
 BEGIN
 END m90processEndLevelIntermissionGameState9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_nonBotPaint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90nonBotPaint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintable(this.f90endGamePaintable, l90graphics);
@@ -1427,6 +1450,7 @@ BEGIN
         jm90paint9019090hO9090cPaintable(this.f90touchPaintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90nonBotPaint9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_paintIntermission_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90paintIntermission9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintIntermission9019090pO90rV;
@@ -1560,11 +1584,11 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90run9009090p90rV*();
     l90progressCanvas: Object;
     l90gameAdState: Object;
     l90e: Object;
-    jres90N1299051: Object;
-    jexc90N1299051: Object;
-    jtbrk90N1299051: BOOLEAN;
-    jtcont90N1299051: BOOLEAN;
-  PROCEDURE jtry90N1299051();
+    jres90N1299735: Object;
+    jexc90N1299735: Object;
+    jtbrk90N1299735: BOOLEAN;
+    jtcont90N1299735: BOOLEAN;
+  PROCEDURE jtry90N1299735();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START90RUNNABLE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -1602,19 +1626,19 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90END90RUNNABLE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N1299051;
+  END jtry90N1299735;
 BEGIN
-        jtbrk90N1299051 := FALSE; jtcont90N1299051 := FALSE; jres90N1299051 := NIL;
-        jtry90N1299051(); jres90N1299051 := jr90takeExc();
-        IF jres90N1299051 # NIL THEN
-            jexc90N1299051 := jr90excObj(jres90N1299051);
+        jtbrk90N1299735 := FALSE; jtcont90N1299735 := FALSE; jres90N1299735 := NIL;
+        jtry90N1299735(); jres90N1299735 := jr90takeExc();
+        IF jres90N1299735 # NIL THEN
+            jexc90N1299735 := jr90excObj(jres90N1299735);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N1299051) THEN
-                l90e := jexc90N1299051;
+            IF jisa90Exception(jexc90N1299735) THEN
+                l90e := jexc90N1299735;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N1299051);
+                jr90throw(jres90N1299735);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -1689,11 +1713,11 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setRunning9019090pZ90rV*(l90run
     l90features: Object;
     l90currentDisplayableFactory: Object;
     l90e: Object;
-    jres90N130780: Object;
-    jexc90N130780: Object;
-    jtbrk90N130780: BOOLEAN;
-    jtcont90N130780: BOOLEAN;
-  PROCEDURE jtry90N130780();
+    jres90N131464: Object;
+    jexc90N131464: Object;
+    jtbrk90N131464: BOOLEAN;
+    jtcont90N131464: BOOLEAN;
+  PROCEDURE jtry90N131464();
   BEGIN
             l90features := Features9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -1712,21 +1736,21 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setRunning9019090pZ90rV*(l90run
                 END;
                 IF jr90exc # NIL THEN RETURN END;
             END;
-  END jtry90N130780;
+  END jtry90N131464;
 BEGIN
         AllBinaryGameCanvas9090super90setRunning9019090hZ(this.jself, l90running);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N130780 := FALSE; jtcont90N130780 := FALSE; jres90N130780 := NIL;
-        jtry90N130780(); jres90N130780 := jr90takeExc();
-        IF jres90N130780 # NIL THEN
-            jexc90N130780 := jr90excObj(jres90N130780);
+        jtbrk90N131464 := FALSE; jtcont90N131464 := FALSE; jres90N131464 := NIL;
+        jtry90N131464(); jres90N131464 := jr90takeExc();
+        IF jres90N131464 # NIL THEN
+            jexc90N131464 := jr90excObj(jres90N131464);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N130780) THEN
-                l90e := jexc90N130780;
+            IF jisa90Exception(jexc90N131464) THEN
+                l90e := jexc90N131464;
             jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90SET90RUNNING, l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N130780);
+                jr90throw(jres90N131464);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -1771,11 +1795,13 @@ BEGIN
         RETURN HighScore9090new9049090hITOJ(0, jr90str("NONE"), GameInfo9090new9059090hOOOII(jm90getGameType9009090h9090cGameInfo(l90gameInfo), jm90getGameMode9009090h9090cGameInfo(l90gameInfo), jgetf90PLAYER90TYPE90ONE9090cPlayerTypesFactory(PlayerTypesFactory9090s90getInstance9009090h()), 0, 0), l90score);
     RETURN NIL;
 END m90createHighScore9019090pJ90rO;
+(*jparams AllBinaryGameCanvas__m_setHighScore_5__pOTJZZ_rV AbeClientInformationInterface,String,_,_,_*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setHighScore9059090pOTJZZ90rV*(l90abeClientInformation: Object; l90name: Object; l90score: LONGINT; l90autoSubmit: BOOLEAN; l90isLast: BOOLEAN);
 BEGIN
         jm90setHighScore9069090hOOTJZZ9090cDemoGameBehavior(this.f90gameBehavior, l90abeClientInformation, this.jself, l90name, l90score, l90autoSubmit, l90isLast);
         IF jr90exc # NIL THEN RETURN END;
 END m90setHighScore9059090pOTJZZ90rV;
+(*jparams AllBinaryGameCanvas__m_setHighScore2_5__pOTJZZ_rV AbeClientInformationInterface,String,_,_,_*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setHighScore29059090pOTJZZ90rV*(l90abeClientInformation: Object; l90name: Object; l90score: LONGINT; l90autoSubmit: BOOLEAN; l90isLast: BOOLEAN);
   VAR
     l90highScore: Object;
@@ -1813,6 +1839,7 @@ BEGIN
         RETURN AllBinaryGameCanvas9090sget90id();
     RETURN 0;
 END m90getSourceId9009090p90rI;
+(*jparams AllBinaryGameCanvas__m_setProgressPaintable_1__pO_rV PaintableInterface*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setProgressPaintable9019090pO90rV*(l90paintable: Object);
 BEGIN
         this.f90progressPaintable := l90paintable;
@@ -1827,15 +1854,17 @@ BEGIN
         RETURN this.f90endLevelIntermissionInterface;
     RETURN NIL;
 END m90getEndLevelIntermissionInterface9009090p90rO;
-PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setTouchPaintableP9019090pO90rV*(l90paintable: Object);
+(*jparams AllBinaryGameCanvas__m_setTouchPaintableP_1__pO_rV Paintable*)
+PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setTouchPaintableP9019090pO90rV*(l90paintable90j1: Object);
 BEGIN
-        this.f90touchPaintable := l90paintable;
+        this.f90touchPaintable := l90paintable90j1;
 END m90setTouchPaintableP9019090pO90rV;
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90getTouchPaintableP9009090p90rO*(): Object;
 BEGIN
         RETURN this.f90touchPaintable;
     RETURN NIL;
 END m90getTouchPaintableP9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setEndGamePaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setEndGamePaintable9019090pO90rV*(l90endGamePaintable: Object);
 BEGIN
         this.f90endGamePaintable := l90endGamePaintable;
@@ -1845,6 +1874,7 @@ BEGIN
         RETURN this.f90endGamePaintable;
     RETURN NIL;
 END m90getEndGamePaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setIntermissionPaintable9019090pO90rV*(l90intermissionPaintable: Object);
 BEGIN
         this.f90intermissionPaintable := l90intermissionPaintable;
@@ -1859,6 +1889,7 @@ BEGIN
         RETURN this.f90endGameInfo;
     RETURN NIL;
 END m90getEndGameInfoP9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setHighScoresPaintable9019090pO90rV*(l90highScoresPaintable: Object);
 BEGIN
         this.f90highScoresPaintable := l90highScoresPaintable;
@@ -1893,11 +1924,13 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90localPlayerGameInputList);
         IF jr90exc # NIL THEN RETURN END;
 END m90clearPlayerGameInputList9009090p90rV;
+(*jparams AllBinaryGameCanvas__m_addPlayerGameInput_1__pO_rV PlayerGameInput*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90addPlayerGameInput9019090pO90rV*(l90playerGameInput: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90localPlayerGameInputList, l90playerGameInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90addPlayerGameInput9019090pO90rV;
+(*jparams AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO_rV BasicMenuInputProcessor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setMenuInputProcessor9019090pO90rV*(l90menuInputProcessor: Object);
 BEGIN
         this.f90menuInputProcessor := l90menuInputProcessor;
@@ -1912,6 +1945,7 @@ BEGIN
         RETURN this.f90menuForm;
     RETURN NIL;
 END m90getMenuForm9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setMenuForm_1__pO_rV ScrollSelectionForm*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setMenuForm9019090pO90rV*(l90menuForm: Object);
 BEGIN
         this.f90menuForm := l90menuForm;
@@ -1925,6 +1959,7 @@ PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setStartLevel9019090pI90rV*(l90
 BEGIN
         this.f90startLevel := l90startLevel;
 END m90setStartLevel9019090pI90rV;
+(*jparams AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setTouchButtonsPaintable9019090pO90rV*(l90touchButtonsPaintable: Object);
 BEGIN
         this.f90touchButtonsPaintable := l90touchButtonsPaintable;
@@ -1934,6 +1969,7 @@ BEGIN
         RETURN this.f90touchButtonsPaintable;
     RETURN NIL;
 END m90getTouchButtonsPaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setGameInputProcessor_1__pO_rV Processor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setGameInputProcessor9019090pO90rV*(l90gameInputProcessor: Object);
 BEGIN
         this.f90gameInputProcessor := l90gameInputProcessor;
@@ -1943,6 +1979,7 @@ BEGIN
         RETURN this.f90gameInputProcessor;
     RETURN NIL;
 END m90getGameInputProcessor9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setEndGameProcessor_1__pO_rV Processor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setEndGameProcessor9019090pO90rV*(l90endGameProcessor: Object);
 BEGIN
         this.f90endGameProcessor := l90endGameProcessor;
@@ -1952,6 +1989,7 @@ BEGIN
         RETURN this.f90endGameProcessor;
     RETURN NIL;
 END m90getEndGameProcessor9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setEndGameStatePaintable9019090pO90rV*(l90endGameStatePaintable: Object);
 BEGIN
         this.f90endGameStatePaintable := l90endGameStatePaintable;
@@ -1961,6 +1999,7 @@ BEGIN
         RETURN this.f90endGameStatePaintable;
     RETURN NIL;
 END m90getEndGameStatePaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setNonBotPaintableP9019090pO90rV*(l90nonBotPaintable: Object);
 BEGIN
         this.f90nonBotPaintable := l90nonBotPaintable;
@@ -1970,6 +2009,7 @@ BEGIN
         RETURN this.f90nonBotPaintable;
     RETURN NIL;
 END m90getNonBotPaintableP9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO_rV InitUpdatePaintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setStartIntermissionPaintable9019090pO90rV*(l90startIntermissionPaintable: Object);
 BEGIN
         this.f90startIntermissionPaintable := l90startIntermissionPaintable;
@@ -1979,6 +2019,7 @@ BEGIN
         RETURN this.f90startIntermissionPaintable;
     RETURN NIL;
 END m90getStartIntermissionPaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setMainStateProcessor_1__pO_rV Processor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setMainStateProcessor9019090pO90rV*(l90mainStateProcessor: Object);
 BEGIN
         this.f90mainStateProcessor := l90mainStateProcessor;
@@ -1988,6 +2029,7 @@ BEGIN
         RETURN this.f90mainStateProcessor;
     RETURN NIL;
 END m90getMainStateProcessor9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO_rV Processor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setProcessGameProcessor9019090pO90rV*(l90processGameProcessor: Object);
 BEGIN
         this.f90processGameProcessor := l90processGameProcessor;
@@ -1997,6 +2039,7 @@ BEGIN
         RETURN this.f90processGameProcessor;
     RETURN NIL;
 END m90getProcessGameProcessor9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setOpenMenuPaintable9019090pO90rV*(l90openMenuPaintable: Object);
 BEGIN
         this.f90openMenuPaintable := l90openMenuPaintable;
@@ -2006,6 +2049,7 @@ BEGIN
         RETURN this.f90openMenuPaintable;
     RETURN NIL;
 END m90getOpenMenuPaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO_rV BasicMenuInputProcessor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setPopupMenuInputProcessor9019090pO90rV*(l90popupMenuInputProcessor: Object);
 BEGIN
         this.f90popupMenuInputProcessor := l90popupMenuInputProcessor;
@@ -2030,6 +2074,7 @@ BEGIN
         RETURN this.f90rawInputProcessor;
     RETURN NIL;
 END m90getRawInputProcessor9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setInputProcessor_1__pO_rV InputProcessor*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setInputProcessor9019090pO90rV*(l90inputProcessor: Object);
 BEGIN
         this.f90inputProcessor := l90inputProcessor;
@@ -2039,6 +2084,7 @@ BEGIN
         RETURN this.f90inputProcessor;
     RETURN NIL;
 END m90getInputProcessor9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setMenuPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setMenuPaintable9019090pO90rV*(l90menuPaintable: Object);
 BEGIN
         this.f90menuPaintable := l90menuPaintable;
@@ -2048,6 +2094,7 @@ BEGIN
         RETURN this.f90menuPaintable;
     RETURN NIL;
 END m90getMenuPaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setFormPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setFormPaintable9019090pO90rV*(l90formPaintable: Object);
 BEGIN
         this.f90formPaintable := l90formPaintable;
@@ -2057,6 +2104,7 @@ BEGIN
         RETURN this.f90formPaintable;
     RETURN NIL;
 END m90getFormPaintable9009090p90rO;
+(*jparams AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO_rV Paintable*)
 PROCEDURE (VAR this: AllBinaryGameCanvasDesc) m90setGameSpecificPaintableP9019090pO90rV*(l90gameSpecificPaintable: Object);
 BEGIN
         this.f90gameSpecificPaintable := l90gameSpecificPaintable;

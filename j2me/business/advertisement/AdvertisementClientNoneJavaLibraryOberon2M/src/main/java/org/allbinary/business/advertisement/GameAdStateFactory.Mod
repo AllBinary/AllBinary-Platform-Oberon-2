@@ -57,6 +57,7 @@ BEGIN
         RETURN this.f90gameAdState;
     RETURN NIL;
 END m90getCurrentInstance9009090p90rO;
+(*jparams GameAdStateFactory__m_getInstanceForApp_1__pO_rO SoftwareInformation*)
 PROCEDURE (VAR this: GameAdStateFactoryDesc) m90getInstanceForApp9019090pO90rO*(l90softwareInformation: Object): Object;
 BEGIN
         this.f90gameAdState := this.f90gameAdStateArray.a[0];

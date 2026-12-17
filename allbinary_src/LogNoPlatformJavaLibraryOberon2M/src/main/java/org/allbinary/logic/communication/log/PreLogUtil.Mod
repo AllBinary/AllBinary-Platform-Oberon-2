@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PreLogUtil9090new9009090p;
+(*jparams PreLogUtil__s_put_3__pTOT String,Object,String*)
 PROCEDURE PreLogUtil9090s90put9039090pTOT*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object);
 BEGIN
     PreLogUtil9090clinit();
@@ -42,6 +43,7 @@ BEGIN
         PreLogUtil9090s90putOE9049090hTOTO(l90specialMessage, l90anyType, l90functionName, jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()));
         IF jr90exc # NIL THEN RETURN END;
 END PreLogUtil9090s90put9039090pTOT;
+(*jparams PreLogUtil__s_putOE_4__pTOTO String,Object,String,Object*)
 PROCEDURE PreLogUtil9090s90putOE9049090pTOTO*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object; l90exception: Object);
 BEGIN
     PreLogUtil9090clinit();
@@ -49,6 +51,7 @@ BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END PreLogUtil9090s90putOE9049090pTOTO;
+(*jparams PreLogUtil__s_putSE_4__pTTTO String,String,String,Object*)
 PROCEDURE PreLogUtil9090s90putSE9049090pTTTO*(l90specialMessage: Object; l90className: Object; l90functionName: Object; l90exception: Object);
 BEGIN
     PreLogUtil9090clinit();

@@ -44,9 +44,9 @@ BEGIN
         IF ((jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor) # 0) OR (jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor) # 0)) THEN
             jm90processAdjust9019090hO9090cAnimationFactoryImageScaleUtil(this.f90animationFactoryImageScaleUtil, this.jself);
             IF jr90exc # NIL THEN RETURN NIL END;
-            RETURN AdjustedLeftToRightImageAnimation9090new9059090hOAIIIU(l90scaledImage, LeftToRightImageAnimationFactory9090u90getSequenceArray9009090h(this.jself), jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+            RETURN AdjustedLeftToRightImageAnimation9090new9059090hOAIIIO(l90scaledImage, LeftToRightImageAnimationFactory9090u90getSequenceArray9009090h(this.jself), jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
         ELSE
-            RETURN LeftToRightImageAnimation9090new9039090hOAIU(l90scaledImage, LeftToRightImageAnimationFactory9090u90getSequenceArray9009090h(this.jself), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+            RETURN LeftToRightImageAnimation9090new9039090hOAIO(l90scaledImage, LeftToRightImageAnimationFactory9090u90getSequenceArray9009090h(this.jself), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;

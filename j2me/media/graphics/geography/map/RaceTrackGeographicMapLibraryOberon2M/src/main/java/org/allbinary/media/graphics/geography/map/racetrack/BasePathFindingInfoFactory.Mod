@@ -38,22 +38,26 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasePathFindingInfoFactory9090new9009090p;
+(*jparams BasePathFindingInfoFactory__m_init_3__pOOAI2_rV BasicGeographicMap,PathFindingInfo,_*)
 PROCEDURE (VAR this: BasePathFindingInfoFactoryDesc) m90init9039090pOOAI290rV*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90mapArray: JObjArray);
 BEGIN
         (* local class RaceTrackGeographicMapCellPositionFactoryInitVisitor *)
         jm90visit9019090hO9090cBasicGeographicMapCellPositionFactory(jm90getGeographicMapCellPositionFactory9009090h9090cBasicGeographicMap(l90geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor9090new9049090hOOOAI2(this.jself, l90geographicMapInterface, l90pathFindingInfo, l90mapArray));
         IF jr90exc # NIL THEN RETURN END;
 END m90init9039090pOOAI290rV;
+(*jparams BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO_rV PathFindingInfo,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasePathFindingInfoFactoryDesc) m90addStartPathFindingNode9029090pOO90rV*(l90pathFindingInfo: Object; l90startGeographicMapCellPosition: Object);
 BEGIN
         jm90addStartPathFindingNode9019090hO9090cPathFindingInfo(l90pathFindingInfo, PathFindingNode9090new9029090hOO(jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()), l90startGeographicMapCellPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90addStartPathFindingNode9029090pOO90rV;
+(*jparams BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO_rV PathFindingInfo,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasePathFindingInfoFactoryDesc) m90addEndPathFindingNode9029090pOO90rV*(l90pathFindingInfo: Object; l90endGeographicMapCellPosition: Object);
 BEGIN
         jm90addEndPathFindingNode9019090hO9090cPathFindingInfo(l90pathFindingInfo, PathFindingNode9090new9029090hOO(jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()), l90endGeographicMapCellPosition));
         IF jr90exc # NIL THEN RETURN END;
 END m90addEndPathFindingNode9029090pOO90rV;
+(*jparams BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOAI2_rO BasicGeographicMap,_*)
 PROCEDURE (VAR this: BasePathFindingInfoFactoryDesc) m90getInstancePathFindingInfo9029090pOAI290rO*(l90geographicMapInterface: Object; l90graphArray: JObjArray): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -114,6 +118,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RaceTrackGeographicMapCellPositionFactoryInitVisitor9090new9049090pOOOAI2;
+(*jparams RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO_rV AllBinaryTiledLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m90visit9029090pOO90rV*(l90tiledLayer: Object; l90cellPosition: Object);
   VAR
     l90row: INTEGER;
@@ -124,11 +129,11 @@ PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m
     l90geographicMapCellTypeFactory: Object;
     l90commonSeps: Object;
     l90e: Object;
-    jres90N71625: Object;
-    jexc90N71625: Object;
-    jtbrk90N71625: BOOLEAN;
-    jtcont90N71625: BOOLEAN;
-  PROCEDURE jtry90N71625();
+    jres90N71756: Object;
+    jexc90N71756: Object;
+    jtbrk90N71756: BOOLEAN;
+    jtcont90N71756: BOOLEAN;
+  PROCEDURE jtry90N71756();
   BEGIN
                     l90cellTypeId := this.f90mapArray.a[l90row](JIntArray).a[l90column];
                     IF jr90exc # NIL THEN RETURN END;
@@ -141,7 +146,7 @@ PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m
                     IF jr90exc # NIL THEN RETURN END;
                     IF (l90geographicCellType = this.f90finishLineId) THEN
                         IF (l90geographicCellType = this.f90startLineId) THEN
-                            jm90addEndPathFindingNode9029090hOU9090cBasePathFindingInfoFactory(this.f90pathFindingInfoFactory, this.f90pathFindingInfo, jm90getInstance9079090hOIIIIII9090cGeographicMapCellPositionFactoryInterface(jm90getGeographicMapCellPositionFactoryInterface9009090h9090cBasicGeographicMap(this.f90geographicMapInterface), this.f90geographicMapInterface, jm90getColumn9009090h9090cGeographicMapCellPosition(l90cellPosition), jm90getRow9009090h9090cGeographicMapCellPosition(l90cellPosition), jm90getColumns9009090h9090cAllBinaryTiledLayer(l90tiledLayer), jm90getRows9009090h9090cAllBinaryTiledLayer(l90tiledLayer), jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90tiledLayer), jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90tiledLayer)));
+                            jm90addEndPathFindingNode9029090hOO9090cBasePathFindingInfoFactory(this.f90pathFindingInfoFactory, this.f90pathFindingInfo, jm90getInstance9079090hOIIIIII9090cGeographicMapCellPositionFactoryInterface(jm90getGeographicMapCellPositionFactoryInterface9009090h9090cBasicGeographicMap(this.f90geographicMapInterface), this.f90geographicMapInterface, jm90getColumn9009090h9090cGeographicMapCellPosition(l90cellPosition), jm90getRow9009090h9090cGeographicMapCellPosition(l90cellPosition), jm90getColumns9009090h9090cAllBinaryTiledLayer(l90tiledLayer), jm90getRows9009090h9090cAllBinaryTiledLayer(l90tiledLayer), jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90tiledLayer), jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90tiledLayer)));
                             IF jr90exc # NIL THEN RETURN END;
                         ELSE
                             jm90addEndPathFindingNode9029090hOO9090cBasePathFindingInfoFactory(this.f90pathFindingInfoFactory, this.f90pathFindingInfo, l90cellPosition);
@@ -160,19 +165,19 @@ PROCEDURE (VAR this: RaceTrackGeographicMapCellPositionFactoryInitVisitorDesc) m
                     ELSE
                     END;
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71625;
+  END jtry90N71756;
 BEGIN
                 l90row := jm90getRow9009090h9090cGeographicMapCellPosition(l90cellPosition);
                 IF jr90exc # NIL THEN RETURN END;
                 l90column := jm90getColumn9009090h9090cGeographicMapCellPosition(l90cellPosition);
                 IF jr90exc # NIL THEN RETURN END;
-                jtbrk90N71625 := FALSE; jtcont90N71625 := FALSE; jres90N71625 := NIL;
-                jtry90N71625(); jres90N71625 := jr90takeExc();
-                IF jres90N71625 # NIL THEN
-                    jexc90N71625 := jr90excObj(jres90N71625);
+                jtbrk90N71756 := FALSE; jtcont90N71756 := FALSE; jres90N71756 := NIL;
+                jtry90N71756(); jres90N71756 := jr90takeExc();
+                IF jres90N71756 # NIL THEN
+                    jexc90N71756 := jr90excObj(jres90N71756);
                     IF jr90exc # NIL THEN RETURN END;
-                    IF jisa90Exception(jexc90N71625) THEN
-                        l90e := jexc90N71625;
+                    IF jisa90Exception(jexc90N71756) THEN
+                        l90e := jexc90N71756;
                     l90commonSeps := CommonSeps9090s90getInstance9009090h();
                     IF jr90exc # NIL THEN RETURN END;
                     jm90put9049090hTOTU9090cLogUtil(jgetf90logUtil9090cBasePathFindingInfoFactory(this.f90pathFindingInfoFactory), jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90BRACKET90OPEN9090cCommonSeps(l90commonSeps)), l90row), jgetf90BRACKET90CLOSE9090cCommonSeps(l90commonSeps)), jgetf90BRACKET90OPEN9090cCommonSeps(l90commonSeps)), l90column), jr90str("] in [")), jr90alen(this.f90mapArray)), jgetf90BRACKET90CLOSE9090cCommonSeps(l90commonSeps)), jgetf90BRACKET90OPEN9090cCommonSeps(l90commonSeps)), jr90alen(jr90toIntArray(this.f90mapArray.a[0]))), jgetf90BRACKET90CLOSE9090cCommonSeps(l90commonSeps))), this.jself, jr90str("visit"), l90e);
@@ -180,7 +185,7 @@ BEGIN
                     jr90throw(l90e);
                     IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        jr90throw(jres90N71625);
+                        jr90throw(jres90N71756);
                         IF jr90exc # NIL THEN RETURN END;
                     END;
                     IF jr90exc # NIL THEN RETURN END;

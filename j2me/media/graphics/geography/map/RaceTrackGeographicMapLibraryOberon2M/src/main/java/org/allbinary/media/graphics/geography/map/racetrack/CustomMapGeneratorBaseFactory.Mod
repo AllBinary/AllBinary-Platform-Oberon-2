@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomMapGeneratorBaseFactory9090new9009090p;
+(*jparams CustomMapGeneratorBaseFactory__m_create_1__pO_rO RaceTrackGeographicMap*)
 PROCEDURE (VAR this: CustomMapGeneratorBaseFactoryDesc) m90create9019090pO90rO*(l90raceTrackGeographicMap: Object): Object;
 BEGIN
         RETURN CustomMapGeneratorBase9090new9009090h();

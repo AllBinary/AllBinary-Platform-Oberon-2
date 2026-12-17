@@ -43,9 +43,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasePathFinderGraphVisitor9090new9049090pOIII;
+(*jparams BasePathFinderGraphVisitor__m_visit_3__pOOO_rV Object,BasicArrayList,BasicArrayList*)
 PROCEDURE (VAR this: BasePathFinderGraphVisitorDesc) m90visit9039090pOOO90rV*(l90graph: Object; l90startPathFindingNodeList: Object; l90endPathFindingNodeList: Object);
 BEGIN
 END m90visit9039090pOOO90rV;
+(*jparams BasePathFinderGraphVisitor__m_fixPath_3__pOOO_rV BasicArrayList,BasicArrayList,BasicArrayList*)
 PROCEDURE (VAR this: BasePathFinderGraphVisitorDesc) m90fixPath9039090pOOO90rV*(l90startPathFindingNodeList: Object; l90endPathFindingNodeList: Object; l90pathList: Object);
   VAR
     l90startPathFindingNode: Object;
@@ -66,11 +68,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90fixPath9039090pOOO90rV;
+(*jparams BasePathFinderGraphVisitor__m_isValid_1__pO_rZ Object*)
 PROCEDURE (VAR this: BasePathFinderGraphVisitorDesc) m90isValid9019090pO90rZ*(l90graphPath: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isValid9019090pO90rZ;
+(*jparams BasePathFinderGraphVisitor__m_getInvalidReason_1__pO_rT Object*)
 PROCEDURE (VAR this: BasePathFinderGraphVisitorDesc) m90getInvalidReason9019090pO90rT*(l90graphPath: Object): Object;
 BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());

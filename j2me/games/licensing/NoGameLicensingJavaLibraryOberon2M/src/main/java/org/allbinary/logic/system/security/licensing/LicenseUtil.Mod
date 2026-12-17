@@ -58,6 +58,7 @@ END m90isRunning9009090p90rZ;
 PROCEDURE (VAR this: LicenseUtilDesc) m90setRunning9019090pZ90rV*(l90running: BOOLEAN);
 BEGIN
 END m90setRunning9019090pZ90rV;
+(*jparams LicenseUtil__m_shouldWait_1__pO_rZ CommandListener*)
 PROCEDURE (VAR this: LicenseUtilDesc) m90shouldWait9019090pO90rZ*(l90commandListener: Object): BOOLEAN;
 BEGIN
         RETURN LicenseUtil9090u90isRunning9009090h(this.jself);

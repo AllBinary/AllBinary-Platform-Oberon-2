@@ -57,22 +57,24 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90list);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO_rZ GeographicMapCellPosition*)
 PROCEDURE (VAR this: RaceTrackDropCellPositionGeneratorDesc) m90isDropAllowedAt9019090pO90rZ*(l90geographicMapCellPosition: Object): BOOLEAN;
   VAR
     l90raceTrackGeographicMapCellType: Object;
-    l90raceTrackGeographicMapCellTypeFactory: Object;
+    l90raceTrackGeographicMapCellTypeFactory90j1: Object;
 BEGIN
         l90raceTrackGeographicMapCellType := jcast90RaceTrackGeographicMapCellType(jm90getCellTypeAt9019090hO9090cRaceTrackGeographicMapInterface(this.f90raceTrackGeographicMap, l90geographicMapCellPosition));
         IF jr90exc # NIL THEN RETURN FALSE END;
-        l90raceTrackGeographicMapCellTypeFactory := jcast90RaceTrackGeographicMapCellTypeFactory(this.f90raceTrackGeographicMapCellTypeFactory);
+        l90raceTrackGeographicMapCellTypeFactory90j1 := jcast90RaceTrackGeographicMapCellTypeFactory(this.f90raceTrackGeographicMapCellTypeFactory);
         IF jr90exc # NIL THEN RETURN FALSE END;
-        IF ((l90raceTrackGeographicMapCellType = jgetf90HORIZONTAL90STRAIGHT90ROAD90CELL90TYPE9090cRaceTrackGeographicMapCellTypeFactory(l90raceTrackGeographicMapCellTypeFactory)) OR (l90raceTrackGeographicMapCellType = jgetf90VERTICAL90STRAIGHT90ROAD90CELL90TYPE9090cRaceTrackGeographicMapCellTypeFactory(l90raceTrackGeographicMapCellTypeFactory))) THEN
+        IF ((l90raceTrackGeographicMapCellType = jgetf90HORIZONTAL90STRAIGHT90ROAD90CELL90TYPE9090cRaceTrackGeographicMapCellTypeFactory(l90raceTrackGeographicMapCellTypeFactory90j1)) OR (l90raceTrackGeographicMapCellType = jgetf90VERTICAL90STRAIGHT90ROAD90CELL90TYPE9090cRaceTrackGeographicMapCellTypeFactory(l90raceTrackGeographicMapCellTypeFactory90j1))) THEN
             RETURN TRUE;
         END;
         IF jr90exc # NIL THEN RETURN FALSE END;
         RETURN FALSE;
     RETURN FALSE;
 END m90isDropAllowedAt9019090pO90rZ;
+(*jparams RaceTrackDropCellPositionGenerator__m_update_2__pOO_rV AllBinaryGameLayerManager,BasicGeographicMap*)
 PROCEDURE (VAR this: RaceTrackDropCellPositionGeneratorDesc) m90update9029090pOO90rV*(l90allBinaryGameLayerManager: Object; l90geographicMapInterface: Object);
   VAR
     l90baseRaceTrackGeographicMap: Object;
@@ -139,6 +141,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90update9029090pOO90rV;
+(*jparams RaceTrackDropCellPositionGenerator__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: RaceTrackDropCellPositionGeneratorDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90index: INTEGER;
@@ -151,6 +154,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processTick9019090pO90rV;
+(*jparams RaceTrackDropCellPositionGenerator__m_drop_2__pOI_rV AllBinaryLayerManager,_*)
 PROCEDURE (VAR this: RaceTrackDropCellPositionGeneratorDesc) m90drop9029090pOI90rV*(l90allBinaryLayerManager: Object; l90index: INTEGER);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(CommonStrings9090s90getInstance9009090h())));

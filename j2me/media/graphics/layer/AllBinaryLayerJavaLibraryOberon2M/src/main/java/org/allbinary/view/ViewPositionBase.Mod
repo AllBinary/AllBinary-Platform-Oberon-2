@@ -55,6 +55,7 @@ BEGIN
         RETURN ViewPositionBase9090u90getZ9009090h(this.jself);
     RETURN 0;
 END m90getZ29009090p90rI;
+(*jparams ViewPositionBase__m_setAllbinaryLayer_1__pO_rV Object*)
 PROCEDURE (VAR this: ViewPositionBaseDesc) m90setAllbinaryLayer9019090pO90rV*(l90allbinaryLayer: Object);
 BEGIN
 END m90setAllbinaryLayer9019090pO90rV;

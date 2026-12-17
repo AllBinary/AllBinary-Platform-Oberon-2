@@ -44,6 +44,7 @@ BEGIN
         RETURN this.f90list;
     RETURN NIL;
 END m90getMotionGesture9009090p90rO;
+(*jparams MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m90setMotionGestures9019090pO90rV*(l90list: Object);
 BEGIN
         this.f90list := l90list;
@@ -53,10 +54,12 @@ BEGIN
         RETURN this.f90motionGestureAction;
     RETURN NIL;
 END m90getCommandAction9009090p90rO;
+(*jparams MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO_rV CompleteMotionGestureInputEvent*)
 PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m90setMotionGestureAction9019090pO90rV*(l90commandAction: Object);
 BEGIN
         this.f90motionGestureAction := l90commandAction;
 END m90setMotionGestureAction9019090pO90rV;
+(*jparams MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: MotionGestureToMotionGestureActionAssociationDesc) m90isMotionGestureArrayEquals9019090pO90rZ*(l90aList: Object): BOOLEAN;
   VAR
     l90size: INTEGER;

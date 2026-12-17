@@ -52,6 +52,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AnalogControllerHelper9090new9019090pI;
+(*jparams AnalogControllerHelper__m_right_2__pOI_rV CollidableDestroyableDamageableLayer,_*)
 PROCEDURE (VAR this: AnalogControllerHelperDesc) m90right9029090pOI90rV*(l90collidableDestroyableDamageableLayer: Object; l90xAnalogValue: INTEGER);
 BEGIN
         jr90setget(jgetf90delay9090cTimeDelayHelper(this.f90rightTimeElapsedHelper), (jr90ishr(((this.f90SCALE90VALUE - l90xAnalogValue)), this.f90reduceTimeFactor)));
@@ -62,6 +63,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90right9029090pOI90rV;
+(*jparams AnalogControllerHelper__m_left_2__pOI_rV CollidableDestroyableDamageableLayer,_*)
 PROCEDURE (VAR this: AnalogControllerHelperDesc) m90left9029090pOI90rV*(l90collidableDestroyableDamageableLayer: Object; l90xAnalogValue: INTEGER);
 BEGIN
         jr90setget(jgetf90delay9090cTimeDelayHelper(this.f90leftTimeElapsedHelper), (jr90ishr(((this.f90SCALE90VALUE + l90xAnalogValue)), this.f90reduceTimeFactor)));
@@ -72,6 +74,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90left9029090pOI90rV;
+(*jparams AnalogControllerHelper__m_up_2__pOI_rV CollidableDestroyableDamageableLayer,_*)
 PROCEDURE (VAR this: AnalogControllerHelperDesc) m90up9029090pOI90rV*(l90collidableDestroyableDamageableLayer: Object; l90xAnalogValue: INTEGER);
 BEGIN
         jr90setget(jgetf90delay9090cTimeDelayHelper(this.f90upTimeElapsedHelper), (jr90ishr(((this.f90SCALE90VALUE - l90xAnalogValue)), this.f90reduceTimeFactor)));
@@ -82,6 +85,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90up9029090pOI90rV;
+(*jparams AnalogControllerHelper__m_down_2__pOI_rV CollidableDestroyableDamageableLayer,_*)
 PROCEDURE (VAR this: AnalogControllerHelperDesc) m90down9029090pOI90rV*(l90collidableDestroyableDamageableLayer: Object; l90xAnalogValue: INTEGER);
 BEGIN
         jr90setget(jgetf90delay9090cTimeDelayHelper(this.f90downTimeElapsedHelper), (jr90ishr(((this.f90SCALE90VALUE + l90xAnalogValue)), this.f90reduceTimeFactor)));

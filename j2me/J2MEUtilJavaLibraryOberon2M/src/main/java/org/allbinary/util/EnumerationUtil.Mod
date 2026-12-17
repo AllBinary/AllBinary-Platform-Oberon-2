@@ -47,16 +47,19 @@ BEGIN
         RETURN EnumerationUtil9090sget90instance();
     RETURN NIL;
 END EnumerationUtil9090s90getInstance9009090p;
+(*jparams EnumerationUtil__m_hasMoreElements_1__pO_rZ Enumeration*)
 PROCEDURE (VAR this: EnumerationUtilDesc) m90hasMoreElements9019090pO90rZ*(l90enumeration: Object): BOOLEAN;
 BEGIN
         RETURN jm90hasMoreElements9009090h9090cEnumeration(l90enumeration);
     RETURN FALSE;
 END m90hasMoreElements9019090pO90rZ;
+(*jparams EnumerationUtil__m_nextElement_1__pO_rO Enumeration*)
 PROCEDURE (VAR this: EnumerationUtilDesc) m90nextElement9019090pO90rO*(l90enumeration: Object): Object;
 BEGIN
         RETURN jm90nextElement9009090h9090cEnumeration(l90enumeration);
     RETURN NIL;
 END m90nextElement9019090pO90rO;
+(*jparams EnumerationUtil__m_getAsArray_1__pO_rAO Enumeration*)
 PROCEDURE (VAR this: EnumerationUtilDesc) m90getAsArray9019090pO90rAO*(l90enumeration: Object): JObjArray;
   VAR
     l90basicArrayList: Object;

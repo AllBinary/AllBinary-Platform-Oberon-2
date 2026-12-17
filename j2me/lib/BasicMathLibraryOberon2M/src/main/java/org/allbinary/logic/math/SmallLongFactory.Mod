@@ -126,13 +126,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SmallLongFactory9090new9009090p;
-PROCEDURE (VAR this: SmallLongFactoryDesc) m90getInstanceNoThrow9019090pJ90rO*(l90index: LONGINT): Object;
+PROCEDURE (VAR this: SmallLongFactoryDesc) m90getInstanceNoThrow9019090pJ90rO*(l90index90j1: LONGINT): Object;
 BEGIN
-        IF ((l90index + this.f90NEGATIVE90MAX) > (jr90alen(this.f90INTEGER90ARRAY) - 1)) THEN
+        IF ((l90index90j1 + this.f90NEGATIVE90MAX) > (jr90alen(this.f90INTEGER90ARRAY) - 1)) THEN
             RETURN this.f90INTEGER90ARRAY.a[((-1) + this.f90NEGATIVE90MAX)];
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN this.f90INTEGER90ARRAY.a[((jr90l2i(l90index)) + this.f90NEGATIVE90MAX)];
+        RETURN this.f90INTEGER90ARRAY.a[((jr90l2i(l90index90j1)) + this.f90NEGATIVE90MAX)];
     RETURN NIL;
 END m90getInstanceNoThrow9019090pJ90rO;
 PROCEDURE (VAR this: SmallLongFactoryDesc) m90getString9019090pI90rT*(l90index: INTEGER): Object;
@@ -142,7 +142,7 @@ BEGIN
         l90i := (l90index + this.f90NEGATIVE90MAX);
         IF jr90exc # NIL THEN RETURN NIL END;
         IF (this.f90STRING90ARRAY.a[l90i] = NIL) THEN
-            this.f90STRING90ARRAY.a[l90i] := jm90toString9009090h(this.f90INTEGER90ARRAY.a[l90i]);
+            this.f90STRING90ARRAY.a[l90i] := jm90toString9009090h9090cLong(this.f90INTEGER90ARRAY.a[l90i]);
             IF jr90exc # NIL THEN RETURN NIL END;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;

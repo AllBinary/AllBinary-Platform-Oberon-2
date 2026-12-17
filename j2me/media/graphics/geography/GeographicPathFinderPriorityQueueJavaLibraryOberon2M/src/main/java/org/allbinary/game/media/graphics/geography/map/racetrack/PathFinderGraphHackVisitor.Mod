@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathFinderGraphHackVisitor9090new9049090pOIII;
+(*jparams PathFinderGraphHackVisitor__m_visit_3__pOOO_rV Object,BasicArrayList,BasicArrayList*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90visit9039090pOOO90rV*(l90graph: Object; l90startPathFindingNodeList: Object; l90endPathFindingNodeList: Object);
 BEGIN
         PathFinderGraphHackVisitor9090u90fixStart9029090hOO(this.jself, l90graph, l90startPathFindingNodeList);
@@ -44,21 +45,27 @@ BEGIN
         PathFinderGraphHackVisitor9090u90fixOverPassEdges9019090hO(this.jself, l90graph);
         IF jr90exc # NIL THEN RETURN END;
 END m90visit9039090pOOO90rV;
+(*jparams PathFinderGraphHackVisitor__m_fixStart_2__pOO_rV Object,BasicArrayList*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90fixStart9029090pOO90rV*(l90graph: Object; l90startPathFindingNodeList: Object);
 BEGIN
 END m90fixStart9029090pOO90rV;
+(*jparams PathFinderGraphHackVisitor__m_fixEnd_2__pOO_rV Object,BasicArrayList*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90fixEnd9029090pOO90rV*(l90graph: Object; l90endPathFindingNodeList: Object);
 BEGIN
 END m90fixEnd9029090pOO90rV;
+(*jparams PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO_rV Object*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90fixOverPassEdges9019090pO90rV*(l90graph: Object);
 BEGIN
 END m90fixOverPassEdges9019090pO90rV;
+(*jparams PathFinderGraphHackVisitor__m_fixPath_3__pOOO_rV BasicArrayList,BasicArrayList,BasicArrayList*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90fixPath9039090pOOO90rV*(l90startPathFindingNodeList: Object; l90endPathFindingNodeList: Object; l90pathList: Object);
 BEGIN
 END m90fixPath9039090pOOO90rV;
+(*jparams PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90removeOverPassEdges9019090pO90rV*(l90pathList: Object);
 BEGIN
 END m90removeOverPassEdges9019090pO90rV;
+(*jparams PathFinderGraphHackVisitor__m_isValid_1__pO_rZ Object*)
 PROCEDURE (VAR this: PathFinderGraphHackVisitorDesc) m90isValid9019090pO90rZ*(l90graphPath: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;

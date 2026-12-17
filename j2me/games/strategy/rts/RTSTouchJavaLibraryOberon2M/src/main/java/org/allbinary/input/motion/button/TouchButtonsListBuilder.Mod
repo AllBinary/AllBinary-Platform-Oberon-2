@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButtonsListBuilder9090new9009090p;
+(*jparams TouchButtonsListBuilder__m_addList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: TouchButtonsListBuilderDesc) m90addList9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -58,6 +59,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addList9019090pO90rV;
+(*jparams TouchButtonsListBuilder__m_add_1__pO_rV BaseTouchInput*)
 PROCEDURE (VAR this: TouchButtonsListBuilderDesc) m90add9019090pO90rV*(l90baseTouchInput: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90baseTouchInputList, l90baseTouchInput);

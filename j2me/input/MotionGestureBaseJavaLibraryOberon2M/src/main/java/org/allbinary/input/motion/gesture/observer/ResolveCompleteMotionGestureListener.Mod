@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ResolveCompleteMotionGestureListener9090new9009090p;
+(*jparams ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: ResolveCompleteMotionGestureListenerDesc) m90onMotionGestureCompleted9019090pO90rV*(l90list: Object);
   VAR
     l90configuration: Object;

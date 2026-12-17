@@ -63,6 +63,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RaceTrackRandomDropCellPositionGenerator9090new9009090p;
+(*jparams RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO_rV AllBinaryGameLayerManager,BasicGeographicMap*)
 PROCEDURE (VAR this: RaceTrackRandomDropCellPositionGeneratorDesc) m90update9029090pOO90rV*(l90allBinaryGameLayerManager: Object; l90geographicMapInterface: Object);
   VAR
     l90tiledLayer: Object;
@@ -76,6 +77,7 @@ BEGIN
         this.f90cellHeight := jr90idiv(jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90tiledLayer), this.f90cellsPerRowOrColumn);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9029090pOO90rV;
+(*jparams RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI_rV AllBinaryLayerManager,_*)
 PROCEDURE (VAR this: RaceTrackRandomDropCellPositionGeneratorDesc) m90drop9029090pOI90rV*(l90allBinaryLayerManager: Object; l90index: INTEGER);
   VAR
     l90geographicMapCellPosition: Object;

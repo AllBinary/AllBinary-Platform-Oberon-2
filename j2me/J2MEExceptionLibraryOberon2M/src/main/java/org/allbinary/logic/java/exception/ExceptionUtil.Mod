@@ -53,6 +53,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ExceptionUtil9090new9009090p;
+(*jparams ExceptionUtil__m_getStackTrace_1__pO_rT Throwable*)
 PROCEDURE (VAR this: ExceptionUtilDesc) m90getStackTrace9019090pO90rT*(l90e: Object): Object;
   VAR
     l90bs: Object;

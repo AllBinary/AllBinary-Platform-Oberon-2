@@ -53,7 +53,7 @@ END AngleIncrementInfoFactory9090s90getInstance9009090p;
 PROCEDURE (VAR this: AngleIncrementInfoFactoryDesc) m90getAt9019090pI90rO*(l90angleIncrement: INTEGER): Object;
   VAR
     l90halfAngleIncrement: INTEGER;
-    l90angleIncrementInfo: Object;
+    l90angleIncrementInfo90j1: Object;
     l90angleIncrementInfoCanBeNull: Object;
 BEGIN
         l90halfAngleIncrement := (jr90ishr(l90angleIncrement, 1));
@@ -61,15 +61,15 @@ BEGIN
         
         l90angleIncrementInfoCanBeNull := this.f90angleIncrementInfo.a[l90halfAngleIncrement];
         IF (l90angleIncrementInfoCanBeNull = NIL) THEN
-            l90angleIncrementInfo := AngleIncrementInfo9090new9019090hI(l90angleIncrement);
+            l90angleIncrementInfo90j1 := AngleIncrementInfo9090new9019090hI(l90angleIncrement);
             IF jr90exc # NIL THEN RETURN NIL END;
-            this.f90angleIncrementInfo.a[l90halfAngleIncrement] := l90angleIncrementInfo;
-            RETURN l90angleIncrementInfo;
+            this.f90angleIncrementInfo.a[l90halfAngleIncrement] := l90angleIncrementInfo90j1;
+            RETURN l90angleIncrementInfo90j1;
         ELSE
-            l90angleIncrementInfo := l90angleIncrementInfoCanBeNull;
+            l90angleIncrementInfo90j1 := l90angleIncrementInfoCanBeNull;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90angleIncrementInfo;
+        RETURN l90angleIncrementInfo90j1;
     RETURN NIL;
 END m90getAt9019090pI90rO;
 

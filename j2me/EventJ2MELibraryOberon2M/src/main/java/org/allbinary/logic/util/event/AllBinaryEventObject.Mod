@@ -47,6 +47,7 @@ BEGIN
         RETURN this.f90source;
     RETURN NIL;
 END m90getSource9009090p90rO;
+(*jparams AllBinaryEventObject__m_setSource_1__pO_rV Object*)
 PROCEDURE (VAR this: AllBinaryEventObjectDesc) m90setSource9019090pO90rV*(l90source: Object);
 BEGIN
         this.f90source := l90source;

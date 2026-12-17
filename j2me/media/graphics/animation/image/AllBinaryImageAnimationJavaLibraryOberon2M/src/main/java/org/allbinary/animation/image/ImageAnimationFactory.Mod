@@ -18,6 +18,7 @@ END ImageAnimationFactory9090clinit;
 PROCEDURE ImageAnimationFactory9090initFields*(this: ImageAnimationFactory);
 BEGIN
 END ImageAnimationFactory9090initFields;
+(*jparams ImageAnimationFactory__s_createFactory_1__pO Image*)
 PROCEDURE ImageAnimationFactory9090s90createFactory9019090pO*(l90image: Object): Object;
 BEGIN
     ImageAnimationFactory9090clinit();
@@ -56,9 +57,9 @@ BEGIN
         IF ((jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor) # 0) OR (jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor) # 0)) THEN
             jm90processAdjust9019090hO9090cAnimationFactoryImageScaleUtil(this.f90animationFactoryImageScaleUtil, this.jself);
             IF jr90exc # NIL THEN RETURN NIL END;
-            RETURN AdjustedImageAnimation9090new9049090hOIIU(l90scaledImage, jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+            RETURN AdjustedImageAnimation9090new9049090hOIIO(l90scaledImage, jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
         ELSE
-            RETURN ImageAnimation9090new9029090hOU(l90scaledImage, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+            RETURN ImageAnimation9090new9029090hOO(l90scaledImage, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;

@@ -43,11 +43,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESDeviceImageTranslate9090new9009090p;
+(*jparams OpenGLESDeviceImageTranslate__m_translate_4__pOOFF_rV GL10,OpenGLESImage,_,_*)
 PROCEDURE (VAR this: OpenGLESDeviceImageTranslateDesc) m90translate9049090pOOFF90rV*(l90gl: Object; l90openGLESImage: Object; l90x: REAL; l90y: REAL);
 BEGIN
         jm90translate9039090hOFF9090cOpenGLESImageProcessor(jgetf90imageProcessor9090cOpenGLESImage(l90openGLESImage), l90gl, (OpenGLESDeviceImageTranslate9090uget90translateX(this.jself) + ((jgetf90scaleX9090cOpenGLESImageProperties(jgetf90openGLESImageProperties9090cOpenGLESImage(l90openGLESImage)) * l90x))), (OpenGLESDeviceImageTranslate9090uget90translateY(this.jself) + ((jgetf90scaleY9090cOpenGLESImageProperties(jgetf90openGLESImageProperties9090cOpenGLESImage(l90openGLESImage)) * l90y))));
         IF jr90exc # NIL THEN RETURN END;
 END m90translate9049090pOOFF90rV;
+(*jparams OpenGLESDeviceImageTranslate__m_translate2_2__pOO_rV GL10,OpenGLESImage*)
 PROCEDURE (VAR this: OpenGLESDeviceImageTranslateDesc) m90translate29029090pOO90rV*(l90gl: Object; l90openGLESImage: Object);
 BEGIN
         jm90translate9039090hOFF9090cOpenGLESImageProcessor(jgetf90imageProcessor9090cOpenGLESImage(l90openGLESImage), l90gl, OpenGLESDeviceImageTranslate9090uget90translateX2(this.jself), OpenGLESDeviceImageTranslate9090uget90translateY2(this.jself));

@@ -35,9 +35,10 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SourceCollisionHelper9090new9019090pO;
-PROCEDURE (VAR this: SourceCollisionHelperDesc) m90isCollidable9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
+(*jparams SourceCollisionHelper__m_isCollidable_1__pO_rZ CollidableCompositeLayer*)
+PROCEDURE (VAR this: SourceCollisionHelperDesc) m90isCollidable9019090pO90rZ*(l90layerInterface90j1: Object): BOOLEAN;
 BEGIN
-        IF (this.f90sourceLayerInterface # l90layerInterface) THEN
+        IF (this.f90sourceLayerInterface # l90layerInterface90j1) THEN
             RETURN TRUE;
         END;
         IF jr90exc # NIL THEN RETURN FALSE END;

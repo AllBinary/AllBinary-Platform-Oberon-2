@@ -57,16 +57,19 @@ BEGIN
         RETURN Image9090s90createImageFromByteArray9039090hABII(l90imageData, l90imageOffset, l90imageLength);
     RETURN NIL;
 END m90createImageFromByteArray9039090pABII90rO;
+(*jparams MIDPUtil__m_createImageFromInputStream_1__pO_rO InputStream*)
 PROCEDURE (VAR this: MIDPUtilDesc) m90createImageFromInputStream9019090pO90rO*(l90inputStream: Object): Object;
 BEGIN
         RETURN Image9090s90createImageFromInputStream9019090hO(l90inputStream);
     RETURN NIL;
 END m90createImageFromInputStream9019090pO90rO;
+(*jparams MIDPUtil__m_createPlayerFromInputStream_2__pOT_rO InputStream,String*)
 PROCEDURE (VAR this: MIDPUtilDesc) m90createPlayerFromInputStream9029090pOT90rO*(l90inputStream: Object; l90type: Object): Object;
 BEGIN
         RETURN Manager9090s90createPlayerFromInputStream9029090hOT(l90inputStream, l90type);
     RETURN NIL;
 END m90createPlayerFromInputStream9029090pOT90rO;
+(*jparams MIDPUtil__m_appendItem_2__pOO_rI Form,LcduiItem*)
 PROCEDURE (VAR this: MIDPUtilDesc) m90appendItem9029090pOO90rI*(l90form: Object; l90item: Object): INTEGER;
 BEGIN
         RETURN jm90appendItem9019090hO9090cForm(l90form, l90item);

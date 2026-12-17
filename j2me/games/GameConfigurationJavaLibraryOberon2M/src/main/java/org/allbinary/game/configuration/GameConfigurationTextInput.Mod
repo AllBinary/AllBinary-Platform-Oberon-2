@@ -62,6 +62,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameConfigurationTextInput9090new9029090pTT;
+(*jparams GameConfigurationTextInput__s_update_1__pO TextField*)
 PROCEDURE GameConfigurationTextInput9090s90update9019090pO*(l90textField: Object);
   VAR
     l90anyType: Object;
@@ -76,6 +77,7 @@ BEGIN
         jm90setText9019090hT9090cGameConfigurationTextInput(l90gameConfigurationTextInput, jm90getString9009090h9090cTextField(l90textField));
         IF jr90exc # NIL THEN RETURN END;
 END GameConfigurationTextInput9090s90update9019090pO;
+(*jparams GameConfigurationTextInput__m_setText_1__pT_rV String*)
 PROCEDURE (VAR this: GameConfigurationTextInputDesc) m90setText9019090pT90rV*(l90text: Object);
 BEGIN
         this.f90text := l90text;
@@ -85,6 +87,7 @@ BEGIN
         RETURN this.f90text;
     RETURN NIL;
 END m90getText9009090p90rT;
+(*jparams GameConfigurationTextInput__m_setLabel_1__pT_rV String*)
 PROCEDURE (VAR this: GameConfigurationTextInputDesc) m90setLabel9019090pT90rV*(l90label: Object);
 BEGIN
         this.f90label := l90label;

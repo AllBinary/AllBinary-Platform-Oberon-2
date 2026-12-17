@@ -97,7 +97,7 @@ BEGIN
             l90row := 0;
         WHILE (l90row < l90rows) DO
             IF jr90exc # NIL THEN RETURN END;
-                AllBinaryTiledLayer9090u90setCell9039090hIIU(this.jself, l90col, l90row, l90mapTwoDArray.a[l90row](JIntArray).a[l90col]);
+                AllBinaryTiledLayer9090u90setCell9039090hIII(this.jself, l90col, l90row, l90mapTwoDArray.a[l90row](JIntArray).a[l90col]);
                 IF jr90exc # NIL THEN RETURN END;
             l90row := l90row + 1;
             END;
@@ -126,7 +126,7 @@ BEGIN
                 IF (l90fromTileId = l90mapTwoDArray.a[l90row](JIntArray).a[l90col]) THEN
                     l90mapTwoDArray.a[l90row](JIntArray).a[l90col] := l90toTileId;
                     IF jr90exc # NIL THEN RETURN END;
-                    AllBinaryTiledLayer9090u90setCell9039090hIIU(this.jself, l90col, l90row, l90mapTwoDArray.a[l90row](JIntArray).a[l90col]);
+                    AllBinaryTiledLayer9090u90setCell9039090hIII(this.jself, l90col, l90row, l90mapTwoDArray.a[l90row](JIntArray).a[l90col]);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
@@ -142,9 +142,11 @@ BEGIN
         RETURN jm90getName9009090h(jr90classOf(this.jself));
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams AllBinaryTiledLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryTiledLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams AllBinaryTiledLayer__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryTiledLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

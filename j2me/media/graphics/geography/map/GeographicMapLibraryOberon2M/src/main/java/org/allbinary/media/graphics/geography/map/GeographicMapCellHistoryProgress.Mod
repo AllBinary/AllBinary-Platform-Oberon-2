@@ -65,7 +65,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN FALSE END;
-            l90totalVisited := jm90getTotalVisited9009090h(this.f90geographicMapCellHistoryArray.a[l90index]);
+            l90totalVisited := jm90getTotalVisited9009090h9090cGeographicMapCellHistory(this.f90geographicMapCellHistoryArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN FALSE END;
             l90currentTotalVisited := this.f90totalVisitedArray.a[l90index];
             IF (l90currentTotalVisited < l90totalVisited) THEN

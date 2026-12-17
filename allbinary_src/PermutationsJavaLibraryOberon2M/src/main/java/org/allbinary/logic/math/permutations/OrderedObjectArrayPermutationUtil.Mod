@@ -102,24 +102,25 @@ BEGIN
 END m90swap9039090pAOII90rV;
 PROCEDURE (VAR this: OrderedObjectArrayPermutationUtilDesc) m90factorial9019090pI90rJ*(l90dataLength: INTEGER): LONGINT;
   VAR
-    l90temp: LONGINT;
+    l90temp90j1: LONGINT;
     l90i: INTEGER;
 BEGIN
-        l90temp := 1;
+        l90temp90j1 := 1;
         IF (l90dataLength > 1) THEN
             l90i := 1;
             WHILE (l90i <= l90dataLength) DO
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90temp := (l90temp * l90i);
+                l90temp90j1 := (l90temp90j1 * l90i);
                 IF jr90exc # NIL THEN RETURN 0 END;
                 l90i := l90i + 1;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;
         END;
         IF jr90exc # NIL THEN RETURN 0 END;
-        RETURN l90temp;
+        RETURN l90temp90j1;
     RETURN 0;
 END m90factorial9019090pI90rJ;
+(*jparams OrderedObjectArrayPermutationUtil__m_generate_2__pAOO_rV _,Visitor*)
 PROCEDURE (VAR this: OrderedObjectArrayPermutationUtilDesc) m90generate9029090pAOO90rV*(l90data: JObjArray; l90visitor: Object);
   VAR
     l90iterations: LONGINT;

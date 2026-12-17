@@ -65,6 +65,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90tick9009090p90rV;
+(*jparams CaptionAnimationHelper__m_update_2__pTO_rV String,BasicColor*)
 PROCEDURE (VAR this: CaptionAnimationHelperDesc) m90update9029090pTO90rV*(l90message: Object; l90basicColor: Object);
 BEGIN
         jm90setBasicColorP9019090hO9090cTextAnimation(this.f90textAnimation, l90basicColor);
@@ -75,6 +76,7 @@ BEGIN
         jm90setStartTimeTNT9009090h9090cTimeDelayHelper(this.f90timeHelper);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9029090pTO90rV;
+(*jparams CaptionAnimationHelper__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: CaptionAnimationHelperDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90animation, l90graphics, l90x, l90y);

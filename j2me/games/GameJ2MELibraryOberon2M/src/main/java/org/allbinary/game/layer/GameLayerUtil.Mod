@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameLayerUtil9090new9009090p;
+(*jparams GameLayerUtil__s_isOnScreen_1__pO AllBinaryLayer*)
 PROCEDURE GameLayerUtil9090s90isOnScreen9019090pO*(l90layer: Object): BOOLEAN;
   VAR
     l90displayInfo: Object;

@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomGravityConstantVelocityMovement9090new9029090pOI;
+(*jparams CustomGravityConstantVelocityMovement__m_process_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: CustomGravityConstantVelocityMovementDesc) m90process9019090pO90rV*(l90layer: Object);
   VAR
     l90velocityProperties: Object;

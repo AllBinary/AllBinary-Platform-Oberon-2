@@ -58,11 +58,12 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90font := Font9090s90getFont9039090hIII(Font9090sget90FACE90SYSTEM(), Font9090sget90STYLE90PLAIN(), jgetf90scaleHeight9090cScaleProperties(this.f90scaleProperties));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90customTextBox := CustomTextBox29090new9089090hOTTIIOUU(jm90getCustomCommandListener9009090h9090cAllBinaryGameCanvas(l90abCanvas), jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), this.f90maxLength, TextField9090sget90ANY(), l90font, jm90getBackgroundBasicColor9009090h9090cAllBinaryGameLayerManager(jm90getLayerManager9009090h9090cAllBinaryGameCanvas(l90abCanvas)), jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(jm90getLayerManager9009090h9090cAllBinaryGameCanvas(l90abCanvas)));
+        l90customTextBox := CustomTextBox29090new9089090hOTTIIOOO(jm90getCustomCommandListener9009090h9090cAllBinaryGameCanvas(l90abCanvas), jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()), this.f90maxLength, TextField9090sget90ANY(), l90font, jm90getBackgroundBasicColor9009090h9090cAllBinaryGameLayerManager(jm90getLayerManager9009090h9090cAllBinaryGameCanvas(l90abCanvas)), jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(jm90getLayerManager9009090h9090cAllBinaryGameCanvas(l90abCanvas)));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN CustomTextBoxIndexedAnimation9090new9019090hO(l90customTextBox);
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams CustomTextBoxIndexedAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
   VAR
     l90fontSize: INTEGER;

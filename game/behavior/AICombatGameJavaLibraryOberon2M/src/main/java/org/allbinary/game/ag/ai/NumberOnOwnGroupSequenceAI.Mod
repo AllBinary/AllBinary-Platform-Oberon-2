@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NumberOnOwnGroupSequenceAI9090new9049090pAOAOOO;
+(*jparams NumberOnOwnGroupSequenceAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NumberOnOwnGroupSequenceAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90layerInterface: Object;
@@ -50,7 +51,7 @@ BEGIN
         IF (jr90alen(this.f90numberOnSameTeam) > l90index) THEN
             l90size := jm90getGroupSizeFromInterface9019090hO9090cGroupLayerManagerListener(GroupLayerManagerListener9090s90getInstance9009090h(), l90layerInterface);
             IF jr90exc # NIL THEN RETURN END;
-            IF (jm90intValue9009090h(this.f90numberOnSameTeam.a[l90index]) > l90size) THEN
+            IF (jm90intValue9009090h9090cInteger(this.f90numberOnSameTeam.a[l90index]) > l90size) THEN
                 NumberOnOwnGroupSequenceAI9090u90next9009090h(this.jself);
                 IF jr90exc # NIL THEN RETURN END;
             END;

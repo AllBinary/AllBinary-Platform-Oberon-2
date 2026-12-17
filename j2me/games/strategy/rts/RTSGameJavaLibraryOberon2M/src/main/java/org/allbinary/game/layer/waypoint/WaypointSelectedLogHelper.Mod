@@ -56,6 +56,7 @@ BEGIN
         RETURN WaypointSelectedLogHelper9090sget90instanceC();
     RETURN NIL;
 END WaypointSelectedLogHelper9090s90getInstance9009090p;
+(*jparams WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO_rV PathFindingLayerInterface,PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90onWaypointEvent9029090pOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90advancedRTSGameLayer: Object);
   VAR
     l90stringBuffer: Object;
@@ -78,6 +79,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("onWaypointEvent"));
         IF jr90exc # NIL THEN RETURN END;
 END m90onWaypointEvent9029090pOO90rV;
+(*jparams WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO_rV PathFindingLayerInterface,PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90addWaypointFromBuilding9029090pOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90advancedRTSGameLayer: Object);
   VAR
     l90stringBuffer: Object;
@@ -100,6 +102,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: onWaypointEvent"));
         IF jr90exc # NIL THEN RETURN END;
 END m90addWaypointFromBuilding9029090pOO90rV;
+(*jparams WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO_rV PathFindingLayerInterface,PathFindingLayerInterface,BasicArrayList*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90addWaypointFromBuildingList9039090pOOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90advancedRTSGameLayer: Object; l90list: Object);
   VAR
     l90stringBuffer: Object;
@@ -115,6 +118,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: onWaypointEvent"));
         IF jr90exc # NIL THEN RETURN END;
 END m90addWaypointFromBuildingList9039090pOOO90rV;
+(*jparams WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOT_rV PathFindingLayerInterface,_,CollidableDestroyableDamageableLayer,String*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90insertWaypoint9049090pOIOT90rV*(l90associatedAdvancedRTSGameLayer: Object; l90index: INTEGER; l90rtsLayer: Object; l90waypointName: Object);
   VAR
     l90stringBuffer: Object;
@@ -136,6 +140,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: insertWaypoint"));
         IF jr90exc # NIL THEN RETURN END;
 END m90insertWaypoint9049090pOIOT90rV;
+(*jparams WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOTO_rV PathFindingLayerInterface,_,CollidableDestroyableDamageableLayer,String,BasicArrayList*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90insertWaypointList9059090pOIOTO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90index: INTEGER; l90rtsLayer: Object; l90waypointName: Object; l90list: Object);
   VAR
     l90stringBuffer: Object;
@@ -159,6 +164,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: insertWaypoint"));
         IF jr90exc # NIL THEN RETURN END;
 END m90insertWaypointList9059090pOIOTO90rV;
+(*jparams WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO_rV PathFindingLayerInterface,BasicArrayList*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90setRandomGeographicMapCellHistoryList9029090pOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90pathsList: Object);
   VAR
     l90size: INTEGER;
@@ -183,21 +189,25 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jr90str("selected: setRandomGeographicMapCellHistory"));
         IF jr90exc # NIL THEN RETURN END;
 END m90setRandomGeographicMapCellHistoryList9029090pOO90rV;
+(*jparams WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90moveAwayFromBuilding9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" Trying to move away from building"))), this.jself, jr90str("selected: moveAwayFromBuilding"));
         IF jr90exc # NIL THEN RETURN END;
 END m90moveAwayFromBuilding9019090pO90rV;
+(*jparams WaypointSelectedLogHelper__m_needToMove_2__pOO_rV PathFindingLayerInterface,WaypointBehaviorBase*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90needToMove9029090pOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90unitWaypointBehavior: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jm90getMovementLogicAsString9009090h9090cWaypointBehaviorBase(l90unitWaypointBehavior))), this.jself, jr90str("needToMove"));
         IF jr90exc # NIL THEN RETURN END;
 END m90needToMove9029090pOO90rV;
+(*jparams WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90setRandomGeographicMapCellHistory9019090pO90rV*(l90associatedAdvancedRTSGameLayer: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90associatedAdvancedRTSGameLayer)), jr90str(" pathsList is null"))), this.jself, jr90str("setRandomGeographicMapCellHistory"));
         IF jr90exc # NIL THEN RETURN END;
 END m90setRandomGeographicMapCellHistory9019090pO90rV;
+(*jparams WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO_rV PathFindingLayerInterface,GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90setCurrentPathGeographicMapCellPosition9039090pOOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90existingCurrentPathGeographicMapCellPosition: Object; l90currentPathGeographicMapCellPosition: Object);
 BEGIN
         IF (l90existingCurrentPathGeographicMapCellPosition = NIL) THEN
@@ -206,6 +216,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setCurrentPathGeographicMapCellPosition9039090pOOO90rV;
+(*jparams WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO_rV PathFindingLayerInterface,GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointSelectedLogHelperDesc) m90setNextUnvisitedPathGeographicMapCellPosition9039090pOOO90rV*(l90associatedAdvancedRTSGameLayer: Object; l90existingNextUnvisitedPathGeographicMapCellPosition: Object; l90nextUnvisitedPathGeographicMapCellPosition: Object);
 BEGIN
         IF (l90existingNextUnvisitedPathGeographicMapCellPosition # l90nextUnvisitedPathGeographicMapCellPosition) THEN

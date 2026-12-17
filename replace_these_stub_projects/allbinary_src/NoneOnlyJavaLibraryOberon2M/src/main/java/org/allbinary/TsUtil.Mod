@@ -47,11 +47,13 @@ BEGIN
         RETURN TsUtil9090sget90instance();
     RETURN NIL;
 END TsUtil9090s90getInstance9009090p;
+(*jparams TsUtil__m_hashCode_1__pO_rI Object*)
 PROCEDURE (VAR this: TsUtilDesc) m90hashCode9019090pO90rI*(l90anyType: Object): INTEGER;
 BEGIN
         RETURN jm90hashCode9009090h9090cObject(l90anyType);
     RETURN 0;
 END m90hashCode9019090pO90rI;
+(*jparams TsUtil__m_waitFor_2__pOJ_rV Object,_*)
 PROCEDURE (VAR this: TsUtilDesc) m90waitFor9029090pOJ90rV*(l90any: Object; l90timeoutMillis: LONGINT);
   VAR
     l90anyType: Object;
@@ -60,21 +62,25 @@ BEGIN
         jm90wait9019090hJ9090cObject(l90anyType, l90timeoutMillis);
         IF jr90exc # NIL THEN RETURN END;
 END m90waitFor9029090pOJ90rV;
+(*jparams TsUtil__m_getRecord_2__pOI_rAB Object,_*)
 PROCEDURE (VAR this: TsUtilDesc) m90getRecord9029090pOI90rAB*(l90anyType: Object; l90recordId: INTEGER): JIntArray;
 BEGIN
         RETURN jr90newIntArray(0);
     RETURN NIL;
 END m90getRecord9029090pOI90rAB;
+(*jparams TsUtil__m_compareTo_2__pTT_rI String,String*)
 PROCEDURE (VAR this: TsUtilDesc) m90compareTo9029090pTT90rI*(l90a: Object; l90b: Object): INTEGER;
 BEGIN
         RETURN jm90compareTo9019090hT9090cString(l90a, l90b);
     RETURN 0;
 END m90compareTo9029090pTT90rI;
+(*jparams TsUtil__m_equalIgnoreCase_2__pTT_rZ String,String*)
 PROCEDURE (VAR this: TsUtilDesc) m90equalIgnoreCase9029090pTT90rZ*(l90a: Object; l90b: Object): BOOLEAN;
 BEGIN
         RETURN jm90equalsIgnoreCase9019090hT9090cString(l90a, l90b);
     RETURN FALSE;
 END m90equalIgnoreCase9029090pTT90rZ;
+(*jparams TsUtil__m_equalsNotstring_2__pOO_rZ Object,Object*)
 PROCEDURE (VAR this: TsUtilDesc) m90equalsNotstring9029090pOO90rZ*(l90anyType: Object; l90object2: Object): BOOLEAN;
 BEGIN
         RETURN jm90equals9019090hO9090cObject(l90anyType, l90object2);
@@ -85,21 +91,24 @@ BEGIN
         RETURN l90value;
     RETURN 0;
 END m90toNumberFromChar9019090pC90rI;
-PROCEDURE (VAR this: TsUtilDesc) m90toNumber9019090pI90rI*(l90value: INTEGER): INTEGER;
+PROCEDURE (VAR this: TsUtilDesc) m90toNumber9019090pI90rI*(l90value90j1: INTEGER): INTEGER;
 BEGIN
-        RETURN l90value;
+        RETURN l90value90j1;
     RETURN 0;
 END m90toNumber9019090pI90rI;
+(*jparams TsUtil__m_getByteArray_1__pT_rAB String*)
 PROCEDURE (VAR this: TsUtilDesc) m90getByteArray9019090pT90rAB*(l90string: Object): JIntArray;
 BEGIN
         RETURN jm90getBytes9009090h9090cString(l90string);
     RETURN NIL;
 END m90getByteArray9019090pT90rAB;
+(*jparams TsUtil__m_isItemListener_1__pO_rZ Object*)
 PROCEDURE (VAR this: TsUtilDesc) m90isItemListener9019090pO90rZ*(l90owner: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isItemListener9019090pO90rZ;
+(*jparams TsUtil__m_printAvailableMethods_1__pO_rV Object*)
 PROCEDURE (VAR this: TsUtilDesc) m90printAvailableMethods9019090pO90rV*(l90anyType: Object);
 BEGIN
 END m90printAvailableMethods9019090pO90rV;

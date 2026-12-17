@@ -26,6 +26,7 @@ END GPoint9090clinit;
 PROCEDURE GPoint9090initFields*(this: GPoint);
 BEGIN
 END GPoint9090initFields;
+(*jparams GPoint__s_getInstance_1__pO GPoint*)
 PROCEDURE GPoint9090s90getInstance9019090pO*(l90point: Object): Object;
 BEGIN
     GPoint9090clinit();

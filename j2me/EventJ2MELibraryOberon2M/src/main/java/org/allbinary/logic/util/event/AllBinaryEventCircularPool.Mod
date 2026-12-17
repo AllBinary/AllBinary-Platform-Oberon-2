@@ -39,6 +39,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryEventCircularPool9090new9019090pI;
+(*jparams AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO_rV AllBinaryEventObjectFactoryInterface*)
 PROCEDURE (VAR this: AllBinaryEventCircularPoolDesc) m90initAllBinaryEventCircularPool9019090pO90rV*(l90allBinaryEventObjectFactoryInterface: Object);
   VAR
     l90size: INTEGER;

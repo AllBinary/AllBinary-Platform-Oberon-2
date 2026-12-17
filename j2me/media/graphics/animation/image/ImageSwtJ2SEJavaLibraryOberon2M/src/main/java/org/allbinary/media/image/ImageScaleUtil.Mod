@@ -65,11 +65,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageScaleUtil9090new9009090p;
+(*jparams ImageScaleUtil__m_createImage2_7__pOOFFFFZ_rO ImageCache,Image,_,_,_,_,_*)
 PROCEDURE (VAR this: ImageScaleUtilDesc) m90createImage29079090pOOFFFFZ90rO*(l90imageCache: Object; l90originalImage: Object; l90scaleNominatorX: REAL; l90scaleDenominatorX: REAL; l90scaleNominatorY: REAL; l90scaleDenominatorY: REAL; l90cached: BOOLEAN): Object;
 BEGIN
         RETURN ImageScaleUtil9090u90createImage39089090hOOFFFFZZ(this.jself, l90imageCache, l90originalImage, l90scaleNominatorX, l90scaleDenominatorX, l90scaleNominatorY, l90scaleDenominatorY, l90cached, TRUE);
     RETURN NIL;
 END m90createImage29079090pOOFFFFZ90rO;
+(*jparams ImageScaleUtil__m_createImage3_8__pOOFFFFZZ_rO ImageCache,Image,_,_,_,_,_,_*)
 PROCEDURE (VAR this: ImageScaleUtilDesc) m90createImage39089090pOOFFFFZZ90rO*(l90imageCache: Object; l90originalImage: Object; l90scaleNominatorX: REAL; l90scaleDenominatorX: REAL; l90scaleNominatorY: REAL; l90scaleDenominatorY: REAL; l90cached: BOOLEAN; l90mutable: BOOLEAN): Object;
   VAR
     l90width: INTEGER;
@@ -92,16 +94,18 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90scaleY := (l90scaleNominatorY / l90scaleDenominatorY);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90scaledImage := jm90createImageWH9049090hOIIZ9090cImageCopyUtil(this.f90imageCopyUtil, l90originalImage, jr90d2i(((l90scaleX * jr90d2f(l90width)))), jr90d2i(((l90scaleY * jr90d2f(l90height)))), l90mutable);
+        l90scaledImage := jm90createImageWH9049090hOIIZ9090cImageCopyUtil(this.f90imageCopyUtil, l90originalImage, jr90d2i(((l90scaleX * jr90d2f(jr90d(jr90d2f(l90width)))))), jr90d2i(((l90scaleY * jr90d2f(jr90d(jr90d2f(l90height)))))), l90mutable);
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90scaledImage;
     RETURN NIL;
 END m90createImage39089090pOOFFFFZZ90rO;
+(*jparams ImageScaleUtil__m_scale2_8__pOAOAOIFFFF_rV Image,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: ImageScaleUtilDesc) m90scale29089090pOAOAOIFFFF90rV*(l90originalImage: Object; l90originalImageArray: JObjArray; l90ximageToShowArray: JObjArray; l90unused: INTEGER; l90scaleX: REAL; l90scaleY: REAL; l90maxScaleX: REAL; l90maxScaleY: REAL);
 BEGIN
         ImageScaleUtil9090u90scale90999090hOAOAOIFFFFZ(this.jself, l90originalImage, l90originalImageArray, l90ximageToShowArray, l90unused, l90scaleX, l90scaleY, l90maxScaleX, l90maxScaleY, TRUE);
         IF jr90exc # NIL THEN RETURN END;
 END m90scale29089090pOAOAOIFFFF90rV;
+(*jparams ImageScaleUtil__m_scale_9__pOAOAOIFFFFZ_rV Image,_,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: ImageScaleUtilDesc) m90scale90999090pOAOAOIFFFFZ90rV*(l90originalImage: Object; l90originalImageArray: JObjArray; l90ximageToShowArray: JObjArray; l90unused: INTEGER; l90scaleX: REAL; l90scaleY: REAL; l90maxScaleX: REAL; l90maxScaleY: REAL; l90mutable: BOOLEAN);
   VAR
     l90width: INTEGER;
@@ -112,7 +116,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90height := jm90getHeight9009090h9090cImage(l90originalImage);
         IF jr90exc # NIL THEN RETURN END;
-        l90scaledImage := jm90createImageWH9049090hOIIZ9090cImageCopyUtil(this.f90imageCopyUtil, l90originalImage, jr90d2i(((l90scaleX * jr90d2f(l90width)))), jr90d2i(((l90scaleY * jr90d2f(l90height)))), l90mutable);
+        l90scaledImage := jm90createImageWH9049090hOIIZ9090cImageCopyUtil(this.f90imageCopyUtil, l90originalImage, jr90d2i(((l90scaleX * jr90d2f(jr90d(jr90d2f(l90width)))))), jr90d2i(((l90scaleY * jr90d2f(jr90d(jr90d2f(l90height)))))), l90mutable);
         IF jr90exc # NIL THEN RETURN END;
         l90originalImageArray.a[0] := l90scaledImage;
 END m90scale90999090pOAOAOIFFFFZ90rV;

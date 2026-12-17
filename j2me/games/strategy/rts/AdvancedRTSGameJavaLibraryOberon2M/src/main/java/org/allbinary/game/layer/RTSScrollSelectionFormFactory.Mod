@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSScrollSelectionFormFactory9090new9009090p;
+(*jparams RTSScrollSelectionFormFactory__s_getInstance_2__pTAO String,_*)
 PROCEDURE RTSScrollSelectionFormFactory9090s90getInstance9029090pTAO*(l90formLabel: Object; l90items: JObjArray): Object;
   VAR
     l90basicColorFactory: Object;

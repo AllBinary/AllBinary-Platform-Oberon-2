@@ -44,37 +44,39 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESGL11ExtImage9090new9039090pOOO;
+(*jparams OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO_rV DisplayChangeEvent*)
 PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m90onDisplayChangeEvent9019090pO90rV*(l90displayChangeEvent: Object);
   VAR
     l90e: Object;
-    jres90N76401: Object;
-    jexc90N76401: Object;
-    jtbrk90N76401: BOOLEAN;
-    jtcont90N76401: BOOLEAN;
-  PROCEDURE jtry90N76401();
+    jres90N76440: Object;
+    jexc90N76440: Object;
+    jtbrk90N76440: BOOLEAN;
+    jtcont90N76440: BOOLEAN;
+  PROCEDURE jtry90N76440();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onResize"));
             IF jr90exc # NIL THEN RETURN END;
             this.f90a := (jm90getLastHeight9009090h9090cDisplayInfoSingleton(DisplayInfoSingleton9090s90getInstance9009090h()) - OpenGLESGL11ExtImage9090u90getHeight9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N76401;
+  END jtry90N76440;
 BEGIN
-        jtbrk90N76401 := FALSE; jtcont90N76401 := FALSE; jres90N76401 := NIL;
-        jtry90N76401(); jres90N76401 := jr90takeExc();
-        IF jres90N76401 # NIL THEN
-            jexc90N76401 := jr90excObj(jres90N76401);
+        jtbrk90N76440 := FALSE; jtcont90N76440 := FALSE; jres90N76440 := NIL;
+        jtry90N76440(); jres90N76440 := jr90takeExc();
+        IF jres90N76440 # NIL THEN
+            jexc90N76440 := jr90excObj(jres90N76440);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N76401) THEN
-                l90e := jexc90N76401;
+            IF jisa90Exception(jexc90N76440) THEN
+                l90e := jexc90N76440;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onResize"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N76401);
+                jr90throw(jres90N76440);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onDisplayChangeEvent9019090pO90rV;
+(*jparams OpenGLESGL11ExtImage__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m90set9019090pO90rV*(l90gl: Object);
   VAR
     l90gl11: Object;
@@ -95,19 +97,20 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90set9019090pO90rV;
-PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m90draw9049090pOIII90rV*(l90gl: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+(*jparams OpenGLESGL11ExtImage__m_draw_4__pOIII_rV GL10,_,_,_*)
+PROCEDURE (VAR this: OpenGLESGL11ExtImageDesc) m90draw9049090pOIII90rV*(l90gl90j1: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
   VAR
     l90gl11Ext: Object;
 BEGIN
-        jm90glEnable9019090hI9090cGL10(l90gl, GL109090sget90GL90TEXTURE902D());
+        jm90glEnable9019090hI9090cGL10(l90gl90j1, GL109090sget90GL90TEXTURE902D());
         IF jr90exc # NIL THEN RETURN END;
-        jm90glBindTexture9029090hII9090cGL10(l90gl, GL109090sget90GL90TEXTURE902D(), jgetf90textureID9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
+        jm90glBindTexture9029090hII9090cGL10(l90gl90j1, GL109090sget90GL90TEXTURE902D(), jgetf90textureID9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
         IF jr90exc # NIL THEN RETURN END;
-        l90gl11Ext := jcast90GL11Ext(l90gl);
+        l90gl11Ext := jcast90GL11Ext(l90gl90j1);
         IF jr90exc # NIL THEN RETURN END;
         jm90glDrawTexfOES9059090hFFFFF9090cGL11Ext(l90gl11Ext, jr90d2f(l90x), jr90d2f(((this.f90a - l90y))), jr90d2f(l90z), jr90d2f(OpenGLESGL11ExtImage9090u90getWidth9009090h(this.jself)), jr90d2f(OpenGLESGL11ExtImage9090u90getHeight9009090h(this.jself)));
         IF jr90exc # NIL THEN RETURN END;
-        jm90glDisable9019090hI9090cGL10(l90gl, GL109090sget90GL90TEXTURE902D());
+        jm90glDisable9019090hI9090cGL10(l90gl90j1, GL109090sget90GL90TEXTURE902D());
         IF jr90exc # NIL THEN RETURN END;
 END m90draw9049090pOIII90rV;
 

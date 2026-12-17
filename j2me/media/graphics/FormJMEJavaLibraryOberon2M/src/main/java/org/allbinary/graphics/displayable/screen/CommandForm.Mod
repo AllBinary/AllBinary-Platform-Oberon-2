@@ -48,15 +48,15 @@ END CommandForm9090s90getNullCommandForm9009090p;
 PROCEDURE CommandForm9090init9049090pOTOO*(this: CommandForm; l90commandListener: Object; l90formTitle: Object; l90backgrounBasicColor: Object; l90foregroundBasicColor: Object);
   VAR
     l90e: Object;
-    jres90N80032: Object;
-    jexc90N80032: Object;
-    jtbrk90N80032: BOOLEAN;
-    jtcont90N80032: BOOLEAN;
-  PROCEDURE jtry90N80032();
+    jres90N80253: Object;
+    jexc90N80253: Object;
+    jtbrk90N80253: BOOLEAN;
+    jtcont90N80253: BOOLEAN;
+  PROCEDURE jtry90N80253();
   BEGIN
             jm90process9009090h9090cProcessor(this.f90repaintProcessor);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N80032;
+  END jtry90N80253;
 BEGIN
         Form9090init9019090hT(this, l90formTitle);
         IF jr90exc # NIL THEN RETURN END;
@@ -64,17 +64,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90commandStack := jm90createStack9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N80032 := FALSE; jtcont90N80032 := FALSE; jres90N80032 := NIL;
-        jtry90N80032(); jres90N80032 := jr90takeExc();
-        IF jres90N80032 # NIL THEN
-            jexc90N80032 := jr90excObj(jres90N80032);
+        jtbrk90N80253 := FALSE; jtcont90N80253 := FALSE; jres90N80253 := NIL;
+        jtry90N80253(); jres90N80253 := jr90takeExc();
+        IF jres90N80253 # NIL THEN
+            jexc90N80253 := jr90excObj(jres90N80253);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N80032) THEN
-                l90e := jexc90N80032;
+            IF jisa90Exception(jexc90N80253) THEN
+                l90e := jexc90N80253;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N80032);
+                jr90throw(jres90N80253);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -90,6 +90,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CommandForm9090new9049090pOTOO;
+(*jparams CommandForm__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: CommandFormDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
 END m90initCommands9019090pO90rV;
@@ -113,6 +114,7 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m90getSourceId9009090p90rI;
+(*jparams CommandForm__m_addCommand_1__pO_rV Command*)
 PROCEDURE (VAR this: CommandFormDesc) m90addCommand9019090pO90rV*(l90command: Object);
 BEGIN
         jm90push9019090hO9090cABStack(this.f90commandStack, l90command);

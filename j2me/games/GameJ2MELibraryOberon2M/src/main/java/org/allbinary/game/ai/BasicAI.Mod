@@ -61,6 +61,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicAI9090new9029090pOO;
+(*jparams BasicAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: BasicAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));

@@ -99,26 +99,29 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CurrentDisplayableFactory9090new9009090p;
-PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m90setMyCanvas9019090pO90rV*(l90displayable: Object);
+(*jparams CurrentDisplayableFactory__m_setMyCanvas_1__pO_rV MyCanvas*)
+PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m90setMyCanvas9019090pO90rV*(l90displayable90j1: Object);
 BEGIN
         IF jisa90MyCanvas(this.f90displayable) THEN
-            IF jm90hasChild9019090hO9090cMyCanvas(l90displayable, jcast90MyCanvas(this.f90displayable)) THEN
-                PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Child Displayable is already set for: ")), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90displayable))), this.jself, this.f90SET90DISPLAYABLE);
+            IF jm90hasChild9019090hO9090cMyCanvas(l90displayable90j1, jcast90MyCanvas(this.f90displayable)) THEN
+                PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Child Displayable is already set for: ")), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90displayable90j1))), this.jself, this.f90SET90DISPLAYABLE);
                 IF jr90exc # NIL THEN RETURN END;
                 RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        CurrentDisplayableFactory9090u90setDisplayable9019090hO(this.jself, l90displayable);
+        CurrentDisplayableFactory9090u90setDisplayable9019090hO(this.jself, l90displayable90j1);
         IF jr90exc # NIL THEN RETURN END;
 END m90setMyCanvas9019090pO90rV;
+(*jparams CurrentDisplayableFactory__m_setDisplayable_1__pO_rV Displayable*)
 PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m90setDisplayable9019090pO90rV*(l90displayable: Object);
 BEGIN
         this.f90displayable := l90displayable;
         CurrentDisplayableFactory9090u90setOpenGlReadydisplayable9019090hO(this.jself, l90displayable);
         IF jr90exc # NIL THEN RETURN END;
 END m90setDisplayable9019090pO90rV;
+(*jparams CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO_rV Displayable*)
 PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m90setOpenGlReadydisplayable9019090pO90rV*(l90openGlReadydisplayable: Object);
 BEGIN
         this.f90openGlReadydisplayable := l90openGlReadydisplayable;
@@ -130,6 +133,7 @@ BEGIN
         RETURN this.f90openGlReadydisplayable;
     RETURN NIL;
 END m90getOpenGlReadydisplayable9009090p90rO;
+(*jparams CurrentDisplayableFactory__m_setRunnable_1__pO_rV GameRunnable*)
 PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m90setRunnable9019090pO90rV*(l90runnable: Object);
 BEGIN
         PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), this.f90RUNNABLE), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90runnable))), this.jself, this.f90SET90RUNNABLE);
@@ -200,6 +204,7 @@ BEGIN
         RETURN this.f90usedRunnable;
     RETURN NIL;
 END m90getUsedRunnable9009090p90rO;
+(*jparams CurrentDisplayableFactory__m_setUsedRunnable_1__pO_rV GameRunnable*)
 PROCEDURE (VAR this: CurrentDisplayableFactoryDesc) m90setUsedRunnable9019090pO90rV*(l90usedRunnable: Object);
 BEGIN
         PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), this.f90RUNNABLE), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, this.f90runnable)), jgetf90COLON90SEP9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90usedRunnable))), this.jself, this.f90SET90USED90RUNNABLE);

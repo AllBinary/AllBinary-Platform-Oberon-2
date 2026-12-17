@@ -41,7 +41,7 @@ PROCEDURE (VAR this: TopToBottomImageAnimationFactoryDesc) m90getInstance9019090
 BEGIN
         l90scaledImage := jm90createImage9059090hOIIII9090cAnimationFactoryImageScaleUtil(this.f90animationFactoryImageScaleUtil, TopToBottomImageAnimationFactory9090u90getImage9009090h(this.jself), jgetf90width9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90height9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90scaleWidth9090cScaleProperties(this.f90scaleProperties), jgetf90scaleHeight9090cScaleProperties(this.f90scaleProperties));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN TopToBottomImageAnimation9090new9039090hOAIU(l90scaledImage, TopToBottomImageAnimationFactory9090u90getSequenceArray9009090h(this.jself), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+        RETURN TopToBottomImageAnimation9090new9039090hOAIO(l90scaledImage, TopToBottomImageAnimationFactory9090u90getSequenceArray9009090h(this.jself), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90getInstance9019090pI90rO;
 

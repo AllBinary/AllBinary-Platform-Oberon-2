@@ -40,11 +40,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerProcessor9090new9019090pO;
+(*jparams LayerProcessor__m_processAt_3__pOOI_rV AllBinaryLayerManager,AllBinaryLayer,_*)
 PROCEDURE (VAR this: LayerProcessorDesc) m90processAt9039090pOOI90rV*(l90allBinaryLayerManager: Object; l90layerInterface: Object; l90index: INTEGER);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN END;
 END m90processAt9039090pOOI90rV;
+(*jparams LayerProcessor__m_isProcessorLayer_1__pO_rZ AllBinaryLayer*)
 PROCEDURE (VAR this: LayerProcessorDesc) m90isProcessorLayer9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
@@ -56,6 +58,7 @@ BEGIN
         RETURN this.f90layerManager;
     RETURN NIL;
 END m90getLayerManager9009090p90rO;
+(*jparams LayerProcessor__m_process_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: LayerProcessorDesc) m90process9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90layerManager: Object;

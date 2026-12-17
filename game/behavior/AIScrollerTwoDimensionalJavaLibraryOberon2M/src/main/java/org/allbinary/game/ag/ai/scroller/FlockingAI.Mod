@@ -21,15 +21,15 @@ BEGIN
 END FlockingAI9090initFields;
 PROCEDURE FlockingAI9090init9039090pOOO*(this: FlockingAI; l90hashtable: Object; l90ownerLayerInterface: Object; l90gameInput: Object);
   VAR
-    l90allowedDistance: Object;
+    l90allowedDistance90j1: Object;
 BEGIN
         BasicAI9090init9029090hOO(this, l90ownerLayerInterface, l90gameInput);
         IF jr90exc # NIL THEN RETURN END;
         FlockingAI9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        l90allowedDistance := jcast90Integer(jm90get9019090hO9090cABHashtable(l90hashtable, BasePatrolAI9090sget90MAX90DISTANCE()));
+        l90allowedDistance90j1 := jcast90Integer(jm90get9019090hO9090cABHashtable(l90hashtable, BasePatrolAI9090sget90MAX90DISTANCE()));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90allowedDistance := jm90intValue9009090h9090cInteger(l90allowedDistance);
+        this.f90allowedDistance := jm90intValue9009090h9090cInteger(l90allowedDistance90j1);
         IF jr90exc # NIL THEN RETURN END;
 END FlockingAI9090init9039090pOOO;
 PROCEDURE FlockingAI9090new9039090pOOO*(l90hashtable: Object; l90ownerLayerInterface: Object; l90gameInput: Object): Object;
@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FlockingAI9090new9039090pOOO;
+(*jparams FlockingAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: FlockingAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90maxDistance: INTEGER;
@@ -110,6 +111,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processAI9019090pO90rV;
+(*jparams FlockingAI__m_getXYDistance_1__pO_rI AllBinaryLayer*)
 PROCEDURE (VAR this: FlockingAIDesc) m90getXYDistance9019090pO90rI*(l90allBinaryLayer: Object): INTEGER;
   VAR
     l90ownerLayerInterface: Object;

@@ -44,6 +44,7 @@ END RectangleFilledAnimation9090new9039090pIIO;
 PROCEDURE (VAR this: RectangleFilledAnimationDesc) m90nextFrame9009090p90rV*();
 BEGIN
 END m90nextFrame9009090p90rV;
+(*jparams RectangleFilledAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: RectangleFilledAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setBasicColorP39039090hOOI9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, RectangleFilledAnimation9090u90getBasicColorP9009090h(this.jself), RectangleFilledAnimation9090u90getColor9009090h(this.jself));
@@ -64,6 +65,7 @@ BEGIN
         RETURN RectangleFilledAnimation9090super90getBasicColorP9009090h(this.jself);
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams RectangleFilledAnimation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: RectangleFilledAnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         RectangleFilledAnimation9090super90setBasicColorP9019090hO(this.jself, l90basicColor);

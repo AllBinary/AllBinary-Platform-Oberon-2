@@ -75,6 +75,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SelectedRTSLayersPlayerGameInput9090new9059090pOOOIO;
+(*jparams SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -91,6 +92,7 @@ BEGIN
         jm90setBasicColorP9019090hO9090cGameNotificationEvent(this.f90downgradeGameNotificationEvent, jm90getForegroundBasicColor9009090h9090cBasicGeographicMap(l90geographicMapInterface));
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO_rZ RTSLayer*)
 PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90isSelected9019090pO90rZ*(l90rtsLayer: Object): BOOLEAN;
 BEGIN
         IF jm90contains9019090hO9090cBasicArrayList(this.f90selectedRTSLayersList, l90rtsLayer) THEN
@@ -213,11 +215,12 @@ END m90initInputProcessors9009090p90rV;
 PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90processInputKey9019090pI90rV*(l90key: INTEGER);
 BEGIN
         IF (this.f90selectedRTSLayersList # NIL) THEN
-            jm90processEvent9029090hOO(this.f90inputProcessorArray.a[l90key], AllBinaryGameLayerManager9090s90getNullInstance9009090h(), GameKeyEvent9090sget90NONE());
+            jm90processEvent9029090hOO9090cGameInputProcessor(this.f90inputProcessorArray.a[l90key], AllBinaryGameLayerManager9090s90getNullInstance9009090h(), GameKeyEvent9090sget90NONE());
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processInputKey9019090pI90rV;
+(*jparams SelectedRTSLayersPlayerGameInput__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
   VAR
     l90size: INTEGER;
@@ -225,11 +228,11 @@ PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90processInput901909
     l90gameKeyEvent: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N9939961: Object;
-    jexc90N9939961: Object;
-    jtbrk90N9939961: BOOLEAN;
-    jtcont90N9939961: BOOLEAN;
-  PROCEDURE jtry90N9939961();
+    jres90N994115: Object;
+    jexc90N994115: Object;
+    jtbrk90N994115: BOOLEAN;
+    jtcont90N994115: BOOLEAN;
+  PROCEDURE jtry90N994115();
   BEGIN
             l90size := jm90size9009090h9090cBasicArrayList(this.f90list);
             IF jr90exc # NIL THEN RETURN END;
@@ -253,19 +256,19 @@ PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90processInput901909
                 SelectedRTSLayersPlayerGameInput9090u90update9009090h(this.jself);
                 IF jr90exc # NIL THEN RETURN END;
             END;
-  END jtry90N9939961;
+  END jtry90N994115;
 BEGIN
-        jtbrk90N9939961 := FALSE; jtcont90N9939961 := FALSE; jres90N9939961 := NIL;
-        jtry90N9939961(); jres90N9939961 := jr90takeExc();
-        IF jres90N9939961 # NIL THEN
-            jexc90N9939961 := jr90excObj(jres90N9939961);
+        jtbrk90N994115 := FALSE; jtcont90N994115 := FALSE; jres90N994115 := NIL;
+        jtry90N994115(); jres90N994115 := jr90takeExc();
+        IF jres90N994115 # NIL THEN
+            jexc90N994115 := jr90excObj(jres90N994115);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9939961) THEN
-                l90e := jexc90N9939961;
+            IF jisa90Exception(jexc90N994115) THEN
+                l90e := jexc90N994115;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90PROCESS90INPUT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9939961);
+                jr90throw(jres90N994115);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -276,6 +279,7 @@ BEGIN
         RETURN this.f90selectedRTSLayersList;
     RETURN NIL;
 END m90getSelectedBasicArrayList9009090p90rO;
+(*jparams SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90addSelectedRTSLayer9019090pO90rV*(l90selectedLayer: Object);
 BEGIN
         this.f90paintSelectedRTSLayersList := jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h());
@@ -295,7 +299,8 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90paintSelectedRTSLayersList := this.f90selectedRTSLayersList;
 END m90addSelectedRTSLayer9019090pO90rV;
-PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90setSelectedRTSLayer9019090pO90rV*(l90selectedLayer: Object);
+(*jparams SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO_rV CollidableDestroyableDamageableLayer*)
+PROCEDURE (VAR this: SelectedRTSLayersPlayerGameInputDesc) m90setSelectedRTSLayer9019090pO90rV*(l90selectedLayer90j1: Object);
   VAR
     l90stringBuffer: Object;
     l90tempList: Object;
@@ -304,8 +309,8 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str("Selected Layer: "));
         IF jr90exc # NIL THEN RETURN END;
-        IF (l90selectedLayer # NIL) THEN
-            jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90getName9009090h9090cCollidableDestroyableDamageableLayer(l90selectedLayer));
+        IF (l90selectedLayer90j1 # NIL) THEN
+            jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90getName9009090h9090cCollidableDestroyableDamageableLayer(l90selectedLayer90j1));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
@@ -313,7 +318,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90paintSelectedRTSLayersList := jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
-        jm90visit9019090hO9090cVisitor(this.f90selectRTSLayerVisitorInterface, l90selectedLayer);
+        jm90visit9019090hO9090cVisitor(this.f90selectRTSLayerVisitorInterface, l90selectedLayer90j1);
         IF jr90exc # NIL THEN RETURN END;
         SelectedRTSLayersPlayerGameInput9090u90deselectAll9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
@@ -328,8 +333,8 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        IF (l90selectedLayer # CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h()) THEN
-            jm90add9019090hO9090cBasicArrayList(this.f90selectedRTSLayersList, l90selectedLayer);
+        IF (l90selectedLayer90j1 # CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h()) THEN
+            jm90add9019090hO9090cBasicArrayList(this.f90selectedRTSLayersList, l90selectedLayer90j1);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

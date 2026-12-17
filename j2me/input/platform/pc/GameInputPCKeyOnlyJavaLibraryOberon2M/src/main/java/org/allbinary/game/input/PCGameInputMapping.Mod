@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PCGameInputMapping9090new9009090p;
+(*jparams PCGameInputMapping__m_init_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: PCGameInputMappingDesc) m90init9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings));
@@ -51,6 +52,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams PCGameInputMapping__m_isDelete_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCGameInputMappingDesc) m90isDelete9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90DEL9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h())) THEN
@@ -61,6 +63,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isDelete9019090pO90rZ;
+(*jparams PCGameInputMapping__m_isSystemInput_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCGameInputMappingDesc) m90isSystemInput9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;

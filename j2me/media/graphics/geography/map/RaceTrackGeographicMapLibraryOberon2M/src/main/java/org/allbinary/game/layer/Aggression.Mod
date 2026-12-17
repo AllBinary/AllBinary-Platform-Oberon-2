@@ -55,6 +55,7 @@ BEGIN
         RETURN this.f90ram;
     RETURN NIL;
 END m90getRam9009090p90rO;
+(*jparams Aggression__m_setRam_1__pO_rV Integer*)
 PROCEDURE (VAR this: AggressionDesc) m90setRam9019090pO90rV*(l90ram: Object);
 BEGIN
         this.f90ram := l90ram;
@@ -64,6 +65,7 @@ BEGIN
         RETURN this.f90projectile;
     RETURN NIL;
 END m90getProjectile9009090p90rO;
+(*jparams Aggression__m_setProjectile_1__pO_rV Integer*)
 PROCEDURE (VAR this: AggressionDesc) m90setProjectile9019090pO90rV*(l90projectile: Object);
 BEGIN
         this.f90projectile := l90projectile;
@@ -73,6 +75,7 @@ BEGIN
         RETURN this.f90drops;
     RETURN NIL;
 END m90getDrops9009090p90rO;
+(*jparams Aggression__m_setDrops_1__pO_rV Integer*)
 PROCEDURE (VAR this: AggressionDesc) m90setDrops9019090pO90rV*(l90drops: Object);
 BEGIN
         this.f90drops := l90drops;

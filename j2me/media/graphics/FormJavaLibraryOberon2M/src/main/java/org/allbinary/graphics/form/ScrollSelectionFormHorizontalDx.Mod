@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScrollSelectionFormHorizontalDx9090new9019090pO;
+(*jparams ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormHorizontalDxDesc) m90getDx9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN jm90getSelectedIndexForPointHorizontalDx9049090hIOII9090cScrollSelectionForm(this.f90scrollSelectionForm, l90index, l90item, l90dx, l90dy);

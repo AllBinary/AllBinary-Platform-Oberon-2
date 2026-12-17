@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableDestroyableDamageableBehavior9090new9019090pZ;
+(*jparams CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO_rZ CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m90isCollision9029090pOO90rZ*(l90ownerLayer: Object; l90collisionLayer: Object): BOOLEAN;
 BEGIN
         IF (jr90elemObjArray(jm90getGroupInterface9009090h9090cCollidableCompositeLayer(l90ownerLayer), 0) # jr90elemObjArray(jm90getGroupInterface9009090h9090cCollidableCompositeLayer(l90collisionLayer), 0)) THEN
@@ -47,6 +48,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollision9029090pOO90rZ;
+(*jparams CollidableDestroyableDamageableBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90ownerCollidableDestroyableDamageableLayer: Object;
@@ -59,14 +61,16 @@ BEGIN
         jm90damage9029090hII9090cCollidableDestroyableDamageableLayer(l90ownerCollidableDestroyableDamageableLayer, jm90getDamage9019090hI9090cCollidableDestroyableDamageableLayer(l90collidableDestroyableDamageableLayer, 0), 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90collide9029090pOO90rV;
-PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m90isCollisionInterface9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object): BOOLEAN;
+(*jparams CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO_rZ CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
+PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m90isCollisionInterface9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface90j1: Object): BOOLEAN;
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jr90str("No Longer Used"), this.jself);
         IF jr90exc # NIL THEN RETURN FALSE END;
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollisionInterface9029090pOO90rZ;
-PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
+(*jparams CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO_rV CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
+PROCEDURE (VAR this: CollidableDestroyableDamageableBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface90j1: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jr90str("No Longer Used"), this.jself);
         IF jr90exc # NIL THEN RETURN END;

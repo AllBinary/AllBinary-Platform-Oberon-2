@@ -46,6 +46,7 @@ BEGIN
         RETURN this.f90point;
     RETURN NIL;
 END m90getPoint9009090p90rO;
+(*jparams Rectangle__m_setPoint_1__pO_rV GPoint*)
 PROCEDURE (VAR this: RectangleDesc) m90setPoint9019090pO90rV*(l90point: Object);
 BEGIN
         this.f90point := l90point;

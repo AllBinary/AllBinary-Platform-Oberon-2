@@ -68,6 +68,7 @@ BEGIN
         RETURN l90group;
     RETURN NIL;
 END m90getNextGroup9009090p90rO;
+(*jparams GroupFactory__m_getNextGroupByName_1__pT_rO String*)
 PROCEDURE (VAR this: GroupFactoryDesc) m90getNextGroupByName9019090pT90rO*(l90name: Object): Object;
   VAR
     l90group: Object;

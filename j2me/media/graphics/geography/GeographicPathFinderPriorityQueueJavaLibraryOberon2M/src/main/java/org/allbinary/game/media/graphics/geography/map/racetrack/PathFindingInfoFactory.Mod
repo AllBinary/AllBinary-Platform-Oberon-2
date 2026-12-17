@@ -64,6 +64,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathFindingInfoFactory9090new9009090p;
+(*jparams PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOAI2_rO BasicGeographicMap,_*)
 PROCEDURE (VAR this: PathFindingInfoFactoryDesc) m90getInstancePathFindingInfo9029090pOAI290rO*(l90geographicMapInterface: Object; l90mapArray: JObjArray): Object;
   VAR
     l90pathFindingInfo: Object;
@@ -81,6 +82,7 @@ BEGIN
         RETURN l90pathFindingInfo;
     RETURN NIL;
 END m90getInstancePathFindingInfo9029090pOAI290rO;
+(*jparams PathFindingInfoFactory__m_init_3__pOOAI2_rV BasicGeographicMap,PathFindingInfo,_*)
 PROCEDURE (VAR this: PathFindingInfoFactoryDesc) m90init9039090pOOAI290rV*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90mapArray: JObjArray);
 BEGIN
         PathFindingInfoFactory9090super90init9039090hOOAI2(this.jself, l90geographicMapInterface, l90pathFindingInfo, l90mapArray);
@@ -88,9 +90,11 @@ BEGIN
         PathFindingInfoFactory9090u90buildPathFindingNodes9039090hOOAI2(this.jself, l90geographicMapInterface, l90pathFindingInfo, l90mapArray);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9039090pOOAI290rV;
+(*jparams PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAI2O_rV BasicGeographicMap,PathFindingInfo,_,GeographicMapCellPosition*)
 PROCEDURE (VAR this: PathFindingInfoFactoryDesc) m90buildPathFindingNodesForCellPosition9049090pOOAI2O90rV*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90mapArray: JObjArray; l90cellPosition: Object);
 BEGIN
 END m90buildPathFindingNodesForCellPosition9049090pOOAI2O90rV;
+(*jparams PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOAI2_rV BasicGeographicMap,PathFindingInfo,_*)
 PROCEDURE (VAR this: PathFindingInfoFactoryDesc) m90buildPathFindingNodes9039090pOOAI290rV*(l90geographicMapInterface: Object; l90pathFindingInfo: Object; l90mapArray: JObjArray);
   VAR
     l90geographicMapCellPositionFactory: Object;

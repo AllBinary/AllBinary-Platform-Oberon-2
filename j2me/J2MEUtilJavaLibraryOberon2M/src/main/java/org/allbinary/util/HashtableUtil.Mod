@@ -50,6 +50,7 @@ BEGIN
         RETURN HashtableUtil9090sget90instance();
     RETURN NIL;
 END HashtableUtil9090s90getInstance9009090p;
+(*jparams HashtableUtil__m_putAll_2__pOO_rV ABHashtable,ABHashtable*)
 PROCEDURE (VAR this: HashtableUtilDesc) m90putAll9029090pOO90rV*(l90fromHashtable: Object; l90hashtable: Object);
   VAR
     l90enumeration: Object;
@@ -75,6 +76,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90putAll9029090pOO90rV;
+(*jparams HashtableUtil__m_getKeysAsArray_1__pO_rAO ABHashtable*)
 PROCEDURE (VAR this: HashtableUtilDesc) m90getKeysAsArray9019090pO90rAO*(l90hashtable: Object): JObjArray;
   VAR
     l90objectArray: JObjArray;
@@ -95,6 +97,7 @@ BEGIN
         RETURN l90objectArray;
     RETURN NIL;
 END m90getKeysAsArray9019090pO90rAO;
+(*jparams HashtableUtil__m_getKeysAsList_1__pO_rO ABHashtable*)
 PROCEDURE (VAR this: HashtableUtilDesc) m90getKeysAsList9019090pO90rO*(l90hashtable: Object): Object;
   VAR
     l90list: Object;

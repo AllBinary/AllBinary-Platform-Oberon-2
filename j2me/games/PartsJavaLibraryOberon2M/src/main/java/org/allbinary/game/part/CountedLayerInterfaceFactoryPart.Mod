@@ -61,6 +61,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CountedLayerInterfaceFactoryPart9090new9029090pIO;
+(*jparams CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -72,12 +73,14 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams CountedLayerInterfaceFactoryPart__m_init_2__pIO_rV _,CountedPickedUpLayerInterfaceFactory*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90init9029090pIO90rV*(l90total: INTEGER; l90countedPickedUpLayerInterfaceFactory: Object);
 BEGIN
         CountedLayerInterfaceFactoryPart9090u90setCountedPickedUpLayerInterfaceFactory9019090hO(this.jself, l90countedPickedUpLayerInterfaceFactory);
         IF jr90exc # NIL THEN RETURN END;
         this.f90total := l90total;
 END m90init9029090pIO90rV;
+(*jparams CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII_rO ABHashtable,_,_,_*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90getInstance9049090pOIII90rO*(l90hashtable: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER): Object;
 BEGIN
         IF (this.f90total > 0) THEN
@@ -103,11 +106,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90setTotal9019090pI90rV;
+(*jparams CountedLayerInterfaceFactoryPart__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;
@@ -116,6 +121,7 @@ BEGIN
         RETURN this.f90animationInterface;
     RETURN NIL;
 END m90getAnimationInterface9009090p90rO;
+(*jparams CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO_rV Animation*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90setAnimationInterface9019090pO90rV*(l90animationInterface: Object);
 BEGIN
         this.f90animationInterface := l90animationInterface;
@@ -139,6 +145,7 @@ BEGIN
         RETURN this.f90countedPickedUpLayerInterfaceFactory;
     RETURN NIL;
 END m90getCountedPickedUpLayerInterfaceFactory9009090p90rO;
+(*jparams CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO_rV CountedPickedUpLayerInterfaceFactory*)
 PROCEDURE (VAR this: CountedLayerInterfaceFactoryPartDesc) m90setCountedPickedUpLayerInterfaceFactory9019090pO90rV*(l90countedPickedUpLayerInterfaceFactory: Object);
 BEGIN
         this.f90countedPickedUpLayerInterfaceFactory := l90countedPickedUpLayerInterfaceFactory;

@@ -41,6 +41,7 @@ END InputProcessor9090new9009090p;
 PROCEDURE (VAR this: InputProcessorDesc) m90keyPressedByDevice9029090pII90rV*(l90keyCode: INTEGER; l90deviceId: INTEGER);
 BEGIN
 END m90keyPressedByDevice9029090pII90rV;
+(*jparams InputProcessor__m_keyReleasedByDevice_3__pOII_rV Canvas,_,_*)
 PROCEDURE (VAR this: InputProcessorDesc) m90keyReleasedByDevice9039090pOII90rV*(l90canvas: Object; l90keyCode: INTEGER; l90deviceId: INTEGER);
 BEGIN
 END m90keyReleasedByDevice9039090pOII90rV;

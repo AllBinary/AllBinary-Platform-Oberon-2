@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PoolInterfaceFactory9090new9009090p;
+(*jparams PoolInterfaceFactory__s_getInstance_3__pOOO CacheableInterfaceFactoryInterface,PoolType,CachePolicy*)
 PROCEDURE PoolInterfaceFactory9090s90getInstance9039090pOOO*(l90cacheableInterfaceFactoryInterface: Object; l90poolType: Object; l90cachePolicy: Object): Object;
 BEGIN
     PoolInterfaceFactory9090clinit();

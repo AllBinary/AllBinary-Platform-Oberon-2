@@ -31,6 +31,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     this.f90totalDigits := 1;
 END TimeHudWidget9090initFields;
+(*jparams TimeHudWidget__s_getInstance_4__pIIOO _,_,BasicColor,HudTimer*)
 PROCEDURE TimeHudWidget9090s90getInstance9049090pIIOO*(l90location: INTEGER; l90direction: INTEGER; l90basicColor: Object; l90timer: Object): Object;
 BEGIN
     TimeHudWidget9090clinit();
@@ -59,6 +60,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TimeHudWidget9090new9059090pIIIOO;
+(*jparams TimeHudWidget__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TimeHudWidgetDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -91,6 +93,7 @@ BEGIN
         RETURN this.f90timer;
     RETURN NIL;
 END m90getTimer9009090p90rO;
+(*jparams TimeHudWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TimeHudWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         TimeHudWidget9090super90paintDX9089090hOACIIACIII(this.jself, l90graphics, this.f90TIME90CHAR90ARRAY, 0, jr90alen(this.f90TIME90CHAR90ARRAY), this.f90string, 0, this.f90totalDigits, this.f90offset);

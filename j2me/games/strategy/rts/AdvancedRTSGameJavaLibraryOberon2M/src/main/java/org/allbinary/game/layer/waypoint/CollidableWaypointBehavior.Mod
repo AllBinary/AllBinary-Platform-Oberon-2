@@ -35,19 +35,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableWaypointBehavior9090new9019090pZ;
+(*jparams CollidableWaypointBehavior__m_isCollision_2__pOO_rZ CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableWaypointBehaviorDesc) m90isCollision9029090pOO90rZ*(l90ownerLayer: Object; l90collisionLayer: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollision9029090pOO90rZ;
+(*jparams CollidableWaypointBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableWaypointBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90collisionLayer: Object);
 BEGIN
 END m90collide9029090pOO90rV;
+(*jparams CollidableWaypointBehavior__m_isCollisionInterface_2__pOO_rZ CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: CollidableWaypointBehaviorDesc) m90isCollisionInterface9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterface: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollisionInterface9029090pOO90rZ;
+(*jparams CollidableWaypointBehavior__m_collideInterface_2__pOO_rV CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: CollidableWaypointBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterface: Object);
 BEGIN
 END m90collideInterface9029090pOO90rV;

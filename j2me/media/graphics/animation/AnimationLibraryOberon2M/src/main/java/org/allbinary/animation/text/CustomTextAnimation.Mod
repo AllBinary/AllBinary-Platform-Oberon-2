@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomTextAnimation9090new9039090pTIO;
+(*jparams CustomTextAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: CustomTextAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90existingFont: Object;
@@ -72,14 +73,16 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
         this.f90hasChanged := TRUE;
-        this.f90font := Font9090s90getFont9039090hIII(Font9090sget90FACE90SYSTEM(), Font9090sget90STYLE90PLAIN(), jr90d2i(((jr90d2f(this.f90fontSize) * l90scaleX))));
+        this.f90font := Font9090s90getFont9039090hIII(Font9090sget90FACE90SYSTEM(), Font9090sget90STYLE90PLAIN(), jr90d2i(((jr90d2f(jr90d(jr90d2f(this.f90fontSize))) * l90scaleX))));
         IF jr90exc # NIL THEN RETURN END;
 END m90setScale9029090pFF90rV;
+(*jparams CustomTextAnimation__m_setTextWithOnMeasure_2__pTO_rV String,TextChangeListener*)
 PROCEDURE (VAR this: CustomTextAnimationDesc) m90setTextWithOnMeasure9029090pTO90rV*(l90text: Object; l90textChangeListener: Object);
 BEGIN
         CustomTextAnimation9090super90setTextWithOnMeasure9029090hTO(this.jself, l90text, l90textChangeListener);
         IF jr90exc # NIL THEN RETURN END;
 END m90setTextWithOnMeasure9029090pTO90rV;
+(*jparams CustomTextAnimation__m_setText_1__pT_rV String*)
 PROCEDURE (VAR this: CustomTextAnimationDesc) m90setText9019090pT90rV*(l90text: Object);
 BEGIN
         IF (this.f90lastText # l90text) THEN
@@ -98,7 +101,7 @@ END m90getText9009090p90rT;
 PROCEDURE (VAR this: CustomTextAnimationDesc) m90getWidth9009090p90rI*(): INTEGER;
 BEGIN
         IF this.f90hasChanged THEN
-            this.f90textWidth := jm90stringWidth9019090hU9090cFont(this.f90font, this.f90textArrayP.a[0]);
+            this.f90textWidth := jm90stringWidth9019090hT9090cFont(this.f90font, this.f90textArrayP.a[0]);
             IF jr90exc # NIL THEN RETURN 0 END;
             this.f90hasChanged := FALSE;
         END;

@@ -41,10 +41,12 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESGraphics9090new9009090p;
-PROCEDURE (VAR this: OpenGLESGraphicsDesc) m90updateGL9019090pO90rV*(l90gl: Object);
+(*jparams OpenGLESGraphics__m_updateGL_1__pO_rV GL*)
+PROCEDURE (VAR this: OpenGLESGraphicsDesc) m90updateGL9019090pO90rV*(l90gl90j1: Object);
 BEGIN
 END m90updateGL9019090pO90rV;
-PROCEDURE (VAR this: OpenGLESGraphicsDesc) m90set9019090pO90rV*(l90gl: Object);
+(*jparams OpenGLESGraphics__m_set_1__pO_rV GL*)
+PROCEDURE (VAR this: OpenGLESGraphicsDesc) m90set9019090pO90rV*(l90gl90j1: Object);
 BEGIN
 END m90set9019090pO90rV;
 PROCEDURE (VAR this: OpenGLESGraphicsDesc) m90init9009090p90rV*();
@@ -64,6 +66,7 @@ BEGIN
         RETURN this.f90gl;
     RETURN NIL;
 END m90getGlP9009090p90rO;
+(*jparams OpenGLESGraphics__m_setFontDebug_2__pOO_rV Font,FontDebugBase*)
 PROCEDURE (VAR this: OpenGLESGraphicsDesc) m90setFontDebug9029090pOO90rV*(l90font: Object; l90fontDebug: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

@@ -50,6 +50,7 @@ BEGIN
         RETURN ThreedObjResources9090sget90instance();
     RETURN NIL;
 END ThreedObjResources9090s90getInstance9009090p;
+(*jparams ThreedObjResources__m_get_1__pT_rT String*)
 PROCEDURE (VAR this: ThreedObjResourcesDesc) m90get9019090pT90rT*(l90resourceName: Object): Object;
   VAR
     l90resourceName2: Object;

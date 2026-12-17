@@ -60,6 +60,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setState9019090pI90rV;
+(*jparams BasicGameDemoPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BasicGameDemoPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintable(BasicGameDemoPaintable9090u90getCurrentStatePaintable9009090h(this.jself), l90graphics);
@@ -70,6 +71,7 @@ BEGIN
         RETURN this.f90helpPaintableInterface;
     RETURN NIL;
 END m90getHelpPaintableInterface9009090p90rO;
+(*jparams BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: BasicGameDemoPaintableDesc) m90setCurrentStatePaintable9019090pO90rV*(l90currentStatePaintable: Object);
 BEGIN
         this.f90currentStatePaintable := l90currentStatePaintable;

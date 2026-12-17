@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullXmlRpcHandler9090new9009090p;
+(*jparams NullXmlRpcHandler__m_execute_2__pTO_rO String,BasicArrayList*)
 PROCEDURE (VAR this: NullXmlRpcHandlerDesc) m90execute9029090pTO90rO*(l90method: Object; l90params: Object): Object;
 BEGIN
         RETURN jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h());

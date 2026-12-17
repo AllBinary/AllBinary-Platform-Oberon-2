@@ -74,6 +74,7 @@ BEGIN
         RETURN CurrentlyPressedTouchButtonSingletonDebug9090sget90instanceC();
     RETURN NIL;
 END CurrentlyPressedTouchButtonSingletonDebug9090s90getInstance9009090p;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pTO_rV String,TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90appendTouchButtonInput9029090pTO90rV*(l90append: Object; l90touchButtonInput: Object);
   VAR
     l90stringBuffer: Object;
@@ -91,6 +92,7 @@ BEGIN
         this.f90string := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), this.f90listString), this.f90appendText));
         IF jr90exc # NIL THEN RETURN END;
 END m90appendTouchButtonInput9029090pTO90rV;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_append_1__pT_rV String*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90append9019090pT90rV*(l90append: Object);
 BEGIN
         this.f90appendText := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), this.f90appendText), l90append));
@@ -110,26 +112,31 @@ BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090u90append9019090hT(this.jself, this.f90RELEASED90AND90NOT90FIRED);
         IF jr90exc # NIL THEN RETURN END;
 END m90releaseAndNotFired9009090p90rV;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90releaseAndFired9019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090u90appendTouchButtonInput9029090hTO(this.jself, this.f90RELEASED90AND90FIRED, l90touchButtonInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90releaseAndFired9019090pO90rV;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90releaseAndFired29019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090u90appendTouchButtonInput9029090hTO(this.jself, this.f90RELEASED90AND90FIRED902, l90touchButtonInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90releaseAndFired29019090pO90rV;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90releaseAndFiredAssociated9019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090u90appendTouchButtonInput9029090hTO(this.jself, this.f90ASSOCIATED90RELEASED90AND90FIRED, l90touchButtonInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90releaseAndFiredAssociated9019090pO90rV;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90pressedAndFired9019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090u90appendTouchButtonInput9029090hTO(this.jself, this.f90PRESSED90AND90FIRED, l90touchButtonInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90pressedAndFired9019090pO90rV;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90pressedAndNotFired9019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090u90appendTouchButtonInput9029090hTO(this.jself, this.f90PRESSED90AND90NOT90FIRED, l90touchButtonInput);
@@ -148,6 +155,7 @@ BEGIN
         RETURN l90touchButtonInput;
     RETURN NIL;
 END m90removeAt9019090pI90rO;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO_rZ TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90remove9019090pO90rZ*(l90touchButtonInput: Object): BOOLEAN;
   VAR
     l90isRemoved: BOOLEAN;
@@ -161,6 +169,7 @@ BEGIN
         RETURN l90isRemoved;
     RETURN FALSE;
 END m90remove9019090pO90rZ;
+(*jparams CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDebugDesc) m90add9019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         CurrentlyPressedTouchButtonSingletonDebug9090super90add9019090hO(this.jself, l90touchButtonInput);

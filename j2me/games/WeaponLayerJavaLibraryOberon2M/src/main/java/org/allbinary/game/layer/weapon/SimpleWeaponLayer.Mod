@@ -22,7 +22,7 @@ PROCEDURE SimpleWeaponLayer9090s90createDestroyed9009090p*(): Object;
 BEGIN
     SimpleWeaponLayer9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getInstanceAnimation9019090hU9090cProceduralAnimationInterfaceFactoryInterface(jm90getProcedural9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90THIRD90EXPLOSION90RESOURCE9090cExplosionResources(ExplosionResources9090s90getInstance9009090h())), jm90getInstance9019090hI9090cNullIndexedAnimationFactory(NullIndexedAnimationFactory9090s90getFactoryInstance9009090h(), 0));
+        RETURN jm90getInstanceAnimation9019090hO9090cProceduralAnimationInterfaceFactoryInterface(jm90getProcedural9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90THIRD90EXPLOSION90RESOURCE9090cExplosionResources(ExplosionResources9090s90getInstance9009090h())), jm90getInstance9019090hI9090cNullIndexedAnimationFactory(NullIndexedAnimationFactory9090s90getFactoryInstance9009090h(), 0));
     RETURN NIL;
 END SimpleWeaponLayer9090s90createDestroyed9009090p;
 PROCEDURE SimpleWeaponLayer9090init9089090pTOIOOOOO*(this: SimpleWeaponLayer; l90name: Object; l90remoteInfo: Object; l90multiPlayerType: INTEGER; l90movement: Object; l90animationInterface: Object; l90destroyedAnimationInterface: Object; l90rectangle: Object; l90viewPosition: Object);

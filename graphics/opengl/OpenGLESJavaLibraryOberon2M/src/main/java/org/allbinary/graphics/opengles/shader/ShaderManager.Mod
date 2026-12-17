@@ -60,11 +60,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ShaderManager9090new9029090pII;
+(*jparams ShaderManager__m_load_4__pOTATI_rI GL10,String,_,_*)
 PROCEDURE (VAR this: ShaderManagerDesc) m90load9049090pOTATI90rI*(l90gl: Object; l90resource: Object; l90shaderAsStringArray: JObjArray; l90shaderType: INTEGER): INTEGER;
 BEGIN
         RETURN (-1);
     RETURN 0;
 END m90load9049090pOTATI90rI;
+(*jparams ShaderManager__m_loadShader_4__pOTOI_rI GL10,String,BasicArrayList,_*)
 PROCEDURE (VAR this: ShaderManagerDesc) m90loadShader9049090pOTOI90rI*(l90gl: Object; l90resource: Object; l90stringList: Object; l90shaderType: INTEGER): INTEGER;
 BEGIN
         RETURN (-1);

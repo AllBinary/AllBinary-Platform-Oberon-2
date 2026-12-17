@@ -81,6 +81,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StartIntermissionPaintable9090new9049090pOATOO;
+(*jparams StartIntermissionPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: StartIntermissionPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -92,6 +93,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams StartIntermissionPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: StartIntermissionPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90existingFont: Object;
@@ -146,6 +148,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams StartIntermissionPaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: StartIntermissionPaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;

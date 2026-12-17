@@ -47,6 +47,7 @@ BEGIN
         RETURN AllBinaryCollisionManager9090sget90allBinaryCollisionManager();
     RETURN NIL;
 END AllBinaryCollisionManager9090s90getInstance9009090p;
+(*jparams AllBinaryCollisionManager__m_process_3__pOOI_rV LayerManager,CollidableInterfaceCompositeInterface,_*)
 PROCEDURE (VAR this: AllBinaryCollisionManagerDesc) m90process9039090pOOI90rV*(l90layerManager: Object; l90collidableInterfaceCompositeInterface: Object; l90startIndex: INTEGER);
   VAR
     l90size: INTEGER;
@@ -67,6 +68,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90process9039090pOOI90rV;
+(*jparams AllBinaryCollisionManager__m_collide_3__pOOO_rV LayerManager,CollidableInterfaceCompositeInterface,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: AllBinaryCollisionManagerDesc) m90collide9039090pOOO90rV*(l90layerManager: Object; l90collidableInterfaceCompositeInterface: Object; l90collidableInterfaceCompositeInterface2: Object);
   VAR
     l90collidableBase2: Object;

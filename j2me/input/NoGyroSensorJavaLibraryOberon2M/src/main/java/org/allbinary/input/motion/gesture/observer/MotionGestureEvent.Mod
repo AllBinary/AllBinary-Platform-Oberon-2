@@ -66,6 +66,7 @@ BEGIN
         RETURN this.f90motionGesture;
     RETURN NIL;
 END m90getMotionGesture9009090p90rO;
+(*jparams MotionGestureEvent__m_setMotionGesture_1__pO_rV MotionGestureInput*)
 PROCEDURE (VAR this: MotionGestureEventDesc) m90setMotionGesture9019090pO90rV*(l90motionGesture: Object);
 BEGIN
         this.f90motionGesture := l90motionGesture;
@@ -75,6 +76,7 @@ BEGIN
         RETURN this.f90previousPoint;
     RETURN NIL;
 END m90getPreviousPoint9009090p90rO;
+(*jparams MotionGestureEvent__m_setPreviousPoint_1__pO_rV GPoint*)
 PROCEDURE (VAR this: MotionGestureEventDesc) m90setPreviousPoint9019090pO90rV*(l90previousPoint: Object);
 BEGIN
         this.f90previousPoint := l90previousPoint;
@@ -84,6 +86,7 @@ BEGIN
         RETURN this.f90currentPoint;
     RETURN NIL;
 END m90getCurrentPoint9009090p90rO;
+(*jparams MotionGestureEvent__m_setCurrentPoint_1__pO_rV GPoint*)
 PROCEDURE (VAR this: MotionGestureEventDesc) m90setCurrentPoint9019090pO90rV*(l90currentPoint: Object);
 BEGIN
         this.f90currentPoint := l90currentPoint;

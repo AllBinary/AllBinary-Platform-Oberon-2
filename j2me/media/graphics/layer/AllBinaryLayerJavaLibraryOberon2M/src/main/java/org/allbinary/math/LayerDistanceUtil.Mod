@@ -50,6 +50,7 @@ BEGIN
         RETURN LayerDistanceUtil9090sget90instance();
     RETURN NIL;
 END LayerDistanceUtil9090s90getInstance9009090p;
+(*jparams LayerDistanceUtil__m_getDistance_2__pOO_rI AllBinaryLayer,AllBinaryLayer*)
 PROCEDURE (VAR this: LayerDistanceUtilDesc) m90getDistance9029090pOO90rI*(l90layerInterface: Object; l90layerInterface2: Object): INTEGER;
   VAR
     l90dx: INTEGER;
@@ -62,6 +63,7 @@ BEGIN
         RETURN jm90sqrt9019090hI9090cMathUtil(this.f90mathUtil, (((l90dx * l90dx)) + ((l90dy * l90dy))));
     RETURN 0;
 END m90getDistance9029090pOO90rI;
+(*jparams LayerDistanceUtil__m_getDistance3D_2__pOO_rI AllBinaryLayer,AllBinaryLayer*)
 PROCEDURE (VAR this: LayerDistanceUtilDesc) m90getDistance3D9029090pOO90rI*(l90layerInterface: Object; l90layerInterface2: Object): INTEGER;
   VAR
     l90dx: INTEGER;
@@ -77,6 +79,7 @@ BEGIN
         RETURN jm90sqrt9019090hI9090cMathUtil(this.f90mathUtil, ((((l90dx * l90dx)) + ((l90dy * l90dy))) + ((l90dz * l90dz))));
     RETURN 0;
 END m90getDistance3D9029090pOO90rI;
+(*jparams LayerDistanceUtil__m_getDistanceAt_2__pOO_rI AllBinaryLayer,GPoint*)
 PROCEDURE (VAR this: LayerDistanceUtilDesc) m90getDistanceAt9029090pOO90rI*(l90layerInterface: Object; l90point: Object): INTEGER;
   VAR
     l90dx: INTEGER;

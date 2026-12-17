@@ -53,6 +53,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90gravity9009090p90rV;
+(*jparams TopViewGameLayerBehavior__m_land_1__pO_rV VelocityProperties*)
 PROCEDURE (VAR this: TopViewGameLayerBehaviorDesc) m90land9019090pO90rV*(l90velocityProperties: Object);
 BEGIN
         jm90setint9019090hI9090cBasicDecimal(jm90getVelocityYBasicDecimalP9009090h9090cVelocityProperties(l90velocityProperties), 0);
@@ -67,6 +68,7 @@ BEGIN
         this.f90isJumpAction := TRUE;
         this.f90isJumpOver := FALSE;
 END m90landReset9009090p90rV;
+(*jparams TopViewGameLayerBehavior__m_up_4__pOOOI_rV VelocityProperties,BasicAccelerationProperties,InitialJumpBehavior,_*)
 PROCEDURE (VAR this: TopViewGameLayerBehaviorDesc) m90up9049090pOOOI90rV*(l90velocityProperties: Object; l90acceleration: Object; l90jumpBehavior: Object; l90accelerationMultiplier: INTEGER);
   VAR
     l90acceleration2: INTEGER;
@@ -92,6 +94,7 @@ BEGIN
             this.f90isJumpAction := FALSE;
         END;
 END m90up9049090pOOOI90rV;
+(*jparams TopViewGameLayerBehavior__m_inputFrames_1__pO_rV VelocityProperties*)
 PROCEDURE (VAR this: TopViewGameLayerBehaviorDesc) m90inputFrames9019090pO90rV*(l90velocityProperties: Object);
 BEGIN
         IF ((this.f90gravityActionIndex > 0) & (jm90getUnscaled9009090h9090cBasicDecimal(jm90getVelocityYBasicDecimalP9009090h9090cVelocityProperties(l90velocityProperties)) > 0)) THEN

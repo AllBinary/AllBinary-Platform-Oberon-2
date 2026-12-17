@@ -48,33 +48,33 @@ PROCEDURE ApplicationConfiguration9090init9009090p*(this: ApplicationConfigurati
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N6899996: Object;
-    jexc90N6899996: Object;
-    jtbrk90N6899996: BOOLEAN;
-    jtcont90N6899996: BOOLEAN;
-  PROCEDURE jtry90N6899996();
+    jres90N699116: Object;
+    jexc90N699116: Object;
+    jtbrk90N699116: BOOLEAN;
+    jtcont90N699116: BOOLEAN;
+  PROCEDURE jtry90N699116();
   BEGIN
             ApplicationConfiguration9090u90read9009090h(this);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N6899996;
+  END jtry90N699116;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     ApplicationConfiguration9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N6899996 := FALSE; jtcont90N6899996 := FALSE; jres90N6899996 := NIL;
-        jtry90N6899996(); jres90N6899996 := jr90takeExc();
-        IF jres90N6899996 # NIL THEN
-            jexc90N6899996 := jr90excObj(jres90N6899996);
+        jtbrk90N699116 := FALSE; jtcont90N699116 := FALSE; jres90N699116 := NIL;
+        jtry90N699116(); jres90N699116 := jr90takeExc();
+        IF jres90N699116 # NIL THEN
+            jexc90N699116 := jr90excObj(jres90N699116);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N6899996) THEN
-                l90e := jexc90N6899996;
+            IF jisa90Exception(jexc90N699116) THEN
+                l90e := jexc90N699116;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N6899996);
+                jr90throw(jres90N699116);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -104,6 +104,7 @@ END m90read9009090p90rV;
 PROCEDURE (VAR this: ApplicationConfigurationDesc) m90write9009090p90rV*();
 BEGIN
 END m90write9009090p90rV;
+(*jparams ApplicationConfiguration__m_update_1__pO_rV Feature*)
 PROCEDURE (VAR this: ApplicationConfigurationDesc) m90update9019090pO90rV*(l90gameFeature: Object);
   VAR
     l90features: Object;

@@ -40,14 +40,17 @@ BEGIN
         RETURN jm90getName9009090h(jr90classOf(this.jself));
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams BaseDropCellPositionGenerator__m_update_2__pOO_rV AllBinaryGameLayerManager,BasicGeographicMap*)
 PROCEDURE (VAR this: BaseDropCellPositionGeneratorDesc) m90update9029090pOO90rV*(l90allBinaryGameLayerManager: Object; l90geographicMapInterface: Object);
 BEGIN
 END m90update9029090pOO90rV;
+(*jparams BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO_rZ GeographicMapCellPosition*)
 PROCEDURE (VAR this: BaseDropCellPositionGeneratorDesc) m90isDropAllowedAt9019090pO90rZ*(l90geographicMapCellPosition: Object): BOOLEAN;
 BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isDropAllowedAt9019090pO90rZ;
+(*jparams BaseDropCellPositionGenerator__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: BaseDropCellPositionGeneratorDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
 END m90processTick9019090pO90rV;

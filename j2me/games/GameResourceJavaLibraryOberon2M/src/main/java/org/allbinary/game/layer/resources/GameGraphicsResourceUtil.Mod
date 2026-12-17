@@ -51,33 +51,33 @@ PROCEDURE GameGraphicsResourceUtil9090init9009090p*(this: GameGraphicsResourceUt
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N699345: Object;
-    jexc90N699345: Object;
-    jtbrk90N699345: BOOLEAN;
-    jtcont90N699345: BOOLEAN;
-  PROCEDURE jtry90N699345();
+    jres90N699465: Object;
+    jexc90N699465: Object;
+    jtbrk90N699465: BOOLEAN;
+    jtcont90N699465: BOOLEAN;
+  PROCEDURE jtry90N699465();
   BEGIN
             this.f90name := GameGraphicsResourceUtil9090u90getString9009090h(this);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N699345;
+  END jtry90N699465;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     GameGraphicsResourceUtil9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N699345 := FALSE; jtcont90N699345 := FALSE; jres90N699345 := NIL;
-        jtry90N699345(); jres90N699345 := jr90takeExc();
-        IF jres90N699345 # NIL THEN
-            jexc90N699345 := jr90excObj(jres90N699345);
+        jtbrk90N699465 := FALSE; jtcont90N699465 := FALSE; jres90N699465 := NIL;
+        jtry90N699465(); jres90N699465 := jr90takeExc();
+        IF jres90N699465 # NIL THEN
+            jexc90N699465 := jr90excObj(jres90N699465);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N699345) THEN
-                l90e := jexc90N699345;
+            IF jisa90Exception(jexc90N699465) THEN
+                l90e := jexc90N699465;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N699345);
+                jr90throw(jres90N699465);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -122,6 +122,7 @@ BEGIN
         RETURN GameGraphicsResourceUtil9090u90getStringForFeature9019090hO(this.jself, l90graphicsFeature);
     RETURN NIL;
 END m90getString9009090p90rT;
+(*jparams GameGraphicsResourceUtil__m_getStringForFeature_1__pO_rT GraphicsFeature*)
 PROCEDURE (VAR this: GameGraphicsResourceUtilDesc) m90getStringForFeature9019090pO90rT*(l90graphicsFeature: Object): Object;
   VAR
     l90stringBuffer: Object;

@@ -53,6 +53,7 @@ BEGIN
         RETURN VirtualKeyboardEventHandler9090sget90gameKeyEventHandler();
     RETURN NIL;
 END VirtualKeyboardEventHandler9090s90getInstance9009090p;
+(*jparams VirtualKeyboardEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90virtualKeyboardEventListenerInterface: Object;
@@ -65,29 +66,29 @@ END m90process9029090pOO90rV;
 PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m90open9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N699704: Object;
-    jexc90N699704: Object;
-    jtbrk90N699704: BOOLEAN;
-    jtcont90N699704: BOOLEAN;
-  PROCEDURE jtry90N699704();
+    jres90N699765: Object;
+    jexc90N699765: Object;
+    jtbrk90N699765: BOOLEAN;
+    jtcont90N699765: BOOLEAN;
+  PROCEDURE jtry90N699765();
   BEGIN
             Thread9090s90sleep9019090hI(120);
             IF jr90exc # NIL THEN RETURN END;
             VirtualKeyboardEventHandler9090u90fireEvent9019090hO(this.jself, this.f90SHOW90EVENT);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N699704;
+  END jtry90N699765;
 BEGIN
-        jtbrk90N699704 := FALSE; jtcont90N699704 := FALSE; jres90N699704 := NIL;
-        jtry90N699704(); jres90N699704 := jr90takeExc();
-        IF jres90N699704 # NIL THEN
-            jexc90N699704 := jr90excObj(jres90N699704);
+        jtbrk90N699765 := FALSE; jtcont90N699765 := FALSE; jres90N699765 := NIL;
+        jtry90N699765(); jres90N699765 := jr90takeExc();
+        IF jres90N699765 # NIL THEN
+            jexc90N699765 := jr90excObj(jres90N699765);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N699704) THEN
-                l90e := jexc90N699704;
+            IF jisa90Exception(jexc90N699765) THEN
+                l90e := jexc90N699765;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("open"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N699704);
+                jr90throw(jres90N699765);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -96,29 +97,29 @@ END m90open9009090p90rV;
 PROCEDURE (VAR this: VirtualKeyboardEventHandlerDesc) m90close9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N699887: Object;
-    jexc90N699887: Object;
-    jtbrk90N699887: BOOLEAN;
-    jtcont90N699887: BOOLEAN;
-  PROCEDURE jtry90N699887();
+    jres90N6999948: Object;
+    jexc90N6999948: Object;
+    jtbrk90N6999948: BOOLEAN;
+    jtcont90N6999948: BOOLEAN;
+  PROCEDURE jtry90N6999948();
   BEGIN
             Thread9090s90sleep9019090hI(120);
             IF jr90exc # NIL THEN RETURN END;
             VirtualKeyboardEventHandler9090u90fireEvent9019090hO(this.jself, this.f90HIDE90EVENT);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N699887;
+  END jtry90N6999948;
 BEGIN
-        jtbrk90N699887 := FALSE; jtcont90N699887 := FALSE; jres90N699887 := NIL;
-        jtry90N699887(); jres90N699887 := jr90takeExc();
-        IF jres90N699887 # NIL THEN
-            jexc90N699887 := jr90excObj(jres90N699887);
+        jtbrk90N6999948 := FALSE; jtcont90N6999948 := FALSE; jres90N6999948 := NIL;
+        jtry90N6999948(); jres90N6999948 := jr90takeExc();
+        IF jres90N6999948 # NIL THEN
+            jexc90N6999948 := jr90excObj(jres90N6999948);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N699887) THEN
-                l90e := jexc90N699887;
+            IF jisa90Exception(jexc90N6999948) THEN
+                l90e := jexc90N6999948;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90CLOSE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N699887);
+                jr90throw(jres90N6999948);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

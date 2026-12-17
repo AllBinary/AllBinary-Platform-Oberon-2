@@ -86,6 +86,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LogFormatUtil9090new9009090p;
+(*jparams LogFormatUtil__m_get_4__pTTTO_rT String,String,String,Object*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90get9049090pTTTO90rT*(l90className: Object; l90functionName: Object; l90specialMessage: Object; l90exception: Object): Object;
   VAR
     l90stringBuffer: Object;
@@ -103,6 +104,7 @@ BEGIN
         RETURN jm90toString9009090h9090cStringMaker(l90stringBuffer);
     RETURN NIL;
 END m90get9049090pTTTO90rT;
+(*jparams LogFormatUtil__m_getS_3__pTTT_rT String,String,String*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90getS9039090pTTT90rT*(l90className: Object; l90functionName: Object; l90specialMessage: Object): Object;
   VAR
     l90stringBuffer: Object;
@@ -118,6 +120,7 @@ BEGIN
         RETURN jm90toString9009090h9090cStringMaker(l90stringBuffer);
     RETURN NIL;
 END m90getS9039090pTTT90rT;
+(*jparams LogFormatUtil__m_getF_2__pTT_rO String,String*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90getF9029090pTT90rO*(l90className: Object; l90functionName: Object): Object;
   VAR
     l90stringBuffer: Object;
@@ -139,6 +142,7 @@ BEGIN
         RETURN l90stringBuffer;
     RETURN NIL;
 END m90getF9029090pTT90rO;
+(*jparams LogFormatUtil__m_getO_1__pO_rT Object*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90getO9019090pO90rT*(l90exception: Object): Object;
   VAR
     l90stringBuffer: Object;

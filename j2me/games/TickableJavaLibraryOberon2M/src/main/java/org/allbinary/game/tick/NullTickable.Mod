@@ -50,6 +50,7 @@ BEGIN
         RETURN NullTickable9090sget90SINGLETON();
     RETURN NIL;
 END NullTickable9090s90getInstance9009090p;
+(*jparams NullTickable__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NullTickableDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
 END m90processTick9019090pO90rV;

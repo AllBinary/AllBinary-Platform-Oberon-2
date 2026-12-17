@@ -95,6 +95,7 @@ BEGIN
         this.f90initY := l90y;
         this.f90initZ := l90z;
 END m90initPositionXYZ9039090pIII90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         CollidableDestroyableDamageableLayer9090super90paint9019090hO(this.jself, l90graphics);
@@ -126,6 +127,7 @@ PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90setGroupInterf
 BEGIN
         this.f90groupInterface := l90teamInterface;
 END m90setGroupInterface9019090pAO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
 BEGIN
         this.f90allBinaryGameLayerManagerP := l90allBinaryGameLayerManager;
@@ -182,21 +184,27 @@ END m90strafeLeft9009090p90rV;
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90strafeRight9009090p90rV*();
 BEGIN
 END m90strafeRight9009090p90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_fire_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90fire9029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90fire9029090pOO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_special1_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90special19029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special19029090pOO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_special2_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90special29029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special29029090pOO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_special3_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90special39029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special39029090pOO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_special4_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90special49029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special49029090pOO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_special5_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90special59029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
 END m90special59029090pOO90rV;
@@ -212,12 +220,15 @@ END m90rightAnalog9019090pI90rV;
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90leftAnalog9019090pI90rV*(l90xAnalogValue: INTEGER);
 BEGIN
 END m90leftAnalog9019090pI90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI_rV AllBinaryLayerManager,GameKeyEvent,_*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90rightTrigger9039090pOOI90rV*(l90layerManager: Object; l90gameKeyEvent: Object; l90xAnalogValue: INTEGER);
 BEGIN
 END m90rightTrigger9039090pOOI90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI_rV AllBinaryLayerManager,GameKeyEvent,_*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90leftTrigger9039090pOOI90rV*(l90layerManager: Object; l90gameKeyEvent: Object; l90xAnalogValue: INTEGER);
 BEGIN
 END m90leftTrigger9039090pOOI90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO_rV DestroyedEvent*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90onDestroyed9019090pO90rV*(l90destroyedEvent: Object);
 BEGIN
 END m90onDestroyed9019090pO90rV;
@@ -226,10 +237,12 @@ BEGIN
         RETURN this.f90pickupBehavior;
     RETURN NIL;
 END m90getPickupBehavior9009090p90rO;
+(*jparams CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO_rV PickupBehavior*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90setPickupBehavior9019090pO90rV*(l90pickupBehavior: Object);
 BEGIN
         this.f90pickupBehavior := l90pickupBehavior;
 END m90setPickupBehavior9019090pO90rV;
+(*jparams CollidableDestroyableDamageableLayer__m_addPart_1__pO_rV PickedUpLayerInterfaceFactoryInterface*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90addPart9019090pO90rV*(l90pickedUpLayerInterfaceFactoryInterface: Object);
 BEGIN
 END m90addPart9019090pO90rV;
@@ -242,6 +255,7 @@ BEGIN
         RETURN this.f90partInterfaceArrayP;
     RETURN NIL;
 END m90getPartInterfaceArray9009090p90rAO;
+(*jparams CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO_rV StringMaker*)
 PROCEDURE (VAR this: CollidableDestroyableDamageableLayerDesc) m90toStringAppend9019090pO90rV*(l90stringBuffer: Object);
   VAR
     l90commonSeps: Object;
@@ -266,7 +280,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90toString9009090h(l90groupInterfaceArray.a[l90index]));
+            jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90toString9009090h9090cGroup(l90groupInterfaceArray.a[l90index]));
             IF jr90exc # NIL THEN RETURN END;
             jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90COMMA9090cCommonSeps(l90commonSeps));
             IF jr90exc # NIL THEN RETURN END;

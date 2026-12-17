@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ColorLessVectorAnimation9090new9029090pAI3O;
+(*jparams ColorLessVectorAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ColorLessVectorAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         ColorLessVectorAnimation9090u90paintVectors9039090hOII(this.jself, l90graphics, l90x, l90y);

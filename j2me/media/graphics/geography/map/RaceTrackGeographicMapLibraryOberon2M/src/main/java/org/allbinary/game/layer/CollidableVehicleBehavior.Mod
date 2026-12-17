@@ -39,6 +39,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableVehicleBehavior9090new9019090pZ;
+(*jparams CollidableVehicleBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90collisionTypeFactory: Object;
@@ -63,11 +64,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90collide9029090pOO90rV;
-PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
+(*jparams CollidableVehicleBehavior__m_collideInterface_2__pOO_rV CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
+PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface90j1: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jr90str("Don't Use Interface Version It Is Slower"), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90collideInterface9029090pOO90rV;
+(*jparams CollidableVehicleBehavior__m_collideVehicle_2__pOO_rV CollidableCompositeLayer,VehiclePropertiesCompositeInterface*)
 PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m90collideVehicle9029090pOO90rV*(l90ownerLayer: Object; l90vehiclePropertiesCompositeInterface: Object);
   VAR
     l90ownerVehicleLayerInterface: Object;
@@ -113,13 +116,14 @@ BEGIN
         this.f90totalImpactVelocity := (l90impactVelocityX + l90impactVelocityY);
         IF jr90exc # NIL THEN RETURN END;
 END m90collideVehicle9029090pOO90rV;
+(*jparams CollidableVehicleBehavior__m_collideFriction_1__pO_rV VehiclePropertiesCompositeInterface*)
 PROCEDURE (VAR this: CollidableVehicleBehaviorDesc) m90collideFriction9019090pO90rV*(l90vehiclePropertiesCompositeInterface: Object);
   VAR
     l90vehicleFrictionProperties: Object;
 BEGIN
         l90vehicleFrictionProperties := jm90getVehicleFrictionProperties9009090h9090cVehicleProperties(jm90getVehicleProperties9009090h9090cVehiclePropertiesCompositeInterface(l90vehiclePropertiesCompositeInterface));
         IF jr90exc # NIL THEN RETURN END;
-        jm90friction9029090hUI9090cVehicleFrictionProperties(jm90getVehicleFrictionProperties9009090h9090cVehicleProperties(jm90getVehicleProperties9009090h9090cVehiclePropertiesCompositeInterface(l90vehiclePropertiesCompositeInterface)), jm90getVelocityProperties9009090h9090cVehicleProperties(jm90getVehicleProperties9009090h9090cVehiclePropertiesCompositeInterface(l90vehiclePropertiesCompositeInterface)), jm90getCrashFrictionNominator9009090h9090cVehicleFrictionProperties(l90vehicleFrictionProperties));
+        jm90friction9029090hOI9090cVehicleFrictionProperties(jm90getVehicleFrictionProperties9009090h9090cVehicleProperties(jm90getVehicleProperties9009090h9090cVehiclePropertiesCompositeInterface(l90vehiclePropertiesCompositeInterface)), jm90getVelocityProperties9009090h9090cVehicleProperties(jm90getVehicleProperties9009090h9090cVehiclePropertiesCompositeInterface(l90vehiclePropertiesCompositeInterface)), jm90getCrashFrictionNominator9009090h9090cVehicleFrictionProperties(l90vehicleFrictionProperties));
         IF jr90exc # NIL THEN RETURN END;
 END m90collideFriction9019090pO90rV;
 

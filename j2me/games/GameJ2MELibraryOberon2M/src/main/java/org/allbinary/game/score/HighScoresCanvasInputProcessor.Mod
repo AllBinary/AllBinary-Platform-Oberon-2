@@ -43,6 +43,7 @@ END m90open9009090p90rV;
 PROCEDURE (VAR this: HighScoresCanvasInputProcessorDesc) m90close9009090p90rV*();
 BEGIN
 END m90close9009090p90rV;
+(*jparams HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: HighScoresCanvasInputProcessorDesc) m90onPressGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         HighScoresCanvasInputProcessor9090super90onPressGameKeyEvent9019090hO(this.jself, l90gameKeyEvent);
@@ -50,6 +51,7 @@ BEGIN
         HighScoresCanvasInputProcessor9090u90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onPressGameKeyEvent9019090pO90rV;
+(*jparams HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: HighScoresCanvasInputProcessorDesc) m90onDownGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         HighScoresCanvasInputProcessor9090super90onDownGameKeyEvent9019090hO(this.jself, l90gameKeyEvent);
@@ -57,6 +59,7 @@ BEGIN
         HighScoresCanvasInputProcessor9090u90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDownGameKeyEvent9019090pO90rV;
+(*jparams HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: HighScoresCanvasInputProcessorDesc) m90onUpGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         HighScoresCanvasInputProcessor9090super90onUpGameKeyEvent9019090hO(this.jself, l90gameKeyEvent);
@@ -64,6 +67,7 @@ BEGIN
         HighScoresCanvasInputProcessor9090u90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onUpGameKeyEvent9019090pO90rV;
+(*jparams HighScoresCanvasInputProcessor__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoresCanvasInputProcessorDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

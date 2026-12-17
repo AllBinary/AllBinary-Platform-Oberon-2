@@ -47,6 +47,7 @@ BEGIN
         RETURN LocalPlayerBuildingEventHandler9090sget90eventHandler();
     RETURN NIL;
 END LocalPlayerBuildingEventHandler9090s90getInstance9009090p;
+(*jparams LocalPlayerBuildingEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: LocalPlayerBuildingEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90buildingEventListenerInterface: Object;

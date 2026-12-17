@@ -50,21 +50,25 @@ BEGIN
         RETURN ThreadObjectUtil9090sget90instance();
     RETURN NIL;
 END ThreadObjectUtil9090s90getInstance9009090p;
+(*jparams ThreadObjectUtil__m_notifyObject_1__pO_rV Object*)
 PROCEDURE (VAR this: ThreadObjectUtilDesc) m90notifyObject9019090pO90rV*(l90anyType: Object);
 BEGIN
         jm90notify9009090h9090cObject(l90anyType);
         IF jr90exc # NIL THEN RETURN END;
 END m90notifyObject9019090pO90rV;
+(*jparams ThreadObjectUtil__m_waitObject_1__pO_rV Object*)
 PROCEDURE (VAR this: ThreadObjectUtilDesc) m90waitObject9019090pO90rV*(l90anyType: Object);
 BEGIN
         jm90wait9009090h9090cObject(l90anyType);
         IF jr90exc # NIL THEN RETURN END;
 END m90waitObject9019090pO90rV;
+(*jparams ThreadObjectUtil__m_waitObjectFor_2__pOJ_rV Object,_*)
 PROCEDURE (VAR this: ThreadObjectUtilDesc) m90waitObjectFor9029090pOJ90rV*(l90anyType: Object; l90delay: LONGINT);
 BEGIN
         jm90waitFor9029090hOJ9090cTsUtil(TsUtil9090s90getInstance9009090h(), l90anyType, l90delay);
         IF jr90exc # NIL THEN RETURN END;
 END m90waitObjectFor9029090pOJ90rV;
+(*jparams ThreadObjectUtil__m_processThread_1__pO_rV Runnable*)
 PROCEDURE (VAR this: ThreadObjectUtilDesc) m90processThread9019090pO90rV*(l90runnable: Object);
   VAR
     l90thread: Object;

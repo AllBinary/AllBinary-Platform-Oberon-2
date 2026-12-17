@@ -55,6 +55,7 @@ BEGIN
         RETURN this.f90type;
     RETURN NIL;
 END m90getType9009090p90rT;
+(*jparams AbIOSystem__m_isType_1__pT_rZ String*)
 PROCEDURE (VAR this: AbIOSystemDesc) m90isType9019090pT90rZ*(l90type: Object): BOOLEAN;
 BEGIN
         IF (jm90compareTo9019090hT9090cString(this.f90type, l90type) = 0) THEN

@@ -60,7 +60,7 @@ PROCEDURE (VAR this: ImageCreationUtilDesc) m90createImage9049090pIIFF90rO*(l90w
   VAR
     l90image: Object;
 BEGIN
-        l90image := jm90get9039090hTII9090cImageCache(GameFeatureImageCacheFactory9090s90getInstance9009090h(), jm90getName9009090h(jr90classOf(this.jself)), (jr90d2i(((jr90d2f(l90width) * l90maxScaleX))) + 1), (jr90d2i(((jr90d2f(l90height) * l90maxScaleY))) + 1));
+        l90image := jm90get9039090hTII9090cImageCache(GameFeatureImageCacheFactory9090s90getInstance9009090h(), jm90getName9009090h(jr90classOf(this.jself)), (jr90d2i(((jr90d2f(jr90d(jr90d2f(l90width))) * l90maxScaleX))) + 1), (jr90d2i(((jr90d2f(jr90d(jr90d2f(l90height))) * l90maxScaleY))) + 1));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90image;
     RETURN NIL;

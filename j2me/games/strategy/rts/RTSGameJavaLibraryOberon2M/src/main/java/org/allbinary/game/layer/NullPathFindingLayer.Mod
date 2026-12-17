@@ -70,6 +70,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getHudPaintable9009090p90rO;
+(*jparams NullPathFindingLayer__m_handleCost_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90handleCost9019090pO90rV*(l90ownerLayer: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -87,27 +88,32 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRTSLayer2LogHelper9009090p90rO;
+(*jparams NullPathFindingLayer__m_setTarget_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90setTarget9019090pO90rV*(l90targetGameLayer: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90setTarget9019090pO90rV;
+(*jparams NullPathFindingLayer__m_init_2__pOO_rV GeographicMapCellHistory,BasicArrayList*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90init9029090pOO90rV*(l90geographicMapCellHistory: Object; l90geographicMapCellPositionBasicArrayList: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90init9029090pOO90rV;
+(*jparams NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90getMoveOutOfBuildAreaPath9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getMoveOutOfBuildAreaPath9019090pO90rO;
+(*jparams NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90setClosestGeographicMapCellHistory9019090pO90rV*(l90pathsList: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90setClosestGeographicMapCellHistory9019090pO90rV;
+(*jparams NullPathFindingLayer__m_teleportTo_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90teleportTo9019090pO90rV*(l90geographicMapCellPosition: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -142,6 +148,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isShowMoreCaptionStates9009090p90rZ;
+(*jparams NullPathFindingLayer__m_trackTo_1__pT_rV String*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90trackTo9019090pT90rV*(l90reason: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -152,6 +159,7 @@ BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90trackToDXY9029090pII90rV;
+(*jparams NullPathFindingLayer__m_buildingChase_2__pOO_rZ AllBinaryLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: NullPathFindingLayerDesc) m90buildingChase9029090pOO90rZ*(l90allbinaryLayer: Object; l90cellPosition: Object): BOOLEAN;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

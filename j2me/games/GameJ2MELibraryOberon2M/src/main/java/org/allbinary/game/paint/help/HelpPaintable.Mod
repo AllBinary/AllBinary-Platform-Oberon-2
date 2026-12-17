@@ -58,6 +58,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HelpPaintable9090new9039090pTOO;
+(*jparams HelpPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HelpPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -90,6 +91,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90setInputInfoP9019090pAT90rV;
+(*jparams HelpPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HelpPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90halfWidth: INTEGER;

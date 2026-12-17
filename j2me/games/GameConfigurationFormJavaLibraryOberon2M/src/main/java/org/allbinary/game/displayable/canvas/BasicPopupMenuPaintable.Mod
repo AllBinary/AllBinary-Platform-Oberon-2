@@ -70,16 +70,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicPopupMenuPaintable9090new9039090pOOO;
+(*jparams BasicPopupMenuPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BasicPopupMenuPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
     l90features: Object;
     l90isOpenGL: BOOLEAN;
     l90BORDER: INTEGER;
-  PROCEDURE jif90N7899599(): INTEGER;
+  PROCEDURE jif90N789985(): INTEGER;
   BEGIN
     IF jm90isJOGL9009090h9090cSWTJOGLProcessor(SWTJOGLProcessor9090s90getInstance9009090h()) THEN RETURN 4 ELSE RETURN 0 END;
-  END jif90N7899599;
+  END jif90N789985;
 BEGIN
         l90font := jm90getFont9009090h9090cGraphics(l90graphics);
         IF jr90exc # NIL THEN RETURN END;
@@ -117,11 +118,12 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        this.f90offset := ((jr90ishr(this.f90heightOffset, 1)) + (jif90N7899599()));
+        this.f90offset := ((jr90ishr(this.f90heightOffset, 1)) + (jif90N789985()));
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams BasicPopupMenuPaintable__m_init_1__pO_rV Rectangle*)
 PROCEDURE (VAR this: BasicPopupMenuPaintableDesc) m90init9019090pO90rV*(l90rectangle: Object);
   VAR
     l90width: INTEGER;
@@ -144,6 +146,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams BasicPopupMenuPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BasicPopupMenuPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90point: Object;

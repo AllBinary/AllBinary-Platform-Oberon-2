@@ -58,6 +58,7 @@ BEGIN
         RETURN DrawVerticalStringUtil9090sget90instance();
     RETURN NIL;
 END DrawVerticalStringUtil9090s90getInstance9009090p;
+(*jparams DrawVerticalStringUtil__m_updateMeasurement_2__pOT_rV Graphics,String*)
 PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m90updateMeasurement9029090pOT90rV*(l90graphics: Object; l90string: Object);
   VAR
     l90openGLFeatureUtil: Object;
@@ -109,6 +110,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90offsetXArray := l90offsetXArray;
 END m90updateMeasurement9029090pOT90rV;
+(*jparams DrawVerticalStringUtil__m_paintVerticle_5__pOTIII_rV Graphics,String,_,_,_*)
 PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m90paintVerticle9059090pOTIII90rV*(l90graphics: Object; l90string: Object; l90x: INTEGER; l90y: INTEGER; l90anchor: INTEGER);
   VAR
     l90size: INTEGER;
@@ -130,38 +132,40 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paintVerticle9059090pOTIII90rV;
+(*jparams DrawVerticalStringUtil__m_drawCenterString_6__pOTIIII_rV Graphics,String,_,_,_,_*)
 PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m90drawCenterString9069090pOTIIII90rV*(l90graphics: Object; l90string: Object; l90offset: INTEGER; l90length: INTEGER; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90width: INTEGER;
     l90e: Object;
-    jres90N70336: Object;
-    jexc90N70336: Object;
-    jtbrk90N70336: BOOLEAN;
-    jtcont90N70336: BOOLEAN;
-  PROCEDURE jtry90N70336();
+    jres90N70456: Object;
+    jexc90N70456: Object;
+    jtbrk90N70456: BOOLEAN;
+    jtcont90N70456: BOOLEAN;
+  PROCEDURE jtry90N70456();
   BEGIN
             jm90drawSubstring9069090hTIIIII9090cGraphics(l90graphics, l90string, l90offset, l90length, (l90x - l90width), l90y, this.f90anchor);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70336;
+  END jtry90N70456;
 BEGIN
         l90width := (jr90ishr(jm90substringWidth9039090hTII9090cFont(jm90getFont9009090h9090cGraphics(l90graphics), l90string, l90offset, l90length), 1));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N70336 := FALSE; jtcont90N70336 := FALSE; jres90N70336 := NIL;
-        jtry90N70336(); jres90N70336 := jr90takeExc();
-        IF jres90N70336 # NIL THEN
-            jexc90N70336 := jr90excObj(jres90N70336);
+        jtbrk90N70456 := FALSE; jtcont90N70456 := FALSE; jres90N70456 := NIL;
+        jtry90N70456(); jres90N70456 := jr90takeExc();
+        IF jres90N70456 # NIL THEN
+            jexc90N70456 := jr90excObj(jres90N70456);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N70336) THEN
-                l90e := jexc90N70336;
+            IF jisa90Exception(jexc90N70456) THEN
+                l90e := jexc90N70456;
             PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Exception: stringLength: ")), jm90length9009090h9090cString(l90string)), jr90str(" offset: ")), l90offset), jr90str(" currentLength: ")), l90length)), this.jself, jr90str("drawCenterString"));
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N70336);
+                jr90throw(jres90N70456);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90drawCenterString9069090pOTIIII90rV;
+(*jparams DrawVerticalStringUtil__m_drawCenterStrings_5__pOATIII_rV Graphics,_,_,_,_*)
 PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m90drawCenterStrings9059090pOATIII90rV*(l90graphics: Object; l90stringArray: JObjArray; l90maxWidth: INTEGER; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90extraLines: INTEGER;
@@ -202,7 +206,7 @@ BEGIN
                     END;
                     IF jr90exc # NIL THEN RETURN END;
                     IF ((l90offset + l90currentLength) # l90size) THEN
-                        WHILE ((l90currentLength > 0) & (jm90charAt9019090hI(l90stringArray.a[l90index], (l90offset + l90currentLength)) # 32)) DO
+                        WHILE ((l90currentLength > 0) & (jm90charAt9019090hI9090cString(l90stringArray.a[l90index], (l90offset + l90currentLength)) # 32)) DO
                             IF jr90exc # NIL THEN RETURN END;
                             l90currentLength := l90currentLength - 1;
                         END;

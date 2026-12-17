@@ -44,6 +44,7 @@ BEGIN
         RETURN this.f90vehicleFrictionProperties;
     RETURN NIL;
 END m90getVehicleFrictionProperties9009090p90rO;
+(*jparams VehicleProperties__m_setVehicleFrictionProperties_1__pO_rV VehicleFrictionProperties*)
 PROCEDURE (VAR this: VehiclePropertiesDesc) m90setVehicleFrictionProperties9019090pO90rV*(l90vehicleFrictionProperties: Object);
 BEGIN
         this.f90vehicleFrictionProperties := l90vehicleFrictionProperties;

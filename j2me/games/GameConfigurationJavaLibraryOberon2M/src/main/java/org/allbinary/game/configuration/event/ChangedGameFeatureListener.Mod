@@ -47,6 +47,7 @@ BEGIN
         RETURN ChangedGameFeatureListener9090sget90gameFeatureListener();
     RETURN NIL;
 END ChangedGameFeatureListener9090s90getInstance9009090p;
+(*jparams ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO_rZ GameConfiguration*)
 PROCEDURE (VAR this: ChangedGameFeatureListenerDesc) m90isChangedGameConfiguration9019090pO90rZ*(l90gameConfiguration: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90list, l90gameConfiguration);

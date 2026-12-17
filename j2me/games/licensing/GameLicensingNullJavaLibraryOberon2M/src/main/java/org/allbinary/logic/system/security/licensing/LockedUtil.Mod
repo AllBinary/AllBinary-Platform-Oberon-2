@@ -52,6 +52,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isLocked9009090p90rZ;
+(*jparams LockedUtil__m_isLockedFeature_1__pO_rZ LockableFeature*)
 PROCEDURE (VAR this: LockedUtilDesc) m90isLockedFeature9019090pO90rZ*(l90lockableFeatrue: Object): BOOLEAN;
 BEGIN
         RETURN TRUE;

@@ -40,13 +40,13 @@ PROCEDURE FileWrapperUtil9090s90wrapFiles9019090pAO*(l90files: JObjArray): JObjA
     l90abFileArray: JObjArray;
     l90index: INTEGER;
     l90e: Object;
-    jres90N6991099: Object;
-    jexc90N6991099: Object;
-    jtbrk90N6991099: BOOLEAN;
-    jtcont90N6991099: BOOLEAN;
+    jres90N699265: Object;
+    jexc90N699265: Object;
+    jtbrk90N699265: BOOLEAN;
+    jtcont90N699265: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE jtry90N6991099();
+  PROCEDURE jtry90N699265();
   BEGIN
             l90abFileArray := jr90newObjArray(jr90alen(l90files));
             IF jr90exc # NIL THEN RETURN END;
@@ -60,22 +60,22 @@ PROCEDURE FileWrapperUtil9090s90wrapFiles9019090pAO*(l90files: JObjArray): JObjA
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90abFileArray; jret := TRUE; RETURN;
-  END jtry90N6991099;
+  END jtry90N699265;
 BEGIN
     FileWrapperUtil9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N6991099 := FALSE; jtcont90N6991099 := FALSE; jres90N6991099 := NIL;
-        jtry90N6991099(); jres90N6991099 := jr90takeExc();
-        IF jres90N6991099 # NIL THEN
-            jexc90N6991099 := jr90excObj(jres90N6991099);
+        jtbrk90N699265 := FALSE; jtcont90N699265 := FALSE; jres90N699265 := NIL;
+        jtry90N699265(); jres90N699265 := jr90takeExc();
+        IF jres90N699265 # NIL THEN
+            jexc90N699265 := jr90excObj(jres90N699265);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N6991099) THEN
-                l90e := jexc90N6991099;
+            IF jisa90Exception(jexc90N699265) THEN
+                l90e := jexc90N699265;
             PreLogUtil9090s90putSE9049090hTTTU(jr90str("Exception Wrapping Files"), jr90str("FileWrapperUtil"), jr90str("wrapFiles"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jr90newObjArray(0);
             ELSE
-                jr90throw(jres90N6991099);
+                jr90throw(jres90N699265);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -83,34 +83,35 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END FileWrapperUtil9090s90wrapFiles9019090pAO;
+(*jparams FileWrapperUtil__s_wrapFile_1__pO File*)
 PROCEDURE FileWrapperUtil9090s90wrapFile9019090pO*(l90file: Object): Object;
   VAR
     l90e: Object;
-    jres90N699542: Object;
-    jexc90N699542: Object;
-    jtbrk90N699542: BOOLEAN;
-    jtcont90N699542: BOOLEAN;
+    jres90N6996998: Object;
+    jexc90N6996998: Object;
+    jtbrk90N6996998: BOOLEAN;
+    jtcont90N6996998: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N699542();
+  PROCEDURE jtry90N6996998();
   BEGIN
             jretv := AbFile9090new9019090hO(l90file); jret := TRUE; RETURN;
-  END jtry90N699542;
+  END jtry90N6996998;
 BEGIN
     FileWrapperUtil9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N699542 := FALSE; jtcont90N699542 := FALSE; jres90N699542 := NIL;
-        jtry90N699542(); jres90N699542 := jr90takeExc();
-        IF jres90N699542 # NIL THEN
-            jexc90N699542 := jr90excObj(jres90N699542);
+        jtbrk90N6996998 := FALSE; jtcont90N6996998 := FALSE; jres90N6996998 := NIL;
+        jtry90N6996998(); jres90N6996998 := jr90takeExc();
+        IF jres90N6996998 # NIL THEN
+            jexc90N6996998 := jr90excObj(jres90N6996998);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N699542) THEN
-                l90e := jexc90N699542;
+            IF jisa90Exception(jexc90N6996998) THEN
+                l90e := jexc90N6996998;
             PreLogUtil9090s90putSE9049090hTTTU(jr90str("Exception Wrapping File"), jr90str("FileWrapperUtil"), jr90str("wrapFile"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN AbFile9090sget90NULL90FILE();
             ELSE
-                jr90throw(jres90N699542);
+                jr90throw(jres90N6996998);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

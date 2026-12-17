@@ -56,13 +56,16 @@ BEGIN
         RETURN ImageModifierUtil9090sget90instance();
     RETURN NIL;
 END ImageModifierUtil9090s90getInstanceOrCreate9009090p;
+(*jparams ImageModifierUtil__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
 END m90setBasicColorP9019090pO90rV;
+(*jparams ImageModifierUtil__m_setColor_4__pOOIO_rV Image,Image,_,BasicColor*)
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90setColor9049090pOOIO90rV*(l90unusedOriginalImage: Object; l90image: Object; l90imageIndex: INTEGER; l90basicColor: Object);
   VAR
     l90newBufferedImage: Object;
     l90swtImage: Object;
+    l90swtImage90j1: Object;
     l90r: INTEGER;
     l90g: INTEGER;
     l90b: INTEGER;
@@ -78,14 +81,14 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90setColor9049090pOOIO90rV*(l90unus
 BEGIN
         
         IF jm90isMutable9009090h9090cImage(l90image) THEN
-            l90swtImage := jcast90SwtMutableImage(l90image);
+            l90swtImage90j1 := jcast90SwtMutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90newBufferedImage := jcast90Image(jm90getImage9009090h9090cSwtMutableImage(l90swtImage));
+            l90newBufferedImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtMutableImage(l90swtImage90j1));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
             l90swtImage := jcast90SwtImmutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90newBufferedImage := jcast90Image(jm90getImage9009090h9090cSwtImmutableImage(l90swtImage));
+            l90newBufferedImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtImmutableImage(l90swtImage));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
@@ -99,7 +102,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90height := jm90getHeight9009090h9090cImage(l90image);
         IF jr90exc # NIL THEN RETURN END;
-        l90imageData := jm90getImageData9009090h9090cImage(l90newBufferedImage);
+        l90imageData := jm90getImageData9009090h9090cSwtGraphicsImage(l90newBufferedImage);
         IF jr90exc # NIL THEN RETURN END;
         IF (jgetf90depth9090cImageData(l90imageData) = 24) THEN
             
@@ -138,15 +141,17 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setColor9049090pOOIO90rV;
+(*jparams ImageModifierUtil__m_changeColor_4__pOOIO_rV Image,Image,_,BasicColor*)
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90changeColor9049090pOOIO90rV*(l90unusedOriginalImage: Object; l90image: Object; l90imageIndex: INTEGER; l90basicColor: Object);
   VAR
     l90openGLESImage: Object;
     l90newBufferedImage: Object;
     l90swtImage: Object;
+    l90swtImage90j1: Object;
     l90MAX: REAL;
-    l90r: REAL;
-    l90g: REAL;
-    l90b: REAL;
+    l90r90j1: REAL;
+    l90g90j1: REAL;
+    l90b90j1: REAL;
     l90rx: INTEGER;
     l90gx: INTEGER;
     l90bx: INTEGER;
@@ -173,28 +178,28 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         
         IF jm90isMutable9009090h9090cImage(l90image) THEN
-            l90swtImage := jcast90SwtMutableImage(l90image);
+            l90swtImage90j1 := jcast90SwtMutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90newBufferedImage := jcast90Image(jm90getImage9009090h9090cSwtMutableImage(l90swtImage));
+            l90newBufferedImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtMutableImage(l90swtImage90j1));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
             l90swtImage := jcast90SwtImmutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90newBufferedImage := jcast90Image(jm90getImage9009090h9090cSwtImmutableImage(l90swtImage));
+            l90newBufferedImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtImmutableImage(l90swtImage));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
         l90MAX := 255.0E0;
-        l90r := ((jr90d2f(jgetf90red9090cBasicColor(l90basicColor))) / l90MAX);
+        l90r90j1 := ((jr90d2f(jgetf90red9090cBasicColor(l90basicColor))) / l90MAX);
         IF jr90exc # NIL THEN RETURN END;
-        l90g := ((jr90d2f(jgetf90green9090cBasicColor(l90basicColor))) / l90MAX);
+        l90g90j1 := ((jr90d2f(jgetf90green9090cBasicColor(l90basicColor))) / l90MAX);
         IF jr90exc # NIL THEN RETURN END;
-        l90b := ((jr90d2f(jgetf90blue9090cBasicColor(l90basicColor))) / l90MAX);
+        l90b90j1 := ((jr90d2f(jgetf90blue9090cBasicColor(l90basicColor))) / l90MAX);
         IF jr90exc # NIL THEN RETURN END;
         
         
         
-        l90imageData := jm90getImageData9009090h9090cImage(l90newBufferedImage);
+        l90imageData := jm90getImageData9009090h9090cSwtGraphicsImage(l90newBufferedImage);
         IF jr90exc # NIL THEN RETURN END;
         IF (jgetf90depth9090cImageData(l90imageData) = 24) THEN
             l90size := jr90alen(jgetf90data9090cImageData(l90imageData));
@@ -208,11 +213,11 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
                 l90bx := (jr90bandI(jr90elemIntArray(jgetf90data9090cImageData(l90imageData), (l90index + 2)), 255));
                 IF jr90exc # NIL THEN RETURN END;
-                l90rx := jr90d2i((l90rx * l90r));
+                l90rx := jr90d2i((jr90d2f(jr90d(l90rx)) * l90r90j1));
                 IF jr90exc # NIL THEN RETURN END;
-                l90gx := jr90d2i((l90gx * l90g));
+                l90gx := jr90d2i((jr90d2f(jr90d(l90gx)) * l90g90j1));
                 IF jr90exc # NIL THEN RETURN END;
-                l90bx := jr90d2i((l90bx * l90b));
+                l90bx := jr90d2i((jr90d2f(jr90d(l90bx)) * l90b90j1));
                 IF jr90exc # NIL THEN RETURN END;
                 jr90asetIntArray(jgetf90data9090cImageData(l90imageData), l90index, jr90i8(l90rx));
                 IF jr90exc # NIL THEN RETURN END;
@@ -227,6 +232,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90changeColor9049090pOOIO90rV;
+(*jparams ImageModifierUtil__m_setAlpha_4__pOOII_rV Image,Image,_,_*)
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90setAlpha9049090pOOII90rV*(l90unusedOriginalImage: Object; l90image: Object; l90imageIndex: INTEGER; l90alphaInt: INTEGER);
   VAR
     l90openGLESImage: Object;
@@ -247,28 +253,30 @@ BEGIN
         ImageModifierUtil9090u90setAlphaSWT9029090hOI(this.jself, l90image, l90alphaInt);
         IF jr90exc # NIL THEN RETURN END;
 END m90setAlpha9049090pOOII90rV;
+(*jparams ImageModifierUtil__m_setAlphaSWT_2__pOI_rV Image,_*)
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90setAlphaSWT9029090pOI90rV*(l90image: Object; l90alphaInt: INTEGER);
   VAR
     l90alpha: INTEGER;
     l90newBufferedImage: Object;
     l90swtImage: Object;
+    l90swtImage90j1: Object;
 BEGIN
         l90alpha := jr90i8(l90alphaInt);
         IF jr90exc # NIL THEN RETURN END;
         
         IF jm90isMutable9009090h9090cImage(l90image) THEN
-            l90swtImage := jcast90SwtMutableImage(l90image);
+            l90swtImage90j1 := jcast90SwtMutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90newBufferedImage := jcast90Image(jm90getImage9009090h9090cSwtMutableImage(l90swtImage));
+            l90newBufferedImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtMutableImage(l90swtImage90j1));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
             l90swtImage := jcast90SwtImmutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90newBufferedImage := jcast90Image(jm90getImage9009090h9090cSwtImmutableImage(l90swtImage));
+            l90newBufferedImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtImmutableImage(l90swtImage));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        jr90setget(jgetf90alpha(jm90getImageData9009090h9090cImage(l90newBufferedImage)), l90alpha);
+        jr90setget(jgetf90alpha9090cImageData(jm90getImageData9009090h9090cSwtGraphicsImage(l90newBufferedImage)), l90alpha);
         IF jr90exc # NIL THEN RETURN END;
 END m90setAlphaSWT9029090pOI90rV;
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90getImageArray9019090pAO90rAO*(l90originalImageArray: JObjArray): JObjArray;
@@ -280,13 +288,13 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90getImageArray9019090pAO90rAO*(l90
     l90index: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N78506: Object;
-    jexc90N78506: Object;
-    jtbrk90N78506: BOOLEAN;
-    jtcont90N78506: BOOLEAN;
+    jres90N78764: Object;
+    jexc90N78764: Object;
+    jtbrk90N78764: BOOLEAN;
+    jtcont90N78764: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE jtry90N78506();
+  PROCEDURE jtry90N78764();
   BEGIN
             l90newImageArray := jr90newObjArray(jr90alen(l90originalImageArray));
             IF jr90exc # NIL THEN RETURN END;
@@ -304,22 +312,22 @@ PROCEDURE (VAR this: ImageModifierUtilDesc) m90getImageArray9019090pAO90rAO*(l90
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90newImageArray; jret := TRUE; RETURN;
-  END jtry90N78506;
+  END jtry90N78764;
 BEGIN
-        jtbrk90N78506 := FALSE; jtcont90N78506 := FALSE; jres90N78506 := NIL;
-        jtry90N78506(); jres90N78506 := jr90takeExc();
-        IF jres90N78506 # NIL THEN
-            jexc90N78506 := jr90excObj(jres90N78506);
+        jtbrk90N78764 := FALSE; jtcont90N78764 := FALSE; jres90N78764 := NIL;
+        jtry90N78764(); jres90N78764 := jr90takeExc();
+        IF jres90N78764 # NIL THEN
+            jexc90N78764 := jr90excObj(jres90N78764);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N78506) THEN
-                l90e := jexc90N78506;
+            IF jisa90Exception(jexc90N78764) THEN
+                l90e := jexc90N78764;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("getImageArray"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90originalImageArray;
             ELSE
-                jr90throw(jres90N78506);
+                jr90throw(jres90N78764);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -327,6 +335,7 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END m90getImageArray9019090pAO90rAO;
+(*jparams ImageModifierUtil__m_handleImage_3__pAOIO_rV _,_,Image*)
 PROCEDURE (VAR this: ImageModifierUtilDesc) m90handleImage9039090pAOIO90rV*(l90imageArray: JObjArray; l90index: INTEGER; l90image: Object);
 BEGIN
 END m90handleImage9039090pAOIO90rV;

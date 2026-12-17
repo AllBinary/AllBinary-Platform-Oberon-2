@@ -47,6 +47,7 @@ BEGIN
         RETURN AnalogInputBuilder9090sget90instance();
     RETURN NIL;
 END AnalogInputBuilder9090s90getInstance9009090p;
+(*jparams AnalogInputBuilder__m_disable_2__pAOO_rV _,CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: AnalogInputBuilderDesc) m90disable9029090pAOO90rV*(l90inputProcessorArray: JObjArray; l90collidableDestroyableDamageableLayer: Object);
 BEGIN
         l90inputProcessorArray.a[Canvas9090sget90UP()] := SpecialUpGameInputProcessor9090new9019090hO(l90collidableDestroyableDamageableLayer);
@@ -62,6 +63,7 @@ BEGIN
         l90inputProcessorArray.a[Canvas9090sget90KEY90NUM5()] := Special3GameInputProcessor9090new9019090hO(l90collidableDestroyableDamageableLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90disable9029090pAOO90rV;
+(*jparams AnalogInputBuilder__m_enable_2__pAOO_rV _,CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: AnalogInputBuilderDesc) m90enable9029090pAOO90rV*(l90inputProcessorArray: JObjArray; l90collidableDestroyableDamageableLayer: Object);
 BEGIN
         l90inputProcessorArray.a[Canvas9090sget90UP()] := SpecialAnalogUpGameInputProcessor9090new9019090hO(l90collidableDestroyableDamageableLayer);

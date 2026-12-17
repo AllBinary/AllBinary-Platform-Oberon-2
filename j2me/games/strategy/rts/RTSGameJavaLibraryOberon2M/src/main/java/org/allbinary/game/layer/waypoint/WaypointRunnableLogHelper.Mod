@@ -47,9 +47,11 @@ BEGIN
         RETURN WaypointRunnableLogHelper9090sget90instance();
     RETURN NIL;
 END WaypointRunnableLogHelper9090s90getInstance9009090p;
+(*jparams WaypointRunnableLogHelper__m_start_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointRunnableLogHelperDesc) m90start9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
 END m90start9019090pO90rV;
+(*jparams WaypointRunnableLogHelper__m_end_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointRunnableLogHelperDesc) m90end9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
 END m90end9019090pO90rV;

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UniformLightPositionOpenGLProcessor9090new9029090pOI;
+(*jparams UniformLightPositionOpenGLProcessor__m_process_2__pOO_rV GL10,Object*)
 PROCEDURE (VAR this: UniformLightPositionOpenGLProcessorDesc) m90process9029090pOO90rV*(l90gl: Object; l90unused: Object);
 BEGIN
 END m90process9029090pOO90rV;

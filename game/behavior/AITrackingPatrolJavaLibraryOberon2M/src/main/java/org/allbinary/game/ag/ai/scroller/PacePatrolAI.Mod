@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PacePatrolAI9090new9039090pOOO;
+(*jparams PacePatrolAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: PacePatrolAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90direction: Object;
@@ -160,11 +161,13 @@ END m90setFiringDirectionForTargetIfInRange9009090p90rO;
 PROCEDURE (VAR this: PacePatrolAIDesc) m90disable9009090p90rV*();
 BEGIN
 END m90disable9009090p90rV;
+(*jparams PacePatrolAI__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: PacePatrolAIDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams PacePatrolAI__m_onMovement_1__pO_rV TrackingEvent*)
 PROCEDURE (VAR this: PacePatrolAIDesc) m90onMovement9019090pO90rV*(l90trackingEvent: Object);
 BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90trackingList);

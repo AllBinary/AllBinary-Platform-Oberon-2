@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicPaintablesCanvas9090new9049090pOTOAO;
+(*jparams BasicPaintablesCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BasicPaintablesCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90index: INTEGER;
@@ -52,7 +53,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90paint9019090hO(this.f90paintableArray.a[l90index], l90graphics);
+            jm90paint9019090hO9090cPaintable(this.f90paintableArray.a[l90index], l90graphics);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;

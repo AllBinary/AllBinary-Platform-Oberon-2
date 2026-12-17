@@ -28,7 +28,7 @@ BEGIN
 END RaceTrackPickupLayer9090initFields;
 PROCEDURE RaceTrackPickupLayer9090init9009090p*(this: RaceTrackPickupLayer);
 BEGIN
-        PickupLayer9090init9079090hTOIOUOO(this, RaceTrackPickupLayer9090uget90NAME(this), RemoteInfo9090sget90REMOTE90INFO(), 0, CountedPickedUpLayerInterfaceFactory9090sget90NULL90COUNTED90PICKUP90LAYER90FACTORY(), jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0), Rectangle9090new9039090hOII(jgetf90ZERO90ZERO9090cPointFactory(PointFactory9090s90getInstance9009090h()), 0, 0), TileLayerPositionIntoViewPosition9090new9009090h());
+        PickupLayer9090init9079090hTOIOOOO(this, RaceTrackPickupLayer9090uget90NAME(this), RemoteInfo9090sget90REMOTE90INFO(), 0, CountedPickedUpLayerInterfaceFactory9090sget90NULL90COUNTED90PICKUP90LAYER90FACTORY(), jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0), Rectangle9090new9039090hOII(jgetf90ZERO90ZERO9090cPointFactory(PointFactory9090s90getInstance9009090h()), 0, 0), TileLayerPositionIntoViewPosition9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
         RaceTrackPickupLayer9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RaceTrackPickupLayer9090new9009090p;
+(*jparams RaceTrackPickupLayer__m_setTiledLayer_1__pO_rV AllBinaryTiledLayer*)
 PROCEDURE (VAR this: RaceTrackPickupLayerDesc) m90setTiledLayer9019090pO90rV*(l90tiledLayer: Object);
   VAR
     l90viewPosition: Object;

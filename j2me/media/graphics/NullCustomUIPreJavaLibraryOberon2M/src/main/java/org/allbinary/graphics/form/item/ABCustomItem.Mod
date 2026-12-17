@@ -52,12 +52,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ABCustomItem9090new9039090pTOO;
+(*jparams ABCustomItem__m_setOwner_1__pO_rV Screen*)
 PROCEDURE (VAR this: ABCustomItemDesc) m90setOwner9019090pO90rV*(l90owner: Object);
 BEGIN
 END m90setOwner9019090pO90rV;
+(*jparams ABCustomItem__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ABCustomItemDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintXY9039090pOII90rV;
+(*jparams ABCustomItem__m_paintUnselected_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ABCustomItemDesc) m90paintUnselected9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintUnselected9039090pOII90rV;
@@ -71,6 +74,7 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getLabel9009090p90rT;
+(*jparams ABCustomItem__m_setLabel_1__pT_rV String*)
 PROCEDURE (VAR this: ABCustomItemDesc) m90setLabel9019090pT90rV*(l90label: Object);
 BEGIN
 END m90setLabel9019090pT90rV;
@@ -100,6 +104,7 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m90getMinimumHeight9009090p90rI;
+(*jparams ABCustomItem__m_preMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ABCustomItemDesc) m90preMeasurement9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90preMeasurement9019090pO90rV;

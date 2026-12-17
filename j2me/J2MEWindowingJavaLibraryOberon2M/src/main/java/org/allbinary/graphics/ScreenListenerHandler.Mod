@@ -50,6 +50,7 @@ BEGIN
         RETURN ScreenListenerHandler9090sget90instance();
     RETURN NIL;
 END ScreenListenerHandler9090s90getInstance9009090p;
+(*jparams ScreenListenerHandler__m_setListener_1__pO_rV ScreenListenerInterface*)
 PROCEDURE (VAR this: ScreenListenerHandlerDesc) m90setListener9019090pO90rV*(l90screenListenerInterface: Object);
 BEGIN
         this.f90screenListenerInterface := l90screenListenerInterface;

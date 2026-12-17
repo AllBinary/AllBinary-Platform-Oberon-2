@@ -47,6 +47,7 @@ BEGIN
         RETURN AdvancedRTSLayerUtil9090sget90instance();
     RETURN NIL;
 END AdvancedRTSLayerUtil9090s90getInstance9009090p;
+(*jparams AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO_rO BaseRaceTrackGeographicMap*)
 PROCEDURE (VAR this: AdvancedRTSLayerUtilDesc) m90createFakeRTSLayerHashtable9019090pO90rO*(l90baseRaceTrackGeographicMap: Object): Object;
   VAR
     l90hashtable: Object;

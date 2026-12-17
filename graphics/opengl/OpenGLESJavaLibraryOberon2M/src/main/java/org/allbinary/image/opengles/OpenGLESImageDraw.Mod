@@ -47,9 +47,11 @@ BEGIN
         RETURN OpenGLESImageDraw9090sget90instance();
     RETURN NIL;
 END OpenGLESImageDraw9090s90getInstance9009090p;
+(*jparams OpenGLESImageDraw__m_drawRegion_9__pOIFFFFIII_rV GL10,_,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: OpenGLESImageDrawDesc) m90drawRegion90999090pOIFFFFIII90rV*(l90gl: Object; l90viewHeight: INTEGER; l90x90src: REAL; l90y90src: REAL; l90width: REAL; l90height: REAL; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
 END m90drawRegion90999090pOIFFFFIII90rV;
+(*jparams OpenGLESImageDraw__m_draw_4__pOIII_rV GL10,_,_,_*)
 PROCEDURE (VAR this: OpenGLESImageDrawDesc) m90draw9049090pOIII90rV*(l90gl: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
 END m90draw9049090pOIII90rV;

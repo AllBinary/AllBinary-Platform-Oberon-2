@@ -213,7 +213,7 @@ BEGIN
         l90i := (l90index + this.f90NEGATIVE90MAX);
         IF jr90exc # NIL THEN RETURN NIL END;
         IF (this.f90STRING90ARRAY.a[l90i] = NIL) THEN
-            this.f90STRING90ARRAY.a[l90i] := jm90toString9009090h(this.f90INTEGER90ARRAY.a[l90i]);
+            this.f90STRING90ARRAY.a[l90i] := jm90toString9009090h9090cInteger(this.f90INTEGER90ARRAY.a[l90i]);
             IF jr90exc # NIL THEN RETURN NIL END;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;

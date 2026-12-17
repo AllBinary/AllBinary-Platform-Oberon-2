@@ -56,6 +56,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isRunning9009090p90rZ;
+(*jparams WaypointBehaviorBase__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
 END m90processTick9019090pO90rV;
@@ -69,6 +70,7 @@ BEGIN
         RETURN this.f90waypoint;
     RETURN NIL;
 END m90getWaypoint9009090p90rO;
+(*jparams WaypointBehaviorBase__m_setWaypoint_1__pO_rV WaypointBase*)
 PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90setWaypoint9019090pO90rV*(l90waypoint: Object);
 BEGIN
         this.f90waypoint := l90waypoint;
@@ -90,6 +92,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isWaypointListEmptyOrOnlyTargets9009090p90rZ;
+(*jparams WaypointBehaviorBase__m_isInSensorRange_2__pOI_rZ CollidableDestroyableDamageableLayer,_*)
 PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90isInSensorRange9029090pOI90rZ*(l90layerInterface: Object; l90targetDistance: INTEGER): BOOLEAN;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -143,6 +146,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90needToMove9009090p90rZ;
+(*jparams WaypointBehaviorBase__m_setWaypointPathsList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90setWaypointPathsList9019090pO90rV*(l90waypointPathsList: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -154,12 +158,14 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getWaypointPathsList9009090p90rO;
-PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90setTarget9019090pO90rV*(l90layerInterface: Object);
+(*jparams WaypointBehaviorBase__m_setTarget_1__pO_rV PathFindingLayerInterface*)
+PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90setTarget9019090pO90rV*(l90layerInterface90j1: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90setTarget9019090pO90rV;
-PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90setTargetWithDistance9029090pOI90rV*(l90layerInterface: Object; l90anotherTargetDistance: INTEGER);
+(*jparams WaypointBehaviorBase__m_setTargetWithDistance_2__pOI_rV PathFindingLayerInterface,_*)
+PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90setTargetWithDistance9029090pOI90rV*(l90layerInterface90j1: Object; l90anotherTargetDistance: INTEGER);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
@@ -169,6 +175,7 @@ BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90clearTarget9009090p90rV;
+(*jparams WaypointBehaviorBase__m_updatePathOnTargetMove_1__pT_rV String*)
 PROCEDURE (VAR this: WaypointBehaviorBaseDesc) m90updatePathOnTargetMove9019090pT90rV*(l90reason: Object);
 BEGIN
 END m90updatePathOnTargetMove9019090pT90rV;

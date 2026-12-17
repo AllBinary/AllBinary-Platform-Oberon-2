@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CommandCurrentSelectionFormFactory9090new9009090p;
+(*jparams CommandCurrentSelectionFormFactory__s_getInstance_8__pTAOOOIZOO String,_,Rectangle,FormType,_,_,BasicColor,BasicColor*)
 PROCEDURE CommandCurrentSelectionFormFactory9090s90getInstance9089090pTAOOOIZOO*(l90title: Object; l90items: JObjArray; l90rectangle: Object; l90formType: Object; l90border: INTEGER; l90moveForSmallScreen: BOOLEAN; l90backgroundBasicColor: Object; l90foregroundBasicColor: Object): Object;
   VAR
     l90scrollSelectionForm: Object;

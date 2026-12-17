@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WeaponLayerCircularPool9090new9009090p;
+(*jparams WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO_rO AllBinaryLayer,_,_,_,_,_,WeaponProperties,ScoreableInterface*)
 PROCEDURE (VAR this: WeaponLayerCircularPoolDesc) m90getInstanceWeaponLayer9089090pOIIIIIOO90rO*(l90sourceLayerInterface: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER; l90angle: INTEGER; l90otherAngle: INTEGER; l90weaponProperties: Object; l90scoreable: Object): Object;
   VAR
     l90weaponLayer: Object;

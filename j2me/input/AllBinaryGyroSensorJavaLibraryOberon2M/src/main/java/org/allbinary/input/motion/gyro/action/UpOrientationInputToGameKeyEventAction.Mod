@@ -37,7 +37,7 @@ BEGIN
 END UpOrientationInputToGameKeyEventAction9090s90getInstance9009090p;
 PROCEDURE UpOrientationInputToGameKeyEventAction9090init9009090p*(this: UpOrientationInputToGameKeyEventAction);
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOU(this, jr90str("Up Action"), jgetf90UP9090cOrientationMotionGestureFactory(OrientationMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
+        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOO(this, jr90str("Up Action"), jgetf90UP9090cOrientationMotionGestureFactory(OrientationMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
         IF jr90exc # NIL THEN RETURN END;
         UpOrientationInputToGameKeyEventAction9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;

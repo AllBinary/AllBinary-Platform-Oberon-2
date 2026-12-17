@@ -42,7 +42,7 @@ BEGIN
 END m90createArray9019090pI90rAO;
 PROCEDURE (VAR this: CompoundIndexedAnimationInterfaceFactoryDesc) m90createAnimation9019090pAO90rO*(l90animationArray: JObjArray): Object;
 BEGIN
-        RETURN CompoundIndexedAnimation9090new9029090hAOU(l90animationArray, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+        RETURN CompoundIndexedAnimation9090new9029090hAOO(l90animationArray, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90createAnimation9019090pAO90rO;
 

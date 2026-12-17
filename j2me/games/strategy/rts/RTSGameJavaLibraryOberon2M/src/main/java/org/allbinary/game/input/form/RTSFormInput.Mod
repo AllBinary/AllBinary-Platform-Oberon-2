@@ -77,9 +77,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSFormInput9090new9019090pAO;
+(*jparams RTSFormInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
 BEGIN
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams RTSFormInput__m_processAtPoint_4__pOOOO_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,GPoint*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90processAtPoint9049090pOOOO90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90point: Object);
   VAR
     l90index: INTEGER;
@@ -103,14 +105,17 @@ BEGIN
         RTSFormInput9090u90processGameSpecific9059090hOOOOI(this.jself, l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
         IF jr90exc # NIL THEN RETURN END;
 END m90processAtPoint9049090pOOOO90rV;
+(*jparams RTSFormInput__m_process_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90process9019090pO90rV*(l90layerManager: Object);
 BEGIN
         RTSFormInput9090u90setAllBinaryGameLayerManager9019090hO(this.jself, jcast90AllBinaryGameLayerManager(l90layerManager));
         IF jr90exc # NIL THEN RETURN END;
 END m90process9019090pO90rV;
+(*jparams RTSFormInput__m_processGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90processGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90index: INTEGER);
 BEGIN
 END m90processGameSpecific9059090pOOOOI90rV;
+(*jparams RTSFormInput__m_processSticky_4__pOOOO_rZ CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,GPoint*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90processSticky9049090pOOOO90rZ*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90point: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -136,9 +141,11 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90processSticky9049090pOOOO90rZ;
+(*jparams RTSFormInput__m_processStickyGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90processStickyGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90index: INTEGER);
 BEGIN
 END m90processStickyGameSpecific9059090pOOOOI90rV;
+(*jparams RTSFormInput__m_getItemAt_2__pOO_rO RTSPlayerLayerInterface,GPoint*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90getItemAt9029090pOO90rO*(l90rtsPlayerLayerInterface: Object; l90point: Object): Object;
   VAR
     l90scrollSelectionForm: Object;
@@ -150,6 +157,7 @@ BEGIN
         RETURN jm90getSelectedItem9019090hO9090cScrollSelectionForm(l90scrollSelectionForm, l90point);
     RETURN NIL;
 END m90getItemAt9029090pOO90rO;
+(*jparams RTSFormInput__m_getIndexAt_2__pOO_rI RTSPlayerLayerInterface,GPoint*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90getIndexAt9029090pOO90rI*(l90rtsPlayerLayerInterface: Object; l90point: Object): INTEGER;
   VAR
     l90scrollSelectionForm: Object;
@@ -161,15 +169,16 @@ BEGIN
         RETURN jm90getSelectedIndexForPoint9019090hO9090cScrollSelectionForm(l90scrollSelectionForm, l90point);
     RETURN 0;
 END m90getIndexAt9029090pOO90rI;
+(*jparams RTSFormInput__m_getInstance_3__pOOO_rO AllBinaryLayerManager,ABCustomItem,GeographicMapCellPosition*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90getInstance9039090pOOO90rO*(l90layerManager: Object; l90aItem: Object; l90geographicMapCellPosition: Object): Object;
   VAR
-    l90item: Object;
+    l90item90j1: Object;
     l90layerInterfaceFactoryInterface: Object;
     l90cellPoint: Object;
 BEGIN
-        l90item := jcast90LayerInterfaceFactoryImageItem(l90aItem);
+        l90item90j1 := jcast90LayerInterfaceFactoryImageItem(l90aItem);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90layerInterfaceFactoryInterface := jm90getLayerInterfaceFactoryInterface9009090h9090cLayerInterfaceFactoryImageItem(l90item);
+        l90layerInterfaceFactoryInterface := jm90getLayerInterfaceFactoryInterface9009090h9090cLayerInterfaceFactoryImageItem(l90item90j1);
         IF jr90exc # NIL THEN RETURN NIL END;
         l90cellPoint := jm90getPoint9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -187,6 +196,7 @@ BEGIN
         RETURN this.f90selectedGeographicCellPosition;
     RETURN NIL;
 END m90getSelectedGeographicCellPosition9009090p90rO;
+(*jparams RTSFormInput__m_setSelectedGeographicCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90setSelectedGeographicCellPosition9019090pO90rV*(l90selectedGeographicCellPosition: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Selected GeographicMapCellPosition: ")), jm90toString9009090h9090cGeographicMapCellPosition(l90selectedGeographicCellPosition))), this.jself, jr90str("setSelectedGeographicCellPosition"));
@@ -207,6 +217,7 @@ BEGIN
         RETURN this.f90selectedStickyItem;
     RETURN NIL;
 END m90getSelectedStickyItem9009090p90rO;
+(*jparams RTSFormInput__m_setSelectedStickyItem_1__pO_rV ABCustomItem*)
 PROCEDURE (VAR this: RTSFormInputDesc) m90setSelectedStickyItem9019090pO90rV*(l90selectedStickyItem: Object);
 BEGIN
         this.f90selectedStickyItem := l90selectedStickyItem;

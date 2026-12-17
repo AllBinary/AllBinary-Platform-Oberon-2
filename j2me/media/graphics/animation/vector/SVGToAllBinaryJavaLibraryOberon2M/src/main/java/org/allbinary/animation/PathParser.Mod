@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathParser9090new9009090p;
+(*jparams PathParser__s_tokenize_1__pT String*)
 PROCEDURE PathParser9090s90tokenize9019090pT*(l90d: Object): JObjArray;
   VAR
     l90tokens: Object;
@@ -92,9 +93,10 @@ BEGIN
         RETURN l90res;
     RETURN NIL;
 END PathParser9090s90tokenize9019090pT;
+(*jparams PathParser__s_parsePath_4__pTAIAII String,_,_,_*)
 PROCEDURE PathParser9090s90parsePath9049090pTAIAII*(l90d: Object; l90outX: JIntArray; l90outY: JIntArray; l90maxPoints: INTEGER): INTEGER;
   VAR
-    l90tokens: JObjArray;
+    l90tokens90j1: JObjArray;
     l90count: JIntArray;
     l90fixedPoint: Object;
     l90curX: INTEGER;
@@ -115,7 +117,7 @@ PROCEDURE PathParser9090s90parsePath9049090pTAIAII*(l90d: Object; l90outX: JIntA
 BEGIN
     PathParser9090clinit();
     IF jr90exc # NIL THEN RETURN 0 END;
-        l90tokens := PathParser9090u90tokenize9019090hT(NIL, l90d);
+        l90tokens90j1 := PathParser9090u90tokenize9019090hT(NIL, l90d);
         IF jr90exc # NIL THEN RETURN 0 END;
         l90count := jr90putInt(jr90newIntArray(1), 0, 0);
         IF jr90exc # NIL THEN RETURN 0 END;
@@ -126,16 +128,16 @@ BEGIN
         l90startX := 0;
         l90startY := 0;
         l90idx := 0;
-        WHILE (l90idx < jr90alen(l90tokens)) DO
+        WHILE (l90idx < jr90alen(l90tokens90j1)) DO
             IF jr90exc # NIL THEN RETURN 0 END;
-            l90tok := l90tokens.a[jr90postincI(l90idx)];
+            l90tok := l90tokens90j1.a[jr90postincI(l90idx)];
             IF jr90exc # NIL THEN RETURN 0 END;
             l90cmd := jm90charAt9019090hI9090cString(l90tok, 0);
             IF jr90exc # NIL THEN RETURN 0 END;
             IF ((l90cmd = 77) OR (l90cmd = 109)) THEN
-                l90x := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90x := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
                 IF (l90cmd = 109) THEN
                     l90x := (l90x + l90curX);
@@ -152,9 +154,9 @@ BEGIN
                 l90outY.a[l90count.a[0]] := l90curY;
                 l90count.a[0] := l90count.a[0] + 1;
             ELSIF ((l90cmd = 76) OR (l90cmd = 108)) THEN
-                l90x := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90x := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
                 IF (l90cmd = 108) THEN
                     l90x := (l90x + l90curX);
@@ -169,7 +171,7 @@ BEGIN
                 l90outY.a[l90count.a[0]] := l90curY;
                 l90count.a[0] := l90count.a[0] + 1;
             ELSIF ((l90cmd = 86) OR (l90cmd = 118)) THEN
-                l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
                 IF (l90cmd = 118) THEN
                     l90y := (l90y + l90curY);
@@ -181,17 +183,17 @@ BEGIN
                 l90outY.a[l90count.a[0]] := l90curY;
                 l90count.a[0] := l90count.a[0] + 1;
             ELSIF ((l90cmd = 67) OR (l90cmd = 99)) THEN
-                l90x1 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90x1 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90y1 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90y1 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90x2 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90x2 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90y2 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90y2 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90x3 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90x3 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
-                l90y3 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                l90y3 := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                 IF jr90exc # NIL THEN RETURN 0 END;
                 IF (l90cmd = 99) THEN
                     l90x1 := (l90x1 + l90curX);
@@ -220,12 +222,12 @@ BEGIN
                 l90count.a[0] := l90count.a[0] + 1;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;
-            WHILE ((l90idx < jr90alen(l90tokens)) & (~PathParser9090u90isCommand9019090hT(NIL, l90tokens.a[l90idx]))) DO
+            WHILE ((l90idx < jr90alen(l90tokens90j1)) & (~PathParser9090u90isCommand9019090hT(NIL, l90tokens90j1.a[l90idx]))) DO
                 IF jr90exc # NIL THEN RETURN 0 END;
                 IF ((((l90cmd = 77) OR (l90cmd = 109)) OR (l90cmd = 76)) OR (l90cmd = 108)) THEN
-                    l90x := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                    l90x := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                     IF jr90exc # NIL THEN RETURN 0 END;
-                    l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                    l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                     IF jr90exc # NIL THEN RETURN 0 END;
                     IF ((l90cmd = 109) OR (l90cmd = 108)) THEN
                         l90x := (l90x + l90curX);
@@ -240,7 +242,7 @@ BEGIN
                     l90outY.a[l90count.a[0]] := l90curY;
                     l90count.a[0] := l90count.a[0] + 1;
                 ELSIF ((l90cmd = 86) OR (l90cmd = 118)) THEN
-                    l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens.a[jr90postincI(l90idx)]));
+                    l90y := jm90toFixed9019090hD9090cFixedPoint(l90fixedPoint, Double9090s90parseDouble9019090hT(l90tokens90j1.a[jr90postincI(l90idx)]));
                     IF jr90exc # NIL THEN RETURN 0 END;
                     IF (l90cmd = 118) THEN
                         l90y := (l90y + l90curY);
@@ -260,6 +262,7 @@ BEGIN
         RETURN l90count.a[0];
     RETURN 0;
 END PathParser9090s90parsePath9049090pTAIAII;
+(*jparams PathParser__s_isCommand_1__pT String*)
 PROCEDURE PathParser9090s90isCommand9019090pT*(l90tok: Object): BOOLEAN;
   VAR
     l90c: INTEGER;

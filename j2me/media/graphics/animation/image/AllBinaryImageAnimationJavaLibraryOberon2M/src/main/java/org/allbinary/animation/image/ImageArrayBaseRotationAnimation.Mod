@@ -125,6 +125,7 @@ BEGIN
         this.f90circularIndexUtil := CircularIndexUtil9090s90createInstance9019090hI(this.f90totalFrames);
         IF jr90exc # NIL THEN RETURN END;
 END m90setImageArray9019090pAO90rV;
+(*jparams ImageArrayBaseRotationAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ImageArrayBaseRotationAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90drawImage9049090hOIII9090cGraphics(l90graphics, this.f90currentImage, l90x, l90y, this.f90anchor);

@@ -83,6 +83,7 @@ BEGIN
         this.f90currentWidth := jr90idiv((LeftToRightImageAnimation9090u90getDrawWidth9009090h(this.jself) * LeftToRightImageAnimation9090u90getFrame9009090h(this.jself)), LeftToRightImageAnimation9090u90getSize9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams LeftToRightImageAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: LeftToRightImageAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90drawRegion90999090hOIIIIIIII9090cGraphics(l90graphics, LeftToRightImageAnimation9090u90getImage9009090h(this.jself), LeftToRightImageAnimation9090u90getStartX9009090h(this.jself), LeftToRightImageAnimation9090u90getStartY9009090h(this.jself), this.f90currentWidth, LeftToRightImageAnimation9090u90getDrawHeight9009090h(this.jself), Sprite9090sget90TRANS90NONE(), l90x, l90y, this.f90anchor);

@@ -53,6 +53,7 @@ BEGIN
         RETURN RandomRotationFactory9090sget90instance();
     RETURN NIL;
 END RandomRotationFactory9090s90getInstance9009090p;
+(*jparams RandomRotationFactory__m_getInstanceList_2__pOI_rO BasicArrayList,_*)
 PROCEDURE (VAR this: RandomRotationFactoryDesc) m90getInstanceList9029090pOI90rO*(l90vector: Object; l90howMuch: INTEGER): Object;
   VAR
     l90graphicsPipe: Object;

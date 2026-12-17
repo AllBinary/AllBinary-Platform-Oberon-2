@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SpecialUpGameInputInterfaceProcessor9090new9019090pO;
+(*jparams SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SpecialUpGameInputInterfaceProcessorDesc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
         jm90up9009090h9090cSpecialGameInputInterface(this.f90specialGameInputInterface);

@@ -50,6 +50,7 @@ BEGIN
         RETURN SWTProcessor9090sget90instance();
     RETURN NIL;
 END SWTProcessor9090s90getInstance9009090p;
+(*jparams SWTProcessor__m_process_1__pO_rV EclipseDisplay*)
 PROCEDURE (VAR this: SWTProcessorDesc) m90process9019090pO90rV*(l90display: Object);
 BEGIN
         jm90sleep9009090h9090cEclipseDisplay(l90display);

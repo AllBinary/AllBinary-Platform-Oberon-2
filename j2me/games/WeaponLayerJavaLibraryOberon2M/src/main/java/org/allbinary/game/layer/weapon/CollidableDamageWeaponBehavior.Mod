@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableDamageWeaponBehavior9090new9019090pZ;
+(*jparams CollidableDamageWeaponBehavior__m_init_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: CollidableDamageWeaponBehaviorDesc) m90init9019090pO90rV*(l90sourceLayerInterface: Object);
 BEGIN
         CollidableDamageWeaponBehavior9090u90setCollided9019090hZ(this.jself, FALSE);
@@ -50,6 +51,7 @@ BEGIN
         jm90setOwnerLayerInterface9019090hO9090cCollisionHelper(this.f90collisionHelper, l90sourceLayerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams CollidableDamageWeaponBehavior__m_isCollision_2__pOO_rZ CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableDamageWeaponBehaviorDesc) m90isCollision9029090pOO90rZ*(l90ownerLayer: Object; l90collisionLayer: Object): BOOLEAN;
 BEGIN
         IF jm90isCollidable9019090hO9090cCollisionHelper(this.f90collisionHelper, l90collisionLayer) THEN
@@ -62,12 +64,14 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollision9029090pOO90rZ;
+(*jparams CollidableDamageWeaponBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableDamageWeaponBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90collisionLayer: Object);
 BEGIN
         CollidableDamageWeaponBehavior9090super90collide9029090hOO(this.jself, l90ownerLayer, l90collisionLayer);
         IF jr90exc # NIL THEN RETURN END;
         this.f90collided := TRUE;
 END m90collide9029090pOO90rV;
+(*jparams CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO_rZ CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: CollidableDamageWeaponBehaviorDesc) m90isCollisionInterface9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object): BOOLEAN;
   VAR
     l90layerInterface: Object;
@@ -87,12 +91,14 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollisionInterface9029090pOO90rZ;
+(*jparams CollidableDamageWeaponBehavior__m_collideInterface_2__pOO_rV CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: CollidableDamageWeaponBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
 BEGIN
         jm90process9029090hOO9090cDamageUtil(this.f90damageUtil, jcast90DamageableInterface(l90ownerLayer), jcast90DamageableInterface(l90collidableInterfaceCompositeInterface));
         IF jr90exc # NIL THEN RETURN END;
         this.f90collided := TRUE;
 END m90collideInterface9029090pOO90rV;
+(*jparams CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO_rO AllBinaryLayer*)
 PROCEDURE (VAR this: CollidableDamageWeaponBehaviorDesc) m90getCollisionTypeWith9019090pO90rO*(l90layerInterface: Object): Object;
 BEGIN
         RETURN jgetf90COLLISION9090cCollisionTypeFactory(CollisionTypeFactory9090s90getInstance9009090h());

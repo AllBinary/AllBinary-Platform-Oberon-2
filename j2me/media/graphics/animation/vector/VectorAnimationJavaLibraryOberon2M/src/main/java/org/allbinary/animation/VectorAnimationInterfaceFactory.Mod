@@ -49,6 +49,7 @@ BEGIN
         RETURN VectorAnimation9090new9039090hAI3OO(this.f90currentPoints, VectorAnimationInterfaceFactory9090u90getBasicColorP9009090h(this.jself), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: VectorAnimationInterfaceFactoryDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -58,6 +59,7 @@ BEGIN
         RETURN this.f90basicColor;
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams VectorAnimationInterfaceFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: VectorAnimationInterfaceFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

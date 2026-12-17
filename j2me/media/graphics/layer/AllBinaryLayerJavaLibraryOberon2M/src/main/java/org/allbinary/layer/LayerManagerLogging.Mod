@@ -81,6 +81,7 @@ BEGIN
         RETURN LayerManagerLogging9090sget90instance();
     RETURN NIL;
 END LayerManagerLogging9090s90getInstance9009090p;
+(*jparams LayerManagerLogging__m_append_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerLoggingDesc) m90append9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         jm90delete9029090hII9090cStringMaker(this.f90stringBuilder, 0, jm90length9009090h9090cStringMaker(this.f90stringBuilder));
@@ -88,6 +89,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(this.f90stringBuilder, jm90hashCode9019090hO9090cTsUtil(TsUtil9090s90getInstance9009090h(), this.jself)), this.f90APPEND90), jm90getName9009090h9090cAllBinaryLayer(l90layerInterface))), this.jself, this.f90APPEND);
         IF jr90exc # NIL THEN RETURN END;
 END m90append9019090pO90rV;
+(*jparams LayerManagerLogging__m_appendAt_2__pOI_rV AllBinaryLayer,_*)
 PROCEDURE (VAR this: LayerManagerLoggingDesc) m90appendAt9029090pOI90rV*(l90layerInterface: Object; l90index: INTEGER);
 BEGIN
         jm90delete9029090hII9090cStringMaker(this.f90stringBuilder, 0, jm90length9009090h9090cStringMaker(this.f90stringBuilder));
@@ -95,6 +97,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(this.f90stringBuilder, jm90hashCode9019090hO9090cTsUtil(TsUtil9090s90getInstance9009090h(), this.jself)), this.f90APPEND90), jm90getName9009090h9090cAllBinaryLayer(l90layerInterface)), this.f9090AT90), l90index)), this.jself, this.f90APPEND);
         IF jr90exc # NIL THEN RETURN END;
 END m90appendAt9029090pOI90rV;
+(*jparams LayerManagerLogging__m_remove_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerLoggingDesc) m90remove9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         IF (l90layerInterface = NIL) THEN
@@ -110,6 +113,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90remove9019090pO90rV;
+(*jparams LayerManagerLogging__m_removeResult_3__pOOZ_rV LayerManager,AllBinaryLayer,_*)
 PROCEDURE (VAR this: LayerManagerLoggingDesc) m90removeResult9039090pOOZ90rV*(l90layerManager: Object; l90layerInterface: Object; l90result: BOOLEAN);
 BEGIN
         IF (l90layerInterface = NIL) THEN
@@ -135,6 +139,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeResult9039090pOOZ90rV;
+(*jparams LayerManagerLogging__m_log_1__pO_rV LayerManager*)
 PROCEDURE (VAR this: LayerManagerLoggingDesc) m90log9019090pO90rV*(l90layerManager: Object);
   VAR
     l90size: INTEGER;

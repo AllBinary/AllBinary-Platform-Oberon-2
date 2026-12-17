@@ -55,9 +55,9 @@ BEGIN
         RETURN jr90d2i(((l90val * 65536.0D0)));
     RETURN 0;
 END m90toFixed9019090pD90rI;
-PROCEDURE (VAR this: FixedPointDesc) m90toFixed9019090pF90rI*(l90val: REAL): INTEGER;
+PROCEDURE (VAR this: FixedPointDesc) m90toFixed9019090pF90rI*(l90val90j1: REAL): INTEGER;
 BEGIN
-        RETURN jr90d2i(((l90val * 65536.0E0)));
+        RETURN jr90d2i(((l90val90j1 * 65536.0E0)));
     RETURN 0;
 END m90toFixed9019090pF90rI;
 PROCEDURE (VAR this: FixedPointDesc) m90mul9029090pII90rI*(l90a: INTEGER; l90b: INTEGER): INTEGER;

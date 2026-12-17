@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END KeyPressesAI9090new9039090pOOO;
+(*jparams KeyPressesAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: KeyPressesAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90index: INTEGER;
@@ -64,7 +65,7 @@ BEGIN
             l90index := 0;
             WHILE (l90index < jr90alen(this.f90keys)) DO
                 IF jr90exc # NIL THEN RETURN END;
-                KeyPressesAI9090super90processKeyAI9019090hI(this.jself, jm90intValue9009090h(this.f90keys.a[l90index]));
+                KeyPressesAI9090super90processKeyAI9019090hI(this.jself, jm90intValue9009090h9090cInteger(this.f90keys.a[l90index]));
                 IF jr90exc # NIL THEN RETURN END;
                 l90index := l90index + 1;
             END;

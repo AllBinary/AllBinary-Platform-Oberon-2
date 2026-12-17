@@ -47,6 +47,7 @@ BEGIN
         RETURN FullScreenUtil9090sget90instance();
     RETURN NIL;
 END FullScreenUtil9090s90getInstance9009090p;
+(*jparams FullScreenUtil__m_initOnRun_2__pOO_rV Canvas,CommandListener*)
 PROCEDURE (VAR this: FullScreenUtilDesc) m90initOnRun9029090pOO90rV*(l90fullScreenInterface: Object; l90commandListener: Object);
 BEGIN
         IF (l90commandListener # NIL) THEN
@@ -55,6 +56,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90initOnRun9029090pOO90rV;
+(*jparams FullScreenUtil__m_init_1__pO_rV Canvas*)
 PROCEDURE (VAR this: FullScreenUtilDesc) m90init9019090pO90rV*(l90fullScreenInterface: Object);
 BEGIN
 END m90init9019090pO90rV;
@@ -74,6 +76,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isScreenChange9019090pZ90rZ;
+(*jparams FullScreenUtil__m_isScreenChangeCanvas_1__pO_rZ Canvas*)
 PROCEDURE (VAR this: FullScreenUtilDesc) m90isScreenChangeCanvas9019090pO90rZ*(l90fullScreenInterface: Object): BOOLEAN;
 BEGIN
         RETURN FullScreenUtil9090u90isScreenChange9019090hZ(this.jself, FALSE);

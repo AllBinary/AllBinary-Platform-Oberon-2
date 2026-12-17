@@ -98,6 +98,7 @@ BEGIN
         RETURN jm90getType9009090h9090cGeographicMapCellType(this.f90EMPTY90CELL90TYPE);
     RETURN 0;
 END m90getEmptyType9009090p90rI;
+(*jparams RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO_rZ GeographicMapCellType*)
 PROCEDURE (VAR this: RaceTrackGeographicMapCellTypeFactoryDesc) m90isPath9019090pO90rZ*(l90cellType: Object): BOOLEAN;
 BEGIN
         IF ((l90cellType # this.f90EMPTY90CELL90TYPE) & (l90cellType # this.f90EASY90CELL90TYPE)) THEN

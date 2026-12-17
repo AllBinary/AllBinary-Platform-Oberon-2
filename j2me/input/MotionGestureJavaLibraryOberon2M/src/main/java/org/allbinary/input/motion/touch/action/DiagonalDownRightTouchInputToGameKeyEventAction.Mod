@@ -37,7 +37,7 @@ BEGIN
 END DiagonalDownRightTouchInputToGameKeyEventAction9090s90getInstance9009090p;
 PROCEDURE DiagonalDownRightTouchInputToGameKeyEventAction9090init9009090p*(this: DiagonalDownRightTouchInputToGameKeyEventAction);
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOU(this, jr90str("Diagonal Down Right Action"), jgetf90DIAGONAL90DOWN90RIGHT9090cTouchMotionGestureFactory(TouchMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
+        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOO(this, jr90str("Diagonal Down Right Action"), jgetf90DIAGONAL90DOWN90RIGHT9090cTouchMotionGestureFactory(TouchMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
         IF jr90exc # NIL THEN RETURN END;
         DiagonalDownRightTouchInputToGameKeyEventAction9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;

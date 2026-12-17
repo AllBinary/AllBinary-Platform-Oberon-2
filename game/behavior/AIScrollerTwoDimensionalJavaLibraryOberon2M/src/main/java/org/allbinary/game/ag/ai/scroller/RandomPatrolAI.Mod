@@ -44,6 +44,7 @@ BEGIN
         this.f90currentDistance := jm90getAbsoluteNextInt9019090hI9090cMyRandomFactory(MyRandomFactory9090s90getInstance9009090h(), jm90intValue9009090h9090cInteger(this.f90maxDistance));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateRandomDistance9009090p90rV;
+(*jparams RandomPatrolAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: RandomPatrolAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         RandomPatrolAI9090super90update9009090h(this.jself);

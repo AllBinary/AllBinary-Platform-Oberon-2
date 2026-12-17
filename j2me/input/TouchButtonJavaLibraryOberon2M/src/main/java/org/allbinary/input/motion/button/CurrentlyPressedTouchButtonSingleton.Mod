@@ -60,6 +60,7 @@ BEGIN
         RETURN jcast90TouchButtonInput(jm90removeAt9019090hI9090cBasicArrayList(this.f90list, l90index));
     RETURN NIL;
 END m90removeAt9019090pI90rO;
+(*jparams CurrentlyPressedTouchButtonSingleton__m_remove_1__pO_rZ TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDesc) m90remove9019090pO90rZ*(l90touchButtonInput: Object): BOOLEAN;
 BEGIN
         RETURN jm90remove9019090hO9090cBasicArrayList(this.f90list, l90touchButtonInput);
@@ -70,11 +71,13 @@ BEGIN
         RETURN jcast90TouchButtonInput(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(this.f90list), l90index));
     RETURN NIL;
 END m90get9019090pI90rO;
+(*jparams CurrentlyPressedTouchButtonSingleton__m_contains_1__pO_rZ TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDesc) m90contains9019090pO90rZ*(l90touchButtonInput: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90list, l90touchButtonInput);
     RETURN FALSE;
 END m90contains9019090pO90rZ;
+(*jparams CurrentlyPressedTouchButtonSingleton__m_add_1__pO_rV TouchButtonInput*)
 PROCEDURE (VAR this: CurrentlyPressedTouchButtonSingletonDesc) m90add9019090pO90rV*(l90touchButtonInput: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90touchButtonInput);

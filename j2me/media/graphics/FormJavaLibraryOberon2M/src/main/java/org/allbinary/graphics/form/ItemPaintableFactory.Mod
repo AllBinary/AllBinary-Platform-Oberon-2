@@ -47,6 +47,7 @@ BEGIN
         RETURN ItemPaintableFactory9090sget90instance();
     RETURN NIL;
 END ItemPaintableFactory9090s90getInstance9009090p;
+(*jparams ItemPaintableFactory__m_getInstanceItemPaintable_1__pO_rO PaintableForm*)
 PROCEDURE (VAR this: ItemPaintableFactoryDesc) m90getInstanceItemPaintable9019090pO90rO*(l90paintableForm: Object): Object;
 BEGIN
         RETURN ItemPaintableFactory9090sget90instance();

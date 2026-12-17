@@ -53,11 +53,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DamageUtil9090new9009090p;
+(*jparams DamageUtil__m_process_2__pOO_rV DamageableInterface,DamageableInterface*)
 PROCEDURE (VAR this: DamageUtilDesc) m90process9029090pOO90rV*(l90damageableInterface: Object; l90damageableInterface2: Object);
 BEGIN
         jm90damage9029090hII9090cDamageableInterface(l90damageableInterface, jm90getDamage9019090hI9090cDamageableInterface(l90damageableInterface2, 0), 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90process9029090pOO90rV;
+(*jparams DamageUtil__m_debugDamage_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: DamageUtilDesc) m90debugDamage9029090pOO90rV*(l90collidableInterfaceCompositeInterface1: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90collidableDestroyableDamageableLayer: Object;

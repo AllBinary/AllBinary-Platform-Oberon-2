@@ -90,6 +90,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HumanRTSPlayerGameInput9090new9089090pOOIOOOOO;
+(*jparams HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -102,6 +103,7 @@ BEGIN
         jm90setBasicColorP9019090hO9090cGameNotificationEvent(this.f90notYoursGameNotificationEvent, jm90getForegroundBasicColor9009090h9090cBasicGeographicMap(l90geographicMapInterface));
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO_rZ AllBinaryLayerManager*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90processDraggingMotionInput9019090pO90rZ*(l90layerManager: Object): BOOLEAN;
   VAR
     l90motionGestureEvent: Object;
@@ -269,6 +271,7 @@ BEGIN
         HumanRTSPlayerGameInput9090u90updatePaintable9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90makeSelection9009090p90rV;
+(*jparams HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90processSelectionBoxMotionInput9019090pO90rV*(l90layerManager: Object);
   VAR
     l90motionGestureEvent: Object;
@@ -305,6 +308,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processSelectionBoxMotionInput9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_processMotionInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90processMotionInput9019090pO90rV*(l90layerManager: Object);
   VAR
     l90endDrag: BOOLEAN;
@@ -325,6 +329,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(HumanRTSPlayerGameInput9090u90getMotionGestureInputList9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90processMotionInput9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO_rV RTSFormInput*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90setSelectedRtsFormInput9019090pO90rV*(l90selectedRtsFormInput: Object);
   VAR
     l90logUtil: Object;
@@ -338,6 +343,7 @@ BEGIN
         HumanRTSPlayerGameInput9090u90setSelectedRtsLayer9019090hO(this.jself, CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90setSelectedRtsFormInput9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90updateFormForLayer9019090pO90rV*(l90rtsLayer: Object);
   VAR
     l90scrollSelectionForm: Object;
@@ -354,13 +360,14 @@ BEGIN
         ELSE
             jm90setCurrentScrollSelectionForm9019090hU9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself), jm90getBuildingScrollSelectionForm9009090h9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself)));
             IF jr90exc # NIL THEN RETURN END;
-            HumanRTSPlayerGameInput9090u90setSelectedRtsFormInput9019090hU(this.jself, jm90getRTSFormInput9009090h9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself)));
+            HumanRTSPlayerGameInput9090u90setSelectedRtsFormInput9019090hO(this.jself, jm90getRTSFormInput9009090h9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself)));
             IF jr90exc # NIL THEN RETURN END;
             jm90setSelectedRTSLayer9019090hO9090cSelectedRTSLayersPlayerGameInput(HumanRTSPlayerGameInput9090u90getSelectedBuildingPlayerGameInput9009090h(this.jself), CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h());
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateFormForLayer9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_updateForm_2__pOO_rV ScrollSelectionForm,RTSFormInput*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90updateForm9029090pOO90rV*(l90scrollSelectionForm: Object; l90rtfFormInput: Object);
 BEGIN
         jm90setCurrentScrollSelectionForm9019090hO9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself), l90scrollSelectionForm);
@@ -368,6 +375,7 @@ BEGIN
         HumanRTSPlayerGameInput9090u90setSelectedRtsFormInput9019090hO(this.jself, l90rtfFormInput);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateForm9029090pOO90rV;
+(*jparams HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO_rV CollidableDestroyableDamageableLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90setSelectedRTSLayer9029090pOO90rV*(l90rtSLayer: Object; l90geographicMapCellPosition: Object);
   VAR
     l90gameCanvas: Object;
@@ -420,7 +428,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90setCurrentScrollSelectionForm9019090hU9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself), jm90getBuildingScrollSelectionForm9009090h9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself)));
             IF jr90exc # NIL THEN RETURN END;
-            HumanRTSPlayerGameInput9090u90setSelectedRtsFormInput9019090hU(this.jself, jm90getRTSFormInput9009090h9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself)));
+            HumanRTSPlayerGameInput9090u90setSelectedRtsFormInput9019090hO(this.jself, jm90getRTSFormInput9009090h9090cRTSPlayerLayerInterface(HumanRTSPlayerGameInput9090u90getRtsPlayerLayerInterface9009090h(this.jself)));
             IF jr90exc # NIL THEN RETURN END;
             jm90setSelectedRTSLayer9019090hO9090cSelectedRTSLayersPlayerGameInput(HumanRTSPlayerGameInput9090u90getSelectedBuildingPlayerGameInput9009090h(this.jself), CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h());
             IF jr90exc # NIL THEN RETURN END;
@@ -479,6 +487,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updatePaintable9009090p90rV;
+(*jparams HumanRTSPlayerGameInput__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90rectX1: INTEGER;
@@ -516,11 +525,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90onMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(HumanRTSPlayerGameInput9090u90getMotionGestureInputList9009090h(this.jself), l90motionGestureEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onMotionGestureEvent9019090pO90rV;
+(*jparams HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90onScrolledMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
 END m90onScrolledMotionGestureEvent9019090pO90rV;
@@ -529,6 +540,7 @@ BEGIN
         RETURN this.f90selectedRtsLayer;
     RETURN NIL;
 END m90getSelectedRtsLayer9009090p90rO;
+(*jparams HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO_rV CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: HumanRTSPlayerGameInputDesc) m90setSelectedRtsLayer9019090pO90rV*(l90selectedRtsLayer: Object);
 BEGIN
         this.f90selectedRtsLayer := l90selectedRtsLayer;

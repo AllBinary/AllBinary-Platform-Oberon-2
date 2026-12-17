@@ -56,51 +56,61 @@ BEGIN
         RETURN RTSLayer2SelectedLogHelper9090sget90instanceC();
     RETURN NIL;
 END RTSLayer2SelectedLogHelper9090s90getInstance9009090p;
+(*jparams RTSLayer2SelectedLogHelper__m_steeringUp_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90steeringUp9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" steering - Up"))), this.jself, this.f90TRACK90TO90FIRE90OR90MOVE);
         IF jr90exc # NIL THEN RETURN END;
 END m90steeringUp9019090pO90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90steeringFireOrStop9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" steering - Fire/All Stop"))), this.jself, this.f90TRACK90TO90FIRE90OR90MOVE);
         IF jr90exc # NIL THEN RETURN END;
 END m90steeringFireOrStop9019090pO90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingAbove9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" Building Above"))), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingAbove9019090pO90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingChaseLeft9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" steering - Going Left: ")), l90angle)), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingChaseLeft9029090pOI90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingChaseRight9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" steering - Going Right: ")), l90angle)), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingChaseRight9029090pOI90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingDown_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingDown9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" Building Below"))), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingDown9019090pO90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingChaseDown9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" steering - Going Down: ")), l90angle)), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingChaseDown9029090pOI90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingChaseUp9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" steering - Going Up: ")), l90angle)), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingChaseUp9029090pOI90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingLeft9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" Building Left"))), this.jself, this.f90BUILDING90CHASE);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildingLeft9019090pO90rV;
+(*jparams RTSLayer2SelectedLogHelper__m_buildingRight_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2SelectedLogHelperDesc) m90buildingRight9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90getName9009090h9090cPathFindingLayerInterface(l90pathFindingLayerInterface)), jr90str(" Building Right"))), this.jself, this.f90BUILDING90CHASE);

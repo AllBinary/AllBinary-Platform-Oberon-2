@@ -35,12 +35,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLVUtilBase9090new9009090p;
+(*jparams OpenGLVUtilBase__m_glTexEnvix_4__pOIII_rV GL10,_,_,_*)
 PROCEDURE (VAR this: OpenGLVUtilBaseDesc) m90glTexEnvix9049090pOIII90rV*(l90gl: Object; l90target: INTEGER; l90pname: INTEGER; l90param: INTEGER);
 BEGIN
 END m90glTexEnvix9049090pOIII90rV;
+(*jparams OpenGLVUtilBase__m_glTexParameterix_4__pOIII_rV GL10,_,_,_*)
 PROCEDURE (VAR this: OpenGLVUtilBaseDesc) m90glTexParameterix9049090pOIII90rV*(l90gl: Object; l90target: INTEGER; l90pname: INTEGER; l90param: INTEGER);
 BEGIN
 END m90glTexParameterix9049090pOIII90rV;
+(*jparams OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ_rV GL10,_,_,_*)
 PROCEDURE (VAR this: OpenGLVUtilBaseDesc) m90glGenerateMipmap9049090pOIIZ90rV*(l90gl: Object; l90textureId: INTEGER; l90target: INTEGER; l90generateMipMap: BOOLEAN);
 BEGIN
 END m90glGenerateMipmap9049090pOIIZ90rV;

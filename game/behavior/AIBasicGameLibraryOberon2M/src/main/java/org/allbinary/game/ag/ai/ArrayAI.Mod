@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ArrayAI9090new9039090pAOOO;
+(*jparams ArrayAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: ArrayAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90size: INTEGER;
@@ -47,7 +48,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90processAI9019090hO(this.f90artificialIntelligenceInterfaceArray.a[l90index], l90allBinaryLayerManager);
+            jm90processAI9019090hO9090cArtificialIntelligenceInterface(this.f90artificialIntelligenceInterfaceArray.a[l90index], l90allBinaryLayerManager);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;

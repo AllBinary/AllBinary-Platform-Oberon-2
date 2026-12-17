@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StupidTimer9090new9009090p;
+(*jparams StupidTimer__m_visitBool_1__pO_rZ Visitor*)
 PROCEDURE (VAR this: StupidTimerDesc) m90visitBool9019090pO90rZ*(l90visitorInterface: Object): BOOLEAN;
   VAR
     l90result: Object;
@@ -59,6 +60,7 @@ BEGIN
         RETURN l90result2;
     RETURN FALSE;
 END m90visitBool9019090pO90rZ;
+(*jparams StupidTimer__m_visit_2__pOO_rV Visitor,TimeDelayHelper*)
 PROCEDURE (VAR this: StupidTimerDesc) m90visit9029090pOO90rV*(l90visitorInterface: Object; l90timeDelayHelper: Object);
   VAR
     l90tookTooLong: BOOLEAN;

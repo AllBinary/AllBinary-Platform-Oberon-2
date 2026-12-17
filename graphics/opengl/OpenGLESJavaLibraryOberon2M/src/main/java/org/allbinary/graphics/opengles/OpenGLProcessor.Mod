@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLProcessor9090new9009090p;
+(*jparams OpenGLProcessor__m_process_1__pO_rV GL10*)
 PROCEDURE (VAR this: OpenGLProcessorDesc) m90process9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90process9019090pO90rV;

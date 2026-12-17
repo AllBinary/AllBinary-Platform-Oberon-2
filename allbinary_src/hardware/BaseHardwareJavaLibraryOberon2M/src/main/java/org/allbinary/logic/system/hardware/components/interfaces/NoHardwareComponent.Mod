@@ -47,6 +47,7 @@ BEGIN
         RETURN NoHardwareComponent9090sget90instance();
     RETURN NIL;
 END NoHardwareComponent9090s90getInstance9009090p;
+(*jparams NoHardwareComponent__m_compareTo_1__pO_rZ HardwareComponentInterface*)
 PROCEDURE (VAR this: NoHardwareComponentDesc) m90compareTo9019090pO90rZ*(l90componentInterface: Object): BOOLEAN;
 BEGIN
         IF (this.jself = l90componentInterface) THEN

@@ -50,12 +50,14 @@ END OpenGLResources9090s90getInstance9009090p;
 PROCEDURE (VAR this: OpenGLResourcesDesc) m90init9009090p90rV*();
 BEGIN
 END m90init9009090p90rV;
+(*jparams OpenGLResources__m_isExcluded_1__pT_rZ String*)
 PROCEDURE (VAR this: OpenGLResourcesDesc) m90isExcluded9019090pT90rZ*(l90name: Object): BOOLEAN;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isExcluded9019090pT90rZ;
+(*jparams OpenGLResources__m_getIdentifier_3__pTTT_rI String,String,String*)
 PROCEDURE (VAR this: OpenGLResourcesDesc) m90getIdentifier9039090pTTT90rI*(l90name: Object; l90defType: Object; l90defPackage: Object): INTEGER;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -68,12 +70,14 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90openRawResource9019090pI90rO;
+(*jparams OpenGLResources__m_openRawResourceFromName_1__pT_rO String*)
 PROCEDURE (VAR this: OpenGLResourcesDesc) m90openRawResourceFromName9019090pT90rO*(l90resourceName: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90openRawResourceFromName9019090pT90rO;
+(*jparams OpenGLResources__m_getResourceAsStream_1__pT_rO String*)
 PROCEDURE (VAR this: OpenGLResourcesDesc) m90getResourceAsStream9019090pT90rO*(l90resourceName: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

@@ -70,6 +70,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isAnyHighScores9009090p90rZ;
+(*jparams HighScoresHelperBase__m_setSelectedHighScores_1__pO_rV HighScores*)
 PROCEDURE (VAR this: HighScoresHelperBaseDesc) m90setSelectedHighScores9019090pO90rV*(l90selectedHighScores: Object);
 BEGIN
 END m90setSelectedHighScores9019090pO90rV;

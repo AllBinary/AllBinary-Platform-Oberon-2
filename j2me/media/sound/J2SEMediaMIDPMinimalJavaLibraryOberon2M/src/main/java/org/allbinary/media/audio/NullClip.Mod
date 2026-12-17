@@ -17,7 +17,7 @@ BEGIN
     NullClip9090sinit := TRUE;
     Object9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-    NullClip9090sv90NULL90CONTROL := NullJ2SEControl9090new9019090hU(jgetf90MUTE(BooleanControl9090sget90Type()));
+    NullClip9090sv90NULL90CONTROL := NullJ2SEControl9090new9019090hO(BooleanControl90Type9090sget90MUTE());
     IF jr90exc # NIL THEN RETURN END;
 END NullClip9090clinit;
 PROCEDURE NullClip9090initFields*(this: NullClip);
@@ -40,9 +40,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullClip9090new9009090p;
+(*jparams NullClip__m_open_4__pOABII_rV AudioFormat,_,_,_*)
 PROCEDURE (VAR this: NullClipDesc) m90open9049090pOABII90rV*(l90format: Object; l90data: JIntArray; l90offset: INTEGER; l90bufferSize: INTEGER);
 BEGIN
 END m90open9049090pOABII90rV;
+(*jparams NullClip__m_open_1__pO_rV AudioInputStream*)
 PROCEDURE (VAR this: NullClipDesc) m90open9019090pO90rV*(l90stream: Object);
 BEGIN
 END m90open9019090pO90rV;
@@ -127,7 +129,7 @@ BEGIN
 END m90getLevel9009090p90rF;
 PROCEDURE (VAR this: NullClipDesc) m90getLineInfo9009090p90rO*(): Object;
 BEGIN
-        RETURN Info9090new9029090hUO(jr90classOf(this.jself), NullAudioFormat9090sget90NULL90AUDIO90FORMAT());
+        RETURN DataLine90Info9090new9029090hUO(jr90classOf(this.jself), NullAudioFormat9090sget90NULL90AUDIO90FORMAT());
     RETURN NIL;
 END m90getLineInfo9009090p90rO;
 PROCEDURE (VAR this: NullClipDesc) m90open9009090p90rV*();
@@ -146,19 +148,23 @@ BEGIN
         RETURN jr90newObjArray(0);
     RETURN NIL;
 END m90getControls9009090p90rAO;
+(*jparams NullClip__m_isControlSupported_1__pO_rZ Control_Type*)
 PROCEDURE (VAR this: NullClipDesc) m90isControlSupported9019090pO90rZ*(l90control: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isControlSupported9019090pO90rZ;
+(*jparams NullClip__m_getControl_1__pO_rO Control_Type*)
 PROCEDURE (VAR this: NullClipDesc) m90getControl9019090pO90rO*(l90control: Object): Object;
 BEGIN
         RETURN NullClip9090sget90NULL90CONTROL();
     RETURN NIL;
 END m90getControl9019090pO90rO;
+(*jparams NullClip__m_addLineListener_1__pO_rV LineListener*)
 PROCEDURE (VAR this: NullClipDesc) m90addLineListener9019090pO90rV*(l90listener: Object);
 BEGIN
 END m90addLineListener9019090pO90rV;
+(*jparams NullClip__m_removeLineListener_1__pO_rV LineListener*)
 PROCEDURE (VAR this: NullClipDesc) m90removeLineListener9019090pO90rV*(l90listener: Object);
 BEGIN
 END m90removeLineListener9019090pO90rV;

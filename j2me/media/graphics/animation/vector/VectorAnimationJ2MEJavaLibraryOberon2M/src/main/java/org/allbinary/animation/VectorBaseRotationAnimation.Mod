@@ -80,6 +80,7 @@ BEGIN
         RETURN PrimitiveIntUtil9090s90getArrayInstance9009090h();
     RETURN NIL;
 END m90getSequence9009090p90rAI;
+(*jparams VectorBaseRotationAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90nextPointX: INTEGER;
@@ -90,11 +91,11 @@ PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m90paintXY9039090pOII90rV*
     l90size: INTEGER;
     l90index: INTEGER;
     l90e: Object;
-    jres90N699734: Object;
-    jexc90N699734: Object;
-    jtbrk90N699734: BOOLEAN;
-    jtcont90N699734: BOOLEAN;
-  PROCEDURE jtry90N699734();
+    jres90N699854: Object;
+    jexc90N699854: Object;
+    jtbrk90N699854: BOOLEAN;
+    jtcont90N699854: BOOLEAN;
+  PROCEDURE jtry90N699854();
   BEGIN
             l90nextPointX := 0;
             l90nextPointY := 0;
@@ -123,21 +124,21 @@ PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m90paintXY9039090pOII90rV*
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N699734;
+  END jtry90N699854;
 BEGIN
         jm90setBasicColorP9029090hOU9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, this.f90basicColor);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N699734 := FALSE; jtcont90N699734 := FALSE; jres90N699734 := NIL;
-        jtry90N699734(); jres90N699734 := jr90takeExc();
-        IF jres90N699734 # NIL THEN
-            jexc90N699734 := jr90excObj(jres90N699734);
+        jtbrk90N699854 := FALSE; jtcont90N699854 := FALSE; jres90N699854 := NIL;
+        jtry90N699854(); jres90N699854 := jr90takeExc();
+        IF jres90N699854 # NIL THEN
+            jexc90N699854 := jr90excObj(jres90N699854);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N699734) THEN
-                l90e := jexc90N699734;
+            IF jisa90Exception(jexc90N699854) THEN
+                l90e := jexc90N699854;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("paintVectors"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N699734);
+                jr90throw(jres90N699854);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -159,6 +160,7 @@ BEGIN
         RETURN VectorBaseRotationAnimation9090super90getBasicColorP9009090h(this.jself);
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams VectorBaseRotationAnimation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: VectorBaseRotationAnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         VectorBaseRotationAnimation9090super90setBasicColorP9019090hO(this.jself, l90basicColor);

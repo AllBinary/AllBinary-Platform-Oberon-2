@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LimitCommandsVisitor9090new9009090p;
+(*jparams LimitCommandsVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: LimitCommandsVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90command: Object;

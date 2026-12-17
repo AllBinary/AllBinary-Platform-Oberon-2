@@ -41,9 +41,10 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SequenceAI9090new9039090pAOOO;
+(*jparams SequenceAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: SequenceAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
-        jm90processAI9019090hO(jr90elemObjArray(SequenceAI9090u90getArtificialIntelligenceInterface9009090h(this.jself), this.f90index), l90allBinaryLayerManager);
+        jm90processAI9019090hO9090cArtificialIntelligenceInterface(jr90elemObjArray(SequenceAI9090u90getArtificialIntelligenceInterface9009090h(this.jself), this.f90index), l90allBinaryLayerManager);
         IF jr90exc # NIL THEN RETURN END;
 END m90processAI9019090pO90rV;
 PROCEDURE (VAR this: SequenceAIDesc) m90next9009090p90rV*();

@@ -96,6 +96,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InputMappingHelpPaintable9090new9039090pAOOO;
+(*jparams InputMappingHelpPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: InputMappingHelpPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -153,7 +154,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
             IF jr90exc # NIL THEN RETURN END;
-            jr90asetIntArray(jgetf90keymappingBeginWidthArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index, (jr90ishr(jm90stringWidth9019090hT9090cFont(l90font, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hU9090cStringMaker(l90stringMaker, jr90elemObjArray(jgetf90actionStringArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90keyMappings))), 1)));
+            jr90asetIntArray(jgetf90keymappingBeginWidthArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index, (jr90ishr(jm90stringWidth9019090hT9090cFont(l90font, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, jr90elemObjArray(jgetf90actionStringArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90keyMappings))), 1)));
             IF jr90exc # NIL THEN RETURN END;
             jr90asetIntArray(jgetf90actionStringDeltaXArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index, jm90stringWidth9019090hT9090cFont(l90font, l90actionString));
             IF jr90exc # NIL THEN RETURN END;
@@ -192,7 +193,7 @@ BEGIN
                 END;
                 IF jr90exc # NIL THEN RETURN END;
                 IF (jr90elemObjArray(jr90toObjArray(jr90elemObjArray(jgetf90sepArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90index2) # InputMappingHelpPaintable9090uget90EMPTY90STRING(this.jself)) THEN
-                    jr90asetIntArray(jr90toIntArray(jr90elemObjArray(jgetf90sepWidthArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90index2, jm90stringWidth9019090hU9090cFont(l90font, jr90elemObjArray(jr90toObjArray(jr90elemObjArray(jgetf90sepArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90index2)));
+                    jr90asetIntArray(jr90toIntArray(jr90elemObjArray(jgetf90sepWidthArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90index2, jm90stringWidth9019090hT9090cFont(l90font, jr90elemObjArray(jr90toObjArray(jr90elemObjArray(jgetf90sepArray9090cUpdateMyFontProperties(l90updateMyFontProperties), l90index)), l90index2)));
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
@@ -206,6 +207,7 @@ BEGIN
         InputMappingHelpPaintable9090super90updateMeasurement9019090hO(this.jself, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams InputMappingHelpPaintable__m_update_2__pOO_rV GameKey,Input*)
 PROCEDURE (VAR this: InputMappingHelpPaintableDesc) m90update9029090pOO90rV*(l90selectedGameKey: Object; l90selectedInput: Object);
   VAR
     l90stringMaker: Object;
@@ -296,6 +298,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90update9029090pOO90rV;
+(*jparams InputMappingHelpPaintable__m_get_1__pO_rT BasicArrayList*)
 PROCEDURE (VAR this: InputMappingHelpPaintableDesc) m90get9019090pO90rT*(l90keyList: Object): Object;
   VAR
     l90stringBuffer: Object;
@@ -338,6 +341,7 @@ BEGIN
         RETURN jm90toString9009090h9090cStringMaker(l90stringBuffer);
     RETURN NIL;
 END m90get9019090pO90rT;
+(*jparams InputMappingHelpPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: InputMappingHelpPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90halfWidth: INTEGER;
@@ -384,7 +388,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90beginWidth := jr90elemIntArray(jgetf90keymappingBeginWidthArray9090cUpdateMyFontProperties(this.f90updateMyFontProperties), l90index);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h(this.f90actionBasicColor.a[l90index]));
+            jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h9090cBasicColor(this.f90actionBasicColor.a[l90index]));
             IF jr90exc # NIL THEN RETURN END;
             l90actionString := jr90elemObjArray(jgetf90actionStringArray9090cUpdateMyFontProperties(this.f90updateMyFontProperties), l90index);
             IF jr90exc # NIL THEN RETURN END;
@@ -397,7 +401,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
                 l90input := jcast90Input(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90list), l90index2));
                 IF jr90exc # NIL THEN RETURN END;
-                jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h(this.f90inputBasicColorArray.a[l90index](JObjArray).a[l90index2]));
+                jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h9090cBasicColor(this.f90inputBasicColorArray.a[l90index](JObjArray).a[l90index2]));
                 IF jr90exc # NIL THEN RETURN END;
                 jm90drawString9049090hTIIU9090cGraphics(l90graphics, jm90getName9009090h9090cInput(l90input), ((l90halfWidth - l90beginWidth) + l90deltaX), l90y, this.f90anchor);
                 IF jr90exc # NIL THEN RETURN END;

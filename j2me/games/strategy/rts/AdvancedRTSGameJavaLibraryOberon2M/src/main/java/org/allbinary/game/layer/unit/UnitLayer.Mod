@@ -81,7 +81,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     this.f90pathAnimation := jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0);
     IF jr90exc # NIL THEN RETURN END;
-    this.f90captionAnimationHelper := CaptionAnimationHelper9090new9059090hUIIII(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9090cLayerCaptionResources(LayerCaptionResources9090s90getInstance9009090h())), 0), (-23), (-25), 6, 0);
+    this.f90captionAnimationHelper := CaptionAnimationHelper9090new9059090hOIIII(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9090cLayerCaptionResources(LayerCaptionResources9090s90getInstance9009090h())), 0), (-23), (-25), 6, 0);
     IF jr90exc # NIL THEN RETURN END;
     this.f90resourceLoad := 0;
     this.f90rtsLogHelper := RTSLayerLogHelper9090s90getInstance9009090h();
@@ -95,7 +95,7 @@ BEGIN
     this.f90CAPITAL90EVENT := CapitalEvent9090new9019090hO(this);
     IF jr90exc # NIL THEN RETURN END;
 END UnitLayer9090initFields;
-PROCEDURE UnitLayer9090init90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO*(this: UnitLayer; l90remoteInfo: Object; l90parentLayer: Object; l90advancedRTSProperties: Object; l90groupInterface: JObjArray; l90rootName: Object; l90name: Object; l90vehicleProperties: Object; l90healthInterface: Object; l90maxResourceLoad: Object; l90moveSoundInterface: Object; l90waypointLayerInterfaceFactoryInterface: Object; l90animationInterfaceFactoryInterface: Object; l90emptyAnimationInterfaceFactoryInterface: Object; l90baseAnimationInterfaceFactoryInterface: Object; l90buildAnimationInterfaceFactoryInterface: Object; l90verticleBuildAnimationInterfaceFactoryInterface: Object; l90decalAnimationInterfaceFactoryInterface: Object; l90resourceAnimationInterfaceFactoryInterface: Object; l90proceduralAnimationInterfaceFactoryInterface: Object; l90rectangle: Object; l90direction: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER; l90viewPosition: Object);
+PROCEDURE UnitLayer9090init90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO*(this: UnitLayer; l90remoteInfo: Object; l90parentLayer: Object; l90advancedRTSProperties: Object; l90groupInterface: JObjArray; l90rootName: Object; l90name: Object; l90vehicleProperties: Object; l90healthInterface: Object; l90maxResourceLoad90j1: Object; l90moveSoundInterface: Object; l90waypointLayerInterfaceFactoryInterface: Object; l90animationInterfaceFactoryInterface: Object; l90emptyAnimationInterfaceFactoryInterface: Object; l90baseAnimationInterfaceFactoryInterface: Object; l90buildAnimationInterfaceFactoryInterface: Object; l90verticleBuildAnimationInterfaceFactoryInterface: Object; l90decalAnimationInterfaceFactoryInterface: Object; l90resourceAnimationInterfaceFactoryInterface: Object; l90proceduralAnimationInterfaceFactoryInterface: Object; l90rectangle: Object; l90direction: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER; l90viewPosition: Object);
 BEGIN
         AdvancedRTSGameLayer9090init90189090hOOOAOTTOOOOOOOOOIIO(this, l90remoteInfo, l90parentLayer, l90advancedRTSProperties, l90groupInterface, l90rootName, l90name, l90healthInterface, WaypointRTSFormInput9090new9029090hAOZ(l90groupInterface, TRUE), l90animationInterfaceFactoryInterface, l90emptyAnimationInterfaceFactoryInterface, l90baseAnimationInterfaceFactoryInterface, l90buildAnimationInterfaceFactoryInterface, l90verticleBuildAnimationInterfaceFactoryInterface, l90proceduralAnimationInterfaceFactoryInterface, l90rectangle, l90x, l90y, l90viewPosition);
         IF jr90exc # NIL THEN RETURN END;
@@ -104,7 +104,7 @@ BEGIN
         UnitLayer9090u90setCollidableInferface9019090hO(this, CollidableUnitBehavior9090new9019090hZ(TRUE));
         IF jr90exc # NIL THEN RETURN END;
         this.f90waypointLayerInterfaceFactoryInterface := l90waypointLayerInterfaceFactoryInterface;
-        this.f90maxResourceLoad := jm90shortValue9009090h9090cInteger(l90maxResourceLoad);
+        this.f90maxResourceLoad := jm90shortValue9009090h9090cInteger(l90maxResourceLoad90j1);
         IF jr90exc # NIL THEN RETURN END;
         this.f90moveSoundInterface := l90moveSoundInterface;
         IF jm90isFeature9019090hO9090cFeatures(Features9090s90getInstance9009090h(), jgetf90DAMAGE90FLOATERS9090cGameFeatureFactory(GameFeatureFactory9090s90getInstance9009090h())) THEN
@@ -146,16 +146,17 @@ BEGIN
         this.f90initPathAnimation := PathAnimation9090new9029090hOO(this, LinePathRelativeAnimation9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END UnitLayer9090init90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO;
-PROCEDURE UnitLayer9090new90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO*(l90remoteInfo: Object; l90parentLayer: Object; l90advancedRTSProperties: Object; l90groupInterface: JObjArray; l90rootName: Object; l90name: Object; l90vehicleProperties: Object; l90healthInterface: Object; l90maxResourceLoad: Object; l90moveSoundInterface: Object; l90waypointLayerInterfaceFactoryInterface: Object; l90animationInterfaceFactoryInterface: Object; l90emptyAnimationInterfaceFactoryInterface: Object; l90baseAnimationInterfaceFactoryInterface: Object; l90buildAnimationInterfaceFactoryInterface: Object; l90verticleBuildAnimationInterfaceFactoryInterface: Object; l90decalAnimationInterfaceFactoryInterface: Object; l90resourceAnimationInterfaceFactoryInterface: Object; l90proceduralAnimationInterfaceFactoryInterface: Object; l90rectangle: Object; l90direction: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER; l90viewPosition: Object): Object;
+PROCEDURE UnitLayer9090new90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO*(l90remoteInfo: Object; l90parentLayer: Object; l90advancedRTSProperties: Object; l90groupInterface: JObjArray; l90rootName: Object; l90name: Object; l90vehicleProperties: Object; l90healthInterface: Object; l90maxResourceLoad90j1: Object; l90moveSoundInterface: Object; l90waypointLayerInterfaceFactoryInterface: Object; l90animationInterfaceFactoryInterface: Object; l90emptyAnimationInterfaceFactoryInterface: Object; l90baseAnimationInterfaceFactoryInterface: Object; l90buildAnimationInterfaceFactoryInterface: Object; l90verticleBuildAnimationInterfaceFactoryInterface: Object; l90decalAnimationInterfaceFactoryInterface: Object; l90resourceAnimationInterfaceFactoryInterface: Object; l90proceduralAnimationInterfaceFactoryInterface: Object; l90rectangle: Object; l90direction: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER; l90viewPosition: Object): Object;
   VAR this: UnitLayer;
 BEGIN
     UnitLayer9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    UnitLayer9090init90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO(this, l90remoteInfo, l90parentLayer, l90advancedRTSProperties, l90groupInterface, l90rootName, l90name, l90vehicleProperties, l90healthInterface, l90maxResourceLoad, l90moveSoundInterface, l90waypointLayerInterfaceFactoryInterface, l90animationInterfaceFactoryInterface, l90emptyAnimationInterfaceFactoryInterface, l90baseAnimationInterfaceFactoryInterface, l90buildAnimationInterfaceFactoryInterface, l90verticleBuildAnimationInterfaceFactoryInterface, l90decalAnimationInterfaceFactoryInterface, l90resourceAnimationInterfaceFactoryInterface, l90proceduralAnimationInterfaceFactoryInterface, l90rectangle, l90direction, l90x, l90y, l90z, l90viewPosition);
+    UnitLayer9090init90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO(this, l90remoteInfo, l90parentLayer, l90advancedRTSProperties, l90groupInterface, l90rootName, l90name, l90vehicleProperties, l90healthInterface, l90maxResourceLoad90j1, l90moveSoundInterface, l90waypointLayerInterfaceFactoryInterface, l90animationInterfaceFactoryInterface, l90emptyAnimationInterfaceFactoryInterface, l90baseAnimationInterfaceFactoryInterface, l90buildAnimationInterfaceFactoryInterface, l90verticleBuildAnimationInterfaceFactoryInterface, l90decalAnimationInterfaceFactoryInterface, l90resourceAnimationInterfaceFactoryInterface, l90proceduralAnimationInterfaceFactoryInterface, l90rectangle, l90direction, l90x, l90y, l90z, l90viewPosition);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UnitLayer9090new90259090pOOOAOTTOOOOOOOOOOOOOOOIIIO;
+(*jparams UnitLayer__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: UnitLayerDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
 BEGIN
         UnitLayer9090super90setAllBinaryGameLayerManager9019090hO(this.jself, l90allBinaryGameLayerManager);
@@ -163,15 +164,16 @@ BEGIN
         jm90setAllBinaryGameLayerManager9019090hO9090cPathAnimation(this.f90initPathAnimation, l90allBinaryGameLayerManager);
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams UnitLayer__m_updateWaypointBehavior_1__pO_rV BasicGeographicMap*)
 PROCEDURE (VAR this: UnitLayerDesc) m90updateWaypointBehavior9019090pO90rV*(l90geographicMapInterface: Object);
   VAR
     l90hashtable: Object;
     l90features: Object;
     l90waypoint: Object;
-  PROCEDURE jif90N105310(): Object;
+  PROCEDURE jif90N105668(): Object;
   BEGIN
     IF J2MEUtil9090s90isHTML9009090h() THEN RETURN MultipassNoCacheWaypoint9090new9029090hOO(this.jself, AttackSound9090s90getInstance9009090h()) ELSE RETURN NoCacheWaypoint9090new9029090hOO(this.jself, AttackSound9090s90getInstance9009090h()) END;
-  END jif90N105310;
+  END jif90N105668;
 BEGIN
         l90hashtable := jm90createHashtable9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
@@ -185,7 +187,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90features := Features9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        l90waypoint := jif90N105310();
+        l90waypoint := jif90N105668();
         IF jr90exc # NIL THEN RETURN END;
         jm90setWaypoint9019090hO9090cWaypointBehaviorBase(UnitLayer9090u90getWaypointBehavior9009090h(this.jself), l90waypoint);
         IF jr90exc # NIL THEN RETURN END;
@@ -194,13 +196,14 @@ BEGIN
         UnitLayer9090u90initRangeHack9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateWaypointBehavior9019090pO90rV;
+(*jparams UnitLayer__m_construct_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: UnitLayerDesc) m90construct9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
 BEGIN
         UnitLayer9090super90construct9019090hO(this.jself, l90rtsPlayerLayerInterface);
         IF jr90exc # NIL THEN RETURN END;
         jm90addListenerInterface9019090hO9090cTrackingEventHandler(TrackingEventHandler9090s90getInstance9009090h(), this.jself);
         IF jr90exc # NIL THEN RETURN END;
-        jm90addListenerInterface9019090hO9090cWaypointEventHandler(WaypointEventHandlerFactory9090s90getInstance9019090hU(jr90elemObjArray(UnitLayer9090u90getGroupInterface9009090h(this.jself), 0)), UnitLayer9090u90getUnitWaypointBehavior9009090h(this.jself));
+        jm90addListenerInterface9019090hO9090cWaypointEventHandler(WaypointEventHandlerFactory9090s90getInstance9019090hO(jr90elemObjArray(UnitLayer9090u90getGroupInterface9009090h(this.jself), 0)), UnitLayer9090u90getUnitWaypointBehavior9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
         jm90addListenerInterface9019090hO9090cBuildingEventHandler(BuildingEventHandler9090s90getInstance9009090h(), this.jself);
         IF jr90exc # NIL THEN RETURN END;
@@ -341,6 +344,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90setSelected9019090pZ90rV;
+(*jparams UnitLayer__m_setClosestGeographicMapCellHistory_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: UnitLayerDesc) m90setClosestGeographicMapCellHistory9019090pO90rV*(l90pathsList: Object);
   VAR
     l90closestIndex: INTEGER;
@@ -386,20 +390,22 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setClosestGeographicMapCellHistory9019090pO90rV;
+(*jparams UnitLayer__m_init_2__pOO_rV GeographicMapCellHistory,BasicArrayList*)
 PROCEDURE (VAR this: UnitLayerDesc) m90init9029090pOO90rV*(l90geographicMapCellHistory: Object; l90geographicMapCellPositionBasicArrayList: Object);
 BEGIN
         jm90trackAll9019090hO9090cGeographicMapCellHistory(l90geographicMapCellHistory, l90geographicMapCellPositionBasicArrayList);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9029090pOO90rV;
+(*jparams UnitLayer__m_onMovement_1__pO_rV TrackingEvent*)
 PROCEDURE (VAR this: UnitLayerDesc) m90onMovement9019090pO90rV*(l90trackingEvent: Object);
   VAR
     l90layerInterface: Object;
     l90e: Object;
-    jres90N108765: Object;
-    jexc90N108765: Object;
-    jtbrk90N108765: BOOLEAN;
-    jtcont90N108765: BOOLEAN;
-  PROCEDURE jtry90N108765();
+    jres90N1099123: Object;
+    jexc90N1099123: Object;
+    jtbrk90N1099123: BOOLEAN;
+    jtcont90N1099123: BOOLEAN;
+  PROCEDURE jtry90N1099123();
   BEGIN
             l90layerInterface := jcast90AdvancedRTSGameLayer(jm90getLayerInterface9009090h9090cTrackingEvent(l90trackingEvent));
             IF jr90exc # NIL THEN RETURN END;
@@ -410,24 +416,25 @@ PROCEDURE (VAR this: UnitLayerDesc) m90onMovement9019090pO90rV*(l90trackingEvent
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N108765;
+  END jtry90N1099123;
 BEGIN
-        jtbrk90N108765 := FALSE; jtcont90N108765 := FALSE; jres90N108765 := NIL;
-        jtry90N108765(); jres90N108765 := jr90takeExc();
-        IF jres90N108765 # NIL THEN
-            jexc90N108765 := jr90excObj(jres90N108765);
+        jtbrk90N1099123 := FALSE; jtcont90N1099123 := FALSE; jres90N1099123 := NIL;
+        jtry90N1099123(); jres90N1099123 := jr90takeExc();
+        IF jres90N1099123 # NIL THEN
+            jexc90N1099123 := jr90excObj(jres90N1099123);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N108765) THEN
-                l90e := jexc90N108765;
+            IF jisa90Exception(jexc90N1099123) THEN
+                l90e := jexc90N1099123;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onMovement"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N108765);
+                jr90throw(jres90N1099123);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onMovement9019090pO90rV;
+(*jparams UnitLayer__m_onMovementFound_1__pO_rV TrackingEvent*)
 PROCEDURE (VAR this: UnitLayerDesc) m90onMovementFound9019090pO90rV*(l90trackingEvent: Object);
   VAR
     l90layerInterface: Object;
@@ -463,6 +470,7 @@ BEGIN
         jr90setget(jgetf90delay9090cTimeDelayHelper(this.f90fireTimeHelper), (jr90l2i(jm90getReloadTime9009090h9090cWeaponProperties(l90weaponProperties))));
         IF jr90exc # NIL THEN RETURN END;
 END m90initRangeHack9009090p90rV;
+(*jparams UnitLayer__m_processBuiltTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: UnitLayerDesc) m90processBuiltTick9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90currentFrame: INTEGER;
@@ -508,6 +516,7 @@ BEGIN
         jm90processTick9019090hO9090cUnitWaypointBehavior(UnitLayer9090u90getUnitWaypointBehavior9009090h(this.jself), l90allBinaryLayerManager);
         IF jr90exc # NIL THEN RETURN END;
 END m90processBuiltTick9019090pO90rV;
+(*jparams UnitLayer__m_teleportTo_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitLayerDesc) m90teleportTo9019090pO90rV*(l90geographicMapCellPosition: Object);
   VAR
     l90point: Object;
@@ -540,6 +549,7 @@ BEGIN
         RETURN l90geographicMapCellPosition;
     RETURN NIL;
 END m90getCurrentGeographicMapCellPosition9009090p90rO;
+(*jparams UnitLayer__m_fire_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: UnitLayerDesc) m90fire9029090pOO90rV*(l90layerManager: Object; l90gameKeyEvent: Object);
 BEGIN
         IF jm90isTimeTNT9009090h9090cTimeDelayHelper(this.f90fireTimeHelper) THEN
@@ -610,6 +620,7 @@ BEGIN
         UnitLayer9090super90initInputProcessors9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90initInputProcessors9009090p90rV;
+(*jparams UnitLayer__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: UnitLayerDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
   VAR
     l90list: Object;
@@ -629,7 +640,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90key := GameKeyEventUtil9090s90getKey9019090hO(l90anyType);
             IF jr90exc # NIL THEN RETURN END;
-            jm90processEvent9029090hOO(this.f90inputProcessorArray.a[l90key], l90layerManager, GameKeyEvent9090sget90NONE());
+            jm90processEvent9029090hOO9090cGameInputProcessor(this.f90inputProcessorArray.a[l90key], l90layerManager, GameKeyEvent9090sget90NONE());
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;
@@ -641,11 +652,13 @@ BEGIN
         UnitLayer9090u90move9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90processInput9019090pO90rV;
+(*jparams UnitLayer__m_accelerate_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: UnitLayerDesc) m90accelerate9019090pO90rV*(l90accelerate: Object);
 BEGIN
         jm90addVelocityi9039090hJII9090cVelocityProperties(jm90getVelocityProperties9009090h9090cVehicleProperties(UnitLayer9090u90getVehicleProperties9009090h(this.jself)), jm90getUnscaled9009090h9090cBasicDecimal(l90accelerate), jm90getAngle9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimation(this.f90rotationAnimationInterfaceP)), 90);
         IF jr90exc # NIL THEN RETURN END;
 END m90accelerate9019090pO90rV;
+(*jparams UnitLayer__m_fireAll_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: UnitLayerDesc) m90fireAll9019090pO90rV*(l90layerManager: Object);
   VAR
     l90angleInfo: Object;
@@ -656,7 +669,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90angle := jr90l2i(((jm90getAngle9009090h9090cAngleInfo(l90angleInfo) + this.f90slightAngle)));
         IF jr90exc # NIL THEN RETURN END;
-        jm90put9029090hOO9090cABHashtable(this.f90hashtable, jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), 1), jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), jr90l2i(jm90getValue9009090h9090cAngle(jm90getAt9019090hI9090cAngleFactory(AngleFactory9090s90getInstance9009090h(), l90angle)))));
+        jm90put9029090hOO9090cABHashtable(this.f90hashtable, jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), 1), jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), jm90getValue9009090h9090cAngle(jm90getAt9019090hI9090cAngleFactory(AngleFactory9090s90getInstance9009090h(), l90angle))));
         IF jr90exc # NIL THEN RETURN END;
         l90salvoInterface := jcast90SalvoInterface(jr90elemObjArray(UnitLayer9090u90getPartInterfaceArray9009090h(this.jself), 0));
         IF jr90exc # NIL THEN RETURN END;
@@ -687,6 +700,7 @@ BEGIN
         jm90friction9029090hOI9090cVehicleFrictionProperties(jm90getVehicleFrictionProperties9009090h9090cVehicleProperties(UnitLayer9090u90getVehicleProperties9009090h(this.jself)), jm90getVelocityProperties9009090h9090cVehicleProperties(UnitLayer9090u90getVehicleProperties9009090h(this.jself)), jm90getTireFrictionNominator9009090h9090cVehicleFrictionProperties(l90vehicleFrictionProperties));
         IF jr90exc # NIL THEN RETURN END;
 END m90groundFriction9009090p90rV;
+(*jparams UnitLayer__m_trackTo_1__pT_rV String*)
 PROCEDURE (VAR this: UnitLayerDesc) m90trackTo9019090pT90rV*(l90reason: Object);
   VAR
     l90waypointBehaviorBase: Object;
@@ -952,11 +966,11 @@ PROCEDURE (VAR this: UnitLayerDesc) m90move9009090p90rV*();
     l90x: INTEGER;
     l90y: INTEGER;
     l90e: Object;
-    jres90N118402: Object;
-    jexc90N118402: Object;
-    jtbrk90N118402: BOOLEAN;
-    jtcont90N118402: BOOLEAN;
-  PROCEDURE jtry90N118402();
+    jres90N118760: Object;
+    jexc90N118760: Object;
+    jtbrk90N118760: BOOLEAN;
+    jtcont90N118760: BOOLEAN;
+  PROCEDURE jtry90N118760();
   BEGIN
             l90velocityProperties := jm90getVelocityProperties9009090h9090cVehicleProperties(UnitLayer9090u90getVehicleProperties9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
@@ -1016,19 +1030,19 @@ PROCEDURE (VAR this: UnitLayerDesc) m90move9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N118402;
+  END jtry90N118760;
 BEGIN
-        jtbrk90N118402 := FALSE; jtcont90N118402 := FALSE; jres90N118402 := NIL;
-        jtry90N118402(); jres90N118402 := jr90takeExc();
-        IF jres90N118402 # NIL THEN
-            jexc90N118402 := jr90excObj(jres90N118402);
+        jtbrk90N118760 := FALSE; jtcont90N118760 := FALSE; jres90N118760 := NIL;
+        jtry90N118760(); jres90N118760 := jr90takeExc();
+        IF jres90N118760 # NIL THEN
+            jexc90N118760 := jr90excObj(jres90N118760);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N118402) THEN
-                l90e := jexc90N118402;
+            IF jisa90Exception(jexc90N118760) THEN
+                l90e := jexc90N118760;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("move"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N118402);
+                jr90throw(jres90N118760);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -1045,6 +1059,7 @@ BEGIN
         jm90setint9019090hI9090cBasicDecimal(jm90getVelocityYBasicDecimalP9009090h9090cVelocityProperties(l90velocityProperties), 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90allStop9009090p90rV;
+(*jparams UnitLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: UnitLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -1079,6 +1094,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams UnitLayer__m_onBuildingEvent_1__pO_rV RTSLayerEvent*)
 PROCEDURE (VAR this: UnitLayerDesc) m90onBuildingEvent9019090pO90rV*(l90event: Object);
   VAR
     l90buildingLayer: Object;
@@ -1119,7 +1135,7 @@ BEGIN
         UnitLayer9090super90setDestroyed9019090hZ(this.jself, l90destroyed);
         IF jr90exc # NIL THEN RETURN END;
         IF UnitLayer9090u90isDestroyed9009090h(this.jself) THEN
-            jm90removeListener9019090hO9090cWaypointEventHandler(WaypointEventHandlerFactory9090s90getInstance9019090hU(jr90elemObjArray(UnitLayer9090u90getGroupInterface9009090h(this.jself), 0)), UnitLayer9090u90getUnitWaypointBehavior9009090h(this.jself));
+            jm90removeListener9019090hO9090cWaypointEventHandler(WaypointEventHandlerFactory9090s90getInstance9019090hO(jr90elemObjArray(UnitLayer9090u90getGroupInterface9009090h(this.jself), 0)), UnitLayer9090u90getUnitWaypointBehavior9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
             jm90removeListener9019090hO9090cTrackingEventHandler(TrackingEventHandler9090s90getInstance9009090h(), this.jself);
             IF jr90exc # NIL THEN RETURN END;
@@ -1181,6 +1197,7 @@ BEGIN
         this.f90resourceLoad := (this.f90resourceLoad + l90resource);
         IF jr90exc # NIL THEN RETURN END;
 END m90addLoad9019090pI90rV;
+(*jparams UnitLayer__m_handleCost_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: UnitLayerDesc) m90handleCost9019090pO90rV*(l90ownerLayer: Object);
 BEGIN
         IF (UnitLayer9090u90getLoad9009090h(this.jself) > 0) THEN
@@ -1199,7 +1216,7 @@ PROCEDURE (VAR this: UnitLayerDesc) m90createHudPaintable9009090p90rO*(): Object
 BEGIN
         l90rtsLayerHudPaintable := RTSLayerHudPaintable9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90setBasicColorP9019090hU9090cRTSLayerHudPaintable(l90rtsLayerHudPaintable, jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(this.f90allBinaryGameLayerManagerP));
+        jm90setBasicColorP9019090hO9090cRTSLayerHudPaintable(l90rtsLayerHudPaintable, jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(this.f90allBinaryGameLayerManagerP));
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90setRtsLayer9019090hO9090cRTSLayerHudPaintable(l90rtsLayerHudPaintable, this.jself);
         IF jr90exc # NIL THEN RETURN NIL END;

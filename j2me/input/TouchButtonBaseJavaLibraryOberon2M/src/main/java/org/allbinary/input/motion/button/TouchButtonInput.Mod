@@ -53,6 +53,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButtonInput9090new9029090pIT;
+(*jparams TouchButtonInput__m_update_1__pO_rV InputToGameKeyMapping*)
 PROCEDURE (VAR this: TouchButtonInputDesc) m90update9019090pO90rV*(l90inputToGameKeyMapping: Object);
   VAR
     l90gameKey: Object;

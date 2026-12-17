@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryMediaManagerShutdown9090new9009090p;
+(*jparams AllBinaryMediaManagerShutdown__s_shutdown_1__pO SoundsFactoryInterface*)
 PROCEDURE AllBinaryMediaManagerShutdown9090s90shutdown9019090pO*(l90soundsFactoryInterface: Object);
   VAR
     l90logUtil: Object;

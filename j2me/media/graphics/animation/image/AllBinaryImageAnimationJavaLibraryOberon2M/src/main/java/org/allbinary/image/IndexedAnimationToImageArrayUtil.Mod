@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END IndexedAnimationToImageArrayUtil9090new9009090p;
+(*jparams IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO _,_,IndexedAnimation*)
 PROCEDURE IndexedAnimationToImageArrayUtil9090s90getInstance9039090pIIO*(l90width: INTEGER; l90height: INTEGER; l90sequentialAnimationInterface: Object): JObjArray;
   VAR
     l90size: INTEGER;

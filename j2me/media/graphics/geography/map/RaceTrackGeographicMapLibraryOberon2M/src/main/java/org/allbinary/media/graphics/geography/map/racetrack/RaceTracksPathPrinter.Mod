@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RaceTracksPathPrinter9090new9009090p;
+(*jparams RaceTracksPathPrinter__m_printPath_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: RaceTracksPathPrinterDesc) m90printPath9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -54,6 +55,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90printPath9019090pO90rV;
+(*jparams RaceTracksPathPrinter__m_printPaths_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: RaceTracksPathPrinterDesc) m90printPaths9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;

@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultipleScrollSelectionFormRectPaintable9090new9019090pO;
+(*jparams MultipleScrollSelectionFormRectPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MultipleScrollSelectionFormRectPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90fillRect9019090hO9090cMultipleScrollSelectionHorizontalForm(this.f90multipleScrollSelectionForm, l90graphics);

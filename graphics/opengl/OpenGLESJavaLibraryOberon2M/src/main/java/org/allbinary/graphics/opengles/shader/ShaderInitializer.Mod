@@ -50,6 +50,7 @@ BEGIN
         RETURN ShaderInitializer9090sget90instance();
     RETURN NIL;
 END ShaderInitializer9090s90getInstance9009090p;
+(*jparams ShaderInitializer__m_init_3__pOAOAT_rI GL10,_,_*)
 PROCEDURE (VAR this: ShaderInitializerDesc) m90init9039090pOAOAT90rI*(l90gl: Object; l90shader: JObjArray; l90attributeArray: JObjArray): INTEGER;
 BEGIN
         RETURN (-1);

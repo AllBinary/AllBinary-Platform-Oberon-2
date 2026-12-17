@@ -35,9 +35,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathFindingNodeCostInfoFactory9090new9019090pI;
+(*jparams PathFindingNodeCostInfoFactory__m_create_5__pOOOJJ_rV BasicGeographicMap,GeographicMapCellPosition,GeographicMapCellPosition,_,_*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoFactoryDesc) m90create9059090pOOOJJ90rV*(l90geographicMapInterface: Object; l90goingToGeographicMapCellPosition: Object; l90geographicMapCellPosition: Object; l90costFromStart: LONGINT; l90costToEnd: LONGINT);
 BEGIN
 END m90create9059090pOOOJJ90rV;
+(*jparams PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO_rJ BasicGeographicMap,GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoFactoryDesc) m90getTotalCost9039090pOOO90rJ*(l90geographicMapInterface: Object; l90comingFromGeographicMapCellPosition: Object; l90geographicMapCellPosition: Object): LONGINT;
   VAR
     l90geographicMapCellType: Object;

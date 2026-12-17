@@ -65,6 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageSwtRotationUtil9090new9009090p;
+(*jparams ImageSwtRotationUtil__m_getRotatedImage_2__pOI_rO SwtGraphicsImage,_*)
 PROCEDURE (VAR this: ImageSwtRotationUtilDesc) m90getRotatedImage9029090pOI90rO*(l90bufferedImage: Object; l90totalAngle: INTEGER): Object;
 BEGIN
         IF (~jm90isFeature9019090hO9090cFeatures(this.f90features, jgetf90POST90IMAGE90LOADING90MODIFICATION9090cGameFeatureFactory(this.f90gameFeatureFactory))) THEN
@@ -76,6 +77,7 @@ BEGIN
         RETURN l90bufferedImage;
     RETURN NIL;
 END m90getRotatedImage9029090pOI90rO;
+(*jparams ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOF_rO SwtGraphicsImage,SwtGraphicsImage,GC,_*)
 PROCEDURE (VAR this: ImageSwtRotationUtilDesc) m90getRotatedImage29049090pOOOF90rO*(l90bufferedImage: Object; l90newBufferedImage: Object; l90gc: Object; l90angle: REAL): Object;
 BEGIN
         IF (~jm90isFeature9019090hO9090cFeatures(this.f90features, jgetf90POST90IMAGE90LOADING90MODIFICATION9090cGameFeatureFactory(this.f90gameFeatureFactory))) THEN
@@ -87,20 +89,23 @@ BEGIN
         RETURN l90bufferedImage;
     RETURN NIL;
 END m90getRotatedImage29049090pOOOF90rO;
+(*jparams ImageSwtRotationUtil__m_rotateImage_4__pOOOI_rO SwtGraphicsImage,SwtGraphicsImage,GC,_*)
 PROCEDURE (VAR this: ImageSwtRotationUtilDesc) m90rotateImage9049090pOOOI90rO*(l90originalSwtImage: Object; l90newSwtImage: Object; l90gc: Object; l90totalAngle: INTEGER): Object;
 BEGIN
         RETURN ImageSwtRotationUtil9090u90getRotatedImage29049090hOOOI(this.jself, l90originalSwtImage, l90newSwtImage, l90gc, l90totalAngle);
     RETURN NIL;
 END m90rotateImage9049090pOOOI90rO;
+(*jparams ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI_rO SwtGraphicsImage,SwtGraphicsImage,GC,_*)
 PROCEDURE (VAR this: ImageSwtRotationUtilDesc) m90getRotatedImageSWT9049090pOOOI90rO*(l90bufferedImage: Object; l90newSwtImage: Object; l90gc: Object; l90totalAngle: INTEGER): Object;
 BEGIN
         RETURN ImageSwtRotationUtil9090u90getRotatedImage29049090hOOOI(this.jself, l90bufferedImage, l90newSwtImage, l90gc, l90totalAngle);
     RETURN NIL;
 END m90getRotatedImageSWT9049090pOOOI90rO;
+(*jparams ImageSwtRotationUtil__m_getRotatedImages_3__pOII_rAO SwtGraphicsImage,_,_*)
 PROCEDURE (VAR this: ImageSwtRotationUtilDesc) m90getRotatedImages9039090pOII90rAO*(l90bufferedImage: Object; l90numberOfFrames: INTEGER; l90totalAngle: INTEGER): JObjArray;
   VAR
     l90bufferedImageArray: JObjArray;
-    l90angle: INTEGER;
+    l90angle90j1: INTEGER;
     l90size: INTEGER;
     l90index: INTEGER;
 BEGIN
@@ -112,9 +117,9 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90angle := ((jr90idiv(l90totalAngle, l90size)) * l90index);
+            l90angle90j1 := ((jr90idiv(l90totalAngle, l90size)) * l90index);
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90bufferedImageArray.a[l90index] := ImageSwtRotationUtil9090u90getRotatedImage9029090hOI(this.jself, l90bufferedImage, l90angle);
+            l90bufferedImageArray.a[l90index] := ImageSwtRotationUtil9090u90getRotatedImage9029090hOI(this.jself, l90bufferedImage, l90angle90j1);
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;
         END;
@@ -151,7 +156,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
         l90firstBufferedImage := l90bufferedImageArray.a[0];
-        l90imageData := jm90getImageData9009090h9090cImage(l90firstBufferedImage);
+        l90imageData := jm90getImageData9009090h9090cSwtGraphicsImage(l90firstBufferedImage);
         IF jr90exc # NIL THEN RETURN NIL END;
         l90bufferedImage := jm90create9029090hII9090cImageUtil(this.f90imageUtil, (jgetf90width9090cImageData(l90imageData) * l90columns), (jgetf90height9090cImageData(l90imageData) * l90rows));
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -173,9 +178,9 @@ BEGIN
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             l90nextBufferedImage := l90bufferedImageArray.a[l90index];
-            l90imageData := jm90getImageData9009090h9090cImage(l90nextBufferedImage);
+            l90imageData := jm90getImageData9009090h9090cSwtGraphicsImage(l90nextBufferedImage);
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90drawImage90999090hOIIUIIIII9090cGC(l90gc, l90bufferedImage, 0, 0, jgetf90width9090cRectangle(jm90getBounds9009090h9090cImage(l90bufferedImage)), jgetf90height9090cRectangle(jm90getBounds9009090h9090cImage(l90bufferedImage)), (jgetf90width9090cImageData(l90imageData) * l90columnIndex), (jgetf90height9090cImageData(l90imageData) * l90rowIndex), jgetf90width9090cImageData(l90imageData), jgetf90height9090cImageData(l90imageData));
+            jm90drawImage90999090hOIIIIIIII9090cGC(l90gc, l90bufferedImage, 0, 0, jgetf90width9090cRectangle(jm90getBounds9009090h9090cSwtGraphicsImage(l90bufferedImage)), jgetf90height9090cRectangle(jm90getBounds9009090h9090cSwtGraphicsImage(l90bufferedImage)), (jgetf90width9090cImageData(l90imageData) * l90columnIndex), (jgetf90height9090cImageData(l90imageData) * l90rowIndex), jgetf90width9090cImageData(l90imageData), jgetf90height9090cImageData(l90imageData));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90columnIndex := l90columnIndex + 1;
             l90index := l90index + 1;

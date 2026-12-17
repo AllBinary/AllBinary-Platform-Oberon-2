@@ -51,6 +51,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GamePerformanceInitUpdatePaintable9090new9009090p;
+(*jparams GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GamePerformanceInitUpdatePaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -70,6 +71,7 @@ BEGIN
         this.f90baseRefreshHelperCharArray := jm90to2DCharArray9009090h9090cAndroidGameStatistics(GameStatisticsFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams GamePerformanceInitUpdatePaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GamePerformanceInitUpdatePaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90charArray: JIntArray;

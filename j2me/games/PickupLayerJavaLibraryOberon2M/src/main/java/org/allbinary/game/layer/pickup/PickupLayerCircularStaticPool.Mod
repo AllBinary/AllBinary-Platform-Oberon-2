@@ -47,6 +47,7 @@ BEGIN
         RETURN PickupLayerCircularStaticPool9090sget90SINGLETON();
     RETURN NIL;
 END PickupLayerCircularStaticPool9090s90getInstance9009090p;
+(*jparams PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII_rO PickedUpLayerInterfaceFactoryInterface,_,_,_*)
 PROCEDURE (VAR this: PickupLayerCircularStaticPoolDesc) m90getInstanceXYZ9049090pOIII90rO*(l90pickedUpLayerInterfaceFactoryInterface: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER): Object;
   VAR
     l90pickupLayer: Object;

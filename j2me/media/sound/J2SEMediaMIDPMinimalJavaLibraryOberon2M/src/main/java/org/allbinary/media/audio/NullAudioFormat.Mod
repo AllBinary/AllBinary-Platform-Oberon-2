@@ -17,7 +17,7 @@ BEGIN
     NullAudioFormat9090sinit := TRUE;
     Object9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-    NullAudioFormat9090sv90NULL90AUDIO90FORMAT := AudioFormat9090new9079090hUFIIIFZ(jgetf90PCM90UNSIGNED(AudioFormat9090sget90Encoding()), 0.0E0, 0, 0, 0, 0.0E0, FALSE);
+    NullAudioFormat9090sv90NULL90AUDIO90FORMAT := AudioFormat9090new9079090hOFIIIFZ(AudioFormat90Encoding9090sget90PCM90UNSIGNED(), 0.0E0, 0, 0, 0, 0.0E0, FALSE);
     IF jr90exc # NIL THEN RETURN END;
 END NullAudioFormat9090clinit;
 PROCEDURE NullAudioFormat9090initFields*(this: NullAudioFormat);

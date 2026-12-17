@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StringValidationJSEUtil9090new9009090p;
+(*jparams StringValidationJSEUtil__s_isBlank_1__pT String*)
 PROCEDURE StringValidationJSEUtil9090s90isBlank9019090pT*(l90string: Object): BOOLEAN;
   VAR
     l90len: INTEGER;

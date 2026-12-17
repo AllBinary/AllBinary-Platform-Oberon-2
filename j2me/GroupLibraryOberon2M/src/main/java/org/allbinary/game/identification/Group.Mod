@@ -50,6 +50,7 @@ BEGIN
         RETURN this.f90name;
     RETURN NIL;
 END m90getGroupName9009090p90rT;
+(*jparams Group__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: GroupDesc) m90setName9019090pT90rV*(l90name: Object);
   VAR
     l90groupCommonFactory: Object;

@@ -53,6 +53,7 @@ BEGIN
         RETURN GameKeyCompleteMotionGestureInputEventFactory9090sget90SINGLETON();
     RETURN NIL;
 END GameKeyCompleteMotionGestureInputEventFactory9090s90getInstance9009090p;
+(*jparams GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO_rV GameKeyCompleteMotionGestureInputEvent*)
 PROCEDURE (VAR this: GameKeyCompleteMotionGestureInputEventFactoryDesc) m90add9019090pO90rV*(l90gameKeyCompleteMotionGestureInputEvent: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90eventList, l90gameKeyCompleteMotionGestureInputEvent);

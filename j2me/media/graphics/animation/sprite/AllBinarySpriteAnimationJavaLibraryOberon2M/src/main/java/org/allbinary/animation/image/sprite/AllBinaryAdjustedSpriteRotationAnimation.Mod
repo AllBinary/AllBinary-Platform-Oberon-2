@@ -39,6 +39,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryAdjustedSpriteRotationAnimation9090new9059090pOOIIO;
+(*jparams AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: AllBinaryAdjustedSpriteRotationAnimationDesc) m90paintXY9039090pOII90rV*(l90g: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setPosition9029090hII9090cSprite(this.f90sprite, (l90x + this.f90dx), (l90y + this.f90dy));

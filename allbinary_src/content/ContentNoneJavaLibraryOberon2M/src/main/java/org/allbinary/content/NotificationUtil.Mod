@@ -47,6 +47,7 @@ BEGIN
         RETURN NotificationUtil9090sget90SINGLETON();
     RETURN NIL;
 END NotificationUtil9090s90getInstance9009090p;
+(*jparams NotificationUtil__m_notify_3__pOTT_rV Command,String,String*)
 PROCEDURE (VAR this: NotificationUtilDesc) m90notify9039090pOTT90rV*(l90command: Object; l90resource: Object; l90message: Object);
 BEGIN
 END m90notify9039090pOTT90rV;

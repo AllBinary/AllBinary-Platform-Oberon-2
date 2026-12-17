@@ -19,6 +19,7 @@ END BasicProjectileWeaponPart9090clinit;
 PROCEDURE BasicProjectileWeaponPart9090initFields*(this: BasicProjectileWeaponPart);
 BEGIN
 END BasicProjectileWeaponPart9090initFields;
+(*jparams BasicProjectileWeaponPart__s_createBasicProjectileWeaponPart_2__pOO Animation,WeaponLayerCircularPool*)
 PROCEDURE BasicProjectileWeaponPart9090s90createBasicProjectileWeaponPart9029090pOO*(l90animationInterface: Object; l90weaponLayerCircularStaticPool: Object): Object;
 BEGIN
     BasicProjectileWeaponPart9090clinit();
@@ -44,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicProjectileWeaponPart9090new9069090pOOOOOO;
+(*jparams BasicProjectileWeaponPart__m_processScore_5__pOIIOO_rV AllBinaryLayerManager,_,_,WeaponProperties,ScoreableInterface*)
 PROCEDURE (VAR this: BasicProjectileWeaponPartDesc) m90processScore9059090pOIIOO90rV*(l90allbinaryLayerManager: Object; l90angle: INTEGER; l90otherAngle: INTEGER; l90weaponProperties: Object; l90scoreableInterface: Object);
   VAR
     l90weaponLayer: Object;

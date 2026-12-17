@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OrientationToGameKeyEvent9090new9009090p;
+(*jparams OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO_rV AllBinaryOrientationSensor*)
 PROCEDURE (VAR this: OrientationToGameKeyEventDesc) m90setAllBinaryGyroSensor9019090pO90rV*(l90allBinaryGyroSensor: Object);
 BEGIN
         this.f90allBinaryGyroSensor := l90allBinaryGyroSensor;
@@ -58,6 +59,7 @@ END m90getAllBinaryGyroSensor9009090p90rO;
 PROCEDURE (VAR this: OrientationToGameKeyEventDesc) m90process9009090p90rV*();
 BEGIN
 END m90process9009090p90rV;
+(*jparams OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII_rV Orientation,_,_,_*)
 PROCEDURE (VAR this: OrientationToGameKeyEventDesc) m90updateGameKeyEvents9049090pOIII90rV*(l90orientation: Object; l90yaw: INTEGER; l90pitch: INTEGER; l90roll: INTEGER);
 BEGIN
 END m90updateGameKeyEvents9049090pOIII90rV;

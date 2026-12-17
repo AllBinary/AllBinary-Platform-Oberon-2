@@ -24,7 +24,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         AllBinarySpriteRotationAnimation9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
-        jm90adjustAngle9019090hU9090cAngleInfo(this.f90angleInfo, jm90getFrame9009090h9090cSprite(this.f90sprite));
+        jm90adjustAngle9019090hI9090cAngleInfo(this.f90angleInfo, jm90getFrame9009090h9090cSprite(this.f90sprite));
         IF jr90exc # NIL THEN RETURN END;
 END AllBinarySpriteRotationAnimation9090init9039090pOOO;
 PROCEDURE AllBinarySpriteRotationAnimation9090new9039090pOOO*(l90sprite: Object; l90image: Object; l90animationBehavior: Object): Object;
@@ -41,16 +41,17 @@ PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90nextRotation900909
 BEGIN
         jm90nextFrame9009090h9090cSprite(this.f90sprite);
         IF jr90exc # NIL THEN RETURN END;
-        jm90adjustAngle9019090hU9090cAngleInfo(this.f90angleInfo, jm90getFrame9009090h9090cSprite(this.f90sprite));
+        jm90adjustAngle9019090hI9090cAngleInfo(this.f90angleInfo, jm90getFrame9009090h9090cSprite(this.f90sprite));
         IF jr90exc # NIL THEN RETURN END;
 END m90nextRotation9009090p90rV;
 PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90previousRotation9009090p90rV*();
 BEGIN
         jm90prevFrame9009090h9090cSprite(this.f90sprite);
         IF jr90exc # NIL THEN RETURN END;
-        jm90adjustAngle9019090hU9090cAngleInfo(this.f90angleInfo, jm90getFrame9009090h9090cSprite(this.f90sprite));
+        jm90adjustAngle9019090hI9090cAngleInfo(this.f90angleInfo, jm90getFrame9009090h9090cSprite(this.f90sprite));
         IF jr90exc # NIL THEN RETURN END;
 END m90previousRotation9009090p90rV;
+(*jparams AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO_rV Direction*)
 PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90setFrameByDirection9019090pO90rV*(l90direction: Object);
   VAR
     l90angle: Object;
@@ -60,6 +61,7 @@ BEGIN
         AllBinarySpriteRotationAnimation9090u90adjustFrameToAngle9019090hO(this.jself, l90angle);
         IF jr90exc # NIL THEN RETURN END;
 END m90setFrameByDirection9019090pO90rV;
+(*jparams AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO_rV Angle*)
 PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90setFrameToAngle9019090pO90rV*(l90angle: Object);
 BEGIN
         AllBinarySpriteRotationAnimation9090u90adjustFrameToAngle9019090hO(this.jself, l90angle);
@@ -72,14 +74,15 @@ BEGIN
         jm90adjustAngle9019090hI9090cAngleInfo(this.f90angleInfo, AllBinarySpriteRotationAnimation9090u90getFrame9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90setFrame9019090pI90rV;
+(*jparams AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO_rV Angle*)
 PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90adjustFrameToAngle9019090pO90rV*(l90angle: Object);
 BEGIN
         AllBinarySpriteRotationAnimation9090u90adjustFrame9019090hI(this.jself, jm90getValue9009090h9090cAngle(l90angle));
         IF jr90exc # NIL THEN RETURN END;
 END m90adjustFrameToAngle9019090pO90rV;
-PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90adjustFrame9019090pI90rV*(l90angle: INTEGER);
+PROCEDURE (VAR this: AllBinarySpriteRotationAnimationDesc) m90adjustFrame9019090pI90rV*(l90angle90j1: INTEGER);
 BEGIN
-        AllBinarySpriteRotationAnimation9090u90setFrame9019090hI(this.jself, jm90getFrameForAngle9029090hII9090cFrameUtil(this.f90frameUtil, l90angle, jm90getAngleIncrement9009090h9090cAngleIncrementInfo(jm90getAngleIncrementInfo9009090h9090cAngleInfo(this.f90angleInfo))));
+        AllBinarySpriteRotationAnimation9090u90setFrame9019090hI(this.jself, jm90getFrameForAngle9029090hII9090cFrameUtil(this.f90frameUtil, l90angle90j1, jm90getAngleIncrement9009090h9090cAngleIncrementInfo(jm90getAngleIncrementInfo9009090h9090cAngleInfo(this.f90angleInfo))));
         IF jr90exc # NIL THEN RETURN END;
 END m90adjustFrame9019090pI90rV;
 

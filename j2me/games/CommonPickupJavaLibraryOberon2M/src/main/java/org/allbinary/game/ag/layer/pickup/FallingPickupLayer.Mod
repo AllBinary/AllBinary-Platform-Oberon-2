@@ -25,7 +25,7 @@ BEGIN
 END FallingPickupLayer9090initFields;
 PROCEDURE FallingPickupLayer9090init9019090pO*(this: FallingPickupLayer; l90remoteInfo: Object);
 BEGIN
-        PickupLayer9090init9079090hTOIOUOO(this, FallingPickupLayer9090sget90NAME(), l90remoteInfo, 0, CountedPickedUpLayerInterfaceFactory9090sget90NULL90COUNTED90PICKUP90LAYER90FACTORY(), jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0), Rectangle9090new9039090hOII(jgetf90ZERO90ZERO9090cPointFactory(PointFactory9090s90getInstance9009090h()), 0, 0), ViewPosition9090s90getInstanceD9009090h());
+        PickupLayer9090init9079090hTOIOOOO(this, FallingPickupLayer9090sget90NAME(), l90remoteInfo, 0, CountedPickedUpLayerInterfaceFactory9090sget90NULL90COUNTED90PICKUP90LAYER90FACTORY(), jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0), Rectangle9090new9039090hOII(jgetf90ZERO90ZERO9090cPointFactory(PointFactory9090s90getInstance9009090h()), 0, 0), ViewPosition9090s90getInstanceD9009090h());
         IF jr90exc # NIL THEN RETURN END;
         FallingPickupLayer9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FallingPickupLayer9090new9019090pO;
+(*jparams FallingPickupLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: FallingPickupLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         FallingPickupLayer9090u90setPosition9039090hUUU(this.jself, this.f90x, (this.f90y + 1), this.f90z);

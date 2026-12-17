@@ -53,6 +53,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameConfigurationSingleton9090new9009090p;
+(*jparams GameConfigurationSingleton__m_getInstanceByName_1__pT_rO String*)
 PROCEDURE (VAR this: GameConfigurationSingletonDesc) m90getInstanceByName9019090pT90rO*(l90name: Object): Object;
 BEGIN
         RETURN jcast90GameConfiguration(jm90get9019090hT9090cABHashtable(this.f90hashtable, l90name));
@@ -63,6 +64,7 @@ BEGIN
         RETURN this.f90list;
     RETURN NIL;
 END m90getOptionsBasicArrayList9009090p90rO;
+(*jparams GameConfigurationSingleton__m_add_1__pO_rV GameConfiguration*)
 PROCEDURE (VAR this: GameConfigurationSingletonDesc) m90add9019090pO90rV*(l90gameConfiguration: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90gameConfiguration);

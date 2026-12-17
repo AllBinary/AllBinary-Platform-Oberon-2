@@ -40,6 +40,7 @@ END ARectangleFilledAnimation9090new9009090p;
 PROCEDURE (VAR this: ARectangleFilledAnimationDesc) m90nextFrame9009090p90rV*();
 BEGIN
 END m90nextFrame9009090p90rV;
+(*jparams ARectangleFilledAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ARectangleFilledAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90unusedX: INTEGER; l90unusedY: INTEGER);
 BEGIN
         ARectangleFilledAnimation9090super90paintXY9039090hOII(this.jself, l90graphics, this.f90x, this.f90y);

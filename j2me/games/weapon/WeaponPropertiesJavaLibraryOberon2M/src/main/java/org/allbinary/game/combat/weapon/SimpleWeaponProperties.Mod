@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SimpleWeaponProperties9090new9009090p;
+(*jparams SimpleWeaponProperties__m_set_1__pO_rV SimpleWeaponProperties*)
 PROCEDURE (VAR this: SimpleWeaponPropertiesDesc) m90set9019090pO90rV*(l90simpleWeaponProperties: Object);
 BEGIN
         SimpleWeaponProperties9090u90setDamage9019090hI(this.jself, jm90getDamage9009090h9090cSimpleWeaponProperties(l90simpleWeaponProperties));

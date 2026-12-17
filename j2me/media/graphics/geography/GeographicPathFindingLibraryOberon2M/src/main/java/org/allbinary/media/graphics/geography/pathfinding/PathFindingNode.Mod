@@ -54,6 +54,7 @@ BEGIN
         RETURN jcast90PathFindingNode(this.f90parent);
     RETURN NIL;
 END m90getParentP9009090p90rO;
+(*jparams PathFindingNode__m_setGeographicMapCellPositionP_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: PathFindingNodeDesc) m90setGeographicMapCellPositionP9019090pO90rV*(l90geographicMapCellPosition: Object);
 BEGIN
         this.f90geographicMapCellPosition := l90geographicMapCellPosition;

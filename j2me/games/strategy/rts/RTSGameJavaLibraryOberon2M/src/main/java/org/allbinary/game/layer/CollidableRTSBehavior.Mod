@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableRTSBehavior9090new9019090pZ;
+(*jparams CollidableRTSBehavior__m_isCollision_2__pOO_rZ CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableRTSBehaviorDesc) m90isCollision9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object): BOOLEAN;
   VAR
     l90collisionTypeFactory: Object;
@@ -59,6 +60,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollision9029090pOO90rZ;
+(*jparams CollidableRTSBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableRTSBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90collisionTypeFactory: Object;
@@ -78,6 +80,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90collide9029090pOO90rV;
+(*jparams CollidableRTSBehavior__m_collideNone_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableRTSBehaviorDesc) m90collideNone9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterface: Object);
 BEGIN
 END m90collideNone9029090pOO90rV;

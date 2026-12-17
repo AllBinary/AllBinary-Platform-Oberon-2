@@ -38,6 +38,7 @@ END BasicArrayListResetablePool9090new9019090pO;
 PROCEDURE (VAR this: BasicArrayListResetablePoolDesc) m90clear9009090p90rV*();
 BEGIN
 END m90clear9009090p90rV;
+(*jparams BasicArrayListResetablePool__m_remove_1__pO_rO Object*)
 PROCEDURE (VAR this: BasicArrayListResetablePoolDesc) m90remove9019090pO90rO*(l90key: Object): Object;
   VAR
     l90size: INTEGER;

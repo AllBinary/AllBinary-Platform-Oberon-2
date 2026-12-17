@@ -55,6 +55,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameMode9090new9019090pT;
+(*jparams GameMode__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: GameModeDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;

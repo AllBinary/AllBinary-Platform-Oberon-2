@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresHelper29090new9009090p;
+(*jparams HighScoresHelper2__m_setSelectedHighScores_1__pO_rV HighScores*)
 PROCEDURE (VAR this: HighScoresHelper2Desc) m90setSelectedHighScores9019090pO90rV*(l90selectedHighScores: Object);
 BEGIN
         this.f90selectedHighScores := l90selectedHighScores;

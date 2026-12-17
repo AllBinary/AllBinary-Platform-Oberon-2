@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScoreHudWidget9090new9059090pIIIIO;
+(*jparams ScoreHudWidget__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ScoreHudWidgetDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;

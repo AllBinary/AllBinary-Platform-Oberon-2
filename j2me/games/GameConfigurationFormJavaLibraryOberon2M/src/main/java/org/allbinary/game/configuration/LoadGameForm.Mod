@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LoadGameForm9090new9049090pOTOO;
+(*jparams LoadGameForm__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: LoadGameFormDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
   VAR
     l90gameCommandsFactory: Object;
@@ -83,6 +84,7 @@ BEGIN
         LoadGameForm9090super90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams LoadGameForm__m_add_3__pOTI_rV BasicArrayList,String,_*)
 PROCEDURE (VAR this: LoadGameFormDesc) m90add9039090pOTI90rV*(l90list: Object; l90name: Object; l90option: INTEGER);
   VAR
     l90choiceGroup: Object;
@@ -97,6 +99,7 @@ BEGIN
         jm90appendItem9029090hOO9090cMIDPUtil(this.f90meUtil, this.jself, l90choiceGroup);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9039090pOTI90rV;
+(*jparams LoadGameForm__m_getChoiceGroup_3__pOTI_rO BasicArrayList,String,_*)
 PROCEDURE (VAR this: LoadGameFormDesc) m90getChoiceGroup9039090pOTI90rO*(l90list: Object; l90name: Object; l90option: INTEGER): Object;
   VAR
     l90METHOD90NAME: Object;

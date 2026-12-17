@@ -50,9 +50,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CompositeShaderUpdater9090new9049090pATATATAI;
+(*jparams CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI_rV GL10,EGLConfig,_*)
 PROCEDURE (VAR this: CompositeShaderUpdaterDesc) m90onSurfaceCreated9039090pOOI90rV*(l90gl: Object; l90eglConfig: Object; l90programHandle: INTEGER);
 BEGIN
 END m90onSurfaceCreated9039090pOOI90rV;
+(*jparams CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO_rV GL10*)
 PROCEDURE (VAR this: CompositeShaderUpdaterDesc) m90onSurfaceDestroyed9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90onSurfaceDestroyed9019090pO90rV;

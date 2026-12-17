@@ -44,6 +44,7 @@ BEGIN
         this.f90dx := l90dx;
         this.f90dy := l90dy;
 END m90init9029090pII90rV;
+(*jparams AdjustedImageBaseRotationAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: AdjustedImageBaseRotationAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         AdjustedImageBaseRotationAnimation9090super90paintXY9039090hOII(this.jself, l90graphics, (l90x + this.f90dx), (l90y + this.f90dy));

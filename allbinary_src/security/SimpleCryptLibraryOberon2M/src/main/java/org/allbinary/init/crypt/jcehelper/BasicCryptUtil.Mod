@@ -56,6 +56,7 @@ BEGIN
         RETURN BasicCryptUtil9090sget90instance();
     RETURN NIL;
 END BasicCryptUtil9090s90getInstance9009090p;
+(*jparams BasicCryptUtil__m_getDecryptedInputStream_2__pOO_rO InputStream,CryptInterface*)
 PROCEDURE (VAR this: BasicCryptUtilDesc) m90getDecryptedInputStream9029090pOO90rO*(l90inputStream: Object; l90cryptInterface: Object): Object;
   VAR
     l90buffer: Object;

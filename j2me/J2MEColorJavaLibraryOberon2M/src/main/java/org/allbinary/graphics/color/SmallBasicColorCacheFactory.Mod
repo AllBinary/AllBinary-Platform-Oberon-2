@@ -57,6 +57,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SmallBasicColorCacheFactory9090new9009090p;
+(*jparams SmallBasicColorCacheFactory__m_add_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: SmallBasicColorCacheFactoryDesc) m90add9019090pO90rV*(l90basicDefaultColor: Object);
 BEGIN
         this.f90BASIC90COLOR90ARRAY.a[this.f90colorIndex] := l90basicDefaultColor;

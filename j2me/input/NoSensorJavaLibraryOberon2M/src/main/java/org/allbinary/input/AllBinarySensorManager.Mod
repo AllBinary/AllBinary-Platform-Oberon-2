@@ -53,33 +53,33 @@ END AllBinarySensorManager9090s90getInstance9009090p;
 PROCEDURE AllBinarySensorManager9090init9009090p*(this: AllBinarySensorManager);
   VAR
     l90e: Object;
-    jres90N68999999: Object;
-    jexc90N68999999: Object;
-    jtbrk90N68999999: BOOLEAN;
-    jtcont90N68999999: BOOLEAN;
-  PROCEDURE jtry90N68999999();
+    jres90N6991199: Object;
+    jexc90N6991199: Object;
+    jtbrk90N6991199: BOOLEAN;
+    jtcont90N6991199: BOOLEAN;
+  PROCEDURE jtry90N6991199();
   BEGIN
             GyroSensorFactory9090s90init9009090h();
             IF jr90exc # NIL THEN RETURN END;
             AccelerometerSensorFactory9090s90init9009090h();
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N68999999;
+  END jtry90N6991199;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     AllBinarySensorManager9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N68999999 := FALSE; jtcont90N68999999 := FALSE; jres90N68999999 := NIL;
-        jtry90N68999999(); jres90N68999999 := jr90takeExc();
-        IF jres90N68999999 # NIL THEN
-            jexc90N68999999 := jr90excObj(jres90N68999999);
+        jtbrk90N6991199 := FALSE; jtcont90N6991199 := FALSE; jres90N6991199 := NIL;
+        jtry90N6991199(); jres90N6991199 := jr90takeExc();
+        IF jres90N6991199 # NIL THEN
+            jexc90N6991199 := jr90excObj(jres90N6991199);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N68999999) THEN
-                l90e := jexc90N68999999;
+            IF jisa90Exception(jexc90N6991199) THEN
+                l90e := jexc90N6991199;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N68999999);
+                jr90throw(jres90N6991199);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

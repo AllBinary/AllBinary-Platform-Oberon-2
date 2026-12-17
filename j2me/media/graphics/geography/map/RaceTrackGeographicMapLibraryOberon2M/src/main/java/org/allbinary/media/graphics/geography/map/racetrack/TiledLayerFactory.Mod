@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TiledLayerFactory9090new9009090p;
+(*jparams TiledLayerFactory__m_getInstance_1__pO_rO RaceTrackData*)
 PROCEDURE (VAR this: TiledLayerFactoryDesc) m90getInstance9019090pO90rO*(l90raceTrackData: Object): Object;
   VAR
     l90mapArray: JObjArray;
@@ -44,6 +45,7 @@ BEGIN
         RETURN TiledLayer9090new9059090hIIOII(jr90alen(jr90toIntArray(l90mapArray.a[0])), jr90alen(l90mapArray), jm90getTileSetImage9009090h9090cRaceTrackData(l90raceTrackData), jm90getCellWidth9009090h9090cRaceTrackData(l90raceTrackData), jm90getCellHeight9009090h9090cRaceTrackData(l90raceTrackData));
     RETURN NIL;
 END m90getInstance9019090pO90rO;
+(*jparams TiledLayerFactory__m_getMiniInstance_1__pO_rO RaceTrackData*)
 PROCEDURE (VAR this: TiledLayerFactoryDesc) m90getMiniInstance9019090pO90rO*(l90raceTrackData: Object): Object;
   VAR
     l90mapArray: JObjArray;

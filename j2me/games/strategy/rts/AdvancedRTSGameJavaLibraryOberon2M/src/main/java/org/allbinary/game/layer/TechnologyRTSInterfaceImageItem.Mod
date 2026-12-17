@@ -67,6 +67,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TechnologyRTSInterfaceImageItem9090new9069090pTOITOO;
+(*jparams TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TechnologyRTSInterfaceImageItemDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -111,6 +112,7 @@ BEGIN
         this.f90levelString := jm90getCharArray9019090hI9090cPrimitiveLongUtil(this.f90primitiveLongUtil, jm90getLevel9009090h9090cRTSInterface(TechnologyRTSInterfaceImageItem9090u90getRtsInterface9009090h(this.jself)));
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TechnologyRTSInterfaceImageItemDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90xa: INTEGER;

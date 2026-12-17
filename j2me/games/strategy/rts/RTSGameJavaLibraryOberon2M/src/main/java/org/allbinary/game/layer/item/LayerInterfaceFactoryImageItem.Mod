@@ -44,6 +44,7 @@ BEGIN
         RETURN this.f90layerInterfaceFactoryInterface;
     RETURN NIL;
 END m90getLayerInterfaceFactoryInterface9009090p90rO;
+(*jparams LayerInterfaceFactoryImageItem__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: LayerInterfaceFactoryImageItemDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90index: INTEGER;
@@ -54,7 +55,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90paintXY9039090hOII(this.f90animationArray.a[l90index], l90graphics, l90x, l90y);
+            jm90paintXY9039090hOII9090cAnimation(this.f90animationArray.a[l90index], l90graphics, l90x, l90y);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

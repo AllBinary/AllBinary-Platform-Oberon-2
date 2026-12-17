@@ -50,6 +50,7 @@ BEGIN
         RETURN OpenGLESGraphicsCompositeFactory9090sget90instance();
     RETURN NIL;
 END OpenGLESGraphicsCompositeFactory9090s90getInstance9009090p;
+(*jparams OpenGLESGraphicsCompositeFactory__m_set_1__pO_rV OpenGLESGraphicsFactory*)
 PROCEDURE (VAR this: OpenGLESGraphicsCompositeFactoryDesc) m90set9019090pO90rV*(l90openGLESGraphicsFactory: Object);
 BEGIN
         this.f90openGLESGraphicsFactory := l90openGLESGraphicsFactory;

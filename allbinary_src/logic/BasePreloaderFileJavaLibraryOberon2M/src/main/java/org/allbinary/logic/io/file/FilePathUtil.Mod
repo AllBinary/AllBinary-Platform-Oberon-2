@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FilePathUtil9090new9009090p;
+(*jparams FilePathUtil__s_adjust_1__pT String*)
 PROCEDURE FilePathUtil9090s90adjust9019090pT*(l90path: Object): Object;
   VAR
     l90abPathData: Object;

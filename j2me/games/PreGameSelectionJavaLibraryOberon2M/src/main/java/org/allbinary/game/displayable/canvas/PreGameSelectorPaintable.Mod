@@ -55,6 +55,7 @@ BEGIN
         this.f90canvasDrawLineString := CanvasDrawLineString9090new9029090hII(jm90getLastHalfWidth9009090h9090cDisplayInfoSingleton(l90displayInfo), 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams PreGameSelectorPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PreGameSelectorPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h9090cBasicColor(jgetf90WHITE9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h())));

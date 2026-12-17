@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NumberLayersSequenceAI9090new9049090pIAOOO;
+(*jparams NumberLayersSequenceAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NumberLayersSequenceAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         IF (NumberLayersSequenceAI9090u90getIndex9009090h(this.jself) = 0) THEN

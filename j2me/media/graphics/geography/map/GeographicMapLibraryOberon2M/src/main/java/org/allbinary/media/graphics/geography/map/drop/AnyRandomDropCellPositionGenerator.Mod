@@ -41,7 +41,8 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AnyRandomDropCellPositionGenerator9090new9009090p;
-PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m90update9029090pOO90rV*(l90allBinaryGameLayerManager: Object; l90geographicMapInterface: Object);
+(*jparams AnyRandomDropCellPositionGenerator__m_update_2__pOO_rV AllBinaryGameLayerManager,BasicGeographicMap*)
+PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m90update9029090pOO90rV*(l90allBinaryGameLayerManager: Object; l90geographicMapInterface90j1: Object);
   VAR
     l90basicGeographicMapCellPositionFactory: Object;
     l90randomFactory: Object;
@@ -52,12 +53,12 @@ PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m90update9029090pOO
     l90geographicMapCellPosition: Object;
     l90index: INTEGER;
 BEGIN
-        this.f90geographicMapInterface := l90geographicMapInterface;
-        l90basicGeographicMapCellPositionFactory := jm90getGeographicMapCellPositionFactory9009090h9090cBasicGeographicMap(l90geographicMapInterface);
+        this.f90geographicMapInterface := l90geographicMapInterface90j1;
+        l90basicGeographicMapCellPositionFactory := jm90getGeographicMapCellPositionFactory9009090h9090cBasicGeographicMap(l90geographicMapInterface90j1);
         IF jr90exc # NIL THEN RETURN END;
         l90randomFactory := MyRandomFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        l90tiledLayer := jm90getAllBinaryTiledLayer9009090h9090cBasicGeographicMap(l90geographicMapInterface);
+        l90tiledLayer := jm90getAllBinaryTiledLayer9009090h9090cBasicGeographicMap(l90geographicMapInterface90j1);
         IF jr90exc # NIL THEN RETURN END;
         l90total := (jm90getColumns9009090h9090cAllBinaryTiledLayer(l90tiledLayer) * jm90getRows9009090h9090cAllBinaryTiledLayer(l90tiledLayer));
         IF jr90exc # NIL THEN RETURN END;
@@ -81,6 +82,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90update9029090pOO90rV;
+(*jparams AnyRandomDropCellPositionGenerator__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: AnyRandomDropCellPositionGeneratorDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
 END m90processTick9019090pO90rV;

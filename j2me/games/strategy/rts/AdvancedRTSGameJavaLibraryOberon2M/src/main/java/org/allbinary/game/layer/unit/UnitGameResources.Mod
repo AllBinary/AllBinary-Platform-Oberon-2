@@ -70,6 +70,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UnitGameResources9090new9009090p;
+(*jparams UnitGameResources__m_append_2__pTT_rV String,String*)
 PROCEDURE (VAR this: UnitGameResourcesDesc) m90append9029090pTT90rV*(l90ROOT: Object; l90sizeString: Object);
   VAR
     l90string: Object;

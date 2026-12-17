@@ -95,6 +95,7 @@ BEGIN
         RETURN PrimitiveIntUtil9090s90getArrayInstance9009090h();
     RETURN NIL;
 END m90getSequence9009090p90rAI;
+(*jparams IndexedAnimation__m_setState_1__pO_rV IndexedAnimation*)
 PROCEDURE (VAR this: IndexedAnimationDesc) m90setState9019090pO90rV*(l90indexedAnimation: Object);
 BEGIN
         IndexedAnimation9090u90setFrame9019090hI(this.jself, jm90getFrame9009090h9090cIndexedAnimation(l90indexedAnimation));

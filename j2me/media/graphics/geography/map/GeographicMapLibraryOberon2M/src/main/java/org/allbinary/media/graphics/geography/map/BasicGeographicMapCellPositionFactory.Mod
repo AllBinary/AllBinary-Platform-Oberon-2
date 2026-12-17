@@ -91,6 +91,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams BasicGeographicMapCellPositionFactory__m_visit_1__pO_rV GeographicMapCellPositionFactoryInitVisitorInterface*)
 PROCEDURE (VAR this: BasicGeographicMapCellPositionFactoryDesc) m90visit9019090pO90rV*(l90geographicMapCelPositionFactoryInitVisitorInterface: Object);
   VAR
     l90tiledLayer: Object;
@@ -101,11 +102,11 @@ PROCEDURE (VAR this: BasicGeographicMapCellPositionFactoryDesc) m90visit9019090p
     l90column: INTEGER;
     l90commonSeps: Object;
     l90e: Object;
-    jres90N71170: Object;
-    jexc90N71170: Object;
-    jtbrk90N71170: BOOLEAN;
-    jtcont90N71170: BOOLEAN;
-  PROCEDURE jtry90N71170();
+    jres90N71301: Object;
+    jexc90N71301: Object;
+    jtbrk90N71301: BOOLEAN;
+    jtcont90N71301: BOOLEAN;
+  PROCEDURE jtry90N71301();
   BEGIN
             
             l90column := 0;
@@ -124,20 +125,20 @@ PROCEDURE (VAR this: BasicGeographicMapCellPositionFactoryDesc) m90visit9019090p
                 l90column := l90column + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71170;
+  END jtry90N71301;
 BEGIN
         l90tiledLayer := this.f90tiledLayer;
         l90columns := BasicGeographicMapCellPositionFactory9090u90getColumns9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
         l90rows := BasicGeographicMapCellPositionFactory9090u90getRows9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71170 := FALSE; jtcont90N71170 := FALSE; jres90N71170 := NIL;
-        jtry90N71170(); jres90N71170 := jr90takeExc();
-        IF jres90N71170 # NIL THEN
-            jexc90N71170 := jr90excObj(jres90N71170);
+        jtbrk90N71301 := FALSE; jtcont90N71301 := FALSE; jres90N71301 := NIL;
+        jtry90N71301(); jres90N71301 := jr90takeExc();
+        IF jres90N71301 # NIL THEN
+            jexc90N71301 := jr90excObj(jres90N71301);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71170) THEN
-                l90e := jexc90N71170;
+            IF jisa90Exception(jexc90N71301) THEN
+                l90e := jexc90N71301;
             l90commonSeps := CommonSeps9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90BRACKET90OPEN9090cCommonSeps(l90commonSeps)), l90rows), jgetf90BRACKET90CLOSE9090cCommonSeps(l90commonSeps)), jgetf90BRACKET90OPEN9090cCommonSeps(l90commonSeps)), l90columns), jgetf90BRACKET90CLOSE9090cCommonSeps(l90commonSeps))), this.jself, jr90str("visit"), l90e);
@@ -145,7 +146,7 @@ BEGIN
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71170);
+                jr90throw(jres90N71301);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -156,6 +157,7 @@ BEGIN
         RETURN this.f90geographicMapCellPositionArray.a[l90i90row](JObjArray).a[l90i90column];
     RETURN NIL;
 END m90getAt9029090pII90rO;
+(*jparams BasicGeographicMapCellPositionFactory__m_getInstance_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasicGeographicMapCellPositionFactoryDesc) m90getInstance9019090pO90rO*(l90anotherMapGeographicMapCellPosition: Object): Object;
 BEGIN
         RETURN BasicGeographicMapCellPositionFactory9090u90getAt9029090hII(this.jself, jm90getColumn9009090h9090cGeographicMapCellPosition(l90anotherMapGeographicMapCellPosition), jm90getRow9009090h9090cGeographicMapCellPosition(l90anotherMapGeographicMapCellPosition));

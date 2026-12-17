@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScrollMapDownGameInputProcessor9090new9019090pO;
+(*jparams ScrollMapDownGameInputProcessor__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: ScrollMapDownGameInputProcessorDesc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
         jm90down9009090h9090cScrollMapPlayerGameInput(this.f90scrollMapPlayerGameInput);

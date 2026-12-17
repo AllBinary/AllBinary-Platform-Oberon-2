@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullCommandListener9090new9009090p;
+(*jparams NullCommandListener__m_commandAction_2__pOO_rV Command,Displayable*)
 PROCEDURE (VAR this: NullCommandListenerDesc) m90commandAction9029090pOO90rV*(l90c: Object; l90d: Object);
 BEGIN
 END m90commandAction9029090pOO90rV;

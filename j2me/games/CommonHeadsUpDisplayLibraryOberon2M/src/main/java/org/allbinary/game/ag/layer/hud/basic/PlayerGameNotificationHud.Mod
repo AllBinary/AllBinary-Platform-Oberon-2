@@ -85,17 +85,18 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlayerGameNotificationHud9090new9049090pIIIO;
+(*jparams PlayerGameNotificationHud__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
     l90logUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N743499: Object;
-    jexc90N743499: Object;
-    jtbrk90N743499: BOOLEAN;
-    jtcont90N743499: BOOLEAN;
-  PROCEDURE jtry90N743499();
+    jres90N745899: Object;
+    jexc90N745899: Object;
+    jtbrk90N745899: BOOLEAN;
+    jtcont90N745899: BOOLEAN;
+  PROCEDURE jtry90N745899();
   BEGIN
             PlayerGameNotificationHud9090super90updateMeasurement9019090hO(this.jself, l90graphics);
             IF jr90exc # NIL THEN RETURN END;
@@ -107,15 +108,15 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90updateMeasurement9019090p
             IF jr90exc # NIL THEN RETURN END;
             this.f90processor := Processor9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N743499;
+  END jtry90N745899;
 BEGIN
-        jtbrk90N743499 := FALSE; jtcont90N743499 := FALSE; jres90N743499 := NIL;
-        jtry90N743499(); jres90N743499 := jr90takeExc();
-        IF jres90N743499 # NIL THEN
-            jexc90N743499 := jr90excObj(jres90N743499);
+        jtbrk90N745899 := FALSE; jtcont90N745899 := FALSE; jres90N745899 := NIL;
+        jtry90N745899(); jres90N745899 := jr90takeExc();
+        IF jres90N745899 # NIL THEN
+            jexc90N745899 := jr90excObj(jres90N745899);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N743499) THEN
-                l90e := jexc90N743499;
+            IF jisa90Exception(jexc90N745899) THEN
+                l90e := jexc90N745899;
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
@@ -123,7 +124,7 @@ BEGIN
             jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90UPDATE9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N743499);
+                jr90throw(jres90N745899);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -140,6 +141,7 @@ BEGIN
         RETURN this.f90point;
     RETURN NIL;
 END m90getPoint9029090pII90rO;
+(*jparams PlayerGameNotificationHud__m_add_4__pTOOO_rV String,Integer,BasicColor,Boolean*)
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90add9049090pTOOO90rV*(l90string: Object; l90seconds: Object; l90basicColor: Object; l90permanent: Object);
 BEGIN
         IF jm90booleanValue9009090h9090cBoolean(l90permanent) THEN
@@ -255,6 +257,7 @@ BEGIN
         jm90clear9009090h9090cGameNotification(this.f90permanentGameNotification);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams PlayerGameNotificationHud__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);

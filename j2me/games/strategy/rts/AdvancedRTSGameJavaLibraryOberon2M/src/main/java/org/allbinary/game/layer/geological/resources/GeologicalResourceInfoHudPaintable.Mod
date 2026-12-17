@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeologicalResourceInfoHudPaintable9090new9009090p;
+(*jparams GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GeologicalResourceInfoHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -81,9 +82,10 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        jm90update9029090hUI9090cKeyValueDrawCharArray(this.f90keyvalueDrawString, jm90getCharArray9019090hI9090cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable9090u90getPrimitiveLongUtil9009090h(this.jself), l90total), jm90getCurrentTotalDigits9009090h9090cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable9090u90getPrimitiveLongUtil9009090h(this.jself)));
+        jm90update9029090hACI9090cKeyValueDrawCharArray(this.f90keyvalueDrawString, jm90getCharArray9019090hI9090cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable9090u90getPrimitiveLongUtil9009090h(this.jself), l90total), jm90getCurrentTotalDigits9009090h9090cPrimitiveLongUtil(GeologicalResourceInfoHudPaintable9090u90getPrimitiveLongUtil9009090h(this.jself)));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateSelectionInfo9009090p90rV;
+(*jparams GeologicalResourceInfoHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GeologicalResourceInfoHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         GeologicalResourceInfoHudPaintable9090super90paint9019090hO(this.jself, l90graphics);

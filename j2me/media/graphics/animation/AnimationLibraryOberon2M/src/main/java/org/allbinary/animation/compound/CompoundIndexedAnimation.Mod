@@ -86,17 +86,19 @@ BEGIN
 END m90getSequence9009090p90rAI;
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m90nextFrame9009090p90rV*();
 BEGIN
-        jm90nextFrame9009090h(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
+        jm90nextFrame9009090h9090cAnimation(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)]);
         IF jr90exc # NIL THEN RETURN END;
 END m90nextFrame9009090p90rV;
+(*jparams CompoundIndexedAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
-        jm90paintXY9039090hOII(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90graphics, l90x, l90y);
+        jm90paintXY9039090hOII9090cAnimation(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90graphics, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams CompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m90paintThreedXYZ9049090pOIII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
-        jm90paintThreedXYZ9049090hOIII(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90graphics, l90x, l90y, l90z);
+        jm90paintThreedXYZ9049090hOIII9090cAnimation(this.f90animationInterfaceArray.a[jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil)], l90graphics, l90x, l90y, l90z);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintThreedXYZ9049090pOIII90rV;
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m90getCurrentAnimation9009090p90rO*(): Object;
@@ -146,6 +148,7 @@ PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m90setAnimationInterfaceArray
 BEGIN
         this.f90animationInterfaceArray := l90animationInterfaceArray;
 END m90setAnimationInterfaceArray9019090pAO90rV;
+(*jparams CompoundIndexedAnimation__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: CompoundIndexedAnimationDesc) m90set9019090pO90rV*(l90gl: Object);
   VAR
     l90index: INTEGER;
@@ -154,7 +157,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90set9019090hO(this.f90animationInterfaceArray.a[l90index], l90gl);
+            jm90set9019090hO9090cAnimation(this.f90animationInterfaceArray.a[l90index], l90gl);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

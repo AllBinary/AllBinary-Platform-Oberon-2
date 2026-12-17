@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CountedLayersHudPaintable9090new9059090pAOIIII;
+(*jparams CountedLayersHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CountedLayersHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -79,6 +80,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams CountedLayersHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CountedLayersHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90lastWidth: INTEGER;
@@ -144,6 +146,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams CountedLayersHudPaintable__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CountedLayersHudPaintableDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

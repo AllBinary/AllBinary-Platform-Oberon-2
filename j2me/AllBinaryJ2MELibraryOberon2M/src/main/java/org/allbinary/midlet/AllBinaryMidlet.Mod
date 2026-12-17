@@ -76,6 +76,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryMidlet9090new9009090p;
+(*jparams AllBinaryMidlet__m_setDisplay_1__pO_rV Displayable*)
 PROCEDURE (VAR this: AllBinaryMidletDesc) m90setDisplay9019090pO90rV*(l90newDisplay: Object);
   VAR
     l90title: Object;
@@ -131,11 +132,11 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m90destroyApp9019090pZ90rV*(l90uncondi
   VAR
     l90METHOD90NAME: Object;
     l90e: Object;
-    jres90N899638: Object;
-    jexc90N899638: Object;
-    jtbrk90N899638: BOOLEAN;
-    jtcont90N899638: BOOLEAN;
-  PROCEDURE jtry90N899638();
+    jres90N9900299: Object;
+    jexc90N9900299: Object;
+    jtbrk90N9900299: BOOLEAN;
+    jtcont90N9900299: BOOLEAN;
+  PROCEDURE jtry90N9900299();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, l90METHOD90NAME);
             IF jr90exc # NIL THEN RETURN END;
@@ -143,26 +144,27 @@ PROCEDURE (VAR this: AllBinaryMidletDesc) m90destroyApp9019090pZ90rV*(l90uncondi
             IF jr90exc # NIL THEN RETURN END;
             AllBinaryMidlet9090u90setDestroyed9019090hZ(this.jself, TRUE);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N899638;
+  END jtry90N9900299;
 BEGIN
         l90METHOD90NAME := jr90str("AllBinaryMidlet::destroyApp");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N899638 := FALSE; jtcont90N899638 := FALSE; jres90N899638 := NIL;
-        jtry90N899638(); jres90N899638 := jr90takeExc();
-        IF jres90N899638 # NIL THEN
-            jexc90N899638 := jr90excObj(jres90N899638);
+        jtbrk90N9900299 := FALSE; jtcont90N9900299 := FALSE; jres90N9900299 := NIL;
+        jtry90N9900299(); jres90N9900299 := jr90takeExc();
+        IF jres90N9900299 # NIL THEN
+            jexc90N9900299 := jr90excObj(jres90N9900299);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N899638) THEN
-                l90e := jexc90N899638;
+            IF jisa90Exception(jexc90N9900299) THEN
+                l90e := jexc90N9900299;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, l90METHOD90NAME, l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N899638);
+                jr90throw(jres90N9900299);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90destroyApp9019090pZ90rV;
+(*jparams AllBinaryMidlet__m_setStartStateHashtable_1__pO_rV ABHashtable*)
 PROCEDURE (VAR this: AllBinaryMidletDesc) m90setStartStateHashtable9019090pO90rV*(l90hashtable: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90hashtable))), this.jself, jr90str("setStartStateHashtable"));
@@ -183,6 +185,7 @@ BEGIN
         RETURN jgetf90NULL90TABLE9090cStdUtil(StdUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getCurrentStateHashtable9009090p90rO;
+(*jparams AllBinaryMidlet__m_commandAction_2__pOO_rV Command,Displayable*)
 PROCEDURE (VAR this: AllBinaryMidletDesc) m90commandAction9029090pOO90rV*(l90command: Object; l90displayable: Object);
 BEGIN
 END m90commandAction9029090pOO90rV;

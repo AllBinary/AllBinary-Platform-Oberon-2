@@ -40,16 +40,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameFeatureItemCommandListener9090new9019090pO;
+(*jparams GameFeatureItemCommandListener__m_commandAction_2__pOO_rV Command,LcduiItem*)
 PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m90commandAction9029090pOO90rV*(l90command: Object; l90item: Object);
   VAR
     l90itemLabel: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N78567: Object;
-    jexc90N78567: Object;
-    jtbrk90N78567: BOOLEAN;
-    jtcont90N78567: BOOLEAN;
-  PROCEDURE jtry90N78567();
+    jres90N7990699: Object;
+    jexc90N7990699: Object;
+    jtbrk90N7990699: BOOLEAN;
+    jtcont90N7990699: BOOLEAN;
+  PROCEDURE jtry90N7990699();
   BEGIN
             l90itemLabel := jm90getLabel9009090h9090cLcduiItem(l90item);
             IF jr90exc # NIL THEN RETURN END;
@@ -60,21 +61,21 @@ PROCEDURE (VAR this: GameFeatureItemCommandListenerDesc) m90commandAction9029090
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N78567;
+  END jtry90N7990699;
 BEGIN
-        jtbrk90N78567 := FALSE; jtcont90N78567 := FALSE; jres90N78567 := NIL;
-        jtry90N78567(); jres90N78567 := jr90takeExc();
-        IF jres90N78567 # NIL THEN
-            jexc90N78567 := jr90excObj(jres90N78567);
+        jtbrk90N7990699 := FALSE; jtcont90N7990699 := FALSE; jres90N7990699 := NIL;
+        jtry90N7990699(); jres90N7990699 := jr90takeExc();
+        IF jres90N7990699 # NIL THEN
+            jexc90N7990699 := jr90excObj(jres90N7990699);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N78567) THEN
-                l90e := jexc90N78567;
+            IF jisa90Exception(jexc90N7990699) THEN
+                l90e := jexc90N7990699;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90COMMAND90ACTION9090cMidletStrings(MidletStrings9090s90getInstance9009090h()), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N78567);
+                jr90throw(jres90N7990699);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

@@ -44,6 +44,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Advertisements9090new9009090p;
+(*jparams Advertisements__m_addPage_1__pO_rV AdvertisementProcessorInterface*)
 PROCEDURE (VAR this: AdvertisementsDesc) m90addPage9019090pO90rV*(l90advertisementProcessorInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90pageList, l90advertisementProcessorInterface)) THEN
@@ -107,6 +108,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90stopAllPage9009090p90rV;
+(*jparams Advertisements__m_addBanner_1__pO_rV AdvertisementProcessorInterface*)
 PROCEDURE (VAR this: AdvertisementsDesc) m90addBanner9019090pO90rV*(l90advertisementProcessorInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90bannerList, l90advertisementProcessorInterface)) THEN

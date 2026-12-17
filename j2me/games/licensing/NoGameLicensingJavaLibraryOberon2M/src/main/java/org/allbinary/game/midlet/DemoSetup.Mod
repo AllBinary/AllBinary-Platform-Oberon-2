@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DemoSetup9090new9009090p;
+(*jparams DemoSetup__m_init_1__pO_rV GameMidlet*)
 PROCEDURE (VAR this: DemoSetupDesc) m90init9019090pO90rV*(l90gameMidlet: Object);
 BEGIN
 END m90init9019090pO90rV;

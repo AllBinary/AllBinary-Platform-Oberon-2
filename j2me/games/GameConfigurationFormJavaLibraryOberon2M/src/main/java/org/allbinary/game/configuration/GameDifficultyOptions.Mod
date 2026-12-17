@@ -73,6 +73,7 @@ BEGIN
         jm90setLevel9019090hI9090cGameDifficultyFactory(l90gameDifficultyFactory, GameDifficultyOptions9090u90getSelectedId9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90save9009090p90rV;
+(*jparams GameDifficultyOptions__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: GameDifficultyOptionsDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
   VAR
     l90gameCommandsFactory: Object;
@@ -95,6 +96,7 @@ BEGIN
         GameDifficultyOptions9090super90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams GameDifficultyOptions__m_add_3__pOTI_rV BasicArrayList,String,_*)
 PROCEDURE (VAR this: GameDifficultyOptionsDesc) m90add9039090pOTI90rV*(l90list: Object; l90name: Object; l90option: INTEGER);
   VAR
     l90choiceGroup: Object;
@@ -109,6 +111,7 @@ BEGIN
         jm90appendItem9029090hOO9090cMIDPUtil(this.f90meUtil, this.jself, l90choiceGroup);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9039090pOTI90rV;
+(*jparams GameDifficultyOptions__m_getChoiceGroup_3__pOTI_rO BasicArrayList,String,_*)
 PROCEDURE (VAR this: GameDifficultyOptionsDesc) m90getChoiceGroup9039090pOTI90rO*(l90list: Object; l90name: Object; l90option: INTEGER): Object;
   VAR
     l90METHOD90NAME: Object;

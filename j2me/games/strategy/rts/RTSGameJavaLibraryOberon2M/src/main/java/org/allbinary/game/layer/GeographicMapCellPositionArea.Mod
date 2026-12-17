@@ -59,6 +59,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellPositionArea9090new9019090pO;
+(*jparams GeographicMapCellPositionArea__m_update_1__pO_rV BasicGeographicMap*)
 PROCEDURE (VAR this: GeographicMapCellPositionAreaDesc) m90update9019090pO90rV*(l90geographicMapInterface: Object);
 BEGIN
         this.f90occupyingGeographicMapCellPositionList := jm90getAllXY9059090hOOIIO9090cLayerCoveringCellPositionsUtil(this.f90layerCoveringCellPositionsUtil, l90geographicMapInterface, this.f90layerInterface, jm90getXP9009090h9090cAllBinaryLayer(this.f90layerInterface), jm90getYP9009090h9090cAllBinaryLayer(this.f90layerInterface), this.f90reusableOccupyingGeographicMapCellPositionList);

@@ -53,6 +53,7 @@ BEGIN
         RETURN GameFeatureFormUtil9090sget90instance();
     RETURN NIL;
 END GameFeatureFormUtil9090s90getInstance9009090p;
+(*jparams GameFeatureFormUtil__m_getChoiceGroup_3__pOTI_rO ABHashtable,String,_*)
 PROCEDURE (VAR this: GameFeatureFormUtilDesc) m90getChoiceGroup9039090pOTI90rO*(l90hashtable: Object; l90name: Object; l90option: INTEGER): Object;
   VAR
     l90stringMaker: Object;
@@ -101,6 +102,7 @@ BEGIN
         RETURN l90choiceGroup;
     RETURN NIL;
 END m90getChoiceGroup9039090pOTI90rO;
+(*jparams GameFeatureFormUtil__m_addChoiceGroup_3__pOOI_rV CommandForm,ABHashtable,_*)
 PROCEDURE (VAR this: GameFeatureFormUtilDesc) m90addChoiceGroup9039090pOOI90rV*(l90form: Object; l90hashtable: Object; l90option: INTEGER);
   VAR
     l90stringMaker: Object;
@@ -137,6 +139,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addChoiceGroup9039090pOOI90rV;
+(*jparams GameFeatureFormUtil__m_setDefault_1__pO_rV CommandForm*)
 PROCEDURE (VAR this: GameFeatureFormUtilDesc) m90setDefault9019090pO90rV*(l90form: Object);
   VAR
     l90size: INTEGER;

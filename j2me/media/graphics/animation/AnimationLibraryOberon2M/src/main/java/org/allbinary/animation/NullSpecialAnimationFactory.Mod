@@ -52,11 +52,13 @@ BEGIN
         RETURN SpecialAnimation9090s90getInstance9009090h();
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams NullSpecialAnimationFactory__m_getInstanceAnimation_1__pO_rO Animation*)
 PROCEDURE (VAR this: NullSpecialAnimationFactoryDesc) m90getInstanceAnimation9019090pO90rO*(l90animationInterface: Object): Object;
 BEGIN
         RETURN SpecialAnimation9090s90getInstance9009090h();
     RETURN NIL;
 END m90getInstanceAnimation9019090pO90rO;
+(*jparams NullSpecialAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: NullSpecialAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

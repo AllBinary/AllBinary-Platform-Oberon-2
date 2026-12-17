@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SelectRTSLayerVisitorFactory9090new9009090p;
+(*jparams SelectRTSLayerVisitorFactory__m_create_1__pO_rO SelectedRTSLayersPlayerGameInput*)
 PROCEDURE (VAR this: SelectRTSLayerVisitorFactoryDesc) m90create9019090pO90rO*(l90selectedRTSLayersPlayerGameInput: Object): Object;
 BEGIN
         RETURN SelectRTSLayerVisitor9090new9009090h();

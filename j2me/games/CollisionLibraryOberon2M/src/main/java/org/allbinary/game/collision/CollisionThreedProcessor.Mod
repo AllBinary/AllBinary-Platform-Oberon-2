@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollisionThreedProcessor9090new9009090p;
+(*jparams CollisionThreedProcessor__m_isCollision_2__pOO_rZ AllBinaryLayer,AllBinaryLayer*)
 PROCEDURE (VAR this: CollisionThreedProcessorDesc) m90isCollision9029090pOO90rZ*(l90myLayer: Object; l90myLayer2: Object): BOOLEAN;
 BEGIN
         IF ((((((jm90getXP9009090h9090cAllBinaryLayer(l90myLayer2) >= jm90getX29009090h9090cAllBinaryLayer(l90myLayer)) OR (jm90getYP9009090h9090cAllBinaryLayer(l90myLayer2) >= jm90getY29009090h9090cAllBinaryLayer(l90myLayer))) OR (jm90getX29009090h9090cAllBinaryLayer(l90myLayer2) <= jm90getXP9009090h9090cAllBinaryLayer(l90myLayer))) OR (jm90getY29009090h9090cAllBinaryLayer(l90myLayer2) <= jm90getYP9009090h9090cAllBinaryLayer(l90myLayer))) OR (jm90getZP9009090h9090cAllBinaryLayer(l90myLayer2) < jm90getZ29009090h9090cAllBinaryLayer(l90myLayer))) OR (jm90getZ29009090h9090cAllBinaryLayer(l90myLayer2) > jm90getZP9009090h9090cAllBinaryLayer(l90myLayer))) THEN

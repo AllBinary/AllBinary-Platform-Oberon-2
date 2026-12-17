@@ -65,14 +65,17 @@ END m90deleteAll9009090p90rV;
 PROCEDURE (VAR this: ABCustomFormDesc) m90delete9019090pI90rV*(l90itemNum: INTEGER);
 BEGIN
 END m90delete9019090pI90rV;
+(*jparams ABCustomForm__m_append_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: ABCustomFormDesc) m90append9019090pO90rI*(l90item: Object): INTEGER;
 BEGIN
         RETURN (-1);
     RETURN 0;
 END m90append9019090pO90rI;
+(*jparams ABCustomForm__m_insert_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: ABCustomFormDesc) m90insert9029090pIO90rV*(l90itemNum: INTEGER; l90item: Object);
 BEGIN
 END m90insert9029090pIO90rV;
+(*jparams ABCustomForm__m_set_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: ABCustomFormDesc) m90set9029090pIO90rV*(l90itemNum: INTEGER; l90item: Object);
 BEGIN
 END m90set9029090pIO90rV;
@@ -87,6 +90,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m90getWidth9009090p90rI;
+(*jparams ABCustomForm__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ABCustomFormDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

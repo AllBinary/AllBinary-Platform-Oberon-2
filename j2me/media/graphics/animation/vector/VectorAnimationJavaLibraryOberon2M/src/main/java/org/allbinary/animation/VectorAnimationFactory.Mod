@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VectorAnimationFactory9090new9009090p;
+(*jparams VectorAnimationFactory__m_getInstance_2__pAI3O_rO _,BasicColor*)
 PROCEDURE (VAR this: VectorAnimationFactoryDesc) m90getInstance9029090pAI3O90rO*(l90points: JObjArray; l90basicColor: Object): Object;
 BEGIN
         RETURN VectorAnimation9090new9039090hAI3OO(l90points, l90basicColor, AnimationBehavior9090s90getInstance9009090h());

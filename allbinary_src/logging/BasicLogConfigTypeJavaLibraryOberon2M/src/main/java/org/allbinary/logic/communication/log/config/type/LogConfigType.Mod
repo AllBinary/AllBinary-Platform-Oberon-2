@@ -49,10 +49,12 @@ BEGIN
         RETURN this.f90description;
     RETURN NIL;
 END m90getDescription9009090p90rT;
+(*jparams LogConfigType__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: LogConfigTypeDesc) m90setName9019090pT90rV*(l90value: Object);
 BEGIN
         this.f90name := l90value;
 END m90setName9019090pT90rV;
+(*jparams LogConfigType__m_setDescription_1__pT_rV String*)
 PROCEDURE (VAR this: LogConfigTypeDesc) m90setDescription9019090pT90rV*(l90value: Object);
 BEGIN
         this.f90description := l90value;

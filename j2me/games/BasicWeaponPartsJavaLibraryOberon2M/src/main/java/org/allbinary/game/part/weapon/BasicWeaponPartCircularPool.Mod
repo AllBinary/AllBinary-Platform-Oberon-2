@@ -43,11 +43,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicWeaponPartCircularPool9090new9009090p;
+(*jparams BasicWeaponPartCircularPool__m_init_1__pO_rV BasicWeaponPartFactoryInterface*)
 PROCEDURE (VAR this: BasicWeaponPartCircularPoolDesc) m90init9019090pO90rV*(l90basicWeaponPartFactoryInterface: Object);
 BEGIN
         this.f90basicWeaponPart := jm90getInstance9009090h9090cBasicWeaponPartFactoryInterface(l90basicWeaponPartFactoryInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams BasicWeaponPartCircularPool__m_getInstance_4__pOOOO_rO AllBinaryLayer,WeaponProperties,ScoreableInterface,RelativeRelationship*)
 PROCEDURE (VAR this: BasicWeaponPartCircularPoolDesc) m90getInstance9049090pOOOO90rO*(l90sourceLayerInterface: Object; l90weaponProperties: Object; l90scoreableInterface: Object; l90relativeRelationship: Object): Object;
 BEGIN
         jm90init9049090hOOOO9090cBasicWeaponPart(this.f90basicWeaponPart, l90sourceLayerInterface, l90weaponProperties, l90scoreableInterface, l90relativeRelationship);

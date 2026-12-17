@@ -41,7 +41,7 @@ PROCEDURE (VAR this: VisualWaypointLayerDesc) m90createHudPaintable9009090p90rO*
 BEGIN
         l90rtsLayerHudPaintable := WaypointInfoHudPaintableSingleton9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90setBasicColorP9019090hU9090cWaypointInfoHudPaintable(l90rtsLayerHudPaintable, jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(this.f90allBinaryGameLayerManagerP));
+        jm90setBasicColorP9019090hO9090cWaypointInfoHudPaintable(l90rtsLayerHudPaintable, jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(this.f90allBinaryGameLayerManagerP));
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90setRtsLayer9019090hO9090cWaypointInfoHudPaintable(l90rtsLayerHudPaintable, this.jself);
         IF jr90exc # NIL THEN RETURN NIL END;

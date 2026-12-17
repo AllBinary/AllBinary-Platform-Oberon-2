@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultiGeographicMapBehavior9090new9009090p;
+(*jparams MultiGeographicMapBehavior__m_getCellTypeAt_3__pAOAOO_rAO _,_,GeographicMapCellPosition*)
 PROCEDURE (VAR this: MultiGeographicMapBehaviorDesc) m90getCellTypeAt9039090pAOAOO90rAO*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90geographicMapCellPosition: Object): JObjArray;
   VAR
     l90size: INTEGER;
@@ -48,7 +49,7 @@ BEGIN
         l90index := l90size;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90cellType := jm90getCellTypeAt9019090hO(l90geographicMapInterfaceArray.a[l90index], l90geographicMapCellPosition);
+            l90cellType := jm90getCellTypeAt9019090hO9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[l90index], l90geographicMapCellPosition);
             IF jr90exc # NIL THEN RETURN NIL END;
             l90geographicMapCellTypeArray.a[l90index] := l90cellType;
         END;

@@ -43,7 +43,7 @@ END NullOutputStream9090new9009090p;
 PROCEDURE (VAR this: NullOutputStreamDesc) m90write9019090pI90rV*(l90b: INTEGER);
 BEGIN
 END m90write9019090pI90rV;
-PROCEDURE (VAR this: NullOutputStreamDesc) m90write9039090pABII90rV*(l90b: JIntArray; l90off: INTEGER; l90len: INTEGER);
+PROCEDURE (VAR this: NullOutputStreamDesc) m90write9039090pABII90rV*(l90b90j1: JIntArray; l90off: INTEGER; l90len: INTEGER);
 BEGIN
 END m90write9039090pABII90rV;
 PROCEDURE (VAR this: NullOutputStreamDesc) m90close9009090p90rV*();

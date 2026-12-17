@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellPositionEventUtil9090new9019090pO;
+(*jparams GeographicMapCellPositionEventUtil__m_update_1__pO_rV GeographicMapCellPositionTracking*)
 PROCEDURE (VAR this: GeographicMapCellPositionEventUtilDesc) m90update9019090pO90rV*(l90geographicMapCellPositionTracking: Object);
 BEGIN
         jm90setGeographicMapCellPosition9019090hO9090cGeographicMapCellPositionEvent(this.f90geographicMapCellPositionEvent, jm90getCurrentGeographicMapCellPosition9009090h9090cGeographicMapCellPositionTracking(l90geographicMapCellPositionTracking));
@@ -48,6 +49,7 @@ BEGIN
         jm90fireEvent9019090hO9090cGeographicMapCellPositionEventHandler(this.f90geographicMapCellPositionEventHandler, this.f90geographicMapCellPositionEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
+(*jparams GeographicMapCellPositionEventUtil__m_remove_1__pO_rV GeographicMapCellPositionTracking*)
 PROCEDURE (VAR this: GeographicMapCellPositionEventUtilDesc) m90remove9019090pO90rV*(l90geographicMapCellPositionTracking: Object);
 BEGIN
         jm90setGeographicMapCellPosition9019090hO9090cGeographicMapCellPositionEvent(this.f90geographicMapCellPositionEvent, jm90getCurrentGeographicMapCellPosition9009090h9090cGeographicMapCellPositionTracking(l90geographicMapCellPositionTracking));

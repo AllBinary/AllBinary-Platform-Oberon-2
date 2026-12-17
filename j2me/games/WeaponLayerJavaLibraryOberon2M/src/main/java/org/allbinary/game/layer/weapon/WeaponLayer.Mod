@@ -64,6 +64,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WeaponLayer9090new9089090pTOIOOOOO;
+(*jparams WeaponLayer__m_setCollidableInferface_1__pO_rV CollidableBaseBehavior*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90setCollidableInferface9019090pO90rV*(l90collidableInferface: Object);
 BEGIN
         WeaponLayer9090super90setCollidableInferface9019090hO(this.jself, l90collidableInferface);
@@ -77,6 +78,7 @@ BEGIN
         this.f90y := l90y;
         this.f90z := l90z;
 END m90initXYZ9039090pIII90rV;
+(*jparams WeaponLayer__m_init_5__pOIIOO_rV AllBinaryLayer,_,_,WeaponProperties,ScoreableInterface*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90init9059090pOIIOO90rV*(l90sourceLayerInterface: Object; l90angle: INTEGER; l90otherAngle: INTEGER; l90weaponProperties: Object; l90scoreable: Object);
 BEGIN
         WeaponLayer9090u90setWeaponPropertiesP9019090hO(this.jself, l90weaponProperties);
@@ -118,6 +120,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setGroupInterfaces9009090p90rV;
+(*jparams WeaponLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90collidableWeaponBehavior: Object;
@@ -218,6 +221,7 @@ BEGIN
         RETURN this.f90initDamage;
     RETURN 0;
 END m90getInitDamage9009090p90rI;
+(*jparams WeaponLayer__m_setAnimationInterface_1__pO_rV Animation*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90setAnimationInterface9019090pO90rV*(l90animationInterface: Object);
 BEGIN
         this.f90animationInterface := l90animationInterface;
@@ -232,6 +236,7 @@ BEGIN
         RETURN this.f90initAnimationInterface;
     RETURN NIL;
 END m90getInitAnimationInterfaceP9009090p90rO;
+(*jparams WeaponLayer__m_setInitAnimationInterfaceP_1__pO_rV Animation*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90setInitAnimationInterfaceP9019090pO90rV*(l90initAnimationInterface: Object);
 BEGIN
         this.f90initAnimationInterface := l90initAnimationInterface;
@@ -246,10 +251,12 @@ BEGIN
         RETURN this.f90sourceLayerInterface;
     RETURN NIL;
 END m90getOwnerLayerInterface9009090p90rO;
+(*jparams WeaponLayer__m_setOwnerLayerInterface_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90setOwnerLayerInterface9019090pO90rV*(l90sourceLayerInterface: Object);
 BEGIN
         this.f90sourceLayerInterface := l90sourceLayerInterface;
 END m90setOwnerLayerInterface9019090pO90rV;
+(*jparams WeaponLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -259,6 +266,7 @@ BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90animationInterface, l90graphics, (jm90getX9009090h9090cViewPositionBase(l90viewPosition) - WeaponLayer9090u90getHalfWidth9009090h(this.jself)), (jm90getY9009090h9090cViewPositionBase(l90viewPosition) - WeaponLayer9090u90getHalfHeight9009090h(this.jself)));
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams WeaponLayer__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -273,6 +281,7 @@ BEGIN
         RETURN this.f90movement;
     RETURN NIL;
 END m90getMovement9009090p90rO;
+(*jparams WeaponLayer__m_setMovement_1__pO_rV Movement*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90setMovement9019090pO90rV*(l90movement: Object);
 BEGIN
         this.f90movement := l90movement;
@@ -294,6 +303,7 @@ BEGIN
         RETURN this.f90multiPlayerType;
     RETURN 0;
 END m90getMultiPlayerType9009090p90rI;
+(*jparams WeaponLayer__m_setWeaponPropertiesP_1__pO_rV WeaponProperties*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90setWeaponPropertiesP9019090pO90rV*(l90weaponProperties: Object);
 BEGIN
         this.f90weaponProperties := l90weaponProperties;
@@ -308,6 +318,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90implmentsTickableInterface9009090p90rZ;
+(*jparams WeaponLayer__m_set_1__pO_rV GL*)
 PROCEDURE (VAR this: WeaponLayerDesc) m90set9019090pO90rV*(l90gl: Object);
 BEGIN
         jm90set9019090hO9090cAnimation(this.f90initAnimationInterface, l90gl);

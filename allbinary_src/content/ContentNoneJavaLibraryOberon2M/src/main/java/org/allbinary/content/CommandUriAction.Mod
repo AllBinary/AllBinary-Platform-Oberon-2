@@ -50,9 +50,11 @@ BEGIN
         RETURN CommandUriAction9090sget90instance();
     RETURN NIL;
 END CommandUriAction9090s90getInstance9009090p;
+(*jparams CommandUriAction__m_add_2__pOT_rV Command,String*)
 PROCEDURE (VAR this: CommandUriActionDesc) m90add9029090pOT90rV*(l90command: Object; l90url: Object);
 BEGIN
 END m90add9029090pOT90rV;
+(*jparams CommandUriAction__m_process_1__pO_rV Command*)
 PROCEDURE (VAR this: CommandUriActionDesc) m90process9019090pO90rV*(l90command: Object);
 BEGIN
 END m90process9019090pO90rV;

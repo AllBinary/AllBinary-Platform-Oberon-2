@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PreGameLockablePaintable9090new9029090pOI;
+(*jparams PreGameLockablePaintable__m_paint_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: PreGameLockablePaintableDesc) m90paint9049090pOIII90rV*(l90graphics: Object; l90currentIndex: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         IF (jm90isLocked9009090h9090cLockedUtil(LockedUtil9090s90getInstance9009090h()) & (jm90getSelectedIndex9009090h9090cScrollCurrentSelectionForm(PreGameLockablePaintable9090u90getPaintableForm9009090h(this.jself)) >= PreGameLockablePaintable9090u90getLockedIndex9009090h(this.jself))) THEN

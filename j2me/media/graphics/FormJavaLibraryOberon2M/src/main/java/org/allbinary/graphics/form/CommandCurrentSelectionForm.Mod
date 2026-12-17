@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CommandCurrentSelectionForm9090new9069090pTAOIZOO;
+(*jparams CommandCurrentSelectionForm__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
 BEGIN
         CommandCurrentSelectionForm9090u90updateAll9029090hOAO(this.jself, l90graphics, CommandCurrentSelectionForm9090u90getAllitems9009090h(this.jself));
@@ -87,6 +88,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addAll9019090pAO90rV;
+(*jparams CommandCurrentSelectionForm__m_addAt_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90addAt9029090pIO90rV*(l90index: INTEGER; l90item: Object);
   VAR
     l90basicColorFactory: Object;
@@ -134,6 +136,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addAt9029090pIO90rV;
+(*jparams CommandCurrentSelectionForm__m_updateAll_2__pOAO_rV Graphics,_*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90updateAll9029090pOAO90rV*(l90graphics: Object; l90items: JObjArray);
   VAR
     l90index: INTEGER;
@@ -142,13 +145,14 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90preMeasurement9019090hO(l90items.a[l90index], l90graphics);
+            jm90preMeasurement9019090hO9090cABCustomItem(l90items.a[l90index], l90graphics);
             IF jr90exc # NIL THEN RETURN END;
             CommandCurrentSelectionForm9090u90updateAt9029090hIO(this.jself, l90index, l90items.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateAll9029090pOAO90rV;
+(*jparams CommandCurrentSelectionForm__m_updateAt_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90updateAt9029090pIO90rV*(l90index: INTEGER; l90item: Object);
   VAR
     l90basicColorFactory: Object;
@@ -161,6 +165,7 @@ PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90updateAt9029090pIO90rV*
     l90rectWidth: INTEGER;
     l90rectHeight: INTEGER;
     l90rectangleAdjustedAnimation: Object;
+    l90rectangleAdjustedAnimation90j1: Object;
 BEGIN
         l90basicColorFactory := BasicColorFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
@@ -180,17 +185,17 @@ BEGIN
         l90rectHeight := ((l90height + this.f90border) - l90adjustedBorder);
         IF jr90exc # NIL THEN RETURN END;
         IF (J2MEUtil9090s90isJ2ME9009090h() OR J2MEUtil9090s90isHTML9009090h()) THEN
-            l90rectangleAdjustedAnimation := jcast90RectangleAdjustedAnimation(this.f90selectedAnimationArray.a[l90index]);
+            l90rectangleAdjustedAnimation90j1 := jcast90RectangleAdjustedAnimation(this.f90selectedAnimationArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setWidth9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90rectWidth);
+            jm90setWidth9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90rectWidth);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setHeight9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90rectHeight);
+            jm90setHeight9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90rectHeight);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setOffsetX9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90offset);
+            jm90setOffsetX9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90offset);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setOffsetY9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90offset);
+            jm90setOffsetY9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90offset);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setBasicColorP9019090hO9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90selectedButtonColor);
+            jm90setBasicColorP9019090hO9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90selectedButtonColor);
             IF jr90exc # NIL THEN RETURN END;
         ELSE
             l90rectangleAdjustedAnimation := jcast90RectangleFilledAdjustedAnimation(this.f90selectedAnimationArray.a[l90index]);
@@ -209,17 +214,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90adjustedBorder := 4;
         IF (J2MEUtil9090s90isJ2ME9009090h() OR J2MEUtil9090s90isHTML9009090h()) THEN
-            l90rectangleAdjustedAnimation := jcast90RectangleAdjustedAnimation(this.f90unSelectedAnimationArray.a[l90index]);
+            l90rectangleAdjustedAnimation90j1 := jcast90RectangleAdjustedAnimation(this.f90unSelectedAnimationArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setWidth9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90rectWidth);
+            jm90setWidth9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90rectWidth);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setHeight9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90rectHeight);
+            jm90setHeight9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90rectHeight);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setOffsetX9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90offset);
+            jm90setOffsetX9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90offset);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setOffsetY9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90offset);
+            jm90setOffsetY9019090hI9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90offset);
             IF jr90exc # NIL THEN RETURN END;
-            jm90setBasicColorP9019090hO9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation, l90buttonColor);
+            jm90setBasicColorP9019090hO9090cRectangleAdjustedAnimation(l90rectangleAdjustedAnimation90j1, l90buttonColor);
             IF jr90exc # NIL THEN RETURN END;
         ELSE
             l90rectangleAdjustedAnimation := jcast90RectangleFilledAdjustedAnimation(this.f90unSelectedAnimationArray.a[l90index]);
@@ -249,6 +254,7 @@ BEGIN
         RETURN jm90getCommand9009090h9090cCommandTextItem(l90commandTextItem);
     RETURN NIL;
 END m90getSelectedCommand9009090p90rO;
+(*jparams CommandCurrentSelectionForm__m_append_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90append9019090pO90rI*(l90item: Object): INTEGER;
   VAR
     l90result: INTEGER;
@@ -272,16 +278,19 @@ BEGIN
         CommandCurrentSelectionForm9090super90deleteAll9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90deleteAll9009090p90rV;
+(*jparams CommandCurrentSelectionForm__m_insert_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90insert9029090pIO90rV*(l90itemNum: INTEGER; l90item: Object);
 BEGIN
         CommandCurrentSelectionForm9090super90insert9029090hIO(this.jself, l90itemNum, l90item);
         IF jr90exc # NIL THEN RETURN END;
 END m90insert9029090pIO90rV;
+(*jparams CommandCurrentSelectionForm__m_set_2__pIO_rV _,ABCustomItem*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90set9029090pIO90rV*(l90itemNum: INTEGER; l90item: Object);
 BEGIN
         CommandCurrentSelectionForm9090super90set9029090hIO(this.jself, l90itemNum, l90item);
         IF jr90exc # NIL THEN RETURN END;
 END m90set9029090pIO90rV;
+(*jparams CommandCurrentSelectionForm__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -289,16 +298,18 @@ BEGIN
         CommandCurrentSelectionForm9090super90paint9019090hO(this.jself, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams CommandCurrentSelectionForm__m_paintItem_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90paintItem9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
 BEGIN
-        jm90paintXY9039090hOII(this.f90selectedAnimationArray.a[l90index], l90graphics, l90x, l90y);
+        jm90paintXY9039090hOII9090cAnimation(this.f90selectedAnimationArray.a[l90index], l90graphics, l90x, l90y);
         IF jr90exc # NIL THEN RETURN 0 END;
         RETURN CommandCurrentSelectionForm9090super90paintItem9059090hOIOII(this.jself, l90graphics, l90index, l90item, l90x, l90y);
     RETURN 0;
 END m90paintItem9059090pOIOII90rI;
+(*jparams CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90paintUnselectedItem9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
 BEGIN
-        jm90paintXY9039090hOII(this.f90unSelectedAnimationArray.a[l90index], l90graphics, l90x, l90y);
+        jm90paintXY9039090hOII9090cAnimation(this.f90unSelectedAnimationArray.a[l90index], l90graphics, l90x, l90y);
         IF jr90exc # NIL THEN RETURN 0 END;
         RETURN CommandCurrentSelectionForm9090super90paintUnselectedItem9059090hOIOII(this.jself, l90graphics, l90index, l90item, l90x, l90y);
     RETURN 0;

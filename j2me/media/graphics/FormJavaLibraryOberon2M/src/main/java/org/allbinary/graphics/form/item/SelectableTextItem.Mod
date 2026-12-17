@@ -40,6 +40,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isFocusable9009090p90rZ;
+(*jparams SelectableTextItem__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: SelectableTextItemDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90stringComponent: Object;

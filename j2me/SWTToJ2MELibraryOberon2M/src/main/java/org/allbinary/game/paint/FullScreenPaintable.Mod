@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FullScreenPaintable9090new9009090p;
+(*jparams FullScreenPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: FullScreenPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -69,6 +70,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams FullScreenPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: FullScreenPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90halfWidth: INTEGER;

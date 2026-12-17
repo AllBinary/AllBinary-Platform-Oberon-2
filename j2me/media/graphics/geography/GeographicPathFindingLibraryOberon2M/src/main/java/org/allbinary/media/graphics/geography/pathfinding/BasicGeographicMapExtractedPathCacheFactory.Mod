@@ -77,6 +77,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getPath9009090p90rO;
+(*jparams BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicGeographicMapExtractedPathCacheFactoryDesc) m90release9019090pO90rV*(l90list: Object);
 BEGIN
         jm90clear9009090h9090cBasicArrayList(l90list);

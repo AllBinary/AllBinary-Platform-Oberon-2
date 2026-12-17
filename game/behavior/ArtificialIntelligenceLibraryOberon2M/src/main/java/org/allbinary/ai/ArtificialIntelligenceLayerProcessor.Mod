@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ArtificialIntelligenceLayerProcessor9090new9009090p;
+(*jparams ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI_rV AllBinaryLayerManager,AllBinaryLayer,_*)
 PROCEDURE (VAR this: ArtificialIntelligenceLayerProcessorDesc) m90processAt9039090pOOI90rV*(l90allBinaryLayerManager: Object; l90layerInterface: Object; l90index: INTEGER);
   VAR
     l90artificialIntelligenceCompositeInterface: Object;
@@ -44,6 +45,7 @@ BEGIN
         jm90processAI9019090hO9090cArtificialIntelligenceInterface(jm90getArtificialIntelligenceInterface9009090h9090cArtificialIntelligenceCompositeInterface(l90artificialIntelligenceCompositeInterface), l90allBinaryLayerManager);
         IF jr90exc # NIL THEN RETURN END;
 END m90processAt9039090pOOI90rV;
+(*jparams ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO_rZ AllBinaryLayer*)
 PROCEDURE (VAR this: ArtificialIntelligenceLayerProcessorDesc) m90isProcessorLayer9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         IF jm90implmentsArtificialIntelligenceCompositeInterface9009090h9090cAllBinaryLayer(l90layerInterface) THEN

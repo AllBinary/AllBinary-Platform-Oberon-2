@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LivesHudWidget9090new9049090pOOII;
+(*jparams LivesHudWidget__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LivesHudWidgetDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90maxLives: INTEGER;
@@ -67,6 +68,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams LivesHudWidget__m_onDisplayChangeEvent_1__pO_rV DisplayChangeEvent*)
 PROCEDURE (VAR this: LivesHudWidgetDesc) m90onDisplayChangeEvent9019090pO90rV*(l90displayChangeEvent: Object);
 BEGIN
         LivesHudWidget9090super90onDisplayChangeEvent9019090hO(this.jself, l90displayChangeEvent);
@@ -79,6 +81,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90setX9019090pI90rV;
+(*jparams LivesHudWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LivesHudWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90index: INTEGER;
@@ -94,6 +97,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams LivesHudWidget__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LivesHudWidgetDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

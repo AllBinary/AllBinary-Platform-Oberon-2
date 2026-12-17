@@ -37,9 +37,9 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90displayInfo := DisplayInfoSingleton9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        this.f90totalColumns := Math9090s90round9019090hF((jr90d2f(jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfo)) / jr90d2f(l90buttonSize)));
+        this.f90totalColumns := Math9090s90round9019090hF((jr90d2f(jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfo)) / jr90d2f(jr90d(jr90d2f(l90buttonSize)))));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90totalRows := Math9090s90round9019090hF((jr90d2f(jm90getLastHeight9009090h9090cDisplayInfoSingleton(l90displayInfo)) / jr90d2f(l90buttonSize)));
+        this.f90totalRows := Math9090s90round9019090hF((jr90d2f(jm90getLastHeight9009090h9090cDisplayInfoSingleton(l90displayInfo)) / jr90d2f(jr90d(jr90d2f(l90buttonSize)))));
         IF jr90exc # NIL THEN RETURN END;
         this.f90columnsRemainder := jr90irem(jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfo), l90buttonSize);
         IF jr90exc # NIL THEN RETURN END;

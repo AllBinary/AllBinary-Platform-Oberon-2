@@ -47,31 +47,37 @@ BEGIN
         RETURN InGameMenuBehavior9090sget90instanceC();
     RETURN NIL;
 END InGameMenuBehavior9090s90getInstance9009090p;
+(*jparams InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO_rV AllBinaryGameCanvas,DisplayChangeEvent*)
 PROCEDURE (VAR this: InGameMenuBehaviorDesc) m90onDisplayChangeEvent9029090pOO90rV*(l90allBinaryGameCanvas: Object; l90displayChangeEvent: Object);
 BEGIN
         jm90updateMenuFromEvent9019090hO9090cAllBinaryGameCanvas(l90allBinaryGameCanvas, l90displayChangeEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDisplayChangeEvent9029090pOO90rV;
+(*jparams InGameMenuBehavior__m_initSpecialPaint_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: InGameMenuBehaviorDesc) m90initSpecialPaint9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90setNonBotPaintableP9019090hO9090cAllBinaryGameCanvas(l90allBinaryGameCanvas, GameCanvasNonBotPaintable9090new9019090hO(l90allBinaryGameCanvas));
         IF jr90exc # NIL THEN RETURN END;
 END m90initSpecialPaint9019090pO90rV;
+(*jparams InGameMenuBehavior__m_initMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: InGameMenuBehaviorDesc) m90initMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90initMenu29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90initMenu9019090pO90rV;
+(*jparams InGameMenuBehavior__m_updateMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: InGameMenuBehaviorDesc) m90updateMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90initMenu29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMenu9019090pO90rV;
+(*jparams InGameMenuBehavior__m_popupMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: InGameMenuBehaviorDesc) m90popupMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90popupMenu29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90popupMenu9019090pO90rV;
+(*jparams InGameMenuBehavior__m_closeMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: InGameMenuBehaviorDesc) m90closeMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90closeMenu29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);

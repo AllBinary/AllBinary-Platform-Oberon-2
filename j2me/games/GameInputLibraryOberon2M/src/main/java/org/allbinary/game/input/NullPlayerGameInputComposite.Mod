@@ -45,6 +45,7 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams NullPlayerGameInputComposite__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NullPlayerGameInputCompositeDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
 BEGIN
 END m90processInput9019090pO90rV;

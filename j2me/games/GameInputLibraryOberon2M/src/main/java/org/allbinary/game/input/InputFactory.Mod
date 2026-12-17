@@ -85,6 +85,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InputFactory9090new9009090p;
+(*jparams InputFactory__m_add_2__pIO_rV _,Input*)
 PROCEDURE (VAR this: InputFactoryDesc) m90add9029090pIO90rV*(l90id: INTEGER; l90input: Object);
 BEGIN
         this.f90inputIntegerArray.a[l90id] := l90input;

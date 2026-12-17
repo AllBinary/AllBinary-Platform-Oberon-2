@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicGraphicsPipeline9090new9019090pO;
+(*jparams BasicGraphicsPipeline__m_setInitMatrix_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicGraphicsPipelineDesc) m90setInitMatrix9019090pO90rV*(l90points: Object);
 BEGIN
         this.f90pointBasicArrayList := l90points;
@@ -80,16 +81,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90pointBasicArrayList := l90newBasicArrayList;
 END m90translate9029090pII90rV;
+(*jparams BasicGraphicsPipeline__m_rotateToAngle_1__pO_rV Angle*)
 PROCEDURE (VAR this: BasicGraphicsPipelineDesc) m90rotateToAngle9019090pO90rV*(l90angle: Object);
 BEGIN
         BasicGraphicsPipeline9090u90rotate9019090hI(this.jself, jm90getValue9009090h9090cAngle(l90angle));
         IF jr90exc # NIL THEN RETURN END;
 END m90rotateToAngle9019090pO90rV;
-PROCEDURE (VAR this: BasicGraphicsPipelineDesc) m90rotate9019090pI90rV*(l90angle: INTEGER);
+PROCEDURE (VAR this: BasicGraphicsPipelineDesc) m90rotate9019090pI90rV*(l90angle90j1: INTEGER);
   VAR
     l90newBasicArrayList: Object;
     l90secondPoint: Object;
-    l90y: LONGINT;
+    l90y90j1: LONGINT;
     l90secondX: LONGINT;
     l90secondY: LONGINT;
     l90point: Object;
@@ -118,13 +120,13 @@ BEGIN
             l90secondPoint := jcast90GPoint(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(this.f90pointBasicArrayList), l90index));
             IF jr90exc # NIL THEN RETURN END;
             IF (jm90getX9009090h9090cGPoint(l90secondPoint) # 1000) THEN
-                l90sin := jm90sin9019090hI9090cNoDecimalTrigTable(this.f90noDecimalTrigTable, l90angle);
+                l90sin := jm90sin9019090hI9090cNoDecimalTrigTable(this.f90noDecimalTrigTable, l90angle90j1);
                 IF jr90exc # NIL THEN RETURN END;
-                l90cos := jm90cos9019090hI9090cNoDecimalTrigTable(this.f90noDecimalTrigTable, l90angle);
+                l90cos := jm90cos9019090hI9090cNoDecimalTrigTable(this.f90noDecimalTrigTable, l90angle90j1);
                 IF jr90exc # NIL THEN RETURN END;
-                l90y := (jm90getY9009090h9090cGPoint(l90secondPoint) * l90sin);
+                l90y90j1 := (jm90getY9009090h9090cGPoint(l90secondPoint) * l90sin);
                 IF jr90exc # NIL THEN RETURN END;
-                l90secondX := (((jm90getX9009090h9090cGPoint(l90secondPoint) * l90cos)) - l90y);
+                l90secondX := (((jm90getX9009090h9090cGPoint(l90secondPoint) * l90cos)) - l90y90j1);
                 IF jr90exc # NIL THEN RETURN END;
                 l90secondY := (((jm90getX9009090h9090cGPoint(l90secondPoint) * l90sin)) + ((jm90getY9009090h9090cGPoint(l90secondPoint) * l90cos)));
                 IF jr90exc # NIL THEN RETURN END;

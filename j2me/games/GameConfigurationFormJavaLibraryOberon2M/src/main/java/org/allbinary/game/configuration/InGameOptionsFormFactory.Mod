@@ -58,15 +58,16 @@ BEGIN
         RETURN jcast90InGameOptionsFormFactory(InGameOptionsFormFactory9090sget90instance());
     RETURN NIL;
 END InGameOptionsFormFactory9090s90getInstance9009090p;
+(*jparams InGameOptionsFormFactory__m_init_5__pOOTOO_rV CommandListener,Init,String,BasicColor,BasicColor*)
 PROCEDURE (VAR this: InGameOptionsFormFactoryDesc) m90init9059090pOOTOO90rV*(l90commandListener: Object; l90initInterface: Object; l90title: Object; l90backgrounBasicColor: Object; l90foregroundBasicColor: Object);
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N76828: Object;
-    jexc90N76828: Object;
-    jtbrk90N76828: BOOLEAN;
-    jtcont90N76828: BOOLEAN;
-  PROCEDURE jtry90N76828();
+    jres90N77077: Object;
+    jexc90N77077: Object;
+    jtbrk90N77077: BOOLEAN;
+    jtcont90N77077: BOOLEAN;
+  PROCEDURE jtry90N77077();
   BEGIN
             IF (this.f90SINGLETON = CommandForm9090s90getNullCommandForm9009090h()) THEN
                 jm90init9009090h9090cInit(l90initInterface);
@@ -75,21 +76,21 @@ PROCEDURE (VAR this: InGameOptionsFormFactoryDesc) m90init9059090pOOTOO90rV*(l90
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N76828;
+  END jtry90N77077;
 BEGIN
-        jtbrk90N76828 := FALSE; jtcont90N76828 := FALSE; jres90N76828 := NIL;
-        jtry90N76828(); jres90N76828 := jr90takeExc();
-        IF jres90N76828 # NIL THEN
-            jexc90N76828 := jr90excObj(jres90N76828);
+        jtbrk90N77077 := FALSE; jtcont90N77077 := FALSE; jres90N77077 := NIL;
+        jtry90N77077(); jres90N77077 := jr90takeExc();
+        IF jres90N77077 # NIL THEN
+            jexc90N77077 := jr90excObj(jres90N77077);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N76828) THEN
-                l90e := jexc90N76828;
+            IF jisa90Exception(jexc90N77077) THEN
+                l90e := jexc90N77077;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N76828);
+                jr90throw(jres90N77077);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

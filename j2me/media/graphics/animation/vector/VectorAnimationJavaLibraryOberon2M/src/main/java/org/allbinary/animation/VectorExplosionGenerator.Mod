@@ -59,6 +59,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VectorExplosionGenerator9090new9009090p;
+(*jparams VectorExplosionGenerator__m_createList_3__pOIO_rO BasicArrayList,_,VectorExplosionType*)
 PROCEDURE (VAR this: VectorExplosionGeneratorDesc) m90createList9039090pOIO90rO*(l90list: Object; l90howMuch: INTEGER; l90type: Object): Object;
   VAR
     l90point: Object;
@@ -86,6 +87,7 @@ BEGIN
         RETURN VectorExplosionGenerator9090u90createListFromPoints9049090hOAI2IO(this.jself, l90list, l90points, l90howMuch, l90type);
     RETURN NIL;
 END m90createList9039090pOIO90rO;
+(*jparams VectorExplosionGenerator__m_getInstance_3__pAI2IO_rAI3 _,_,VectorExplosionType*)
 PROCEDURE (VAR this: VectorExplosionGeneratorDesc) m90getInstance9039090pAI2IO90rAI3*(l90points: JObjArray; l90howMuch: INTEGER; l90type: Object): JObjArray;
   VAR
     l90pointsBasicArrayList: Object;
@@ -101,6 +103,7 @@ BEGIN
         RETURN l90newPoints;
     RETURN NIL;
 END m90getInstance9039090pAI2IO90rAI3;
+(*jparams VectorExplosionGenerator__m_getInstanceStartFrame_4__pAI2IOZ_rO _,_,VectorExplosionType,_*)
 PROCEDURE (VAR this: VectorExplosionGeneratorDesc) m90getInstanceStartFrame9049090pAI2IOZ90rO*(l90points: JObjArray; l90howMuch: INTEGER; l90type: Object; l90startFrame: BOOLEAN): Object;
   VAR
     l90pointsBasicArrayList: Object;
@@ -160,6 +163,7 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END m90getInstanceStartFrame9049090pAI2IOZ90rO;
+(*jparams VectorExplosionGenerator__m_createListFromPoints_4__pOAI2IO_rO BasicArrayList,_,_,VectorExplosionType*)
 PROCEDURE (VAR this: VectorExplosionGeneratorDesc) m90createListFromPoints9049090pOAI2IO90rO*(l90tempBasicArrayList: Object; l90points: JObjArray; l90howMuch: INTEGER; l90type: Object): Object;
   VAR
     l90index: INTEGER;
@@ -180,7 +184,7 @@ BEGIN
             LOOP
                 IF ~((l90points.a[l90index](JIntArray).a[0] # 1000)) THEN EXIT END;
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jm90add9019090hU9090cBasicArrayList(l90sectionBasicArrayList, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90tempBasicArrayList), l90index));
+                jm90add9019090hO9090cBasicArrayList(l90sectionBasicArrayList, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90tempBasicArrayList), l90index));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90index := l90index + 1;
                 IF (l90index >= jr90alen(l90points)) THEN
@@ -200,7 +204,7 @@ BEGIN
             l90index2 := 0;
             WHILE (l90index2 < l90size) DO
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jm90add9019090hU9090cBasicArrayList(l90pointBasicArrayList, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90sectionBasicArrayList), l90index2));
+                jm90add9019090hO9090cBasicArrayList(l90pointBasicArrayList, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90sectionBasicArrayList), l90index2));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90index2 := l90index2 + 1;
             END;
@@ -208,7 +212,7 @@ BEGIN
             IF (l90index >= jr90alen(l90points)) THEN
                 EXIT;
             ELSIF (l90points.a[l90index](JIntArray).a[0] = 1000) THEN
-                jm90add9019090hU9090cBasicArrayList(l90pointBasicArrayList, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90tempBasicArrayList), l90index));
+                jm90add9019090hO9090cBasicArrayList(l90pointBasicArrayList, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90tempBasicArrayList), l90index));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90index := l90index + 1;
             END;
@@ -235,7 +239,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < jr90alen(l90points)) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90add9019090hO9090cBasicArrayList(l90firstPointBasicArrayList, jm90createXY9029090hUU9090cPointFactory(l90pointFactory, l90points.a[l90index](JIntArray).a[0], l90points.a[l90index](JIntArray).a[1]));
+            jm90add9019090hO9090cBasicArrayList(l90firstPointBasicArrayList, jm90createXY9029090hII9090cPointFactory(l90pointFactory, l90points.a[l90index](JIntArray).a[0], l90points.a[l90index](JIntArray).a[1]));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;
         END;

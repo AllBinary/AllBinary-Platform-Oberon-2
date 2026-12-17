@@ -50,6 +50,7 @@ BEGIN
         RETURN KeyValueFactory9090sget90instance();
     RETURN NIL;
 END KeyValueFactory9090s90getInstance9009090p;
+(*jparams KeyValueFactory__m_get_1__pT_rT String*)
 PROCEDURE (VAR this: KeyValueFactoryDesc) m90get9019090pT90rT*(l90key: Object): Object;
 BEGIN
         IF (~jm90containsKey9019090hO9090cABHashtable(this.f90MAP, l90key)) THEN

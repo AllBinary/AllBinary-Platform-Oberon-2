@@ -53,8 +53,9 @@ BEGIN
         RETURN (TileLayerPositionIntoViewPosition9090super90getZ9009090h(this.jself) - jm90getZP9009090h9090cLayer(this.f90tiledLayer));
     RETURN 0;
 END m90getZ9009090p90rI;
-PROCEDURE (VAR this: TileLayerPositionIntoViewPositionDesc) m90setTiledLayer9019090pO90rV*(l90tiledLayer: Object);
+(*jparams TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO_rV AllBinaryTiledLayer*)
+PROCEDURE (VAR this: TileLayerPositionIntoViewPositionDesc) m90setTiledLayer9019090pO90rV*(l90tiledLayer90j1: Object);
 BEGIN
-        this.f90tiledLayer := l90tiledLayer;
+        this.f90tiledLayer := l90tiledLayer90j1;
 END m90setTiledLayer9019090pO90rV;
 

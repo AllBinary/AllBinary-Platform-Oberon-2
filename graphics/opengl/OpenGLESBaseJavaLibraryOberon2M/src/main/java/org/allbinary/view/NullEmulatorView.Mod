@@ -40,12 +40,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullEmulatorView9090new9009090p;
+(*jparams NullEmulatorView__m_setMidlet_1__pO_rV MIDlet*)
 PROCEDURE (VAR this: NullEmulatorViewDesc) m90setMidlet9019090pO90rV*(l90midlet: Object);
 BEGIN
 END m90setMidlet9019090pO90rV;
+(*jparams NullEmulatorView__m_onEmulatorInitComplete_1__pO_rV Object*)
 PROCEDURE (VAR this: NullEmulatorViewDesc) m90onEmulatorInitComplete9019090pO90rV*(l90midletActivity: Object);
 BEGIN
 END m90onEmulatorInitComplete9019090pO90rV;
+(*jparams NullEmulatorView__m_onSetDisplayable_1__pO_rV Displayable*)
 PROCEDURE (VAR this: NullEmulatorViewDesc) m90onSetDisplayable9019090pO90rV*(l90displayable: Object);
 BEGIN
 END m90onSetDisplayable9019090pO90rV;

@@ -103,6 +103,7 @@ BEGIN
         RETURN SVGAsJSONSimpleLoader9090sget90instance();
     RETURN NIL;
 END SVGAsJSONSimpleLoader9090s90getInstance9009090p;
+(*jparams SVGAsJSONSimpleLoader__m_load_1__pT_rAI2 String*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90load9019090pT90rAI2*(l90svgAsJson: Object): JObjArray;
   VAR
     l90root: Object;
@@ -115,25 +116,25 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90load9019090pT90rAI2*(l90svgAs
     l90value: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N71076: Object;
-    jexc90N71076: Object;
-    jtbrk90N71076: BOOLEAN;
-    jtcont90N71076: BOOLEAN;
+    jres90N72060: Object;
+    jexc90N72060: Object;
+    jtbrk90N72060: BOOLEAN;
+    jtcont90N72060: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE ^ jif90N71220(): Object;
-  PROCEDURE ^ jtry90N71076();
-  PROCEDURE jif90N71220(): Object;
+  PROCEDURE ^ jif90N72204(): Object;
+  PROCEDURE ^ jtry90N72060();
+  PROCEDURE jif90N72204(): Object;
   BEGIN
     IF (l90svgValue = NIL) THEN RETURN l90root ELSE RETURN SVGAsJSONSimpleLoader9090u90asObject9029090hOT(this.jself, l90svgValue, SVGAsJSONSimpleLoader9090uget90KEY90SVG(this.jself)) END;
-  END jif90N71220;
-  PROCEDURE jtry90N71076();
+  END jif90N72204;
+  PROCEDURE jtry90N72060();
   BEGIN
             l90root := JSONObject9090new9019090hT(l90svgAsJson);
             IF jr90exc # NIL THEN RETURN END;
             l90svgValue := jm90opt9019090hT9090cJSONObject(l90root, SVGAsJSONSimpleLoader9090uget90KEY90SVG(this.jself));
             IF jr90exc # NIL THEN RETURN END;
-            l90svg := jif90N71220();
+            l90svg := jif90N72204();
             IF jr90exc # NIL THEN RETURN END;
             l90pointVector := BasicArrayListD9090new9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -163,23 +164,23 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90load9019090pT90rAI2*(l90svgAs
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := SVGAsJSONSimpleLoader9090u90toPoints9019090hO(this.jself, l90pointVector); jret := TRUE; RETURN;
-  END jtry90N71076;
+  END jtry90N72060;
 BEGIN
         IF (l90svgAsJson = NIL) THEN
             RETURN SVGAsJSONSimpleLoader9090uget90EMPTY90POINTS(this.jself);
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N71076 := FALSE; jtcont90N71076 := FALSE; jres90N71076 := NIL;
-        jtry90N71076(); jres90N71076 := jr90takeExc();
-        IF jres90N71076 # NIL THEN
-            jexc90N71076 := jr90excObj(jres90N71076);
+        jtbrk90N72060 := FALSE; jtcont90N72060 := FALSE; jres90N72060 := NIL;
+        jtry90N72060(); jres90N72060 := jr90takeExc();
+        IF jres90N72060 # NIL THEN
+            jexc90N72060 := jr90excObj(jres90N72060);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90JSONException(jexc90N71076) THEN
-                l90e := jexc90N71076;
+            IF jisa90JSONException(jexc90N72060) THEN
+                l90e := jexc90N72060;
             jr90throw(IllegalArgumentException9090new9029090hTU(SVGAsJSONSimpleLoader9090uget90ERROR90PARSE90SVG90JSON(this.jself), l90e));
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N71076);
+                jr90throw(jres90N72060);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -187,6 +188,7 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END m90load9019090pT90rAI2;
+(*jparams SVGAsJSONSimpleLoader__m_addShapes_3__pOOO_rV BasicArrayList,Object,ShapeType*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addShapes9039090pOOO90rV*(l90pointVector: Object; l90value: Object; l90shapeType: Object);
   VAR
     l90array: Object;
@@ -212,6 +214,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addShapes9039090pOOO90rV;
+(*jparams SVGAsJSONSimpleLoader__m_addShape_3__pOOO_rV BasicArrayList,Object,ShapeType*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addShape9039090pOOO90rV*(l90pointVector: Object; l90value: Object; l90shapeType: Object);
   VAR
     l90shape: Object;
@@ -230,6 +233,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addShape9039090pOOO90rV;
+(*jparams SVGAsJSONSimpleLoader__m_addLine_2__pOO_rV BasicArrayList,JSONObject*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addLine9029090pOO90rV*(l90pointVector: Object; l90line: Object);
 BEGIN
         SVGAsJSONSimpleLoader9090u90addPoint9039090hOII(this.jself, l90pointVector, SVGAsJSONSimpleLoader9090u90readInt9029090hOT(this.jself, l90line, SVGAsJSONSimpleLoader9090uget90KEY90X1(this.jself)), SVGAsJSONSimpleLoader9090u90readInt9029090hOT(this.jself, l90line, SVGAsJSONSimpleLoader9090uget90KEY90Y1(this.jself)));
@@ -239,6 +243,7 @@ BEGIN
         SVGAsJSONSimpleLoader9090u90addSeparator9019090hO(this.jself, l90pointVector);
         IF jr90exc # NIL THEN RETURN END;
 END m90addLine9029090pOO90rV;
+(*jparams SVGAsJSONSimpleLoader__m_addCircle_2__pOO_rV BasicArrayList,JSONObject*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addCircle9029090pOO90rV*(l90pointVector: Object; l90circle: Object);
   VAR
     l90cx: INTEGER;
@@ -258,11 +263,11 @@ BEGIN
         l90index := 0;
         WHILE (l90index <= SVGAsJSONSimpleLoader9090uget90CIRCLE90SEGMENTS(this.jself)) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90angle := ((((Math9090sget90PI() * 2.0D0) * jr90d(l90index))) / jr90d(SVGAsJSONSimpleLoader9090uget90CIRCLE90SEGMENTS(this.jself)));
+            l90angle := ((((Math9090sget90PI() * 2.0D0) * jr90d(jr90d(l90index)))) / jr90d(jr90d(SVGAsJSONSimpleLoader9090uget90CIRCLE90SEGMENTS(this.jself))));
             IF jr90exc # NIL THEN RETURN END;
-            l90x := jr90l2i(Math9090s90round9019090hD((jr90d(l90cx) + ((Math9090s90cos9019090hD(l90angle) * jr90d(l90radius))))));
+            l90x := jr90l2i(Math9090s90round9019090hD((jr90d(jr90d(l90cx)) + ((Math9090s90cos9019090hD(l90angle) * jr90d(jr90d(l90radius)))))));
             IF jr90exc # NIL THEN RETURN END;
-            l90y := jr90l2i(Math9090s90round9019090hD((jr90d(l90cy) + ((Math9090s90sin9019090hD(l90angle) * jr90d(l90radius))))));
+            l90y := jr90l2i(Math9090s90round9019090hD((jr90d(jr90d(l90cy)) + ((Math9090s90sin9019090hD(l90angle) * jr90d(jr90d(l90radius)))))));
             IF jr90exc # NIL THEN RETURN END;
             SVGAsJSONSimpleLoader9090u90addPoint9039090hOII(this.jself, l90pointVector, l90x, l90y);
             IF jr90exc # NIL THEN RETURN END;
@@ -272,6 +277,7 @@ BEGIN
         SVGAsJSONSimpleLoader9090u90addSeparator9019090hO(this.jself, l90pointVector);
         IF jr90exc # NIL THEN RETURN END;
 END m90addCircle9029090pOO90rV;
+(*jparams SVGAsJSONSimpleLoader__m_addRectangle_2__pOO_rV BasicArrayList,JSONObject*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addRectangle9029090pOO90rV*(l90pointVector: Object; l90rectangle: Object);
   VAR
     l90x: INTEGER;
@@ -300,16 +306,19 @@ BEGIN
         SVGAsJSONSimpleLoader9090u90addSeparator9019090hO(this.jself, l90pointVector);
         IF jr90exc # NIL THEN RETURN END;
 END m90addRectangle9029090pOO90rV;
+(*jparams SVGAsJSONSimpleLoader__m_addPoint_3__pOII_rV BasicArrayList,_,_*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addPoint9039090pOII90rV*(l90pointVector: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90add9019090hAI9090cBasicArrayList(l90pointVector, jr90putInt(jr90putInt(jr90newIntArray(2), 0, l90x), 1, l90y));
         IF jr90exc # NIL THEN RETURN END;
 END m90addPoint9039090pOII90rV;
+(*jparams SVGAsJSONSimpleLoader__m_addSeparator_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90addSeparator9019090pO90rV*(l90pointVector: Object);
 BEGIN
         jm90add9019090hAI9090cBasicArrayList(l90pointVector, jr90putInt(jr90putInt(jr90newIntArray(2), 0, SVGAsJSONSimpleLoader9090uget90SHAPE90SEPARATOR(this.jself).a[0]), 1, SVGAsJSONSimpleLoader9090uget90SHAPE90SEPARATOR(this.jself).a[1]));
         IF jr90exc # NIL THEN RETURN END;
 END m90addSeparator9019090pO90rV;
+(*jparams SVGAsJSONSimpleLoader__m_readInt_2__pOT_rI JSONObject,String*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90readInt9029090pOT90rI*(l90anyType: Object; l90key: Object): INTEGER;
   VAR
     l90value: Object;
@@ -324,17 +333,18 @@ BEGIN
         RETURN SVGAsJSONSimpleLoader9090u90toInt9029090hOT(this.jself, l90value, l90key);
     RETURN 0;
 END m90readInt9029090pOT90rI;
+(*jparams SVGAsJSONSimpleLoader__m_readInt_3__pOTI_rI JSONObject,String,_*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90readInt9039090pOTI90rI*(l90anyType: Object; l90key: Object; l90defaultValue: INTEGER): INTEGER;
   VAR
     l90value: Object;
-    l90e: Object;
-    jres90N751399: Object;
-    jexc90N751399: Object;
-    jtbrk90N751399: BOOLEAN;
-    jtcont90N751399: BOOLEAN;
+    l90e90j1: Object;
+    jres90N76123: Object;
+    jexc90N76123: Object;
+    jtbrk90N76123: BOOLEAN;
+    jtcont90N76123: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry90N751399();
+  PROCEDURE jtry90N76123();
   BEGIN
             IF jm90has9019090hT9090cJSONObject(l90anyType, l90key) THEN
                 l90value := jm90get9019090hT9090cJSONObject(l90anyType, l90key);
@@ -342,19 +352,19 @@ PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90readInt9039090pOTI90rI*(l90an
                 jretv := SVGAsJSONSimpleLoader9090u90toInt9029090hOT(this.jself, l90value, l90key); jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N751399;
+  END jtry90N76123;
 BEGIN
-        jtbrk90N751399 := FALSE; jtcont90N751399 := FALSE; jres90N751399 := NIL;
-        jtry90N751399(); jres90N751399 := jr90takeExc();
-        IF jres90N751399 # NIL THEN
-            jexc90N751399 := jr90excObj(jres90N751399);
+        jtbrk90N76123 := FALSE; jtcont90N76123 := FALSE; jres90N76123 := NIL;
+        jtry90N76123(); jres90N76123 := jr90takeExc();
+        IF jres90N76123 # NIL THEN
+            jexc90N76123 := jr90excObj(jres90N76123);
             IF jr90exc # NIL THEN RETURN 0 END;
-            IF jisa90Exception(jexc90N751399) THEN
-                l90e := jexc90N751399;
-            jm90printStackTrace9009090h(l90e);
+            IF jisa90Exception(jexc90N76123) THEN
+                l90e90j1 := jexc90N76123;
+            jm90printStackTrace9009090h(l90e90j1);
             IF jr90exc # NIL THEN RETURN 0 END;
             ELSE
-                jr90throw(jres90N751399);
+                jr90throw(jres90N76123);
                 IF jr90exc # NIL THEN RETURN 0 END;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;
@@ -363,6 +373,7 @@ BEGIN
         RETURN l90defaultValue;
     RETURN 0;
 END m90readInt9039090pOTI90rI;
+(*jparams SVGAsJSONSimpleLoader__m_toInt_2__pOT_rI Object,String*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90toInt9029090pOT90rI*(l90value: Object; l90key: Object): INTEGER;
 BEGIN
         IF jisa90Number(l90value) THEN
@@ -377,6 +388,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m90toInt9029090pOT90rI;
+(*jparams SVGAsJSONSimpleLoader__m_asObject_2__pOT_rO Object,String*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90asObject9029090pOT90rO*(l90value: Object; l90name: Object): Object;
 BEGIN
         IF jisa90JSONObject(l90value) THEN
@@ -387,6 +399,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90asObject9029090pOT90rO;
+(*jparams SVGAsJSONSimpleLoader__m_toPoints_1__pO_rAI2 BasicArrayList*)
 PROCEDURE (VAR this: SVGAsJSONSimpleLoaderDesc) m90toPoints9019090pO90rAI2*(l90pointVector: Object): JObjArray;
   VAR
     l90points: JObjArray;
@@ -439,7 +452,7 @@ BEGIN
             l90index2 := 0;
         WHILE (l90index2 < l90size2) DO
             IF jr90exc # NIL THEN RETURN END;
-                jm90appendint9019090hU9090cStringMaker(l90stringBuilder, jr90l2i(l90points.a[l90index](JIntArray).a[l90index2]));
+                jm90appendint9019090hI9090cStringMaker(l90stringBuilder, l90points.a[l90index](JIntArray).a[l90index2]);
                 IF jr90exc # NIL THEN RETURN END;
                 jm90append9019090hT9090cStringMaker(l90stringBuilder, jgetf90COMMA9090cCommonSeps(CommonSeps9090s90getInstance9009090h()));
                 IF jr90exc # NIL THEN RETURN END;

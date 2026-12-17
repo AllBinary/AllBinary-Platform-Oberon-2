@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CompositeRTSFormInput9090new9039090pAOZAI;
+(*jparams CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -64,12 +65,13 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90setAllBinaryGameLayerManager9019090hO(this.f90rtsFormInputArray.a[l90index], l90allBinaryGameLayerManager);
+            jm90setAllBinaryGameLayerManager9019090hO9090cRTSFormInput(this.f90rtsFormInputArray.a[l90index], l90allBinaryGameLayerManager);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams CompositeRTSFormInput__m_processAtPoint_4__pOOOO_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,GPoint*)
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90processAtPoint9049090pOOOO90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90point: Object);
   VAR
     l90scrollSelectionForm: Object;
@@ -81,16 +83,17 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         IF (CompositeRTSFormInput9090u90isStickyItemSelected9009090h(this.jself) & (l90associatedRtsLayer = CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h())) THEN
             IF (CompositeRTSFormInput9090u90getSelectedStickyItemIndex9009090h(this.jself) <= this.f90itemIndex.a[0]) THEN
-                jm90processAtPoint9049090hOOOO(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90point);
+                jm90processAtPoint9049090hOOOO9090cRTSFormInput(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90point);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         ELSIF (l90index > this.f90itemIndex.a[0]) THEN
-            jm90processAtPoint9049090hOOOO(this.f90rtsFormInputArray.a[1], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90point);
+            jm90processAtPoint9049090hOOOO9090cRTSFormInput(this.f90rtsFormInputArray.a[1], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90point);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processAtPoint9049090pOOOO90rV;
+(*jparams CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90processGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90index: INTEGER);
   VAR
     l90commonStrings: Object;
@@ -101,49 +104,52 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         IF (CompositeRTSFormInput9090u90isStickyItemSelected9009090h(this.jself) & (l90associatedRtsLayer = CollidableDestroyableDamageableLayer9090s90getNullInstance9009090h())) THEN
             IF (CompositeRTSFormInput9090u90getSelectedStickyItemIndex9009090h(this.jself) <= this.f90itemIndex.a[0]) THEN
-                jm90processGameSpecific9059090hOOOOI(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
+                jm90processGameSpecific9059090hOOOOI9090cRTSFormInput(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         ELSIF (l90index > this.f90itemIndex.a[0]) THEN
-            jm90processGameSpecific9059090hOOOOI(this.f90rtsFormInputArray.a[1], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
+            jm90processGameSpecific9059090hOOOOI9090cRTSFormInput(this.f90rtsFormInputArray.a[1], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processGameSpecific9059090pOOOOI90rV;
+(*jparams CompositeRTSFormInput__m_processSticky_4__pOOOO_rZ CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,GPoint*)
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90processSticky9049090pOOOO90rZ*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90point: Object): BOOLEAN;
 BEGIN
-        RETURN jm90processSticky9049090hOOOO(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90point);
+        RETURN jm90processSticky9049090hOOOO9090cRTSFormInput(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90point);
     RETURN FALSE;
 END m90processSticky9049090pOOOO90rZ;
+(*jparams CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90processStickyGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90index: INTEGER);
 BEGIN
-        jm90processStickyGameSpecific9059090hOOOOI(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
+        jm90processStickyGameSpecific9059090hOOOOI9090cRTSFormInput(this.f90rtsFormInputArray.a[0], l90associatedRtsLayer, l90rtsPlayerLayerInterface, l90layerManager, l90item, l90index);
         IF jr90exc # NIL THEN RETURN END;
 END m90processStickyGameSpecific9059090pOOOOI90rV;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90getSelectedStickyItemIndex9009090p90rI*(): INTEGER;
 BEGIN
-        RETURN jm90getSelectedStickyItemIndex9009090h(this.f90rtsFormInputArray.a[0]);
+        RETURN jm90getSelectedStickyItemIndex9009090h9090cRTSFormInput(this.f90rtsFormInputArray.a[0]);
     RETURN 0;
 END m90getSelectedStickyItemIndex9009090p90rI;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90isStickyItemSelected9009090p90rZ*(): BOOLEAN;
 BEGIN
-        RETURN jm90isStickyItemSelected9009090h(this.f90rtsFormInputArray.a[0]);
+        RETURN jm90isStickyItemSelected9009090h9090cRTSFormInput(this.f90rtsFormInputArray.a[0]);
     RETURN FALSE;
 END m90isStickyItemSelected9009090p90rZ;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90setStickyItemSelected9019090pZ90rV*(l90stickyItemSelected: BOOLEAN);
 BEGIN
-        jm90setStickyItemSelected9019090hZ(this.f90rtsFormInputArray.a[0], l90stickyItemSelected);
+        jm90setStickyItemSelected9019090hZ9090cRTSFormInput(this.f90rtsFormInputArray.a[0], l90stickyItemSelected);
         IF jr90exc # NIL THEN RETURN END;
 END m90setStickyItemSelected9019090pZ90rV;
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90getSelectedStickyItem9009090p90rO*(): Object;
 BEGIN
-        RETURN jm90getSelectedStickyItem9009090h(this.f90rtsFormInputArray.a[0]);
+        RETURN jm90getSelectedStickyItem9009090h9090cRTSFormInput(this.f90rtsFormInputArray.a[0]);
     RETURN NIL;
 END m90getSelectedStickyItem9009090p90rO;
+(*jparams CompositeRTSFormInput__m_setSelectedStickyItem_1__pO_rV ABCustomItem*)
 PROCEDURE (VAR this: CompositeRTSFormInputDesc) m90setSelectedStickyItem9019090pO90rV*(l90selectedStickyItem: Object);
 BEGIN
-        jm90setSelectedStickyItem9019090hO(this.f90rtsFormInputArray.a[0], l90selectedStickyItem);
+        jm90setSelectedStickyItem9019090hO9090cRTSFormInput(this.f90rtsFormInputArray.a[0], l90selectedStickyItem);
         IF jr90exc # NIL THEN RETURN END;
 END m90setSelectedStickyItem9019090pO90rV;
 

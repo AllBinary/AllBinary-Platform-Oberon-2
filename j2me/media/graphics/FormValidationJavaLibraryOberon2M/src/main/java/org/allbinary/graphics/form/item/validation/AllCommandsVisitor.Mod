@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllCommandsVisitor9090new9009090p;
+(*jparams AllCommandsVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: AllCommandsVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
 BEGIN
         RETURN jgetf90TRUE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());

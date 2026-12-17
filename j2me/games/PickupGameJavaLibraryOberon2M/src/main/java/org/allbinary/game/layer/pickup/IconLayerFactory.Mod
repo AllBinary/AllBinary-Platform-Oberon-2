@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END IconLayerFactory9090new9009090p;
+(*jparams IconLayerFactory__s_getInstance_3__pOII Animation,_,_*)
 PROCEDURE IconLayerFactory9090s90getInstance9039090pOII*(l90animationInterface: Object; l90width: INTEGER; l90height: INTEGER): Object;
 BEGIN
     IconLayerFactory9090clinit();

@@ -107,6 +107,7 @@ BEGIN
         RETURN l90nonRoadGeographicMapCellPosition;
     RETURN NIL;
 END m90getFirstNonRoadAdjacentCellPosition9029090pII90rO;
+(*jparams RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO_rV AllBinaryGameLayerManager,BasicGeographicMap*)
 PROCEDURE (VAR this: RaceTrackAdjacentDropCellPositionGeneratorDesc) m90update9029090pOO90rV*(l90allBinaryGameLayerManager: Object; l90geographicMapInterface: Object);
 BEGIN
         jm90put9029090hOO9090cABHashtable(this.f90hashtable, AllBinaryGameLayerManager9090sget90ID(), l90allBinaryGameLayerManager);
@@ -114,6 +115,7 @@ BEGIN
         RaceTrackAdjacentDropCellPositionGenerator9090super90update9029090hOO(this.jself, l90allBinaryGameLayerManager, l90geographicMapInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9029090pOO90rV;
+(*jparams RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI_rV AllBinaryLayerManager,_*)
 PROCEDURE (VAR this: RaceTrackAdjacentDropCellPositionGeneratorDesc) m90drop9029090pOI90rV*(l90allBinaryLayerManager: Object; l90index: INTEGER);
   VAR
     l90geographicMapCellPosition: Object;

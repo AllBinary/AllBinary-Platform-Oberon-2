@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WorkWaypoint9090new9019090pO;
+(*jparams WorkWaypoint__m_visit_1__pO_rV UnitLayer*)
 PROCEDURE (VAR this: WorkWaypointDesc) m90visit9019090pO90rV*(l90unitLayer: Object);
   VAR
     l90size: INTEGER;

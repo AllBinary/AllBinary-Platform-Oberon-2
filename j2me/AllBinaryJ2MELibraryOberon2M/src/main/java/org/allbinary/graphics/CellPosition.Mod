@@ -57,6 +57,7 @@ BEGIN
         RETURN CellPosition9090s90toStringColRow9029090hII(CellPosition9090u90getColumn9009090h(this.jself), CellPosition9090u90getRow9009090h(this.jself));
     RETURN NIL;
 END m90toString9009090p90rT;
+(*jparams CellPosition__s_toStringCellPosition_1__pO CellPosition*)
 PROCEDURE CellPosition9090s90toStringCellPosition9019090pO*(l90basicGeographicMapCellPosition: Object): Object;
 BEGIN
     CellPosition9090clinit();

@@ -47,6 +47,7 @@ BEGIN
         RETURN LinePathRelativeAnimation9090sget90instanceC();
     RETURN NIL;
 END LinePathRelativeAnimation9090s90getInstance9009090p;
+(*jparams LinePathRelativeAnimation__m_paint_4__pOOOO_rV Graphics,GPoint,GPoint,Layer*)
 PROCEDURE (VAR this: LinePathRelativeAnimationDesc) m90paint9049090pOOOO90rV*(l90graphics: Object; l90point: Object; l90nextPoint: Object; l90tiledLayer: Object);
 BEGIN
         jm90drawLine9049090hIIII9090cGraphics(l90graphics, (jm90getX9009090h9090cGPoint(l90nextPoint) - jm90getXP9009090h9090cLayer(l90tiledLayer)), (jm90getY9009090h9090cGPoint(l90nextPoint) - jm90getYP9009090h9090cLayer(l90tiledLayer)), (jm90getX9009090h9090cGPoint(l90point) - jm90getXP9009090h9090cLayer(l90tiledLayer)), (jm90getY9009090h9090cGPoint(l90point) - jm90getYP9009090h9090cLayer(l90tiledLayer)));

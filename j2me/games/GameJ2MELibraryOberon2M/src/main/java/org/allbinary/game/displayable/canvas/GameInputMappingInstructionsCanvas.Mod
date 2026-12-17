@@ -67,6 +67,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInputMappingInstructionsCanvas9090new9029090pOO;
+(*jparams GameInputMappingInstructionsCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: GameInputMappingInstructionsCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         GameInputMappingInstructionsCanvas9090u90removeAllCommands9009090h(this.jself);
@@ -76,6 +77,7 @@ BEGIN
         GameInputMappingInstructionsCanvas9090u90setCommandListener9019090hO(this.jself, l90cmdListener);
         IF jr90exc # NIL THEN RETURN END;
 END m90initCommands9019090pO90rV;
+(*jparams GameInputMappingInstructionsCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GameInputMappingInstructionsCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90halfWidth: INTEGER;

@@ -51,6 +51,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ArtificialIntelligence9090new9009090p;
+(*jparams ArtificialIntelligence__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: ArtificialIntelligenceDesc) m90processAI9019090pO90rV*(l90layerManager: Object);
 BEGIN
 END m90processAI9019090pO90rV;

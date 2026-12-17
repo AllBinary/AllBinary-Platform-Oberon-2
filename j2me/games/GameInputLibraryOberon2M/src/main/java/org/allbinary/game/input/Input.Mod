@@ -57,6 +57,7 @@ BEGIN
         RETURN this.f90name;
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams Input__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: InputDesc) m90setName9019090pT90rV*(l90keyName: Object);
 BEGIN
         this.f90name := l90keyName;

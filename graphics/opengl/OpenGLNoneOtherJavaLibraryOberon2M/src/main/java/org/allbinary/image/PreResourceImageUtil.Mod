@@ -47,14 +47,17 @@ BEGIN
         RETURN PreResourceImageUtil9090sget90instance();
     RETURN NIL;
 END PreResourceImageUtil9090s90getInstance9009090p;
+(*jparams PreResourceImageUtil__m_encapsulate_1__pO_rO Image*)
 PROCEDURE (VAR this: PreResourceImageUtilDesc) m90encapsulate9019090pO90rO*(l90image: Object): Object;
 BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90encapsulate9019090pO90rO;
+(*jparams PreResourceImageUtil__m_updateGL_2__pOO_rV GL,Image*)
 PROCEDURE (VAR this: PreResourceImageUtilDesc) m90updateGL9029090pOO90rV*(l90gl: Object; l90image: Object);
 BEGIN
 END m90updateGL9029090pOO90rV;
+(*jparams PreResourceImageUtil__m_update_2__pOO_rV Graphics,Image*)
 PROCEDURE (VAR this: PreResourceImageUtilDesc) m90update9029090pOO90rV*(l90graphics: Object; l90image: Object);
 BEGIN
 END m90update9029090pOO90rV;

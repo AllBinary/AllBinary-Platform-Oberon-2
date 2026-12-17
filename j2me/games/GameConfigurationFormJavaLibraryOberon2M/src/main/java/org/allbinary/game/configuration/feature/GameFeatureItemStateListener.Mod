@@ -65,6 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameFeatureItemStateListener9090new9019090pO;
+(*jparams GameFeatureItemStateListener__s_add_1__pO GameFeature*)
 PROCEDURE GameFeatureItemStateListener9090s90add9019090pO*(l90gameFeature: Object);
 BEGIN
     GameFeatureItemStateListener9090clinit();
@@ -75,17 +76,18 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END GameFeatureItemStateListener9090s90add9019090pO;
+(*jparams GameFeatureItemStateListener__m_itemStateChanged_1__pO_rV LcduiItem*)
 PROCEDURE (VAR this: GameFeatureItemStateListenerDesc) m90itemStateChanged9019090pO90rV*(l90item: Object);
   VAR
     l90itemLabel: Object;
     l90gameFeatureUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N80845: Object;
-    jexc90N80845: Object;
-    jtbrk90N80845: BOOLEAN;
-    jtcont90N80845: BOOLEAN;
-  PROCEDURE jtry90N80845();
+    jres90N81347: Object;
+    jexc90N81347: Object;
+    jtbrk90N81347: BOOLEAN;
+    jtcont90N81347: BOOLEAN;
+  PROCEDURE jtry90N81347();
   BEGIN
             l90itemLabel := jm90getLabel9009090h9090cLcduiItem(l90item);
             IF jr90exc # NIL THEN RETURN END;
@@ -107,21 +109,21 @@ PROCEDURE (VAR this: GameFeatureItemStateListenerDesc) m90itemStateChanged901909
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N80845;
+  END jtry90N81347;
 BEGIN
-        jtbrk90N80845 := FALSE; jtcont90N80845 := FALSE; jres90N80845 := NIL;
-        jtry90N80845(); jres90N80845 := jr90takeExc();
-        IF jres90N80845 # NIL THEN
-            jexc90N80845 := jr90excObj(jres90N80845);
+        jtbrk90N81347 := FALSE; jtcont90N81347 := FALSE; jres90N81347 := NIL;
+        jtry90N81347(); jres90N81347 := jr90takeExc();
+        IF jres90N81347 # NIL THEN
+            jexc90N81347 := jr90excObj(jres90N81347);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N80845) THEN
-                l90e := jexc90N80845;
+            IF jisa90Exception(jexc90N81347) THEN
+                l90e := jexc90N81347;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("itemStateChanged"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N80845);
+                jr90throw(jres90N81347);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

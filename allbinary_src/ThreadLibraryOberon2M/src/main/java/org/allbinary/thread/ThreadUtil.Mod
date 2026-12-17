@@ -53,6 +53,7 @@ BEGIN
         RETURN ThreadUtil9090sget90instance();
     RETURN NIL;
 END ThreadUtil9090s90getInstance9009090p;
+(*jparams ThreadUtil__m_isRunning_1__pO_rZ Thread*)
 PROCEDURE (VAR this: ThreadUtilDesc) m90isRunning9019090pO90rZ*(l90thread: Object): BOOLEAN;
 BEGIN
         IF ((l90thread # NIL) & jm90isAlive9009090h9090cThread(l90thread)) THEN
@@ -63,6 +64,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isRunning9019090pO90rZ;
+(*jparams ThreadUtil__m_join_1__pO_rV Thread*)
 PROCEDURE (VAR this: ThreadUtilDesc) m90join9019090pO90rV*(l90thread: Object);
 BEGIN
         IF jm90isRunning9019090hO9090cThreadUtil(ThreadUtil9090s90getInstance9009090h(), l90thread) THEN

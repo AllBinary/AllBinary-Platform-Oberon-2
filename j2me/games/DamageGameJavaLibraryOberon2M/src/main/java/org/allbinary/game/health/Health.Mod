@@ -161,6 +161,7 @@ BEGIN
         RETURN this.f90health;
     RETURN 0;
 END m90getHealth9009090p90rI;
+(*jparams Health__m_addListener_1__pO_rV HealthListenerInterface*)
 PROCEDURE (VAR this: HealthDesc) m90addListener9019090pO90rV*(l90healthGraphic: Object);
 BEGIN
         this.f90healthListenerInterface := l90healthGraphic;

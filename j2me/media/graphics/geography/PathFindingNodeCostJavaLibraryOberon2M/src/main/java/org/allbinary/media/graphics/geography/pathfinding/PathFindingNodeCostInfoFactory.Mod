@@ -38,11 +38,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathFindingNodeCostInfoFactory9090new9019090pI;
+(*jparams PathFindingNodeCostInfoFactory__m_create_5__pOOOJJ_rV BasicGeographicMap,GeographicMapCellPosition,GeographicMapCellPosition,_,_*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoFactoryDesc) m90create9059090pOOOJJ90rV*(l90geographicMapInterface: Object; l90goingToGeographicMapCellPosition: Object; l90geographicMapCellPosition: Object; l90costFromStart: LONGINT; l90costToEnd: LONGINT);
 BEGIN
         PathFindingNodeCostInfoFactory9090u90getInstance9049090hOOJJ(this.jself, l90goingToGeographicMapCellPosition, l90geographicMapCellPosition, l90costFromStart, l90costToEnd);
         IF jr90exc # NIL THEN RETURN END;
 END m90create9059090pOOOJJ90rV;
+(*jparams PathFindingNodeCostInfoFactory__m_getInstance_4__pOOJJ_rO GeographicMapCellPosition,GeographicMapCellPosition,_,_*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoFactoryDesc) m90getInstance9049090pOOJJ90rO*(l90goingToGeographicMapCellPosition: Object; l90geographicMapCellPosition: Object; l90costFromStart: LONGINT; l90costToEnd: LONGINT): Object;
   VAR
     l90pathFindingNodeCostInfo: Object;
@@ -68,11 +70,13 @@ BEGIN
         RETURN l90pathFindingNodeCostInfo;
     RETURN NIL;
 END m90getInstance9049090pOOJJ90rO;
+(*jparams PathFindingNodeCostInfoFactory__m_getInstance_2__pOO_rO GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoFactoryDesc) m90getInstance9029090pOO90rO*(l90goingToFromGeographicMapCellPosition: Object; l90geographicMapCellPosition: Object): Object;
 BEGIN
         RETURN this.f90pathFindingNodeCostInfoAdjacencyList.a[jm90getId9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition)](JObjArray).a[jm90getId9009090h9090cGeographicMapCellPosition(l90goingToFromGeographicMapCellPosition)];
     RETURN NIL;
 END m90getInstance9029090pOO90rO;
+(*jparams PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO_rJ BasicGeographicMap,GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoFactoryDesc) m90getTotalCost9039090pOOO90rJ*(l90geographicMapInterface: Object; l90comingFromGeographicMapCellPosition: Object; l90geographicMapCellPosition: Object): LONGINT;
 BEGIN
         RETURN jgetf90totalCostP9090cPathFindingNodeCostInfo(PathFindingNodeCostInfoFactory9090u90getInstance9029090hOO(this.jself, l90comingFromGeographicMapCellPosition, l90geographicMapCellPosition));

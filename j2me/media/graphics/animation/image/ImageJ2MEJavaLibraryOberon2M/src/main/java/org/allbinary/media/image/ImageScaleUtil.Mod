@@ -47,11 +47,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageScaleUtil9090new9009090p;
+(*jparams ImageScaleUtil__m_createImage2_7__pOOFFFFZ_rO ImageCache,Image,_,_,_,_,_*)
 PROCEDURE (VAR this: ImageScaleUtilDesc) m90createImage29079090pOOFFFFZ90rO*(l90imageCache: Object; l90originalImage: Object; l90scaleNominatorX: REAL; l90scaleDenominatorX: REAL; l90scaleNominatorY: REAL; l90scaleDenominatorY: REAL; l90cached: BOOLEAN): Object;
 BEGIN
         RETURN ImageScaleUtil9090u90createImage39089090hOOFFFFZZ(this.jself, l90imageCache, l90originalImage, l90scaleNominatorX, l90scaleDenominatorX, l90scaleNominatorY, l90scaleDenominatorY, l90cached, TRUE);
     RETURN NIL;
 END m90createImage29079090pOOFFFFZ90rO;
+(*jparams ImageScaleUtil__m_createImage3_8__pOOFFFFZZ_rO ImageCache,Image,_,_,_,_,_,_*)
 PROCEDURE (VAR this: ImageScaleUtilDesc) m90createImage39089090pOOFFFFZZ90rO*(l90imageCache: Object; l90originalImage: Object; l90scaleNominatorX: REAL; l90scaleDenominatorX: REAL; l90scaleNominatorY: REAL; l90scaleDenominatorY: REAL; l90cached: BOOLEAN; l90mutable: BOOLEAN): Object;
 BEGIN
         RETURN l90originalImage;

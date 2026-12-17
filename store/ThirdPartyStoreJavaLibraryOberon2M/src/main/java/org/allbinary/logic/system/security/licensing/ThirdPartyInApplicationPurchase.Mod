@@ -35,11 +35,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ThirdPartyInApplicationPurchase9090new9009090p;
+(*jparams ThirdPartyInApplicationPurchase__m_isPurchased_1__pO_rZ LockableFeature*)
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90isPurchased9019090pO90rZ*(l90lockableFeature: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isPurchased9019090pO90rZ;
+(*jparams ThirdPartyInApplicationPurchase__m_onCreate_2__pOO_rV Object,Object*)
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90onCreate9029090pOO90rV*(l90anyType: Object; l90stateObject: Object);
 BEGIN
 END m90onCreate9029090pOO90rV;
@@ -49,21 +51,25 @@ END m90onDestroy9009090p90rV;
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90onStart9009090p90rV*();
 BEGIN
 END m90onStart9009090p90rV;
+(*jparams ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO_rV _,_,Object*)
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90onActivityResult9039090pIIO90rV*(l90requestCode: INTEGER; l90resultCode: INTEGER; l90dataObject: Object);
 BEGIN
 END m90onActivityResult9039090pIIO90rV;
+(*jparams ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO_rV Object*)
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90onSaveInstanceState9019090pO90rV*(l90anyType: Object);
 BEGIN
 END m90onSaveInstanceState9019090pO90rV;
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90onStop9009090p90rV*();
 BEGIN
 END m90onStop9009090p90rV;
+(*jparams ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO_rV LockableFeature*)
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90requestPurchase9019090pO90rV*(l90lockableFeature: Object);
 BEGIN
 END m90requestPurchase9019090pO90rV;
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90requestReceipts9009090p90rV*();
 BEGIN
 END m90requestReceipts9009090p90rV;
+(*jparams ThirdPartyInApplicationPurchase__m_add_1__pO_rV LockableFeature*)
 PROCEDURE (VAR this: ThirdPartyInApplicationPurchaseDesc) m90add9019090pO90rV*(l90lockableFeature: Object);
 BEGIN
 END m90add9019090pO90rV;

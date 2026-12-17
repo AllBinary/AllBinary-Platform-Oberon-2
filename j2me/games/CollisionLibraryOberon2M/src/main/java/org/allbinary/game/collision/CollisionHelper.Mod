@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollisionHelper9090new9019090pO;
+(*jparams CollisionHelper__m_isCollidable_1__pO_rZ CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollisionHelperDesc) m90isCollidable9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         RETURN TRUE;
@@ -47,6 +48,7 @@ BEGIN
         RETURN this.f90sourceLayerInterface;
     RETURN NIL;
 END m90getOwnerLayerInterface9009090p90rO;
+(*jparams CollisionHelper__m_setOwnerLayerInterface_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: CollisionHelperDesc) m90setOwnerLayerInterface9019090pO90rV*(l90sourceLayerInterface: Object);
 BEGIN
         this.f90sourceLayerInterface := l90sourceLayerInterface;

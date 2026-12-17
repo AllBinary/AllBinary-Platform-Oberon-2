@@ -87,6 +87,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BuildingLayer9090new90179090pOOOAOTTOOOOOOOOOII;
+(*jparams BuildingLayer__m_initVisibility_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: BuildingLayerDesc) m90initVisibility9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
   VAR
     l90advancedRTSPlayerLayerInterface: Object;
@@ -104,6 +105,7 @@ BEGIN
         BuildingLayer9090super90initVisibility9019090hO(this.jself, l90rtsPlayerLayerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90initVisibility9019090pO90rV;
+(*jparams BuildingLayer__m_construct_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: BuildingLayerDesc) m90construct9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
 BEGIN
         BuildingLayer9090super90construct9019090hO(this.jself, l90rtsPlayerLayerInterface);
@@ -111,15 +113,16 @@ BEGIN
         jm90addListenerInterface9019090hO9090cTrackingEventHandler(TrackingEventHandler9090s90getInstance9009090h(), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90construct9019090pO90rV;
+(*jparams BuildingLayer__m_onMovement_1__pO_rV TrackingEvent*)
 PROCEDURE (VAR this: BuildingLayerDesc) m90onMovement9019090pO90rV*(l90trackingEvent: Object);
   VAR
     l90layerInterface: Object;
     l90e: Object;
-    jres90N899223: Object;
-    jexc90N899223: Object;
-    jtbrk90N899223: BOOLEAN;
-    jtcont90N899223: BOOLEAN;
-  PROCEDURE jtry90N899223();
+    jres90N899470: Object;
+    jexc90N899470: Object;
+    jtbrk90N899470: BOOLEAN;
+    jtcont90N899470: BOOLEAN;
+  PROCEDURE jtry90N899470();
   BEGIN
             l90layerInterface := jcast90AdvancedRTSGameLayer(jm90getLayerInterface9009090h9090cTrackingEvent(l90trackingEvent));
             IF jr90exc # NIL THEN RETURN END;
@@ -128,24 +131,25 @@ PROCEDURE (VAR this: BuildingLayerDesc) m90onMovement9019090pO90rV*(l90trackingE
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N899223;
+  END jtry90N899470;
 BEGIN
-        jtbrk90N899223 := FALSE; jtcont90N899223 := FALSE; jres90N899223 := NIL;
-        jtry90N899223(); jres90N899223 := jr90takeExc();
-        IF jres90N899223 # NIL THEN
-            jexc90N899223 := jr90excObj(jres90N899223);
+        jtbrk90N899470 := FALSE; jtcont90N899470 := FALSE; jres90N899470 := NIL;
+        jtry90N899470(); jres90N899470 := jr90takeExc();
+        IF jres90N899470 # NIL THEN
+            jexc90N899470 := jr90excObj(jres90N899470);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N899223) THEN
-                l90e := jexc90N899223;
+            IF jisa90Exception(jexc90N899470) THEN
+                l90e := jexc90N899470;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onMovement"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N899223);
+                jr90throw(jres90N899470);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onMovement9019090pO90rV;
+(*jparams BuildingLayer__m_processBuiltTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: BuildingLayerDesc) m90processBuiltTick9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90currentFrame: INTEGER;
@@ -336,6 +340,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90generateMoveOutOfBuildAreaPaths9009090p90rV;
+(*jparams BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: BuildingLayerDesc) m90getMoveOutOfBuildAreaPath9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
   VAR
     l90pathsList: Object;
@@ -355,6 +360,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90shouldHandleStartSameAsEnd9009090p90rZ;
+(*jparams BuildingLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BuildingLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         IF BuildingLayer9090u90isVisible9009090h(this.jself) THEN
@@ -465,7 +471,7 @@ PROCEDURE (VAR this: BuildingLayerDesc) m90createHudPaintable9009090p90rO*(): Ob
 BEGIN
         l90buildingInfoHudPaintable := BuildingInfoHudPaintable9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90setBasicColorP9019090hU9090cBuildingInfoHudPaintable(l90buildingInfoHudPaintable, jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(this.f90allBinaryGameLayerManagerP));
+        jm90setBasicColorP9019090hO9090cBuildingInfoHudPaintable(l90buildingInfoHudPaintable, jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(this.f90allBinaryGameLayerManagerP));
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90setRtsLayer9019090hO9090cBuildingInfoHudPaintable(l90buildingInfoHudPaintable, this.jself);
         IF jr90exc # NIL THEN RETURN NIL END;

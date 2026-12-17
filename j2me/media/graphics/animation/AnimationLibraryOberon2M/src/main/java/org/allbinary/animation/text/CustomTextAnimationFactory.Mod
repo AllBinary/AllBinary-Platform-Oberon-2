@@ -33,6 +33,7 @@ BEGIN
     this.f90dx := 0;
     this.f90dy := 0;
 END CustomTextAnimationFactory9090initFields;
+(*jparams CustomTextAnimationFactory__s_createDXY_5__pTIIIO String,_,_,_,AnimationBehaviorFactory*)
 PROCEDURE CustomTextAnimationFactory9090s90createDXY9059090pTIIIO*(l90text: Object; l90fontSize: INTEGER; l90dx: INTEGER; l90dy: INTEGER; l90animationBehaviorFactory: Object): Object;
   VAR
     l90customTextAnimationFactory: Object;
@@ -93,6 +94,7 @@ BEGIN
         RETURN l90customTextAnimation;
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams CustomTextAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: CustomTextAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

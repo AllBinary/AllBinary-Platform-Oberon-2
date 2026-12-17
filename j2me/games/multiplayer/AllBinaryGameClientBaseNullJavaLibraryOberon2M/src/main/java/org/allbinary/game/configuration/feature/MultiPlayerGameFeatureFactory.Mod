@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultiPlayerGameFeatureFactory9090new9009090p;
+(*jparams MultiPlayerGameFeatureFactory__m_addCommands_1__pO_rV Object*)
 PROCEDURE (VAR this: MultiPlayerGameFeatureFactoryDesc) m90addCommands9019090pO90rV*(l90anyType: Object);
   VAR
     l90gameCommandsFactory: Object;

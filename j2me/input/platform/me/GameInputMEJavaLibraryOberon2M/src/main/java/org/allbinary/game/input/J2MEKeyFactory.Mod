@@ -64,11 +64,12 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90add9029090hIO9090cInputFactory(l90inputFactory, jm90getId9009090h(l90gameKeyArray.a[l90index]), l90gameKeyArray.a[l90index]);
+            jm90add9029090hIO9090cInputFactory(l90inputFactory, jm90getId9009090h9090cGameKey(l90gameKeyArray.a[l90index]), l90gameKeyArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams J2MEKeyFactory__m_isSubmission_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isSubmission9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90FIRE9090cGameKeyFactory(this.f90gameKeyFactory)) THEN
@@ -78,6 +79,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isSubmission9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isDelete_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isDelete9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90GAME90D9090cGameKeyFactory(this.f90gameKeyFactory)) THEN
@@ -87,11 +89,13 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isDelete9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isBackSpace_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isBackSpace9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isBackSpace9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isUp_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isUp9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90UP9090cGameKeyFactory(this.f90gameKeyFactory)) THEN
@@ -101,6 +105,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isUp9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isDown_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isDown9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90DOWN9090cGameKeyFactory(this.f90gameKeyFactory)) THEN
@@ -110,6 +115,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isDown9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isLeft_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isLeft9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90LEFT9090cGameKeyFactory(this.f90gameKeyFactory)) THEN
@@ -119,6 +125,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isLeft9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isRight_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isRight9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90RIGHT9090cGameKeyFactory(this.f90gameKeyFactory)) THEN
@@ -128,6 +135,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isRight9019090pO90rZ;
+(*jparams J2MEKeyFactory__m_isEnter_1__pO_rZ Input*)
 PROCEDURE (VAR this: J2MEKeyFactoryDesc) m90isEnter9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = jgetf90FIRE9090cGameKeyFactory(this.f90gameKeyFactory)) THEN

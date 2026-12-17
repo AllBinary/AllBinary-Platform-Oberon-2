@@ -71,6 +71,7 @@ BEGIN
         jm90removeAllListeners9009090h9090cDownGameKeyEventHandler(this.f90downGameKeyEventHandler);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams GameKeyEventHandler__m_addListenerForPlayer_2__pOI_rV EventListenerInterface,_*)
 PROCEDURE (VAR this: GameKeyEventHandlerDesc) m90addListenerForPlayer9029090pOI90rV*(l90eventListenerInterface: Object; l90playerInputId: INTEGER);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cEventListenerInterface(l90eventListenerInterface), this.jself, jgetf90ADD90LISTENER9090cCommonStrings(this.f90commonStrings));
@@ -82,6 +83,7 @@ BEGIN
         jm90addListenerSingleThreaded9019090hO9090cDownGameKeyEventHandlerBase(jm90getInstanceForPlayer9019090hI9090cDownGameKeyEventHandler(this.f90downGameKeyEventHandler, l90playerInputId), l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90addListenerForPlayer9029090pOI90rV;
+(*jparams GameKeyEventHandler__m_addListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: GameKeyEventHandlerDesc) m90addListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cEventListenerInterface(l90eventListenerInterface), this.jself, jgetf90ADD90LISTENER9090cCommonStrings(this.f90commonStrings));
@@ -93,6 +95,7 @@ BEGIN
         jm90addListenerSingleThreaded9019090hO9090cDownGameKeyEventHandler(this.f90downGameKeyEventHandler, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90addListener9019090pO90rV;
+(*jparams GameKeyEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: GameKeyEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cEventListenerInterface(l90eventListenerInterface), this.jself, jgetf90REMOVE90LISTENER9090cCommonStrings(this.f90commonStrings));

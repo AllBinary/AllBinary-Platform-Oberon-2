@@ -58,6 +58,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getSurroundingGeographicMapCellPositionList9009090p90rO;
+(*jparams GeographicMapCellPositionAreaBase__m_update_1__pO_rV BasicGeographicMap*)
 PROCEDURE (VAR this: GeographicMapCellPositionAreaBaseDesc) m90update9019090pO90rV*(l90geographicMapInterface: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

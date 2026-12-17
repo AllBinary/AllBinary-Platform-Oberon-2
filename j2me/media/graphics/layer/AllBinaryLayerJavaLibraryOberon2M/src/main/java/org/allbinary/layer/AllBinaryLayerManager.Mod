@@ -72,6 +72,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90log9009090p90rV;
+(*jparams AllBinaryLayerManager__m_append_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: AllBinaryLayerManagerDesc) m90append9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         IF (~AllBinaryLayerManager9090u90contains9019090hO(this.jself, l90layerInterface)) THEN
@@ -82,6 +83,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90append9019090pO90rV;
+(*jparams AllBinaryLayerManager__m_appendAt_2__pOI_rV AllBinaryLayer,_*)
 PROCEDURE (VAR this: AllBinaryLayerManagerDesc) m90appendAt9029090pOI90rV*(l90layerInterface: Object; l90index: INTEGER);
 BEGIN
         IF (~AllBinaryLayerManager9090u90contains9019090hO(this.jself, l90layerInterface)) THEN
@@ -92,6 +94,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90appendAt9029090pOI90rV;
+(*jparams AllBinaryLayerManager__m_appendProcessors_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: AllBinaryLayerManagerDesc) m90appendProcessors9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90layerProcessorInterface: Object;
@@ -115,6 +118,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90appendProcessors9019090pO90rV;
+(*jparams AllBinaryLayerManager__m_remove_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: AllBinaryLayerManagerDesc) m90remove9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90layerProcessorInterface: Object;

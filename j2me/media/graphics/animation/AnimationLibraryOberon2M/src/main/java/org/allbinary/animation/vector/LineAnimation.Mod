@@ -74,6 +74,7 @@ BEGIN
         this.f90line := this.f90newLine;
         this.f90newLine := this.f90tempLine;
 END m90setPosition9039090pIII90rV;
+(*jparams LineAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: LineAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90currentLine: JObjArray;
@@ -81,7 +82,7 @@ BEGIN
         l90currentLine := this.f90line;
         jm90setBasicColorP39039090hOOI9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, LineAnimation9090u90getBasicColorP9009090h(this.jself), LineAnimation9090u90getColor9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
-        jm90drawLine9049090hUUUU9090cGraphics(l90graphics, l90currentLine.a[0](JIntArray).a[0], l90currentLine.a[0](JIntArray).a[1], l90currentLine.a[1](JIntArray).a[0], l90currentLine.a[1](JIntArray).a[1]);
+        jm90drawLine9049090hIIII9090cGraphics(l90graphics, l90currentLine.a[0](JIntArray).a[0], l90currentLine.a[0](JIntArray).a[1], l90currentLine.a[1](JIntArray).a[0], l90currentLine.a[1](JIntArray).a[1]);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
 PROCEDURE (VAR this: LineAnimationDesc) m90nextFrame9009090p90rV*();
@@ -92,6 +93,7 @@ BEGIN
         RETURN LineAnimation9090super90getBasicColorP9009090h(this.jself);
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams LineAnimation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: LineAnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         LineAnimation9090super90setBasicColorP9019090hO(this.jself, l90basicColor);

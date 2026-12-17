@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StringLocationPaintable9090new9019090pT;
+(*jparams StringLocationPaintable__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: StringLocationPaintableDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90drawString9049090hTIII9090cGraphics(l90graphics, this.f90value, l90x, l90y, 0);

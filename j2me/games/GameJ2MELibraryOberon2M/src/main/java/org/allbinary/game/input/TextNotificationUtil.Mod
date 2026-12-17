@@ -56,6 +56,7 @@ BEGIN
         RETURN TextNotificationUtil9090sget90instance();
     RETURN NIL;
 END TextNotificationUtil9090s90getInstance9009090p;
+(*jparams TextNotificationUtil__m_fireError_1__pT_rV String*)
 PROCEDURE (VAR this: TextNotificationUtilDesc) m90fireError9019090pT90rV*(l90message: Object);
 BEGIN
         jm90add9019090hO9090cPlayerQueue(PrimaryPlayerQueueFactory9090s90getInstance9009090h(), ErrorSound9090s90getInstance9009090h());
@@ -63,6 +64,7 @@ BEGIN
         TextNotificationUtil9090u90fire9019090hT(this.jself, l90message);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireError9019090pT90rV;
+(*jparams TextNotificationUtil__m_fireNew_1__pT_rV String*)
 PROCEDURE (VAR this: TextNotificationUtilDesc) m90fireNew9019090pT90rV*(l90message: Object);
 BEGIN
         jm90add9019090hO9090cPlayerQueue(PrimaryPlayerQueueFactory9090s90getInstance9009090h(), SelectSound9090s90getInstance9009090h());
@@ -70,6 +72,7 @@ BEGIN
         TextNotificationUtil9090u90fire9019090hT(this.jself, l90message);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireNew9019090pT90rV;
+(*jparams TextNotificationUtil__m_fireSuccess_1__pT_rV String*)
 PROCEDURE (VAR this: TextNotificationUtilDesc) m90fireSuccess9019090pT90rV*(l90message: Object);
 BEGIN
         jm90add9019090hO9090cPlayerQueue(PrimaryPlayerQueueFactory9090s90getInstance9009090h(), SelectSound9090s90getInstance9009090h());
@@ -77,6 +80,7 @@ BEGIN
         TextNotificationUtil9090u90fire9019090hT(this.jself, l90message);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireSuccess9019090pT90rV;
+(*jparams TextNotificationUtil__m_fire_1__pT_rV String*)
 PROCEDURE (VAR this: TextNotificationUtilDesc) m90fire9019090pT90rV*(l90message: Object);
   VAR
     l90gameNotificationEvent: Object;

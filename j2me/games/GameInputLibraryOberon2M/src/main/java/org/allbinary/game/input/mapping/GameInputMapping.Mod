@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInputMapping9090new9029090pTO;
+(*jparams GameInputMapping__m_setGameKey_1__pO_rV GameKey*)
 PROCEDURE (VAR this: GameInputMappingDesc) m90setGameKey9019090pO90rV*(l90gameKey: Object);
 BEGIN
         this.f90gameKey := l90gameKey;
@@ -54,6 +55,7 @@ BEGIN
         RETURN this.f90gameKey;
     RETURN NIL;
 END m90getGameKey9009090p90rO;
+(*jparams GameInputMapping__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: GameInputMappingDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;

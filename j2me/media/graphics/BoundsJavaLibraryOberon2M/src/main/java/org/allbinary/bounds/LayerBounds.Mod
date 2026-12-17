@@ -45,14 +45,17 @@ BEGIN
         RETURN this.f90rectangle;
     RETURN NIL;
 END m90getRectangleP9009090p90rO;
+(*jparams LayerBounds__m_visit_1__pO_rV BoundsVisitorInterface*)
 PROCEDURE (VAR this: LayerBoundsDesc) m90visit9019090pO90rV*(l90boundsVisitorInterface: Object);
 BEGIN
 END m90visit9019090pO90rV;
+(*jparams LayerBounds__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: LayerBoundsDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams LayerBounds__m_onBoundsChangeEvent_1__pO_rV BoundsChangeEvent*)
 PROCEDURE (VAR this: LayerBoundsDesc) m90onBoundsChangeEvent9019090pO90rV*(l90boundsChangeEvent: Object);
 BEGIN
         this.f90rectangle := jm90getRectangle9009090h9090cBoundsChangeEvent(l90boundsChangeEvent);

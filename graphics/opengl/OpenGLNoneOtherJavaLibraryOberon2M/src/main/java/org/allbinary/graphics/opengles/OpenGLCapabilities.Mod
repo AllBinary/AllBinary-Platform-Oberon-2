@@ -85,6 +85,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isInitialized9009090p90rZ;
+(*jparams OpenGLCapabilities__m_initCapabilities_1__pO_rV Object*)
 PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90initCapabilities9019090pO90rV;

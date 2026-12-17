@@ -50,6 +50,7 @@ BEGIN
         RETURN LayerCoveringCellPositionsUtil9090sget90instance();
     RETURN NIL;
 END LayerCoveringCellPositionsUtil9090s90getInstance9009090p;
+(*jparams LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO_rO BasicGeographicMap,AllBinaryLayer,_,_,BasicArrayList*)
 PROCEDURE (VAR this: LayerCoveringCellPositionsUtilDesc) m90getAllXY9059090pOOIIO90rO*(l90geographicMapInterface: Object; l90layerInterface: Object; l90x: INTEGER; l90y: INTEGER; l90reusableList: Object): Object;
   VAR
     l90topLeftGeographicMapCellPosition: Object;
@@ -59,6 +60,7 @@ BEGIN
         RETURN LayerCoveringCellPositionsUtil9090u90getAll9049090hOOOO(this.jself, l90geographicMapInterface, l90topLeftGeographicMapCellPosition, l90layerInterface, l90reusableList);
     RETURN NIL;
 END m90getAllXY9059090pOOIIO90rO;
+(*jparams LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO_rO BasicGeographicMap,GeographicMapCellPosition,AllBinaryLayer,BasicArrayList*)
 PROCEDURE (VAR this: LayerCoveringCellPositionsUtilDesc) m90getAll9049090pOOOO90rO*(l90geographicMapInterface: Object; l90topLeftGeographicMapCellPosition: Object; l90layerInterface: Object; l90reusableList: Object): Object;
   VAR
     l90columns: INTEGER;

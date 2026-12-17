@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LockablePaintable9090new9019090pI;
+(*jparams LockablePaintable__m_paint_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: LockablePaintableDesc) m90paint9049090pOIII90rV*(l90graphics: Object; l90currentIndex: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         IF (jm90isLocked9009090h9090cLockedUtil(LockedUtil9090s90getInstance9009090h()) & (l90currentIndex >= LockablePaintable9090u90getLockedIndex9009090h(this.jself))) THEN

@@ -45,22 +45,26 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomTextBoxIndexedAnimation9090new9019090pO;
+(*jparams CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         jm90setForegroundBasicColorP9019090hO9090cABTextFieldItem(jm90getTextFieldItem9009090h9090cCustomTextBox(this.f90customTextBox), l90basicColor);
         IF jr90exc # NIL THEN RETURN END;
 END m90setBasicColorP9019090pO90rV;
+(*jparams CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90setBackgroundBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         jm90setBackgroundBasicColorP9019090hO9090cABTextFieldItem(jm90getTextFieldItem9009090h9090cCustomTextBox(this.f90customTextBox), l90basicColor);
         IF jr90exc # NIL THEN RETURN END;
 END m90setBackgroundBasicColorP9019090pO90rV;
+(*jparams CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pTO_rV String,TextChangeListener*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90setTextWithOnMeasure9029090pTO90rV*(l90text: Object; l90textChangeListener: Object);
 BEGIN
         CustomTextBoxIndexedAnimation9090u90setText9019090hT(this.jself, l90text);
         IF jr90exc # NIL THEN RETURN END;
         this.f90textChangeListener := l90textChangeListener;
 END m90setTextWithOnMeasure9029090pTO90rV;
+(*jparams CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -72,6 +76,7 @@ BEGIN
         this.f90textChangeListener := TextChangeListener9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams CustomTextBoxIndexedAnimation__m_setText_1__pT_rV String*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90setText9019090pT90rV*(l90text: Object);
 BEGIN
         IF (this.f90lastText # l90text) THEN
@@ -97,11 +102,13 @@ BEGIN
         RETURN jm90getFontHeight9009090h9090cABTextFieldItem(jm90getTextFieldItem9009090h9090cCustomTextBox(this.f90customTextBox));
     RETURN 0;
 END m90getFontHeight9009090p90rI;
+(*jparams CustomTextBoxIndexedAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90paintXY9039090hOII9090cCustomTextBox(this.f90customTextBox, l90graphics, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: CustomTextBoxIndexedAnimationDesc) m90paintThreedXYZ9049090pOIII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
 END m90paintThreedXYZ9049090pOIII90rV;

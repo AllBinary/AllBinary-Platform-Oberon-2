@@ -53,38 +53,40 @@ BEGIN
         RETURN DrawStringUtil9090sget90instance();
     RETURN NIL;
 END DrawStringUtil9090s90getInstance9009090p;
+(*jparams DrawStringUtil__m_drawCenterString_6__pOTIIII_rV Graphics,String,_,_,_,_*)
 PROCEDURE (VAR this: DrawStringUtilDesc) m90drawCenterString9069090pOTIIII90rV*(l90graphics: Object; l90string: Object; l90offset: INTEGER; l90length: INTEGER; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90width: INTEGER;
     l90e: Object;
-    jres90N689941: Object;
-    jexc90N689941: Object;
-    jtbrk90N689941: BOOLEAN;
-    jtcont90N689941: BOOLEAN;
-  PROCEDURE jtry90N689941();
+    jres90N699061: Object;
+    jexc90N699061: Object;
+    jtbrk90N699061: BOOLEAN;
+    jtcont90N699061: BOOLEAN;
+  PROCEDURE jtry90N699061();
   BEGIN
             jm90drawSubstring9069090hTIIIII9090cGraphics(l90graphics, l90string, l90offset, l90length, (l90x - l90width), l90y, this.f90anchor);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N689941;
+  END jtry90N699061;
 BEGIN
         l90width := (jr90ishr(jm90substringWidth9039090hTII9090cFont(jm90getFont9009090h9090cGraphics(l90graphics), l90string, l90offset, l90length), 1));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N689941 := FALSE; jtcont90N689941 := FALSE; jres90N689941 := NIL;
-        jtry90N689941(); jres90N689941 := jr90takeExc();
-        IF jres90N689941 # NIL THEN
-            jexc90N689941 := jr90excObj(jres90N689941);
+        jtbrk90N699061 := FALSE; jtcont90N699061 := FALSE; jres90N699061 := NIL;
+        jtry90N699061(); jres90N699061 := jr90takeExc();
+        IF jres90N699061 # NIL THEN
+            jexc90N699061 := jr90excObj(jres90N699061);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N689941) THEN
-                l90e := jexc90N689941;
+            IF jisa90Exception(jexc90N699061) THEN
+                l90e := jexc90N699061;
             PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Exception: stringLength: ")), jm90length9009090h9090cString(l90string)), jr90str(" offset: ")), l90offset), jr90str(" currentLength: ")), l90length)), this.jself, jr90str("drawCenterString"));
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N689941);
+                jr90throw(jres90N699061);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90drawCenterString9069090pOTIIII90rV;
+(*jparams DrawStringUtil__m_drawCenterStrings_6__pOATIIII_rV Graphics,_,_,_,_,_*)
 PROCEDURE (VAR this: DrawStringUtilDesc) m90drawCenterStrings9069090pOATIIII90rV*(l90graphics: Object; l90stringArray: JObjArray; l90maxWidth: INTEGER; l90charHeight: INTEGER; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90extraLines: INTEGER;
@@ -125,7 +127,7 @@ BEGIN
                     END;
                     IF jr90exc # NIL THEN RETURN END;
                     IF ((l90offset + l90currentLength) # l90size) THEN
-                        WHILE ((l90currentLength > 0) & (jm90charAt9019090hI(l90stringArray.a[l90index], (l90offset + l90currentLength)) # 32)) DO
+                        WHILE ((l90currentLength > 0) & (jm90charAt9019090hI9090cString(l90stringArray.a[l90index], (l90offset + l90currentLength)) # 32)) DO
                             IF jr90exc # NIL THEN RETURN END;
                             l90currentLength := l90currentLength - 1;
                         END;

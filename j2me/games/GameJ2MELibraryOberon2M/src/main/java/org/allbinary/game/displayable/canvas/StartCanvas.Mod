@@ -161,22 +161,24 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StartCanvas9090new9079090pOOOOOOZ;
+(*jparams StartCanvas__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: StartCanvasDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams StartCanvas__m_onDisplayChangeEvent_1__pO_rV DisplayChangeEvent*)
 PROCEDURE (VAR this: StartCanvasDesc) m90onDisplayChangeEvent9019090pO90rV*(l90displayChangeEvent: Object);
   VAR
     l90scrollSelectionForm: Object;
     l90formType: Object;
     l90rectangle: Object;
     l90e: Object;
-    jres90N99999900: Object;
-    jexc90N99999900: Object;
-    jtbrk90N99999900: BOOLEAN;
-    jtcont90N99999900: BOOLEAN;
-  PROCEDURE jtry90N99999900();
+    jres90N100654: Object;
+    jexc90N100654: Object;
+    jtbrk90N100654: BOOLEAN;
+    jtcont90N100654: BOOLEAN;
+  PROCEDURE jtry90N100654();
   BEGIN
             l90scrollSelectionForm := StartCanvas9090u90getMenuForm9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
@@ -191,19 +193,19 @@ PROCEDURE (VAR this: StartCanvasDesc) m90onDisplayChangeEvent9019090pO90rV*(l90d
             IF jr90exc # NIL THEN RETURN END;
             jm90init9009090h9090cInitUpdatePaintable(this.f90overlayPaintable);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N99999900;
+  END jtry90N100654;
 BEGIN
-        jtbrk90N99999900 := FALSE; jtcont90N99999900 := FALSE; jres90N99999900 := NIL;
-        jtry90N99999900(); jres90N99999900 := jr90takeExc();
-        IF jres90N99999900 # NIL THEN
-            jexc90N99999900 := jr90excObj(jres90N99999900);
+        jtbrk90N100654 := FALSE; jtcont90N100654 := FALSE; jres90N100654 := NIL;
+        jtry90N100654(); jres90N100654 := jr90takeExc();
+        IF jres90N100654 # NIL THEN
+            jexc90N100654 := jr90excObj(jres90N100654);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N99999900) THEN
-                l90e := jexc90N99999900;
+            IF jisa90Exception(jexc90N100654) THEN
+                l90e := jexc90N100654;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90DISPLAY90CHANGE90EVENT9090cCanvasStrings(this.f90canvasStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N99999900);
+                jr90throw(jres90N100654);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -218,11 +220,11 @@ PROCEDURE (VAR this: StartCanvasDesc) m90getCustomCommands9009090p90rAO*(): JObj
     l90isOverScan: BOOLEAN;
     l90e: Object;
     l90commandArray: JObjArray;
-    jres90N100781: Object;
-    jexc90N100781: Object;
-    jtbrk90N100781: BOOLEAN;
-    jtcont90N100781: BOOLEAN;
-  PROCEDURE jtry90N100781();
+    jres90N101535: Object;
+    jexc90N101535: Object;
+    jtbrk90N101535: BOOLEAN;
+    jtcont90N101535: BOOLEAN;
+  PROCEDURE jtry90N101535();
   BEGIN
                 l90isOverScan := jm90isOverScan9009090h9090cGenericOperatingSystem(jm90getOperatingSystemInstance9009090h9090cOperatingSystemFactory(OperatingSystemFactory9090s90getInstance9009090h()));
                 IF jr90exc # NIL THEN RETURN END;
@@ -238,7 +240,7 @@ PROCEDURE (VAR this: StartCanvasDesc) m90getCustomCommands9009090p90rAO*(): JObj
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N100781;
+  END jtry90N101535;
 BEGIN
         l90gameCommandsFactory := GameCommandsFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -265,15 +267,15 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90add9019090hO9090cBasicArrayList(l90commandList, jgetf90DISPLAY9090cHighScoreCommands(HighScoreCommands9090s90getInstance9009090h()));
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N100781 := FALSE; jtcont90N100781 := FALSE; jres90N100781 := NIL;
-            jtry90N100781(); jres90N100781 := jr90takeExc();
-            IF jres90N100781 # NIL THEN
-                jexc90N100781 := jr90excObj(jres90N100781);
+            jtbrk90N101535 := FALSE; jtcont90N101535 := FALSE; jres90N101535 := NIL;
+            jtry90N101535(); jres90N101535 := jr90takeExc();
+            IF jres90N101535 # NIL THEN
+                jexc90N101535 := jr90excObj(jres90N101535);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90Exception(jexc90N100781) THEN
-                    l90e := jexc90N100781;
+                IF jisa90Exception(jexc90N101535) THEN
+                    l90e := jexc90N101535;
                 ELSE
-                    jr90throw(jres90N100781);
+                    jr90throw(jres90N101535);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -287,6 +289,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getCustomCommands9009090p90rAO;
+(*jparams StartCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: StartCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
   VAR
     l90commandArray: JObjArray;
@@ -320,6 +323,7 @@ BEGIN
         AllBinaryMediaManager9090s90init9019090hO(EarlySoundsFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90mediaInit9009090p90rV;
+(*jparams StartCanvas__m_itemStateChanged_1__pO_rV LcduiItem*)
 PROCEDURE (VAR this: StartCanvasDesc) m90itemStateChanged9019090pO90rV*(l90item: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself);
@@ -388,11 +392,11 @@ PROCEDURE (VAR this: StartCanvasDesc) m90addGameKeyEvent9029090pIZ90rV*(l90keyCo
     l90gameKey: Object;
     l90gameKeyEvent: Object;
     l90e: Object;
-    jres90N1030993: Object;
-    jexc90N1030993: Object;
-    jtbrk90N1030993: BOOLEAN;
-    jtcont90N1030993: BOOLEAN;
-  PROCEDURE jtry90N1030993();
+    jres90N103847: Object;
+    jexc90N103847: Object;
+    jtbrk90N103847: BOOLEAN;
+    jtcont90N103847: BOOLEAN;
+  PROCEDURE jtry90N103847();
   BEGIN
             l90gameKey := jm90getInstanceForCanvas9029090hOI9090cInputToGameKeyMapping(this.f90inputToGameKeyMapping, this.jself, l90keyCode);
             IF jr90exc # NIL THEN RETURN END;
@@ -406,19 +410,19 @@ PROCEDURE (VAR this: StartCanvasDesc) m90addGameKeyEvent9029090pIZ90rV*(l90keyCo
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N1030993;
+  END jtry90N103847;
 BEGIN
-        jtbrk90N1030993 := FALSE; jtcont90N1030993 := FALSE; jres90N1030993 := NIL;
-        jtry90N1030993(); jres90N1030993 := jr90takeExc();
-        IF jres90N1030993 # NIL THEN
-            jexc90N1030993 := jr90excObj(jres90N1030993);
+        jtbrk90N103847 := FALSE; jtcont90N103847 := FALSE; jres90N103847 := NIL;
+        jtry90N103847(); jres90N103847 := jr90takeExc();
+        IF jres90N103847 # NIL THEN
+            jexc90N103847 := jr90excObj(jres90N103847);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N1030993) THEN
-                l90e := jexc90N1030993;
+            IF jisa90Exception(jexc90N103847) THEN
+                l90e := jexc90N103847;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Key Event Error"), this.jself, jgetf90ADD90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N1030993);
+                jr90throw(jres90N103847);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -429,11 +433,11 @@ PROCEDURE (VAR this: StartCanvasDesc) m90removeGameKeyEvent9029090pIZ90rV*(l90ke
     l90gameKey: Object;
     l90gameKeyEvent: Object;
     l90e: Object;
-    jres90N1035799: Object;
-    jexc90N1035799: Object;
-    jtbrk90N1035799: BOOLEAN;
-    jtcont90N1035799: BOOLEAN;
-  PROCEDURE jtry90N1035799();
+    jres90N104333: Object;
+    jexc90N104333: Object;
+    jtbrk90N104333: BOOLEAN;
+    jtcont90N104333: BOOLEAN;
+  PROCEDURE jtry90N104333();
   BEGIN
             l90gameKey := jm90getInstanceForCanvas9029090hOI9090cInputToGameKeyMapping(this.f90inputToGameKeyMapping, this.jself, l90keyCode);
             IF jr90exc # NIL THEN RETURN END;
@@ -447,19 +451,19 @@ PROCEDURE (VAR this: StartCanvasDesc) m90removeGameKeyEvent9029090pIZ90rV*(l90ke
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N1035799;
+  END jtry90N104333;
 BEGIN
-        jtbrk90N1035799 := FALSE; jtcont90N1035799 := FALSE; jres90N1035799 := NIL;
-        jtry90N1035799(); jres90N1035799 := jr90takeExc();
-        IF jres90N1035799 # NIL THEN
-            jexc90N1035799 := jr90excObj(jres90N1035799);
+        jtbrk90N104333 := FALSE; jtcont90N104333 := FALSE; jres90N104333 := NIL;
+        jtry90N104333(); jres90N104333 := jr90takeExc();
+        IF jres90N104333 # NIL THEN
+            jexc90N104333 := jr90excObj(jres90N104333);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N1035799) THEN
-                l90e := jexc90N1035799;
+            IF jisa90Exception(jexc90N104333) THEN
+                l90e := jexc90N104333;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Key Event Error"), this.jself, jgetf90REMOVE90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N1035799);
+                jr90throw(jres90N104333);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -496,6 +500,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isGameOver9009090p90rZ;
+(*jparams StartCanvas__m_setLoadStateHashtable_1__pO_rV ABHashtable*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setLoadStateHashtable9019090pO90rV*(l90hashtable: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Trying to continue a demo lol - only continue a game canvas not the demo"), this.jself, jr90str("setLoadStateHashtable"));
@@ -518,6 +523,7 @@ END m90getCurrentStateHashtable9009090p90rO;
 PROCEDURE (VAR this: StartCanvasDesc) m90setHighScoreSubmitted9019090pZ90rV*(l90isNotUsed: BOOLEAN);
 BEGIN
 END m90setHighScoreSubmitted9019090pZ90rV;
+(*jparams StartCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: StartCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintableInterface(this.f90paintableInterface, l90graphics);
@@ -533,6 +539,7 @@ BEGIN
         jm90paint9019090hO9090cPaintableInterface(this.f90progressPaintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams StartCanvas__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: StartCanvasDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintThreed9019090hO9090cPaintableInterface(this.f90paintableInterface, l90graphics);
@@ -677,11 +684,11 @@ PROCEDURE (VAR this: StartCanvasDesc) m90run9009090p90rV*();
   VAR
     l90progressCanvas: Object;
     l90e: Object;
-    jres90N107312: Object;
-    jexc90N107312: Object;
-    jtbrk90N107312: BOOLEAN;
-    jtcont90N107312: BOOLEAN;
-  PROCEDURE jtry90N107312();
+    jres90N108066: Object;
+    jexc90N108066: Object;
+    jtbrk90N108066: BOOLEAN;
+    jtcont90N108066: BOOLEAN;
+  PROCEDURE jtry90N108066();
   BEGIN
             l90progressCanvas := ProgressCanvasFactory9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -728,21 +735,21 @@ PROCEDURE (VAR this: StartCanvasDesc) m90run9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N107312;
+  END jtry90N108066;
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START90RUNNABLE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N107312 := FALSE; jtcont90N107312 := FALSE; jres90N107312 := NIL;
-        jtry90N107312(); jres90N107312 := jr90takeExc();
-        IF jres90N107312 # NIL THEN
-            jexc90N107312 := jr90excObj(jres90N107312);
+        jtbrk90N108066 := FALSE; jtcont90N108066 := FALSE; jres90N108066 := NIL;
+        jtry90N108066(); jres90N108066 := jr90takeExc();
+        IF jres90N108066 # NIL THEN
+            jexc90N108066 := jr90excObj(jres90N108066);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N107312) THEN
-                l90e := jexc90N107312;
+            IF jisa90Exception(jexc90N108066) THEN
+                l90e := jexc90N108066;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N107312);
+                jr90throw(jres90N108066);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -754,11 +761,11 @@ PROCEDURE (VAR this: StartCanvasDesc) m90setRunning9019090pZ90rV*(l90running: BO
   VAR
     l90currentDisplayableFactory: Object;
     l90e: Object;
-    jres90N108138: Object;
-    jexc90N108138: Object;
-    jtbrk90N108138: BOOLEAN;
-    jtcont90N108138: BOOLEAN;
-  PROCEDURE jtry90N108138();
+    jres90N1088992: Object;
+    jexc90N1088992: Object;
+    jtbrk90N1088992: BOOLEAN;
+    jtcont90N1088992: BOOLEAN;
+  PROCEDURE jtry90N1088992();
   BEGIN
             IF (((jm90isDefault9019090hO9090cFeatures(this.f90features, jgetf90OPENGL9090cOpenGLFeatureFactory(this.f90openGLFeatureFactory)) OR J2MEUtil9090s90isHTML9009090h())) & (~l90running)) THEN
                 l90currentDisplayableFactory := CurrentDisplayableFactory9090s90getInstance9009090h();
@@ -769,21 +776,21 @@ PROCEDURE (VAR this: StartCanvasDesc) m90setRunning9019090pZ90rV*(l90running: BO
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N108138;
+  END jtry90N1088992;
 BEGIN
         StartCanvas9090super90setRunning9019090hZ(this.jself, l90running);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N108138 := FALSE; jtcont90N108138 := FALSE; jres90N108138 := NIL;
-        jtry90N108138(); jres90N108138 := jr90takeExc();
-        IF jres90N108138 # NIL THEN
-            jexc90N108138 := jr90excObj(jres90N108138);
+        jtbrk90N1088992 := FALSE; jtcont90N1088992 := FALSE; jres90N1088992 := NIL;
+        jtry90N1088992(); jres90N1088992 := jr90takeExc();
+        IF jres90N1088992 # NIL THEN
+            jexc90N1088992 := jr90excObj(jres90N1088992);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N108138) THEN
-                l90e := jexc90N108138;
+            IF jisa90Exception(jexc90N1088992) THEN
+                l90e := jexc90N1088992;
             jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90SET90RUNNING, l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N108138);
+                jr90throw(jres90N1088992);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -811,6 +818,7 @@ BEGIN
         jm90removeListener9019090hO9090cDisplayChangeEventHandler(DisplayChangeEventHandler9090s90getInstance9009090h(), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90end9009090p90rV;
+(*jparams StartCanvas__m_setGameState_1__pO_rV GameState*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setGameState9019090pO90rV*(l90gameState: Object);
 BEGIN
 END m90setGameState9019090pO90rV;
@@ -840,6 +848,7 @@ BEGIN
         RETURN this.f90realHighScoresPaintable;
     RETURN NIL;
 END m90getRealHighScoresPaintable9009090p90rO;
+(*jparams StartCanvas__m_setSpecialAnimationInterface_1__pO_rV SpecialAnimation*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setSpecialAnimationInterface9019090pO90rV*(l90specialAnimationInterface: Object);
 BEGIN
         jm90setFrame9019090hI9090cSpecialAnimation(l90specialAnimationInterface, 0);
@@ -851,6 +860,7 @@ BEGIN
         RETURN this.f90specialAnimationInterface;
     RETURN NIL;
 END m90getSpecialAnimationInterface9009090p90rO;
+(*jparams StartCanvas__m_setPaintableInterface_1__pO_rV PaintableInterface*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setPaintableInterface9019090pO90rV*(l90paintableInterface: Object);
 BEGIN
         this.f90paintableInterface := l90paintableInterface;
@@ -860,6 +870,7 @@ BEGIN
         RETURN this.f90paintableInterface;
     RETURN NIL;
 END m90getPaintableInterface9009090p90rO;
+(*jparams StartCanvas__m_setDefaultPaintableInterface_1__pO_rV Paintable*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setDefaultPaintableInterface9019090pO90rV*(l90defaultPaintableInterface: Object);
 BEGIN
         this.f90defaultPaintableInterface := l90defaultPaintableInterface;
@@ -874,6 +885,7 @@ BEGIN
         RETURN this.f90highScoresFactoryInterface;
     RETURN NIL;
 END m90getHighScoresFactoryInterface9009090p90rO;
+(*jparams StartCanvas__m_setMenuInputProcessor_1__pO_rV BasicMenuInputProcessor*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setMenuInputProcessor9019090pO90rV*(l90menuInputProcessor: Object);
 BEGIN
         this.f90menuInputProcessor := l90menuInputProcessor;
@@ -888,6 +900,7 @@ BEGIN
         RETURN this.f90menuForm;
     RETURN NIL;
 END m90getMenuForm9009090p90rO;
+(*jparams StartCanvas__m_setMenuForm_1__pO_rV ScrollSelectionForm*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setMenuForm9019090pO90rV*(l90menuForm: Object);
 BEGIN
         this.f90menuForm := l90menuForm;
@@ -902,6 +915,7 @@ BEGIN
         RETURN this.f90overlayPaintable;
     RETURN NIL;
 END m90getOverlayPaintable9009090p90rO;
+(*jparams StartCanvas__m_setBasicGameDemoPaintable_1__pO_rV StatePaintable*)
 PROCEDURE (VAR this: StartCanvasDesc) m90setBasicGameDemoPaintable9019090pO90rV*(l90basicGameDemoPaintable: Object);
 BEGIN
         this.f90basicGameDemoPaintable := l90basicGameDemoPaintable;

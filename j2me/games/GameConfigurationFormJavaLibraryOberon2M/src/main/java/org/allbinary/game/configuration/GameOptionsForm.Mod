@@ -35,9 +35,9 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90gameFeatureFormUtil := GameFeatureFormUtil9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jm90addChoiceGroup9039090hOUI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cGameFeatureChoiceGroups(GameFeatureChoiceGroups9090s90getExclusiveInstance9009090h()), Choice9090sget90EXCLUSIVE());
+        jm90addChoiceGroup9039090hOOI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cGameFeatureChoiceGroups(GameFeatureChoiceGroups9090s90getExclusiveInstance9009090h()), Choice9090sget90EXCLUSIVE());
         IF jr90exc # NIL THEN RETURN END;
-        jm90addChoiceGroup9039090hOUI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cGameFeatureChoiceGroups(GameFeatureChoiceGroups9090s90getMultipleInstance9009090h()), Choice9090sget90MULTIPLE());
+        jm90addChoiceGroup9039090hOOI9090cGameFeatureFormUtil(l90gameFeatureFormUtil, this, jm90get9009090h9090cGameFeatureChoiceGroups(GameFeatureChoiceGroups9090s90getMultipleInstance9009090h()), Choice9090sget90MULTIPLE());
         IF jr90exc # NIL THEN RETURN END;
         GameOptionsForm9090u90initCommands9019090hO(this, l90commandListener);
         IF jr90exc # NIL THEN RETURN END;
@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameOptionsForm9090new9049090pOTOO;
+(*jparams GameOptionsForm__m_closeClientInformation_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: GameOptionsFormDesc) m90closeClientInformation9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         GameOptionsForm9090super90close9009090h(this.jself);
@@ -167,6 +168,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addConfiguration9009090p90rV;
+(*jparams GameOptionsForm__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: GameOptionsFormDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
   VAR
     l90gameCommandsFactory: Object;
@@ -182,6 +184,7 @@ BEGIN
         GameOptionsForm9090u90setCommandListener9019090hO(this.jself, l90cmdListener);
         IF jr90exc # NIL THEN RETURN END;
 END m90initCommands9019090pO90rV;
+(*jparams GameOptionsForm__m_save_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: GameOptionsFormDesc) m90save9019090pO90rV*(l90abeClientInformation: Object);
   VAR
     l90size: INTEGER;

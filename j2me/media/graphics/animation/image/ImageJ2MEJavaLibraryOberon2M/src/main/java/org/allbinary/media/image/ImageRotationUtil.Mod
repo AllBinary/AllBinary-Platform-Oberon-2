@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageRotationUtil9090new9009090p;
+(*jparams ImageRotationUtil__m_createRotatedImage_2__pOI_rO Image,_*)
 PROCEDURE (VAR this: ImageRotationUtilDesc) m90createRotatedImage9029090pOI90rO*(l90originalImage: Object; l90rotationInDegrees: INTEGER): Object;
 BEGIN
         RETURN l90originalImage;

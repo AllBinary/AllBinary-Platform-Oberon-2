@@ -46,11 +46,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameNotificationHud9090new9049090pIIIO;
+(*jparams GameNotificationHud__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: GameNotificationHudDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams GameNotificationHud__m_onGameNotificationEvent_1__pO_rV GameNotificationEvent*)
 PROCEDURE (VAR this: GameNotificationHudDesc) m90onGameNotificationEvent9019090pO90rV*(l90gameNotificationEvent: Object);
 BEGIN
         IF (this.f90lastGameNotificationEvent # l90gameNotificationEvent) THEN
@@ -62,12 +64,14 @@ BEGIN
         GameNotificationHud9090u90add9049090hTOOO(this.jself, jm90getString9009090h9090cGameNotificationEvent(l90gameNotificationEvent), jm90getSeconds9009090h9090cGameNotificationEvent(l90gameNotificationEvent), jm90getBasicColorP9009090h9090cGameNotificationEvent(l90gameNotificationEvent), jm90getPermanent9009090h9090cGameNotificationEvent(l90gameNotificationEvent));
         IF jr90exc # NIL THEN RETURN END;
 END m90onGameNotificationEvent9019090pO90rV;
+(*jparams GameNotificationHud__m_add_4__pTOOO_rV String,Integer,BasicColor,Boolean*)
 PROCEDURE (VAR this: GameNotificationHudDesc) m90add9049090pTOOO90rV*(l90string: Object; l90seconds: Object; l90basicColor: Object; l90permanent: Object);
 BEGIN
 END m90add9049090pTOOO90rV;
 PROCEDURE (VAR this: GameNotificationHudDesc) m90processTick9009090p90rV*();
 BEGIN
 END m90processTick9009090p90rV;
+(*jparams GameNotificationHud__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GameNotificationHudDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

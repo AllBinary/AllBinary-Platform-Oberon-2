@@ -57,6 +57,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NumberStringHud9090new9069090pTIIIIO;
+(*jparams NumberStringHud__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NumberStringHudDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -95,11 +96,13 @@ BEGIN
         NumberStringHud9090u90set9019090hI(this.jself, (this.f90value - l90value));
         IF jr90exc # NIL THEN RETURN END;
 END m90reduce9019090pI90rV;
+(*jparams NumberStringHud__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NumberStringHudDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         NumberStringHud9090super90paintDX9089090hOACIIACIII(this.jself, l90graphics, this.f90PREPEND90STRING, 0, jr90alen(this.f90PREPEND90STRING), this.f90valueString, 0, this.f90valueTotalDigits, this.f90offset);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams NumberStringHud__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: NumberStringHudDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90charArray: JIntArray;
@@ -121,6 +124,7 @@ BEGIN
         jm90drawChars9069090hACIIIII9090cGraphics(l90graphics, l90charArray2, 0, l90len2, (l90x - this.f90offset), l90y, 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams NumberStringHud__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NumberStringHudDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

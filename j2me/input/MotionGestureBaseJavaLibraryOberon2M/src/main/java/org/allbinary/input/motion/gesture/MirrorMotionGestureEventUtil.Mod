@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MirrorMotionGestureEventUtil9090new9009090p;
+(*jparams MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI_rO MotionGestureEvent,_*)
 PROCEDURE (VAR this: MirrorMotionGestureEventUtilDesc) m90mirrorVerticle9029090pOI90rO*(l90motionGestureEvent: Object; l90halfWidth: INTEGER): Object;
   VAR
     l90event: Object;

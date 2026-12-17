@@ -50,24 +50,25 @@ BEGIN
         RETURN BasicGeographicMapUtil9090sget90instance();
     RETURN NIL;
 END BasicGeographicMapUtil9090s90getInstance9009090p;
+(*jparams BasicGeographicMapUtil__m_getBorderingRow_2__pIO_rI _,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasicGeographicMapUtilDesc) m90getBorderingRow9029090pIO90rI*(l90direction: INTEGER; l90oldGeographicMapCellPosition: Object): INTEGER;
   VAR
     l90LOCATION90CHANGE: INTEGER;
-    jsw90N6999924: INTEGER;
-    jswcont90N6999924: BOOLEAN;
+    jsw90N6999935: INTEGER;
+    jswcont90N6999935: BOOLEAN;
 BEGIN
         l90LOCATION90CHANGE := 1;
-        jswcont90N6999924 := FALSE;
-        jsw90N6999924 := l90direction;
+        jswcont90N6999935 := FALSE;
+        jsw90N6999935 := l90direction;
         LOOP
             IF FALSE THEN
-            ELSIF (jsw90N6999924 = 0) THEN
+            ELSIF (jsw90N6999935 = 0) THEN
                 RETURN jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition);
-            ELSIF (jsw90N6999924 = 1) THEN
+            ELSIF (jsw90N6999935 = 1) THEN
                 RETURN jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition);
-            ELSIF (jsw90N6999924 = 2) THEN
+            ELSIF (jsw90N6999935 = 2) THEN
                 RETURN (jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + l90LOCATION90CHANGE);
-            ELSIF (jsw90N6999924 = 3) THEN
+            ELSIF (jsw90N6999935 = 3) THEN
                 RETURN (jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - l90LOCATION90CHANGE);
             ELSE
                 jr90throw(Exception9090new9019090hT(jr90str("Only Four Directions")));
@@ -76,27 +77,27 @@ BEGIN
             IF jr90exc # NIL THEN RETURN 0 END;
             EXIT;
         END;
-        IF jswcont90N6999924 THEN (* continue outside a loop *) END;
     RETURN 0;
 END m90getBorderingRow9029090pIO90rI;
+(*jparams BasicGeographicMapUtil__m_getBorderingColumn_2__pIO_rI _,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasicGeographicMapUtilDesc) m90getBorderingColumn9029090pIO90rI*(l90direction: INTEGER; l90oldGeographicMapCellPosition: Object): INTEGER;
   VAR
     l90LOCATION90CHANGE: INTEGER;
-    jsw90N702599: INTEGER;
-    jswcont90N702599: BOOLEAN;
+    jsw90N70270: INTEGER;
+    jswcont90N70270: BOOLEAN;
 BEGIN
         l90LOCATION90CHANGE := 1;
-        jswcont90N702599 := FALSE;
-        jsw90N702599 := l90direction;
+        jswcont90N70270 := FALSE;
+        jsw90N70270 := l90direction;
         LOOP
             IF FALSE THEN
-            ELSIF (jsw90N702599 = 0) THEN
+            ELSIF (jsw90N70270 = 0) THEN
                 RETURN (jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - l90LOCATION90CHANGE);
-            ELSIF (jsw90N702599 = 1) THEN
+            ELSIF (jsw90N70270 = 1) THEN
                 RETURN (jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + l90LOCATION90CHANGE);
-            ELSIF (jsw90N702599 = 2) THEN
+            ELSIF (jsw90N70270 = 2) THEN
                 RETURN jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition);
-            ELSIF (jsw90N702599 = 3) THEN
+            ELSIF (jsw90N70270 = 3) THEN
                 RETURN jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition);
             ELSE
                 jr90throw(Exception9090new9019090hT(jr90str("Only Four Directions")));
@@ -105,9 +106,9 @@ BEGIN
             IF jr90exc # NIL THEN RETURN 0 END;
             EXIT;
         END;
-        IF jswcont90N702599 THEN (* continue outside a loop *) END;
     RETURN 0;
 END m90getBorderingColumn9029090pIO90rI;
+(*jparams BasicGeographicMapUtil__m_isSameCellPosition_2__pOO_rZ GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasicGeographicMapUtilDesc) m90isSameCellPosition9029090pOO90rZ*(l90fromGeographicMapCellPosition: Object; l90toGeographicMapCellPosition: Object): BOOLEAN;
   VAR
     l90fromColumn: INTEGER;

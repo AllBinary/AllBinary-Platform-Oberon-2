@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerManagerEventHandler9090new9009090p;
+(*jparams LayerManagerEventHandler__m_addListener_1__pO_rV LayerManagerEventListener*)
 PROCEDURE (VAR this: LayerManagerEventHandlerDesc) m90addListener9019090pO90rV*(l90layerManagerEventListener: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90layerManagerEventListener)) THEN
@@ -71,6 +72,7 @@ BEGIN
         LayerManagerEventHandler9090super90removeAllListeners9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams LayerManagerEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: LayerManagerEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90list, l90eventListenerInterface);
@@ -78,6 +80,7 @@ BEGIN
         LayerManagerEventHandler9090super90removeListener9019090hO(this.jself, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListener9019090pO90rV;
+(*jparams LayerManagerEventHandler__m_fireEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: LayerManagerEventHandlerDesc) m90fireEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90layerManagerEventListener: Object;
@@ -119,6 +122,7 @@ BEGIN
         LayerManagerEventHandler9090super90fireEvent9019090hO(this.jself, l90eventObject);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireEvent9019090pO90rV;
+(*jparams LayerManagerEventHandler__m_fireDeleteEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: LayerManagerEventHandlerDesc) m90fireDeleteEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90layerManagerEventListener: Object;
@@ -201,6 +205,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90fireDeleteEvent9019090pO90rV;
+(*jparams LayerManagerEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: LayerManagerEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90layerManagerEventListenerInterface: Object;

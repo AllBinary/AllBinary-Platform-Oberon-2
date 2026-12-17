@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Intermission9090new9009090p;
+(*jparams Intermission__m_setListener_1__pO_rV IntermissionEnableListenerInterface*)
 PROCEDURE (VAR this: IntermissionDesc) m90setListener9019090pO90rV*(l90enableListener: Object);
 BEGIN
         this.f90intermissionEnableListener := l90enableListener;

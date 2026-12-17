@@ -48,12 +48,14 @@ BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams AbstractArrayListPool__m_remove_1__pO_rO Object*)
 PROCEDURE (VAR this: AbstractArrayListPoolDesc) m90remove9019090pO90rO*(l90key: Object): Object;
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90remove9019090pO90rO;
+(*jparams AbstractArrayListPool__m_add_1__pO_rV CacheableInterface*)
 PROCEDURE (VAR this: AbstractArrayListPoolDesc) m90add9019090pO90rV*(l90cacheableInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90buffers, l90cacheableInterface);

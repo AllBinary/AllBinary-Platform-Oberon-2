@@ -25,7 +25,7 @@ END GLUtil9090clinit;
 PROCEDURE GLUtil9090initFields*(this: GLUtil);
 BEGIN
     this.f90BYTES90PER90FLOAT := 4;
-    this.f90NULL90FLOAT90BUFFER := jm90asFloatBuffer9009090h(ByteBuffer9090s90allocateDirect9019090hI(0));
+    this.f90NULL90FLOAT90BUFFER := jm90asFloatBuffer9009090h9090cByteBuffer(ByteBuffer9090s90allocateDirect9019090hI(0));
     IF jr90exc # NIL THEN RETURN END;
 END GLUtil9090initFields;
 PROCEDURE GLUtil9090init9009090p*(this: GLUtil);
@@ -59,7 +59,7 @@ PROCEDURE (VAR this: GLUtilDesc) m90makeFloatBuffer39039090pFFF90rO*(l90p90a: RE
 BEGIN
         l90b := ByteBuffer9090s90allocateDirect9019090hI((3 * this.f90BYTES90PER90FLOAT));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90order9019090hU9090cByteBuffer(l90b, ByteOrder9090s90nativeOrder9009090h());
+        jm90order9019090hO9090cByteBuffer(l90b, ByteOrder9090s90nativeOrder9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
         l90buffer := jm90asFloatBuffer9009090h9090cByteBuffer(l90b);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -81,7 +81,7 @@ PROCEDURE (VAR this: GLUtilDesc) m90makeFloatBuffer49049090pFFFF90rO*(l90p90a: R
 BEGIN
         l90b := ByteBuffer9090s90allocateDirect9019090hI((4 * this.f90BYTES90PER90FLOAT));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90order9019090hU9090cByteBuffer(l90b, ByteOrder9090s90nativeOrder9009090h());
+        jm90order9019090hO9090cByteBuffer(l90b, ByteOrder9090s90nativeOrder9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
         l90buffer := jm90asFloatBuffer9009090h9090cByteBuffer(l90b);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -98,6 +98,7 @@ BEGIN
         RETURN l90buffer;
     RETURN NIL;
 END m90makeFloatBuffer49049090pFFFF90rO;
+(*jparams GLUtil__m_makeFloatBuffer_1__pO_rO ByteBuffer*)
 PROCEDURE (VAR this: GLUtilDesc) m90makeFloatBuffer9019090pO90rO*(l90byteBuffer: Object): Object;
   VAR
     l90b: Object;
@@ -105,9 +106,9 @@ PROCEDURE (VAR this: GLUtilDesc) m90makeFloatBuffer9019090pO90rO*(l90byteBuffer:
     l90unsigned: INTEGER;
     l90v: REAL;
 BEGIN
-        l90b := ByteBuffer9090s90allocateDirect9019090hU((jm90limit9009090h9090cByteBuffer(l90byteBuffer) * this.f90BYTES90PER90FLOAT));
+        l90b := ByteBuffer9090s90allocateDirect9019090hI((jm90limit9009090h9090cByteBuffer(l90byteBuffer) * this.f90BYTES90PER90FLOAT));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90order9019090hU9090cByteBuffer(l90b, ByteOrder9090s90nativeOrder9009090h());
+        jm90order9019090hO9090cByteBuffer(l90b, ByteOrder9090s90nativeOrder9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
         l90buffer := jm90asFloatBuffer9009090h9090cByteBuffer(l90b);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -115,7 +116,7 @@ BEGIN
         
         WHILE jm90hasRemaining9009090h9090cByteBuffer(l90byteBuffer) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90unsigned := jr90bandI((jr90l2i(jm90get9009090h9090cByteBuffer(l90byteBuffer))), 255);
+            l90unsigned := jr90bandI((jm90get9009090h9090cByteBuffer(l90byteBuffer)), 255);
             IF jr90exc # NIL THEN RETURN NIL END;
             l90v := ((jr90d2f(l90unsigned)) / 255.0E0);
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -128,9 +129,10 @@ BEGIN
         RETURN l90buffer;
     RETURN NIL;
 END m90makeFloatBuffer9019090pO90rO;
-PROCEDURE (VAR this: GLUtilDesc) m90position9029090pOI90rO*(l90buffer: Object; l90newPosition: INTEGER): Object;
+(*jparams GLUtil__m_position_2__pOI_rO Buffer,_*)
+PROCEDURE (VAR this: GLUtilDesc) m90position9029090pOI90rO*(l90buffer90j1: Object; l90newPosition: INTEGER): Object;
 BEGIN
-        RETURN jm90position9019090hI9090cBuffer(l90buffer, l90newPosition);
+        RETURN jm90position9019090hI9090cBuffer(l90buffer90j1, l90newPosition);
     RETURN NIL;
 END m90position9029090pOI90rO;
 PROCEDURE (VAR this: GLUtilDesc) m90rotateUVs9049090pAFFFF90rV*(l90uvs: JFloatArray; l90angleDegrees: REAL; l90pivotU: REAL; l90pivotV: REAL);

@@ -97,6 +97,7 @@ BEGIN
         RETURN CaptionIndexedAnimation9090new90999090hOOOIIIIIO(l90animationInterface, l90movieIndexedAnimationInterface, l90player, this.f90captionDx, this.f90captionDy, this.f90dx, this.f90dy, this.f90time, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: ImageCaptionIndexedAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
         this.f90scaleProperties := l90scaleProperties;

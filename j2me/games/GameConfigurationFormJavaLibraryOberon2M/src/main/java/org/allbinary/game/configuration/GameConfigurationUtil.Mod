@@ -64,6 +64,7 @@ BEGIN
         RETURN GameConfigurationUtil9090sget90instance();
     RETURN NIL;
 END GameConfigurationUtil9090s90getInstance9009090p;
+(*jparams GameConfigurationUtil__m_change_2__pOO_rV GameOptionsForm,GameConfigurationGauge*)
 PROCEDURE (VAR this: GameConfigurationUtilDesc) m90change9029090pOO90rV*(l90gameOptionsForm: Object; l90gauge: Object);
   VAR
     l90gameConfigurationSingleton: Object;
@@ -78,6 +79,7 @@ BEGIN
         GameConfigurationUtil9090u90updateChallange9029090hOO(this.jself, l90gameOptionsForm, l90gameConfiguration);
         IF jr90exc # NIL THEN RETURN END;
 END m90change9029090pOO90rV;
+(*jparams GameConfigurationUtil__m_update_1__pO_rV GameConfigurationGauge*)
 PROCEDURE (VAR this: GameConfigurationUtilDesc) m90update9019090pO90rV*(l90gauge: Object);
   VAR
     l90gameConfigurationSingleton: Object;
@@ -92,7 +94,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90smallIntegerSingletonFactory := SmallIntegerSingletonFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        l90value := jm90getAt9019090hU9090cSmallIntegerSingletonFactory(l90smallIntegerSingletonFactory, (jm90getValue9009090h9090cGameConfigurationGauge(l90gauge) + jm90intValue9009090h9090cInteger(jm90getMinValue9009090h9090cGameConfiguration(l90gameConfiguration))));
+        l90value := jm90getAt9019090hI9090cSmallIntegerSingletonFactory(l90smallIntegerSingletonFactory, (jm90getValue9009090h9090cGameConfigurationGauge(l90gauge) + jm90intValue9009090h9090cInteger(jm90getMinValue9009090h9090cGameConfiguration(l90gameConfiguration))));
         IF jr90exc # NIL THEN RETURN END;
         l90stringBuffer := StringMaker9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
@@ -113,6 +115,7 @@ BEGIN
         jm90setValue9019090hO9090cGameConfiguration(l90gameConfiguration, l90value);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
+(*jparams GameConfigurationUtil__m_setDefault_1__pO_rV GameConfigurationGauge*)
 PROCEDURE (VAR this: GameConfigurationUtilDesc) m90setDefault9019090pO90rV*(l90gauge: Object);
   VAR
     l90gameConfigurationSingleton: Object;
@@ -140,6 +143,7 @@ BEGIN
         jm90setValue9019090hO9090cGameConfiguration(l90gameConfiguration, jm90getDefaultValue9009090h9090cGameConfiguration(l90gameConfiguration));
         IF jr90exc # NIL THEN RETURN END;
 END m90setDefault9019090pO90rV;
+(*jparams GameConfigurationUtil__m_updateChallange_2__pOO_rV GameOptionsForm,GameConfiguration*)
 PROCEDURE (VAR this: GameConfigurationUtilDesc) m90updateChallange9029090pOO90rV*(l90gameOptionsForm: Object; l90gameConfiguration: Object);
   VAR
     l90gameConfigurationSingleton: Object;

@@ -46,6 +46,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams NullRTSLayer__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NullRTSLayerDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -68,6 +69,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getCurrentScrollSelectionForm9009090p90rO;
+(*jparams NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO_rV ScrollSelectionForm*)
 PROCEDURE (VAR this: NullRTSLayerDesc) m90setCurrentScrollSelectionForm9019090pO90rV*(l90currentScrollSelectionForm: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -85,16 +87,19 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getPlayerGameInput9009090p90rO;
+(*jparams NullRTSLayer__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: NullRTSLayerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams NullRTSLayer__m_onDestroyed_1__pO_rV DestroyedEvent*)
 PROCEDURE (VAR this: NullRTSLayerDesc) m90onDestroyed9019090pO90rV*(l90destroyedEvent: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90onDestroyed9019090pO90rV;
+(*jparams NullRTSLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: NullRTSLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -111,6 +116,7 @@ BEGIN
         RETURN NullRTSFormInputFactory9090s90getInstance9009090h();
     RETURN NIL;
 END m90getRTSFormInput9009090p90rO;
+(*jparams NullRTSLayer__m_add_1__pO_rV Sound*)
 PROCEDURE (VAR this: NullRTSLayerDesc) m90add9019090pO90rV*(l90sound: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

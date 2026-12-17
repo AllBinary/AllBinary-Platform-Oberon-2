@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameCanvasNonBotPaintable9090new9019090pO;
+(*jparams GameCanvasNonBotPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GameCanvasNonBotPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90nonBotPaint9019090hO9090cAllBinaryGameCanvas(this.f90gameCanvas, l90graphics);

@@ -46,11 +46,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BaseChangedGameFeatureListener9090new9009090p;
+(*jparams BaseChangedGameFeatureListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: BaseChangedGameFeatureListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(CommonStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO_rV GameFeatureEvent*)
 PROCEDURE (VAR this: BaseChangedGameFeatureListenerDesc) m90onGameFeatureChange9019090pO90rV*(l90gameFeatureEvent: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90GAME90FEATURE90CHANGED9090cGameFeatureUtil(this.f90gameFeatureUtil)), jm90getWhatChanged9009090h9090cGameFeatureEvent(l90gameFeatureEvent))), this.jself, jgetf90ON90GAME90FEATURE90CHANGE9090cGameFeatureUtil(this.f90gameFeatureUtil));
@@ -60,11 +62,13 @@ BEGIN
         BaseChangedGameFeatureListener9090u90setChanged9019090hZ(this.jself, TRUE);
         IF jr90exc # NIL THEN RETURN END;
 END m90onGameFeatureChange9019090pO90rV;
+(*jparams BaseChangedGameFeatureListener__m_add_1__pO_rV Feature*)
 PROCEDURE (VAR this: BaseChangedGameFeatureListenerDesc) m90add9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90gameFeature);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams BaseChangedGameFeatureListener__m_remove_1__pO_rV Feature*)
 PROCEDURE (VAR this: BaseChangedGameFeatureListenerDesc) m90remove9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90list, l90gameFeature);
@@ -79,6 +83,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setChanged9019090pZ90rV;
+(*jparams BaseChangedGameFeatureListener__m_isChangedFeature_1__pO_rZ Feature*)
 PROCEDURE (VAR this: BaseChangedGameFeatureListenerDesc) m90isChangedFeature9019090pO90rZ*(l90gameFeature: Object): BOOLEAN;
   VAR
     l90isChanged: BOOLEAN;

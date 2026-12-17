@@ -51,56 +51,67 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameMotionGestureListener9090new9019090pO;
+(*jparams GameMotionGestureListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onUpMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onUpMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onDownMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDownMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onLeftMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onLeftMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onRightMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onRightMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onDiagonalDownRightMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalDownRightMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onDiagonalDownLeftMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalDownLeftMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onDiagonalUpRightMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalUpRightMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onDiagonalUpLeftMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         GameMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalUpLeftMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onPressedMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90touchGestureCollection, jm90getMotionGesture9009090h9090cMotionGestureEvent(l90ev));
         IF jr90exc # NIL THEN RETURN END;
 END m90onPressedMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_released_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90released9019090pO90rV*(l90ev: Object);
   VAR
     l90stringBuffer: Object;
@@ -141,9 +152,11 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90released9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onScrolledMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
 END m90onScrolledMotionGestureEvent9019090pO90rV;
+(*jparams GameMotionGestureListener__m_onMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: GameMotionGestureListenerDesc) m90onMotionGestureEvent9019090pO90rV*(l90ev: Object);
   VAR
     l90motionGestureInput: Object;

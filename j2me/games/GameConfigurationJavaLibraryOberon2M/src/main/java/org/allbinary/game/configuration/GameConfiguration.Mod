@@ -68,6 +68,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameConfiguration9090new9049090pTOOO;
+(*jparams GameConfiguration__m_setValue_1__pO_rV Integer*)
 PROCEDURE (VAR this: GameConfigurationDesc) m90setValue9019090pO90rV*(l90value: Object);
   VAR
     l90oldValue: Object;
@@ -85,6 +86,7 @@ BEGIN
         RETURN this.f90value;
     RETURN NIL;
 END m90getValue9009090p90rO;
+(*jparams GameConfiguration__m_setMaxValue_1__pO_rV Integer*)
 PROCEDURE (VAR this: GameConfigurationDesc) m90setMaxValue9019090pO90rV*(l90maxValue: Object);
 BEGIN
         this.f90maxValue := l90maxValue;
@@ -94,6 +96,7 @@ BEGIN
         RETURN this.f90maxValue;
     RETURN NIL;
 END m90getMaxValue9009090p90rO;
+(*jparams GameConfiguration__m_setMinValue_1__pO_rV Integer*)
 PROCEDURE (VAR this: GameConfigurationDesc) m90setMinValue9019090pO90rV*(l90minValue: Object);
 BEGIN
         this.f90minValue := l90minValue;
@@ -103,6 +106,7 @@ BEGIN
         RETURN this.f90minValue;
     RETURN NIL;
 END m90getMinValue9009090p90rO;
+(*jparams GameConfiguration__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: GameConfigurationDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;
@@ -112,6 +116,7 @@ BEGIN
         RETURN this.f90name;
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams GameConfiguration__m_setDefaultValue_1__pO_rV Integer*)
 PROCEDURE (VAR this: GameConfigurationDesc) m90setDefaultValue9019090pO90rV*(l90defaultValue: Object);
 BEGIN
         this.f90defaultValue := l90defaultValue;
@@ -159,6 +164,7 @@ BEGIN
         RETURN jm90toString9009090h9090cStringMaker(l90stringBuffer);
     RETURN NIL;
 END m90toString9009090p90rT;
+(*jparams GameConfiguration__m_setModifiable_1__pO_rV Boolean*)
 PROCEDURE (VAR this: GameConfigurationDesc) m90setModifiable9019090pO90rV*(l90modifiable: Object);
 BEGIN
         this.f90modifiable := l90modifiable;

@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoCacheWaypoint9090new9029090pOO;
+(*jparams NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
 BEGIN
         NoCacheWaypoint9090super90setAllBinaryGameLayerManager9019090hO(this.jself, l90allBinaryGameLayerManager);
@@ -45,16 +46,19 @@ END m90setAllBinaryGameLayerManager9019090pO90rV;
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90releaseCachedPaths9009090p90rV*();
 BEGIN
 END m90releaseCachedPaths9009090p90rV;
+(*jparams NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90getPathsListFromCacheOnly9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
 BEGIN
         RETURN jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getPathsListFromCacheOnly9019090pO90rO;
+(*jparams NoCacheWaypoint__m_getPathsListRunnable_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90getPathsListRunnable9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
 BEGIN
         RETURN NoCacheWaypoint9090u90createPaths9019090hO(this.jself, l90geographicMapCellPosition);
     RETURN NIL;
 END m90getPathsListRunnable9019090pO90rO;
+(*jparams NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90getEndGeographicMapCellPosition9019090pO90rO*(l90startGeographicMapCellPosition: Object): Object;
   VAR
     l90endList: Object;
@@ -84,6 +88,7 @@ BEGIN
         RETURN l90endGeographicMapCellPosition;
     RETURN NIL;
 END m90getEndGeographicMapCellPosition9019090pO90rO;
+(*jparams NoCacheWaypoint__m_createPaths_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90createPaths9019090pO90rO*(l90startGeographicMapCellPosition: Object): Object;
   VAR
     l90endGeographicMapCellPosition: Object;
@@ -142,11 +147,13 @@ BEGIN
         RETURN l90list;
     RETURN NIL;
 END m90createPaths9019090pO90rO;
+(*jparams NoCacheWaypoint__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams NoCacheWaypoint__m_onBuildingEvent_1__pO_rV RTSLayerEvent*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90onBuildingEvent9019090pO90rV*(l90event: Object);
 BEGIN
 END m90onBuildingEvent9019090pO90rV;
@@ -155,6 +162,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(NoCacheWaypoint9090u90getConnectedWaypointList9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90reset9009090p90rV;
+(*jparams NoCacheWaypoint__m_visit_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: NoCacheWaypointDesc) m90visit9019090pO90rV*(l90unitLayer: Object);
   VAR
     l90size: INTEGER;

@@ -283,6 +283,7 @@ BEGIN
         RETURN PCKeyFactory9090sget90SINGLETON();
     RETURN NIL;
 END PCKeyFactory9090s90getInstance9009090p;
+(*jparams PCKeyFactory__m_isSubmission_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isSubmission9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = this.f90ENTER) THEN
@@ -292,6 +293,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isSubmission9019090pO90rZ;
+(*jparams PCKeyFactory__m_isDelete_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isDelete9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = this.f90DEL) THEN
@@ -301,6 +303,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isDelete9019090pO90rZ;
+(*jparams PCKeyFactory__m_isBackSpace_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isBackSpace9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = this.f90BACK90SPACE) THEN
@@ -310,6 +313,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isBackSpace9019090pO90rZ;
+(*jparams PCKeyFactory__m_isUp_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isUp9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF ((l90input = this.f90DPAD90UP) OR (l90input = this.f90DPAD90UP2)) THEN
@@ -319,6 +323,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isUp9019090pO90rZ;
+(*jparams PCKeyFactory__m_isDown_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isDown9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF ((l90input = this.f90DPAD90DOWN) OR (l90input = this.f90DPAD90DOWN2)) THEN
@@ -328,6 +333,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isDown9019090pO90rZ;
+(*jparams PCKeyFactory__m_isLeft_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isLeft9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF ((l90input = this.f90DPAD90LEFT) OR (l90input = this.f90DPAD90LEFT2)) THEN
@@ -337,6 +343,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isLeft9019090pO90rZ;
+(*jparams PCKeyFactory__m_isRight_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isRight9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF ((l90input = this.f90DPAD90RIGHT) OR (l90input = this.f90DPAD90RIGHT2)) THEN
@@ -346,6 +353,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isRight9019090pO90rZ;
+(*jparams PCKeyFactory__m_isEnter_1__pO_rZ Input*)
 PROCEDURE (VAR this: PCKeyFactoryDesc) m90isEnter9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         IF (l90input = this.f90ENTER) THEN

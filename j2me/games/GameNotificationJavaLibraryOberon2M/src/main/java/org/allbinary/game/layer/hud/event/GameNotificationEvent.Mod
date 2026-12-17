@@ -69,10 +69,12 @@ BEGIN
         RETURN this.f90removeable;
     RETURN NIL;
 END m90getPermanent9009090p90rO;
+(*jparams GameNotificationEvent__m_setString_1__pT_rV String*)
 PROCEDURE (VAR this: GameNotificationEventDesc) m90setString9019090pT90rV*(l90string: Object);
 BEGIN
         this.f90string := l90string;
 END m90setString9019090pT90rV;
+(*jparams GameNotificationEvent__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: GameNotificationEventDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;

@@ -35,9 +35,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HealLayer9090new9009090p;
+(*jparams HealLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HealLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams HealLayer__m_visit_1__pO_rV HealthInterface*)
 PROCEDURE (VAR this: HealLayerDesc) m90visit9019090pO90rV*(l90healthInterface: Object);
 BEGIN
         IF jm90isAlive9009090h9090cHealthInterface(l90healthInterface) THEN

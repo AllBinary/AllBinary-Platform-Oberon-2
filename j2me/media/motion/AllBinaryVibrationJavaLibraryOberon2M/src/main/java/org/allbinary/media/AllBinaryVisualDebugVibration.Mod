@@ -51,6 +51,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryVisualDebugVibration9090new9009090p;
+(*jparams AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryVisualDebugVibrationDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -67,6 +68,7 @@ BEGIN
         jr90setget(jgetf90delay9090cTimeDelayHelper(this.f90timeDelayHelper), l90duration);
         IF jr90exc # NIL THEN RETURN END;
 END m90vibrate9039090pIII90rV;
+(*jparams AllBinaryVisualDebugVibration__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryVisualDebugVibrationDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         IF jm90isTimeTNT9009090h9090cTimeDelayHelper(this.f90timeDelayHelper) THEN

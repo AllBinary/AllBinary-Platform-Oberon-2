@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllAnalogControllerVisitor9090new9009090p;
+(*jparams AllAnalogControllerVisitor__m_process_2__pOO_rV AllBinaryLayerManager,AnalogLocationInputProcessor*)
 PROCEDURE (VAR this: AllAnalogControllerVisitorDesc) m90process9029090pOO90rV*(l90allbinaryLayerManager: Object; l90analogLocationInputProcessor: Object);
   VAR
     l90analogLocationInputList: Object;

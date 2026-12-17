@@ -52,7 +52,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90animationInterfaceArray.a[l90index] := jcast90IndexedAnimation(jm90getInstance9019090hI(this.f90basicAnimationInterfaceFactoryInterfaceArray.a[l90index], l90instanceId));
+            l90animationInterfaceArray.a[l90index] := jcast90IndexedAnimation(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(this.f90basicAnimationInterfaceFactoryInterfaceArray.a[l90index], l90instanceId));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;
         END;
@@ -70,6 +70,7 @@ BEGIN
         RETURN this.f90basicAnimationInterfaceFactoryInterfaceArray;
     RETURN NIL;
 END m90getBasicAnimationInterfaceFactoryInterfaceArray9009090p90rAO;
+(*jparams SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: SimultaneousCompoundIndexAnimationInterfaceFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

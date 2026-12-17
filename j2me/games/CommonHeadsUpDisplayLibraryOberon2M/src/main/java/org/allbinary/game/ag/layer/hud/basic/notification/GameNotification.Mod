@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameNotification9090new9009090p;
+(*jparams GameNotification__m_add_3__pTOO_rV String,Integer,BasicColor*)
 PROCEDURE (VAR this: GameNotificationDesc) m90add9039090pTOO90rV*(l90string: Object; l90seconds: Object; l90basicColor: Object);
 BEGIN
         IF (~jm90contains9019090hT9090cBasicArrayList(this.f90stringList, l90string)) THEN

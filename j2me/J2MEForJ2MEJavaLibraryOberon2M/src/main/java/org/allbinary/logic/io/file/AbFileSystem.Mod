@@ -53,21 +53,25 @@ BEGIN
         RETURN AbFileSystem9090sget90instance();
     RETURN NIL;
 END AbFileSystem9090s90getInstance9009090p;
+(*jparams AbFileSystem__m_isDirectoryOrFile_1__pT_rZ String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90isDirectoryOrFile9019090pT90rZ*(l90path: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isDirectoryOrFile9019090pT90rZ;
+(*jparams AbFileSystem__m_isDirectory_1__pT_rZ String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90isDirectory9019090pT90rZ*(l90path: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isDirectory9019090pT90rZ;
+(*jparams AbFileSystem__m_getFilesAsStringArrayForPath_1__pT_rAT String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90getFilesAsStringArrayForPath9019090pT90rAT*(l90currentDirPath: Object): JObjArray;
 BEGIN
         RETURN jm90getArrayInstance9009090h9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getFilesAsStringArrayForPath9019090pT90rAT;
+(*jparams AbFileSystem__m_readAsString_1__pT_rT String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90readAsString9019090pT90rT*(l90fileName: Object): Object;
   VAR
     l90bytes: JIntArray;
@@ -77,22 +81,24 @@ BEGIN
         RETURN AbFileSystem9090u90readAsString9029090hTAB(this.jself, l90fileName, l90bytes);
     RETURN NIL;
 END m90readAsString9019090pT90rT;
+(*jparams AbFileSystem__m_readAsString_2__pTAB_rT String,_*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90readAsString9029090pTAB90rT*(l90fileName: Object; l90bytes: JIntArray): Object;
 BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90readAsString9029090pTAB90rT;
+(*jparams AbFileSystem__m_close_1__pO_rZ Object*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90close9019090pO90rZ*(l90closeable: Object): BOOLEAN;
   VAR
     l90inputStream: Object;
     l90e: Object;
-    jres90N699670: Object;
-    jexc90N699670: Object;
-    jtbrk90N699670: BOOLEAN;
-    jtcont90N699670: BOOLEAN;
+    jres90N6997990: Object;
+    jexc90N6997990: Object;
+    jtbrk90N6997990: BOOLEAN;
+    jtcont90N6997990: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N699670();
+  PROCEDURE jtry90N6997990();
   BEGIN
             IF (l90closeable # NIL) THEN
                 l90inputStream := (jcast90InputStream(l90closeable));
@@ -102,20 +108,20 @@ PROCEDURE (VAR this: AbFileSystemDesc) m90close9019090pO90rZ*(l90closeable: Obje
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N699670;
+  END jtry90N6997990;
 BEGIN
-        jtbrk90N699670 := FALSE; jtcont90N699670 := FALSE; jres90N699670 := NIL;
-        jtry90N699670(); jres90N699670 := jr90takeExc();
-        IF jres90N699670 # NIL THEN
-            jexc90N699670 := jr90excObj(jres90N699670);
+        jtbrk90N6997990 := FALSE; jtcont90N6997990 := FALSE; jres90N6997990 := NIL;
+        jtry90N6997990(); jres90N6997990 := jr90takeExc();
+        IF jres90N6997990 # NIL THEN
+            jexc90N6997990 := jr90excObj(jres90N6997990);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N699670) THEN
-                l90e := jexc90N699670;
+            IF jisa90Exception(jexc90N6997990) THEN
+                l90e := jexc90N6997990;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90CLOSE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N699670);
+                jr90throw(jres90N6997990);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;

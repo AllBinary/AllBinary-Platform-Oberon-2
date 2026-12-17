@@ -55,8 +55,9 @@ BEGIN
         RETURN this.f90waypointLayer;
     RETURN NIL;
 END m90getWaypointLayer9009090p90rO;
-PROCEDURE (VAR this: PrimaryWaypointHelperDesc) m90setWaypointLayer9019090pO90rV*(l90waypointLayer: Object);
+(*jparams PrimaryWaypointHelper__m_setWaypointLayer_1__pO_rV WaypointLayer*)
+PROCEDURE (VAR this: PrimaryWaypointHelperDesc) m90setWaypointLayer9019090pO90rV*(l90waypointLayer90j1: Object);
 BEGIN
-        this.f90waypointLayer := l90waypointLayer;
+        this.f90waypointLayer := l90waypointLayer90j1;
 END m90setWaypointLayer9019090pO90rV;
 

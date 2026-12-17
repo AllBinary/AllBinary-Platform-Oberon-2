@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VectorRotationAnimation9090new9039090pAI3OO;
+(*jparams VectorRotationAnimation__m_setFrameByDirection_1__pO_rV Direction*)
 PROCEDURE (VAR this: VectorRotationAnimationDesc) m90setFrameByDirection9019090pO90rV*(l90direction: Object);
   VAR
     l90angle: Object;
@@ -46,6 +47,7 @@ BEGIN
         VectorRotationAnimation9090u90adjustFrameToAngle9019090hO(this.jself, l90angle);
         IF jr90exc # NIL THEN RETURN END;
 END m90setFrameByDirection9019090pO90rV;
+(*jparams VectorRotationAnimation__m_setFrameToAngle_1__pO_rV Angle*)
 PROCEDURE (VAR this: VectorRotationAnimationDesc) m90setFrameToAngle9019090pO90rV*(l90angle: Object);
 BEGIN
         VectorRotationAnimation9090u90adjustFrameToAngle9019090hO(this.jself, l90angle);
@@ -63,9 +65,10 @@ BEGIN
         VectorRotationAnimation9090u90setFrame9019090hI(this.jself, jm90getFrameForAngle9029090hII9090cFrameUtil(this.f90frameUtil, l90newAngle, jm90getAngleIncrement9009090h9090cAngleIncrementInfo(jm90getAngleIncrementInfo9009090h9090cAngleInfo(this.f90angleInfo))));
         IF jr90exc # NIL THEN RETURN END;
 END m90adjustFrame9019090pI90rV;
-PROCEDURE (VAR this: VectorRotationAnimationDesc) m90adjustFrameToAngle9019090pO90rV*(l90newAngle: Object);
+(*jparams VectorRotationAnimation__m_adjustFrameToAngle_1__pO_rV Angle*)
+PROCEDURE (VAR this: VectorRotationAnimationDesc) m90adjustFrameToAngle9019090pO90rV*(l90newAngle90j1: Object);
 BEGIN
-        VectorRotationAnimation9090u90adjustFrame9019090hI(this.jself, jm90getValue9009090h9090cAngle(l90newAngle));
+        VectorRotationAnimation9090u90adjustFrame9019090hI(this.jself, jm90getValue9009090h9090cAngle(l90newAngle90j1));
         IF jr90exc # NIL THEN RETURN END;
 END m90adjustFrameToAngle9019090pO90rV;
 

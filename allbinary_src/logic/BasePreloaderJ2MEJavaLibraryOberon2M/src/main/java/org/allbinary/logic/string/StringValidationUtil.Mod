@@ -53,6 +53,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StringValidationUtil9090new9009090p;
+(*jparams StringValidationUtil__m_containsSpaces_1__pT_rZ String*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90containsSpaces9019090pT90rZ*(l90value: Object): BOOLEAN;
 BEGIN
         IF (jm90indexOf9019090hC9090cString(l90value, 32) >= 0) THEN
@@ -62,6 +63,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90containsSpaces9019090pT90rZ;
+(*jparams StringValidationUtil__m_isNumber_1__pT_rZ String*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90isNumber9019090pT90rZ*(l90value: Object): BOOLEAN;
   VAR
     l90numberOfDecimalPoints: INTEGER;
@@ -101,6 +103,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isNumberFromChar9019090pC90rZ;
+(*jparams StringValidationUtil__m_isValidRequired_3__pTII_rZ String,_,_*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90isValidRequired9039090pTII90rZ*(l90value: Object; l90min: INTEGER; l90max: INTEGER): BOOLEAN;
 BEGIN
         IF ((jm90length9009090h9090cString(l90value) < l90min) OR (jm90length9009090h9090cString(l90value) > l90max)) THEN
@@ -110,6 +113,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isValidRequired9039090pTII90rZ;
+(*jparams StringValidationUtil__m_isValidRequiredNumber_3__pTII_rZ String,_,_*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90isValidRequiredNumber9039090pTII90rZ*(l90value: Object; l90min: INTEGER; l90max: INTEGER): BOOLEAN;
 BEGIN
         IF ((StringValidationUtil9090u90isEmpty9019090hT(this.jself, l90value) OR (jm90length9009090h9090cString(l90value) < l90min)) OR (jm90length9009090h9090cString(l90value) > l90max)) THEN
@@ -123,6 +127,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isValidRequiredNumber9039090pTII90rZ;
+(*jparams StringValidationUtil__m_isValidNotRequired_3__pTII_rZ String,_,_*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90isValidNotRequired9039090pTII90rZ*(l90value: Object; l90min: INTEGER; l90max: INTEGER): BOOLEAN;
 BEGIN
         IF (jm90length9009090h9090cString(l90value) > 0) THEN
@@ -135,6 +140,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isValidNotRequired9039090pTII90rZ;
+(*jparams StringValidationUtil__m_isValidNotRequiredNumber_3__pTII_rZ String,_,_*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90isValidNotRequiredNumber9039090pTII90rZ*(l90value: Object; l90min: INTEGER; l90max: INTEGER): BOOLEAN;
 BEGIN
         IF (jm90length9009090h9090cString(l90value) > 0) THEN
@@ -151,6 +157,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isValidNotRequiredNumber9039090pTII90rZ;
+(*jparams StringValidationUtil__m_isEmpty_1__pT_rZ String*)
 PROCEDURE (VAR this: StringValidationUtilDesc) m90isEmpty9019090pT90rZ*(l90string: Object): BOOLEAN;
 BEGIN
         IF ((jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90string, jgetf90NULL90STRING9090cStringUtil(this.f90stringUtil)) # 0) & (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90string, jgetf90EMPTY90STRING9090cStringUtil(this.f90stringUtil)) # 0)) THEN

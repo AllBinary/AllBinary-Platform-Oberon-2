@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScores9090new9039090pTTT;
+(*jparams HighScores__m_setList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: HighScoresDesc) m90setList9019090pO90rV*(l90orderedHighScoresList: Object);
 BEGIN
         this.f90orderedHighScoresList := l90orderedHighScoresList;
@@ -66,6 +67,7 @@ BEGIN
         RETURN jm90size9009090h9090cBasicArrayList(HighScores9090u90getList9009090h(this.jself));
     RETURN 0;
 END m90getTotal9009090p90rI;
+(*jparams HighScores__m_addHighScore_1__pO_rV HighScore*)
 PROCEDURE (VAR this: HighScoresDesc) m90addHighScore9019090pO90rV*(l90newHighScore: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90orderedHighScoresList, l90newHighScore);
@@ -86,6 +88,7 @@ BEGIN
         RETURN this.f90columnTwoHeading;
     RETURN NIL;
 END m90getColumnTwoHeading9009090p90rT;
+(*jparams HighScores__m_isBestScore_1__pO_rZ HighScore*)
 PROCEDURE (VAR this: HighScoresDesc) m90isBestScore9019090pO90rZ*(l90newHighScore: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;

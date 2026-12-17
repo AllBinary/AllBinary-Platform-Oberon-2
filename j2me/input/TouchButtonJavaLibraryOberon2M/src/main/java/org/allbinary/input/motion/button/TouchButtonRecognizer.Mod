@@ -62,6 +62,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButtonRecognizer9090new9009090p;
+(*jparams TouchButtonRecognizer__m_processRelease_2__pOI_rV TouchButtonInput,_*)
 PROCEDURE (VAR this: TouchButtonRecognizerDesc) m90processRelease9029090pOI90rV*(l90touchButtonInput: Object; l90deviceId: INTEGER);
   VAR
     l90gameKeyEvent: Object;

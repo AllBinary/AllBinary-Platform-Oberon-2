@@ -173,6 +173,7 @@ BEGIN
         RETURN jr90elemIntArray(jm90getTypes9009090h9090cBasicTopViewGeographicMapCellType(this.f90FLOOR90CELL90TYPE), 0);
     RETURN 0;
 END m90getEmptyType9009090p90rI;
+(*jparams BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO_rZ GeographicMapCellType*)
 PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeFactoryDesc) m90isPath9019090pO90rZ*(l90cellType: Object): BOOLEAN;
 BEGIN
         IF jm90isType9019090hO9090cBasicTopViewGeographicMapCellType(this.f90FLOOR90CELL90TYPE, l90cellType) THEN

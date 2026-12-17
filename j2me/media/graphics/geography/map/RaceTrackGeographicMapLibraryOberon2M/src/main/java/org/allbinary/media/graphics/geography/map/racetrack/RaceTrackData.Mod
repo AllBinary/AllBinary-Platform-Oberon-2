@@ -118,6 +118,7 @@ BEGIN
         RETURN this.f90tileSetImage;
     RETURN NIL;
 END m90getTileSetImage9009090p90rO;
+(*jparams RaceTrackData__m_setTileSetImage_1__pO_rV Image*)
 PROCEDURE (VAR this: RaceTrackDataDesc) m90setTileSetImage9019090pO90rV*(l90tileSetImage: Object);
 BEGIN
         this.f90tileSetImage := l90tileSetImage;
@@ -127,6 +128,7 @@ BEGIN
         RETURN this.f90miniTileSetImage;
     RETURN NIL;
 END m90getMiniTileSetImage9009090p90rO;
+(*jparams RaceTrackData__m_setMiniTileSetImage_1__pO_rV Image*)
 PROCEDURE (VAR this: RaceTrackDataDesc) m90setMiniTileSetImage9019090pO90rV*(l90miniTileSetImage: Object);
 BEGIN
         this.f90miniTileSetImage := l90miniTileSetImage;
@@ -149,6 +151,7 @@ PROCEDURE (VAR this: RaceTrackDataDesc) m90setMiniCellHeight9019090pI90rV*(l90mi
 BEGIN
         this.f90miniCellHeight := l90miniCellHeight;
 END m90setMiniCellHeight9019090pI90rV;
+(*jparams RaceTrackData__m_setId_1__pO_rV Integer*)
 PROCEDURE (VAR this: RaceTrackDataDesc) m90setId9019090pO90rV*(l90id: Object);
 BEGIN
         this.f90id := l90id;

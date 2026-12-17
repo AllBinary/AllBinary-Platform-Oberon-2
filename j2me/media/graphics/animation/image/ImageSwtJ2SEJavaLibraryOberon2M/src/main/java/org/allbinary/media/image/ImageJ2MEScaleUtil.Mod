@@ -65,6 +65,7 @@ BEGIN
         RETURN l90scaledImages;
     RETURN NIL;
 END m90scaleArray9039090pAOII90rAO;
+(*jparams ImageJ2MEScaleUtil__m_scale_3__pOII_rO Image,_,_*)
 PROCEDURE (VAR this: ImageJ2MEScaleUtilDesc) m90scale9039090pOII90rO*(l90image: Object; l90width: INTEGER; l90height: INTEGER): Object;
   VAR
     l90scaledImage: Object;

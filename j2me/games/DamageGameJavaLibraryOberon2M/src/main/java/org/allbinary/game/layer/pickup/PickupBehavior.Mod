@@ -59,16 +59,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PickupBehavior9090new9029090pOI;
+(*jparams PickupBehavior__m_doPickup_1__pO_rV PickupProcessorInterface*)
 PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickup9019090pO90rV*(l90pickupProcessorInterface: Object);
   VAR
     l90healthInterfaceCompositeInterface: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N73135: Object;
-    jexc90N73135: Object;
-    jtbrk90N73135: BOOLEAN;
-    jtcont90N73135: BOOLEAN;
-  PROCEDURE jtry90N73135();
+    jres90N73281: Object;
+    jexc90N73281: Object;
+    jtbrk90N73281: BOOLEAN;
+    jtcont90N73281: BOOLEAN;
+  PROCEDURE jtry90N73281();
   BEGIN
             l90healthInterfaceCompositeInterface := jcast90HealthInterfaceCompositeInterface(this.f90ownerLayerInterface);
             IF jr90exc # NIL THEN RETURN END;
@@ -77,26 +78,27 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickup9019090pO90rV*(l90pickupProc
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73135;
+  END jtry90N73281;
 BEGIN
-        jtbrk90N73135 := FALSE; jtcont90N73135 := FALSE; jres90N73135 := NIL;
-        jtry90N73135(); jres90N73135 := jr90takeExc();
-        IF jres90N73135 # NIL THEN
-            jexc90N73135 := jr90excObj(jres90N73135);
+        jtbrk90N73281 := FALSE; jtcont90N73281 := FALSE; jres90N73281 := NIL;
+        jtry90N73281(); jres90N73281 := jr90takeExc();
+        IF jres90N73281 # NIL THEN
+            jexc90N73281 := jr90excObj(jres90N73281);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73135) THEN
-                l90e := jexc90N73135;
+            IF jisa90Exception(jexc90N73281) THEN
+                l90e := jexc90N73281;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("doPickup"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73135);
+                jr90throw(jres90N73281);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90doPickup9019090pO90rV;
+(*jparams PickupBehavior__m_doPickupLayer_1__pO_rV PickedUpLayerInterface*)
 PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickupLayer9019090pO90rV*(l90pickupLayerInterface: Object);
   VAR
     l90pickedUpLayerInterfaceFactoryInterface: Object;
@@ -106,11 +108,11 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickupLayer9019090pO90rV*(l90picku
     l90collidableDestroyableDamageableLayer: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N73485: Object;
-    jexc90N73485: Object;
-    jtbrk90N73485: BOOLEAN;
-    jtcont90N73485: BOOLEAN;
-  PROCEDURE jtry90N73485();
+    jres90N73631: Object;
+    jexc90N73631: Object;
+    jtbrk90N73631: BOOLEAN;
+    jtcont90N73631: BOOLEAN;
+  PROCEDURE jtry90N73631();
   BEGIN
             l90pickedUpLayerInterfaceFactoryInterface := jm90getPickedUpLayerInterfaceFactoryInterface9009090h9090cPickedUpLayerInterface(l90pickupLayerInterface);
             IF jr90exc # NIL THEN RETURN END;
@@ -136,26 +138,27 @@ PROCEDURE (VAR this: PickupBehaviorDesc) m90doPickupLayer9019090pO90rV*(l90picku
             IF jr90exc # NIL THEN RETURN END;
             jm90setPickedUp9009090h9090cPickedUpLayerInterface(l90pickupLayerInterface);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73485;
+  END jtry90N73631;
 BEGIN
-        jtbrk90N73485 := FALSE; jtcont90N73485 := FALSE; jres90N73485 := NIL;
-        jtry90N73485(); jres90N73485 := jr90takeExc();
-        IF jres90N73485 # NIL THEN
-            jexc90N73485 := jr90excObj(jres90N73485);
+        jtbrk90N73631 := FALSE; jtcont90N73631 := FALSE; jres90N73631 := NIL;
+        jtry90N73631(); jres90N73631 := jr90takeExc();
+        IF jres90N73631 # NIL THEN
+            jexc90N73631 := jr90excObj(jres90N73631);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73485) THEN
-                l90e := jexc90N73485;
+            IF jisa90Exception(jexc90N73631) THEN
+                l90e := jexc90N73631;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("doPickup"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73485);
+                jr90throw(jres90N73631);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90doPickupLayer9019090pO90rV;
+(*jparams PickupBehavior__m_add_1__pO_rV CountedPickedUpLayerInterfaceFactoryInterface*)
 PROCEDURE (VAR this: PickupBehaviorDesc) m90add9019090pO90rV*(l90countedPickedUpLayerInterfaceFactoryInterface: Object);
   VAR
     l90partIndex: INTEGER;
@@ -165,6 +168,7 @@ BEGIN
         PickupBehavior9090u90addAt9029090hOI(this.jself, l90countedPickedUpLayerInterfaceFactoryInterface, l90partIndex);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams PickupBehavior__m_addAt_2__pOI_rV CountedPickedUpLayerInterfaceFactoryInterface,_*)
 PROCEDURE (VAR this: PickupBehaviorDesc) m90addAt9029090pOI90rV*(l90countedPickedUpLayerInterfaceFactoryInterface: Object; l90partIndex: INTEGER);
   VAR
     l90collidableDestroyableDamageableLayer: Object;

@@ -44,6 +44,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSLayerTextAnimation9090new9029090pTO;
+(*jparams RTSLayerTextAnimation__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerTextAnimationDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -55,6 +56,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams RTSLayerTextAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: RTSLayerTextAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90adjustedCostY: INTEGER;

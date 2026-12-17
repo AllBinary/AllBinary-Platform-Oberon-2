@@ -47,6 +47,7 @@ BEGIN
         RETURN ResizableListenerHandler9090sget90instance();
     RETURN NIL;
 END ResizableListenerHandler9090s90getInstance9009090p;
+(*jparams ResizableListenerHandler__m_setListener_1__pO_rV ResizableListenerInterface*)
 PROCEDURE (VAR this: ResizableListenerHandlerDesc) m90setListener9019090pO90rV*(l90resizableListenerInterface: Object);
 BEGIN
 END m90setListener9019090pO90rV;

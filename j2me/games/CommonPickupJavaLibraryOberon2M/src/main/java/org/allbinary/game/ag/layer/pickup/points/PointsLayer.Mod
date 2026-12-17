@@ -37,9 +37,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PointsLayer9090new9019090pI;
+(*jparams PointsLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PointsLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams PointsLayer__m_visit_1__pO_rV ScoreableInterface*)
 PROCEDURE (VAR this: PointsLayerDesc) m90visit9019090pO90rV*(l90scoreableInterface: Object);
 BEGIN
         jm90addPoints9019090hI9090cScoreableInterface(l90scoreableInterface, this.f90points);

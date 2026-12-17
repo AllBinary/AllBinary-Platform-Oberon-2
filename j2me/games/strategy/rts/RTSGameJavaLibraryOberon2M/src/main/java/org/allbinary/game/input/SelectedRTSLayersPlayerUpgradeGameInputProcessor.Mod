@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SelectedRTSLayersPlayerUpgradeGameInputProcessor9090new9019090pO;
+(*jparams SelectedRTSLayersPlayerUpgradeGameInputProcessor__m_processEvent_2__pOO_rV AllBinaryLayerManager,GameKeyEvent*)
 PROCEDURE (VAR this: SelectedRTSLayersPlayerUpgradeGameInputProcessorDesc) m90processEvent9029090pOO90rV*(l90allbinaryLayerManager: Object; l90gameKeyEvent: Object);
 BEGIN
         jm90upgrade9009090h9090cSelectedRTSLayersPlayerGameInput(this.f90selectedRTSLayersPlayerGameInput);

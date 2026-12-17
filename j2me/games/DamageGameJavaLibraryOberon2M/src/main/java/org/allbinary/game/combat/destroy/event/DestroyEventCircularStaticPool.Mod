@@ -50,11 +50,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DestroyEventCircularStaticPool9090new9009090p;
+(*jparams DestroyEventCircularStaticPool__m_init_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DestroyEventCircularStaticPoolDesc) m90init9019090pO90rV*(l90combatGameCanvas: Object);
 BEGIN
         jm90initAllBinaryEventCircularPool9019090hO9090cAllBinaryEventCircularPool(this.f90EVENT90POOL, DestroyEventFactory9090new9019090hO(l90combatGameCanvas));
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO_rO AllBinaryLayer*)
 PROCEDURE (VAR this: DestroyEventCircularStaticPoolDesc) m90getInstanceForLayer9019090pO90rO*(l90layerInterface: Object): Object;
   VAR
     l90destroyedEvent: Object;

@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FillAnimation9090new9049090pAIIIO;
+(*jparams FillAnimation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: FillAnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
   VAR
     l90changed: BOOLEAN;
@@ -57,6 +58,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90setBasicColorP9019090pO90rV;
+(*jparams FillAnimation__m_changeBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: FillAnimationDesc) m90changeBasicColor9019090pO90rV*(l90basicColor: Object);
   VAR
     l90changed: BOOLEAN;
@@ -98,6 +100,7 @@ END m90setMaxScale9029090pFF90rV;
 PROCEDURE (VAR this: FillAnimationDesc) m90updateModifiers9009090p90rV*();
 BEGIN
 END m90updateModifiers9009090p90rV;
+(*jparams FillAnimation__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: FillAnimationDesc) m90paint9019090pO90rV*(l90g: Object);
 BEGIN
         jm90drawRGB9089090hAIIIIIIIZ9090cGraphics(l90g, FillAnimation9090uget90pixelBuffer(this.jself), 0, FillAnimation9090uget90width(this.jself), 0, 0, FillAnimation9090uget90width(this.jself), FillAnimation9090uget90height(this.jself), TRUE);

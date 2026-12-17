@@ -52,6 +52,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FileStreamFactory9090new9009090p;
+(*jparams FileStreamFactory__m_getFileInputStreamInstance_2__pTT_rO String,String*)
 PROCEDURE (VAR this: FileStreamFactoryDesc) m90getFileInputStreamInstance9029090pTT90rO*(l90path: Object; l90fileName: Object): Object;
   VAR
     l90FILEABPATH: Object;
@@ -64,6 +65,7 @@ BEGIN
         RETURN AbFileInputStream9090s90createFromAbFile9019090hO(l90file);
     RETURN NIL;
 END m90getFileInputStreamInstance9029090pTT90rO;
+(*jparams FileStreamFactory__m_getFileOutputStreamInstance_2__pTT_rO String,String*)
 PROCEDURE (VAR this: FileStreamFactoryDesc) m90getFileOutputStreamInstance9029090pTT90rO*(l90path: Object; l90fileName: Object): Object;
   VAR
     l90FILEABPATH: Object;
@@ -83,6 +85,7 @@ BEGIN
         RETURN AbFileOutputStream9090s90createFromAbFile9019090hO(l90file);
     RETURN NIL;
 END m90getFileOutputStreamInstance9029090pTT90rO;
+(*jparams FileStreamFactory__m_delete_2__pTT_rV String,String*)
 PROCEDURE (VAR this: FileStreamFactoryDesc) m90delete9029090pTT90rV*(l90path: Object; l90fileName: Object);
   VAR
     l90FILEABPATH: Object;

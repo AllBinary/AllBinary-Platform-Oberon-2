@@ -47,6 +47,7 @@ BEGIN
         ResourceRelativeRelationshipFactory9090u90setInitialized9019090hZ(this.jself, TRUE);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pI90rV;
+(*jparams ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pT_rO String*)
 PROCEDURE (VAR this: ResourceRelativeRelationshipFactoryDesc) m90getResourceRelativeRelationshipList9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90listCanBeNull: Object;
@@ -60,6 +61,7 @@ BEGIN
         RETURN jcast90BasicArrayList(l90listCanBeNull);
     RETURN NIL;
 END m90getResourceRelativeRelationshipList9019090pT90rO;
+(*jparams ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pTO_rV String,RelativeRelationship*)
 PROCEDURE (VAR this: ResourceRelativeRelationshipFactoryDesc) m90addResourceRelativeRelationship9029090pTO90rV*(l90resource: Object; l90hardPoint: Object);
   VAR
     l90list: Object;

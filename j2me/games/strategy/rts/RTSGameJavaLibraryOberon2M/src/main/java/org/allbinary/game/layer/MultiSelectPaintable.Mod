@@ -52,6 +52,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultiSelectPaintable9090new9009090p;
+(*jparams MultiSelectPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MultiSelectPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -65,6 +66,7 @@ BEGIN
         this.f90textLine2Y := ((this.f90y + jm90getHeight9009090h9090cFont(l90font)));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams MultiSelectPaintable__m_update_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: MultiSelectPaintableDesc) m90update9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -122,6 +124,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90rootNameList);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams MultiSelectPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MultiSelectPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90setColor9019090hI9090cGraphics(l90graphics, this.f90backgroundColor);

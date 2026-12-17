@@ -35,12 +35,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VelocityBehaviorBase9090new9009090p;
+(*jparams VelocityBehaviorBase__m_reduce_3__pOII_rV BasicVelocityProperties,_,_*)
 PROCEDURE (VAR this: VelocityBehaviorBaseDesc) m90reduce9039090pOII90rV*(l90velocityProperties: Object; l90nominator: INTEGER; l90denominator: INTEGER);
 BEGIN
 END m90reduce9039090pOII90rV;
+(*jparams VelocityBehaviorBase__m_reduceX_3__pOII_rV BasicVelocityProperties,_,_*)
 PROCEDURE (VAR this: VelocityBehaviorBaseDesc) m90reduceX9039090pOII90rV*(l90velocityProperties: Object; l90nominator: INTEGER; l90denominator: INTEGER);
 BEGIN
 END m90reduceX9039090pOII90rV;
+(*jparams VelocityBehaviorBase__m_reduceY_3__pOII_rV BasicVelocityProperties,_,_*)
 PROCEDURE (VAR this: VelocityBehaviorBaseDesc) m90reduceY9039090pOII90rV*(l90velocityProperties: Object; l90nominator: INTEGER; l90denominator: INTEGER);
 BEGIN
 END m90reduceY9039090pOII90rV;

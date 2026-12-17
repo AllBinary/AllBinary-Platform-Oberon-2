@@ -63,13 +63,13 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m90keyPressedByDevice9029090pII90rV
     l90input: Object;
     l90gameKeyEvent: Object;
     l90e: Object;
-    jres90N85256: Object;
-    jexc90N85256: Object;
-    jtbrk90N85256: BOOLEAN;
-    jtcont90N85256: BOOLEAN;
-  PROCEDURE jtry90N85256();
+    jres90N85383: Object;
+    jexc90N85383: Object;
+    jtbrk90N85383: BOOLEAN;
+    jtcont90N85383: BOOLEAN;
+  PROCEDURE jtry90N85383();
   BEGIN
-            PreLogUtil9090s90put9039090hTOU(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90KEY90CODE90LABEL9090cInputFactory(this.f90inputFactory)), l90keyCode), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jgetf90DEVICE90ID90LABEL9090cInputFactory(this.f90inputFactory)), l90deviceId)), this.jself, jgetf90KEY90PRESSED9090cGameInputStrings(this.f90gameInputStrings));
+            PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90KEY90CODE90LABEL9090cInputFactory(this.f90inputFactory)), l90keyCode), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jgetf90DEVICE90ID90LABEL9090cInputFactory(this.f90inputFactory)), l90deviceId)), this.jself, jgetf90KEY90PRESSED9090cGameInputStrings(this.f90gameInputStrings));
             IF jr90exc # NIL THEN RETURN END;
             l90input := jm90getInstanceById9019090hI9090cInputFactory(this.f90inputFactory, l90keyCode);
             IF jr90exc # NIL THEN RETURN END;
@@ -77,24 +77,25 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m90keyPressedByDevice9029090pII90rV
             IF jr90exc # NIL THEN RETURN END;
             jm90fireEventForGameKeyEvent9019090hO9090cDownKeyEventHandler(this.f90downKeyEventHandler, l90gameKeyEvent);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85256;
+  END jtry90N85383;
 BEGIN
-        jtbrk90N85256 := FALSE; jtcont90N85256 := FALSE; jres90N85256 := NIL;
-        jtry90N85256(); jres90N85256 := jr90takeExc();
-        IF jres90N85256 # NIL THEN
-            jexc90N85256 := jr90excObj(jres90N85256);
+        jtbrk90N85383 := FALSE; jtcont90N85383 := FALSE; jres90N85383 := NIL;
+        jtry90N85383(); jres90N85383 := jr90takeExc();
+        IF jres90N85383 # NIL THEN
+            jexc90N85383 := jr90excObj(jres90N85383);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85256) THEN
-                l90e := jexc90N85256;
+            IF jisa90Exception(jexc90N85383) THEN
+                l90e := jexc90N85383;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ADD90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85256);
+                jr90throw(jres90N85383);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90keyPressedByDevice9029090pII90rV;
+(*jparams FormInputProcessor__m_keyReleasedByDevice_3__pOII_rV Canvas,_,_*)
 PROCEDURE (VAR this: FormInputProcessorDesc) m90keyReleasedByDevice9039090pOII90rV*(l90canvas: Object; l90keyCode: INTEGER; l90deviceId: INTEGER);
   VAR
     l90input: Object;
@@ -102,16 +103,16 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m90keyReleasedByDevice9039090pOII90
     l90gameKeyEventSourceInterface: Object;
     l90gameKeyEvent: Object;
     l90e: Object;
-    jres90N85823: Object;
-    jexc90N85823: Object;
-    jtbrk90N85823: BOOLEAN;
-    jtcont90N85823: BOOLEAN;
-  PROCEDURE jtry90N85823();
+    jres90N859950: Object;
+    jexc90N859950: Object;
+    jtbrk90N859950: BOOLEAN;
+    jtcont90N859950: BOOLEAN;
+  PROCEDURE jtry90N859950();
   BEGIN
             l90input := jm90getInstanceById9019090hI9090cInputFactory(this.f90inputFactory, l90keyCode);
             IF jr90exc # NIL THEN RETURN END;
             IF jm90isEnter9019090hO9090cPlatformKeyFactory(this.f90platformKeyFactory, l90input) THEN
-                PreLogUtil9090s90put9039090hTOU(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90KEY90CODE90LABEL9090cInputFactory(this.f90inputFactory)), l90keyCode), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jgetf90DEVICE90ID90LABEL9090cInputFactory(this.f90inputFactory)), l90deviceId)), this.jself, jgetf90KEY90RELEASED9090cGameInputStrings(this.f90gameInputStrings));
+                PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90KEY90CODE90LABEL9090cInputFactory(this.f90inputFactory)), l90keyCode), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), jgetf90DEVICE90ID90LABEL9090cInputFactory(this.f90inputFactory)), l90deviceId)), this.jself, jgetf90KEY90RELEASED9090cGameInputStrings(this.f90gameInputStrings));
                 IF jr90exc # NIL THEN RETURN END;
                 l90gameKey := jgetf90KEY90NUM09090cGameKeyFactory(GameKeyFactory9090s90getInstance9009090h());
                 IF jr90exc # NIL THEN RETURN END;
@@ -125,19 +126,19 @@ PROCEDURE (VAR this: FormInputProcessorDesc) m90keyReleasedByDevice9039090pOII90
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85823;
+  END jtry90N859950;
 BEGIN
-        jtbrk90N85823 := FALSE; jtcont90N85823 := FALSE; jres90N85823 := NIL;
-        jtry90N85823(); jres90N85823 := jr90takeExc();
-        IF jres90N85823 # NIL THEN
-            jexc90N85823 := jr90excObj(jres90N85823);
+        jtbrk90N859950 := FALSE; jtcont90N859950 := FALSE; jres90N859950 := NIL;
+        jtry90N859950(); jres90N859950 := jr90takeExc();
+        IF jres90N859950 # NIL THEN
+            jexc90N859950 := jr90excObj(jres90N859950);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85823) THEN
-                l90e := jexc90N85823;
+            IF jisa90Exception(jexc90N859950) THEN
+                l90e := jexc90N859950;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ADD90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85823);
+                jr90throw(jres90N859950);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

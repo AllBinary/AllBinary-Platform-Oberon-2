@@ -95,11 +95,13 @@ BEGIN
         RETURN this.f90commandStack;
     RETURN NIL;
 END m90getCommandStack9009090p90rO;
+(*jparams MyCanvas__m_isCommand_1__pO_rZ Command*)
 PROCEDURE (VAR this: MyCanvasDesc) m90isCommand9019090pO90rZ*(l90command: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cABStack(this.f90commandStack, l90command);
     RETURN FALSE;
 END m90isCommand9019090pO90rZ;
+(*jparams MyCanvas__m_addCommand_1__pO_rV Command*)
 PROCEDURE (VAR this: MyCanvasDesc) m90addCommand9019090pO90rV*(l90command: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cABStack(this.f90commandStack, l90command)) THEN
@@ -110,6 +112,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addCommand9019090pO90rV;
+(*jparams MyCanvas__m_removeCommand_1__pO_rV Command*)
 PROCEDURE (VAR this: MyCanvasDesc) m90removeCommand9019090pO90rV*(l90command: Object);
 BEGIN
         jm90removeElement9019090hO9090cABStack(this.f90commandStack, l90command);
@@ -133,6 +136,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllCommands9009090p90rV;
+(*jparams MyCanvas__m_setCommandListener_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: MyCanvasDesc) m90setCommandListener9019090pO90rV*(l90l: Object);
 BEGIN
         MyCanvas9090super90setCommandListener9019090hO(this.jself, l90l);
@@ -181,12 +185,15 @@ BEGIN
         jm90process9009090h9090cDisplayInfoSingleton(this.f90displayInfo);
         IF jr90exc # NIL THEN RETURN END;
 END m90process9009090p90rV;
+(*jparams MyCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MyCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams MyCanvas__m_draw_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MyCanvasDesc) m90draw9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90draw9019090pO90rV;
+(*jparams MyCanvas__m_hasChild_1__pO_rZ MyCanvas*)
 PROCEDURE (VAR this: MyCanvasDesc) m90hasChild9019090pO90rZ*(l90displayable: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hT9090cBasicArrayList(this.f90childNameList, jgetf90name9090cMyCanvas(l90displayable));
@@ -225,6 +232,7 @@ BEGIN
         jm90pointerReleased9029090hII9090cTouchJ2ME(this.f90touchME, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90pointerReleased9029090pII90rV;
+(*jparams MyCanvas__m_nextSong_3__pOII_rV Sound,_,_*)
 PROCEDURE (VAR this: MyCanvasDesc) m90nextSong9039090pOII90rV*(l90nextSongSound: Object; l90leftVolume: INTEGER; l90rightVolume: INTEGER);
 BEGIN
 END m90nextSong9039090pOII90rV;

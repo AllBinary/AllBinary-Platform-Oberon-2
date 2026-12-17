@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ReleaseHelper9090new9019090pO;
+(*jparams ReleaseHelper__m_release_2__pOI_rV TouchButtonInput,_*)
 PROCEDURE (VAR this: ReleaseHelperDesc) m90release9029090pOI90rV*(l90touchButtonInput: Object; l90deviceId: INTEGER);
   VAR
     l90nextTouchButtonInput: Object;

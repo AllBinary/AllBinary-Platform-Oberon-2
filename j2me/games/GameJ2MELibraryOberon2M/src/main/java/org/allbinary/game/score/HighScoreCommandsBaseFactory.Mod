@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoreCommandsBaseFactory9090new9019090pAO;
+(*jparams HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO_rZ Command*)
 PROCEDURE (VAR this: HighScoreCommandsBaseFactoryDesc) m90isHighScoreCommand9019090pO90rZ*(l90command: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -58,6 +59,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isHighScoreCommand9019090pO90rZ;
+(*jparams HighScoreCommandsBaseFactory__m_getIndex_1__pO_rI Command*)
 PROCEDURE (VAR this: HighScoreCommandsBaseFactoryDesc) m90getIndex9019090pO90rI*(l90command: Object): INTEGER;
   VAR
     l90index: INTEGER;

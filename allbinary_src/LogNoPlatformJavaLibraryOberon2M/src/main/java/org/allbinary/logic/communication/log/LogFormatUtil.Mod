@@ -47,18 +47,21 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LogFormatUtil9090new9009090p;
+(*jparams LogFormatUtil__m_get_4__pTTTO_rT String,String,String,Object*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90get9049090pTTTO90rT*(l90className: Object; l90functionName: Object; l90specialMessage: Object; l90exception: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90get9049090pTTTO90rT;
+(*jparams LogFormatUtil__m_getS_3__pTTT_rT String,String,String*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90getS9039090pTTT90rT*(l90className: Object; l90functionName: Object; l90specialMessage: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getS9039090pTTT90rT;
+(*jparams LogFormatUtil__m_getO_1__pO_rT Object*)
 PROCEDURE (VAR this: LogFormatUtilDesc) m90getO9019090pO90rT*(l90exception: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

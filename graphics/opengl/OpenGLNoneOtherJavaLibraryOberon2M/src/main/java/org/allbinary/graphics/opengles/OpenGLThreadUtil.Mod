@@ -47,6 +47,7 @@ BEGIN
         RETURN OpenGLThreadUtil9090sget90instance();
     RETURN NIL;
 END OpenGLThreadUtil9090s90getInstance9009090p;
+(*jparams OpenGLThreadUtil__m_set_1__pO_rV Object*)
 PROCEDURE (VAR this: OpenGLThreadUtilDesc) m90set9019090pO90rV*(l90glSurfaceView: Object);
 BEGIN
 END m90set9019090pO90rV;

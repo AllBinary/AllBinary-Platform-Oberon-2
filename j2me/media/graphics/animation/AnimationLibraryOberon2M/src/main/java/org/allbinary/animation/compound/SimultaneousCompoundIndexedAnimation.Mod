@@ -105,11 +105,12 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90nextFrame9009090h(this.f90animationInterfaceArray.a[l90index]);
+            jm90nextFrame9009090h9090cAnimation(this.f90animationInterfaceArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90nextFrame9009090p90rV;
+(*jparams SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: SimultaneousCompoundIndexedAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90size: INTEGER;
@@ -120,12 +121,13 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90paintXY9039090hOII(this.f90animationInterfaceArray.a[l90index], l90graphics, l90x, l90y);
+            jm90paintXY9039090hOII9090cAnimation(this.f90animationInterfaceArray.a[l90index], l90graphics, l90x, l90y);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: SimultaneousCompoundIndexedAnimationDesc) m90paintThreedXYZ9049090pOIII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
   VAR
     l90size: INTEGER;
@@ -136,7 +138,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90paintThreedXYZ9049090hOIII(this.f90animationInterfaceArray.a[l90index], l90graphics, l90x, l90y, l90z);
+            jm90paintThreedXYZ9049090hOIII9090cAnimation(this.f90animationInterfaceArray.a[l90index], l90graphics, l90x, l90y, l90z);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;

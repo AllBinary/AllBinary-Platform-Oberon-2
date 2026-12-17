@@ -52,6 +52,7 @@ BEGIN
         RETURN OpenGLImageSpecificFactory9090sget90instance();
     RETURN NIL;
 END OpenGLImageSpecificFactory9090s90getInstance9009090p;
+(*jparams OpenGLImageSpecificFactory__m_setImageFactory_1__pO_rV OpenGLImageFactory*)
 PROCEDURE (VAR this: OpenGLImageSpecificFactoryDesc) m90setImageFactory9019090pO90rV*(l90imageFactory: Object);
 BEGIN
         this.f90imageFactory := l90imageFactory;

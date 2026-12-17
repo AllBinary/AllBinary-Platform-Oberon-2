@@ -83,6 +83,7 @@ BEGIN
         this.f90currentHeight := jr90idiv((TopToBottomImageAnimation9090u90getDrawHeight9009090h(this.jself) * TopToBottomImageAnimation9090u90getFrame9009090h(this.jself)), TopToBottomImageAnimation9090u90getSize9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams TopToBottomImageAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TopToBottomImageAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90drawRegion90999090hOIIIIIIII9090cGraphics(l90graphics, TopToBottomImageAnimation9090u90getImage9009090h(this.jself), TopToBottomImageAnimation9090u90getStartX9009090h(this.jself), TopToBottomImageAnimation9090u90getStartY9009090h(this.jself), TopToBottomImageAnimation9090u90getDrawWidth9009090h(this.jself), this.f90currentHeight, Sprite9090sget90TRANS90NONE(), l90x, l90y, this.f90anchor);

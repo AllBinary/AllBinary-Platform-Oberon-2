@@ -28,6 +28,7 @@ BEGIN
     this.f90scaleProperties := ScaleProperties9090sget90instance();
     IF jr90exc # NIL THEN RETURN END;
 END BaseImageAnimationFactory9090initFields;
+(*jparams BaseImageAnimationFactory__s_createFactoryBase_5__pOAIIIO Image,_,_,_,AnimationBehaviorFactory*)
 PROCEDURE BaseImageAnimationFactory9090s90createFactoryBase9059090pOAIIIO*(l90image: Object; l90sequenceArray: JIntArray; l90width: INTEGER; l90height: INTEGER; l90animationBehaviorFactory: Object): Object;
 BEGIN
     BaseImageAnimationFactory9090clinit();
@@ -80,13 +81,14 @@ BEGIN
         RETURN this.f90sequenceArray;
     RETURN NIL;
 END m90getSequenceArray9009090p90rAI;
+(*jparams BaseImageAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: BaseImageAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
         this.f90scaleProperties := l90scaleProperties;
         IF jgetf90shouldScale9090cScaleProperties(this.f90scaleProperties) THEN
-            jr90setget(jgetf90scaleWidth9090cScaleProperties(this.f90scaleProperties), jr90d2i(((jr90d2f(jgetf90width9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor)) * jgetf90scaleX9090cScaleProperties(this.f90scaleProperties)))));
+            jr90setget(jgetf90scaleWidth9090cScaleProperties(this.f90scaleProperties), jr90d2i(((jr90d2f(jr90d(jr90d2f(jgetf90width9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor)))) * jgetf90scaleX9090cScaleProperties(this.f90scaleProperties)))));
             IF jr90exc # NIL THEN RETURN END;
-            jr90setget(jgetf90scaleHeight9090cScaleProperties(this.f90scaleProperties), jr90d2i(((jr90d2f(jgetf90height9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor)) * jgetf90scaleY9090cScaleProperties(this.f90scaleProperties)))));
+            jr90setget(jgetf90scaleHeight9090cScaleProperties(this.f90scaleProperties), jr90d2i(((jr90d2f(jr90d(jr90d2f(jgetf90height9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor)))) * jgetf90scaleY9090cScaleProperties(this.f90scaleProperties)))));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
         END;

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScreenRepaintUtil9090new9009090p;
+(*jparams ScreenRepaintUtil__s_repaint_1__pO Displayable*)
 PROCEDURE ScreenRepaintUtil9090s90repaint9019090pO*(l90displayable: Object);
 BEGIN
     ScreenRepaintUtil9090clinit();

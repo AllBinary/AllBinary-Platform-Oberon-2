@@ -53,6 +53,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageRotationUtil9090new9009090p;
+(*jparams ImageRotationUtil__m_rotateImage_3__pOOI_rV Image,Image,_*)
 PROCEDURE (VAR this: ImageRotationUtilDesc) m90rotateImage9039090pOOI90rV*(l90originalImage: Object; l90image: Object; l90totalAngle: INTEGER);
   VAR
     l90originalImage2: Object;
@@ -77,14 +78,14 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        l90originalSwtImage := (jcast90Image(jm90getImage9009090h9090cImage(l90originalImage2)));
+        l90originalSwtImage := (jcast90SwtGraphicsImage(jm90getImage9009090h9090cImage(l90originalImage2)));
         IF jr90exc # NIL THEN RETURN END;
         l90gc := NIL;
         l90copySwtImage := NIL;
         IF jm90isMutable9009090h9090cImage(l90image) THEN
             l90swtImage := jcast90SwtMutableImage(l90image);
             IF jr90exc # NIL THEN RETURN END;
-            l90copySwtImage := jcast90Image(jm90getImage9009090h9090cSwtMutableImage(l90swtImage));
+            l90copySwtImage := jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtMutableImage(l90swtImage));
             IF jr90exc # NIL THEN RETURN END;
             l90gc := jm90getGc9009090h9090cSwtMutableImage(l90swtImage);
             IF jr90exc # NIL THEN RETURN END;
@@ -96,6 +97,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90rotateImage9039090pOOI90rV;
+(*jparams ImageRotationUtil__m_createRotatedImage_2__pOI_rO Image,_*)
 PROCEDURE (VAR this: ImageRotationUtilDesc) m90createRotatedImage9029090pOI90rO*(l90originalImage: Object; l90rotationInDegrees: INTEGER): Object;
 BEGIN
         RETURN l90originalImage;

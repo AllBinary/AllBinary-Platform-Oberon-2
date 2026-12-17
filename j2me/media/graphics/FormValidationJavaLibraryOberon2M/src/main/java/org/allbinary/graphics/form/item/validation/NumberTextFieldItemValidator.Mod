@@ -43,11 +43,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NumberTextFieldItemValidator9090new9049090pOIII;
+(*jparams NumberTextFieldItemValidator__m_isNumberValid_1__pO_rO Integer*)
 PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m90isNumberValid9019090pO90rO*(l90value: Object): Object;
 BEGIN
         RETURN jgetf90TRUE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());
     RETURN NIL;
 END m90isNumberValid9019090pO90rO;
+(*jparams NumberTextFieldItemValidator__m_toNumberVector_1__pO_rO Integer*)
 PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m90toNumberVector9019090pO90rO*(l90value: Object): Object;
 BEGIN
         RETURN BasicArrayListD9090new9009090h();
@@ -59,15 +61,15 @@ PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m90isValid9009090p90rO*()
     l90string: Object;
     l90textLength: INTEGER;
     l90e: Object;
-    jres90N75527: Object;
-    jexc90N75527: Object;
-    jtbrk90N75527: BOOLEAN;
-    jtcont90N75527: BOOLEAN;
-  PROCEDURE jtry90N75527();
+    jres90N757990: Object;
+    jexc90N757990: Object;
+    jtbrk90N757990: BOOLEAN;
+    jtcont90N757990: BOOLEAN;
+  PROCEDURE jtry90N757990();
   BEGIN
                 Integer9090s90parseInt9019090hT(jm90getString9009090h9090cABTextFieldItem(this.f90textFieldItem));
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75527;
+  END jtry90N757990;
 BEGIN
         l90result := jgetf90TRUE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -76,17 +78,17 @@ BEGIN
         l90textLength := jm90length9009090h9090cString(l90string);
         IF jr90exc # NIL THEN RETURN NIL END;
         IF ((l90textLength > 0) & (l90textLength < this.f90maxChars)) THEN
-            jtbrk90N75527 := FALSE; jtcont90N75527 := FALSE; jres90N75527 := NIL;
-            jtry90N75527(); jres90N75527 := jr90takeExc();
-            IF jres90N75527 # NIL THEN
-                jexc90N75527 := jr90excObj(jres90N75527);
+            jtbrk90N757990 := FALSE; jtcont90N757990 := FALSE; jres90N757990 := NIL;
+            jtry90N757990(); jres90N757990 := jr90takeExc();
+            IF jres90N757990 # NIL THEN
+                jexc90N757990 := jr90excObj(jres90N757990);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90NumberFormatException(jexc90N75527) THEN
-                    l90e := jexc90N75527;
+                IF jisa90NumberFormatException(jexc90N757990) THEN
+                    l90e := jexc90N757990;
                 l90result := jgetf90FALSE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());
                 IF jr90exc # NIL THEN RETURN NIL END;
                 ELSE
-                    jr90throw(jres90N75527);
+                    jr90throw(jres90N757990);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -116,11 +118,11 @@ PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m90toList9009090p90rO*():
     l90stringMaker: Object;
     l90number: Object;
     l90e: Object;
-    jres90N76441: Object;
-    jexc90N76441: Object;
-    jtbrk90N76441: BOOLEAN;
-    jtcont90N76441: BOOLEAN;
-  PROCEDURE jtry90N76441();
+    jres90N76704: Object;
+    jexc90N76704: Object;
+    jtbrk90N76704: BOOLEAN;
+    jtcont90N76704: BOOLEAN;
+  PROCEDURE jtry90N76704();
   BEGIN
                 l90number := jm90createInstance9019090hI9090cSmallIntegerSingletonFactory(l90smallIntegerSingletonFactory, Integer9090s90parseInt9019090hT(jm90getString9009090h9090cABTextFieldItem(this.f90textFieldItem)));
                 IF jr90exc # NIL THEN RETURN END;
@@ -136,7 +138,7 @@ PROCEDURE (VAR this: NumberTextFieldItemValidatorDesc) m90toList9009090p90rO*():
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N76441;
+  END jtry90N76704;
 BEGIN
         l90list := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -153,19 +155,19 @@ BEGIN
         l90stringMaker := StringMaker9090new9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
         IF ((l90textLength > 0) & (l90textLength < this.f90maxChars)) THEN
-            jtbrk90N76441 := FALSE; jtcont90N76441 := FALSE; jres90N76441 := NIL;
-            jtry90N76441(); jres90N76441 := jr90takeExc();
-            IF jres90N76441 # NIL THEN
-                jexc90N76441 := jr90excObj(jres90N76441);
+            jtbrk90N76704 := FALSE; jtcont90N76704 := FALSE; jres90N76704 := NIL;
+            jtry90N76704(); jres90N76704 := jr90takeExc();
+            IF jres90N76704 # NIL THEN
+                jexc90N76704 := jr90excObj(jres90N76704);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90NumberFormatException(jexc90N76441) THEN
-                    l90e := jexc90N76441;
+                IF jisa90NumberFormatException(jexc90N76704) THEN
+                    l90e := jexc90N76704;
                 jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jm90add9019090hT9090cBasicArrayList(l90list, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, l90name), jr90str(" is not a number"))));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 ELSE
-                    jr90throw(jres90N76441);
+                    jr90throw(jres90N76704);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FrictionProperties9090new9009090p;
+(*jparams FrictionProperties__m_friction_2__pOI_rV VelocityProperties,_*)
 PROCEDURE (VAR this: FrictionPropertiesDesc) m90friction9029090pOI90rV*(l90velocityProperties: Object; l90nominator: INTEGER);
 BEGIN
         jm90reduce9039090hOII9090cDragVelocityBehavior(DragVelocityBehavior9090sget90instance(), l90velocityProperties, l90nominator, FrictionData9090s90getFrictionDenominator9009090h());

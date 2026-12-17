@@ -71,6 +71,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellHistory9090new9009090p;
+(*jparams GeographicMapCellHistory__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -97,6 +98,7 @@ BEGIN
         RETURN jm90size9009090h9090cBasicArrayList(this.f90list);
     RETURN 0;
 END m90getSize9009090p90rI;
+(*jparams GeographicMapCellHistory__m_trackAll_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90trackAll9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -121,6 +123,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90trackAll9019090pO90rV;
+(*jparams GeographicMapCellHistory__m_track_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90track9019090pO90rV*(l90geographicMapCellPosition: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90geographicMapCellPosition)) THEN
@@ -141,6 +144,7 @@ BEGIN
         RETURN this.f90visitedList;
     RETURN NIL;
 END m90getVisited9009090p90rO;
+(*jparams GeographicMapCellHistory__m_getAfterIfNotLast_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90getAfterIfNotLast9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
   VAR
     l90localList: Object;
@@ -210,6 +214,7 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m90getFirstUnvisitedIndex9009090p90rI;
+(*jparams GeographicMapCellHistory__m_getInPathButNotTracked_1__pO_rO BasicArrayList*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90getInPathButNotTracked9019090pO90rO*(l90pathList: Object): Object;
   VAR
     l90inPathButNotTrackedList: Object;
@@ -240,6 +245,7 @@ BEGIN
         RETURN l90inPathButNotTrackedList;
     RETURN NIL;
 END m90getInPathButNotTracked9019090pO90rO;
+(*jparams GeographicMapCellHistory__m_isVisited_1__pO_rZ GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90isVisited9019090pO90rZ*(l90geographicMapCellPosition: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -260,6 +266,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isVisited9019090pO90rZ;
+(*jparams GeographicMapCellHistory__m_visit_1__pO_rZ GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90visit9019090pO90rZ*(l90geographicMapCellPosition: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -307,6 +314,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isAllVisited29009090p90rZ;
+(*jparams GeographicMapCellHistory__m_isPortionVisited_1__pO_rZ BasicDecimal*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90isPortionVisited9019090pO90rZ*(l90basicDecimal: Object): BOOLEAN;
   VAR
     l90size: INTEGER;
@@ -350,6 +358,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90totalVisited := 0;
 END m90reset9009090p90rV;
+(*jparams GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO_rV Graphics,AllBinaryTiledLayer,GPoint*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisitedRelativeToPoint9039090pOOO90rV*(l90graphics: Object; l90tiledLayer: Object; l90point: Object);
   VAR
     l90x: INTEGER;
@@ -370,6 +379,7 @@ BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90animation, l90graphics, (l90x + this.f90halfWidth), (l90y + (l90height)));
         IF jr90exc # NIL THEN RETURN END;
 END m90paintNotVisitedRelativeToPoint9039090pOOO90rV;
+(*jparams GeographicMapCellHistory__m_paintNotVisited_2__pOO_rV Graphics,BasicGeographicMap*)
 PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisited9029090pOO90rV*(l90graphics: Object; l90geographicMapInterface: Object);
   VAR
     l90localVisitedList: Object;
@@ -379,11 +389,11 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisited9029090pOO9
     l90index: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N78461: Object;
-    jexc90N78461: Object;
-    jtbrk90N78461: BOOLEAN;
-    jtcont90N78461: BOOLEAN;
-  PROCEDURE jtry90N78461();
+    jres90N78486: Object;
+    jexc90N78486: Object;
+    jtbrk90N78486: BOOLEAN;
+    jtcont90N78486: BOOLEAN;
+  PROCEDURE jtry90N78486();
   BEGIN
             jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
             IF jr90exc # NIL THEN RETURN END;
@@ -408,21 +418,21 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisited9029090pOO9
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N78461;
+  END jtry90N78486;
 BEGIN
-        jtbrk90N78461 := FALSE; jtcont90N78461 := FALSE; jres90N78461 := NIL;
-        jtry90N78461(); jres90N78461 := jr90takeExc();
-        IF jres90N78461 # NIL THEN
-            jexc90N78461 := jr90excObj(jres90N78461);
+        jtbrk90N78486 := FALSE; jtcont90N78486 := FALSE; jres90N78486 := NIL;
+        jtry90N78486(); jres90N78486 := jr90takeExc();
+        IF jres90N78486 # NIL THEN
+            jexc90N78486 := jr90excObj(jres90N78486);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N78461) THEN
-                l90e := jexc90N78461;
+            IF jisa90Exception(jexc90N78486) THEN
+                l90e := jexc90N78486;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("paintNotVisited"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N78461);
+                jr90throw(jres90N78486);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

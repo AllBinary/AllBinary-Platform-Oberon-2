@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TrackingEvent9090new9019090pO;
+(*jparams TrackingEvent__m_init_1__pO_rV Object*)
 PROCEDURE (VAR this: TrackingEventDesc) m90init9019090pO90rV*(l90anyType: Object);
 BEGIN
         TrackingEvent9090u90setSource9019090hO(this.jself, l90anyType);
@@ -53,10 +54,12 @@ BEGIN
         RETURN this.f90layerInterface;
     RETURN NIL;
 END m90getLayerInterface9009090p90rO;
+(*jparams TrackingEvent__m_setLayerInterface_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: TrackingEventDesc) m90setLayerInterface9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         this.f90layerInterface := l90layerInterface;
 END m90setLayerInterface9019090pO90rV;
+(*jparams TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: TrackingEventDesc) m90setLayerInterfaceForCircularStaticPool9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         this.f90layerInterface := l90layerInterface;

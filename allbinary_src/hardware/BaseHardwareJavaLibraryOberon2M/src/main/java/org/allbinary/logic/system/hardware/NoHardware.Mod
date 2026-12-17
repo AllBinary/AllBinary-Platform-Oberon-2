@@ -57,11 +57,13 @@ BEGIN
         RETURN jr90str("No Hardware");
     RETURN NIL;
 END m90toString9009090p90rT;
+(*jparams NoHardware__m_compareTo_1__pO_rZ HardwareInterface*)
 PROCEDURE (VAR this: NoHardwareDesc) m90compareTo9019090pO90rZ*(l90hardwareInterface: Object): BOOLEAN;
 BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90compareTo9019090pO90rZ;
+(*jparams NoHardware__m_difference_1__pO_rO HardwareInterface*)
 PROCEDURE (VAR this: NoHardwareDesc) m90difference9019090pO90rO*(l90hardwareInterface: Object): Object;
 BEGIN
         RETURN jgetf90NULL90TABLE9090cStdUtil(StdUtil9090s90getInstance9009090h());

@@ -37,11 +37,12 @@ BEGIN
     this.f90rectangleP := RectangleFactory9090sget90SINGLETON();
     IF jr90exc # NIL THEN RETURN END;
 END TouchButton9090initFields;
+(*jparams TouchButton__s_createButton_6__pOOOOII TouchButtonInput,TouchButtonResource,Rectangle,CellPosition,_,_*)
 PROCEDURE TouchButton9090s90createButton9069090pOOOOII*(l90touchButtonInput: Object; l90touchButtonResource: Object; l90rawRectangle: Object; l90cellPosition: Object; l90xBorder: INTEGER; l90yBorder: INTEGER): Object;
 BEGIN
     TouchButton9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN TouchButton9090new9079090hOUUOOII(l90touchButtonInput, jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9090cTouchButtonResource(l90touchButtonResource)), 0), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90HINT9090cTouchButtonResource(l90touchButtonResource)), 0), l90rawRectangle, l90cellPosition, l90xBorder, l90yBorder);
+        RETURN TouchButton9090new9079090hOOOOOII(l90touchButtonInput, jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9090cTouchButtonResource(l90touchButtonResource)), 0), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90HINT9090cTouchButtonResource(l90touchButtonResource)), 0), l90rawRectangle, l90cellPosition, l90xBorder, l90yBorder);
     RETURN NIL;
 END TouchButton9090s90createButton9069090pOOOOII;
 PROCEDURE TouchButton9090init9079090pOOOOOII*(this: TouchButton; l90touchButtonInput: Object; l90animationInterface: Object; l90hintAnimationInterface: Object; l90rawRectangle: Object; l90cellPosition: Object; l90xBorder: INTEGER; l90yBorder: INTEGER);
@@ -72,11 +73,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButton9090new9079090pOOOOOII;
+(*jparams TouchButton__m_paintHint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TouchButtonDesc) m90paintHint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90hintAnimationInterface, l90graphics, this.f90animationX, this.f90hintAnimationY);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintHint9019090pO90rV;
+(*jparams TouchButton__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TouchButtonDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintXY9039090hOII9090cAnimation(this.f90animationInterface, l90graphics, this.f90animationX, this.f90animationY);
@@ -89,11 +92,11 @@ PROCEDURE (VAR this: TouchButtonDesc) m90updateRectangle9009090p90rV*();
     l90y: INTEGER;
     l90point: Object;
     l90e: Object;
-    jres90N71621: Object;
-    jexc90N71621: Object;
-    jtbrk90N71621: BOOLEAN;
-    jtcont90N71621: BOOLEAN;
-  PROCEDURE jtry90N71621();
+    jres90N71633: Object;
+    jexc90N71633: Object;
+    jtbrk90N71633: BOOLEAN;
+    jtcont90N71633: BOOLEAN;
+  PROCEDURE jtry90N71633();
   BEGIN
             l90pointFactory := PointFactory9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -111,19 +114,19 @@ PROCEDURE (VAR this: TouchButtonDesc) m90updateRectangle9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             this.f90hintAnimationY := (this.f90animationY - 32);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71621;
+  END jtry90N71633;
 BEGIN
-        jtbrk90N71621 := FALSE; jtcont90N71621 := FALSE; jres90N71621 := NIL;
-        jtry90N71621(); jres90N71621 := jr90takeExc();
-        IF jres90N71621 # NIL THEN
-            jexc90N71621 := jr90excObj(jres90N71621);
+        jtbrk90N71633 := FALSE; jtcont90N71633 := FALSE; jres90N71633 := NIL;
+        jtry90N71633(); jres90N71633 := jr90takeExc();
+        IF jres90N71633 # NIL THEN
+            jexc90N71633 := jr90excObj(jres90N71633);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71621) THEN
-                l90e := jexc90N71621;
+            IF jisa90Exception(jexc90N71633) THEN
+                l90e := jexc90N71633;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("updateRectangle"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71621);
+                jr90throw(jres90N71633);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

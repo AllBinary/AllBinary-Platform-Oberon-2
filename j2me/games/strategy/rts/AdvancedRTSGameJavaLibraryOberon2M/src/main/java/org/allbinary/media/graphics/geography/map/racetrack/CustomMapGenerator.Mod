@@ -76,7 +76,7 @@ BEGIN
             l90index2 := l90startIndex2;
         WHILE (l90index2 >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-                this.f90customMapArray.a[l90index](JIntArray).a[l90index2] := CustomMapGenerator9090u90getCustomType9039090hIIU(this.jself, l90index2, l90index, l90mapArray.a[l90index](JIntArray).a[l90index2]);
+                this.f90customMapArray.a[l90index](JIntArray).a[l90index2] := CustomMapGenerator9090u90getCustomType9039090hIII(this.jself, l90index2, l90index, l90mapArray.a[l90index](JIntArray).a[l90index2]);
                 IF jr90exc # NIL THEN RETURN END;
             l90index2 := l90index2 - 1;
             END;

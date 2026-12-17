@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END XYOscillateVelocityMovement9090new9039090pOII;
+(*jparams XYOscillateVelocityMovement__m_process_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: XYOscillateVelocityMovementDesc) m90process9019090pO90rV*(l90layer: Object);
 BEGIN
         XYOscillateVelocityMovement9090super90process9019090hO(this.jself, l90layer);

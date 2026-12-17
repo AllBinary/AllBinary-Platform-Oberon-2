@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoBasicConstantVelocityMovement9090new9009090p;
+(*jparams NoBasicConstantVelocityMovement__m_process_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: NoBasicConstantVelocityMovementDesc) m90process9019090pO90rV*(l90layer: Object);
 BEGIN
 END m90process9019090pO90rV;

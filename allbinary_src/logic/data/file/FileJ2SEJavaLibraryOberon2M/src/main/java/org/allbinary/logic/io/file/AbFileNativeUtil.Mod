@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbFileNativeUtil9090new9009090p;
+(*jparams AbFileNativeUtil__s_get_1__pO AbFile*)
 PROCEDURE AbFileNativeUtil9090s90get9019090pO*(l90file: Object): Object;
 BEGIN
     AbFileNativeUtil9090clinit();

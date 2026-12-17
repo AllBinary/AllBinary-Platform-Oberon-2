@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicInputMappingHelpPaintable9090new9029090pAOO;
+(*jparams BasicInputMappingHelpPaintable__m_update_2__pOO_rV GameKey,Input*)
 PROCEDURE (VAR this: BasicInputMappingHelpPaintableDesc) m90update9029090pOO90rV*(l90selectedGameKey: Object; l90selectedInput: Object);
   VAR
     l90gameKeyMapping: Object;
@@ -85,6 +86,7 @@ BEGIN
         BasicInputMappingHelpPaintable9090super90setInputInfoP9019090hAT(this.jself, l90keyInfo);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9029090pOO90rV;
+(*jparams BasicInputMappingHelpPaintable__m_get_1__pO_rT BasicArrayList*)
 PROCEDURE (VAR this: BasicInputMappingHelpPaintableDesc) m90get9019090pO90rT*(l90keyList: Object): Object;
   VAR
     l90commonSeps: Object;

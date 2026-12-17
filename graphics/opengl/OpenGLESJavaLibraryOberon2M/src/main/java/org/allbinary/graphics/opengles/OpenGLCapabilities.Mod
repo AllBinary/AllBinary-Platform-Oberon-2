@@ -127,6 +127,7 @@ END m90isInitialized9009090p90rZ;
 PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90requireInitialization9009090p90rV*();
 BEGIN
 END m90requireInitialization9009090p90rV;
+(*jparams OpenGLCapabilities__m_initCapabilities_1__pO_rV GL10*)
 PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l90gl: Object);
   VAR
     l90METHOD90NAME: Object;
@@ -140,17 +141,17 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l
     l90e: Object;
     l90stringUtil: Object;
     l90maxTextureSizeArray: JIntArray;
-    jres90N74704: Object;
-    jexc90N74704: Object;
-    jtbrk90N74704: BOOLEAN;
-    jtcont90N74704: BOOLEAN;
-    jres90N75117: Object;
-    jexc90N75117: Object;
-    jtbrk90N75117: BOOLEAN;
-    jtcont90N75117: BOOLEAN;
-  PROCEDURE ^ jtry90N74704();
-  PROCEDURE ^ jtry90N75117();
-  PROCEDURE jtry90N74704();
+    jres90N762993: Object;
+    jexc90N762993: Object;
+    jtbrk90N762993: BOOLEAN;
+    jtcont90N762993: BOOLEAN;
+    jres90N76706: Object;
+    jexc90N76706: Object;
+    jtbrk90N76706: BOOLEAN;
+    jtcont90N76706: BOOLEAN;
+  PROCEDURE ^ jtry90N762993();
+  PROCEDURE ^ jtry90N76706();
+  PROCEDURE jtry90N762993();
   BEGIN
             l90features := Features9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -170,19 +171,19 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N75117 := FALSE; jtcont90N75117 := FALSE; jres90N75117 := NIL;
-            jtry90N75117(); jres90N75117 := jr90takeExc();
-            IF jres90N75117 # NIL THEN
-                jexc90N75117 := jr90excObj(jres90N75117);
+            jtbrk90N76706 := FALSE; jtcont90N76706 := FALSE; jres90N76706 := NIL;
+            jtry90N76706(); jres90N76706 := jr90takeExc();
+            IF jres90N76706 # NIL THEN
+                jexc90N76706 := jr90excObj(jres90N76706);
                 IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N75117) THEN
-                    l90e := jexc90N75117;
+            IF jisa90Exception(jexc90N76706) THEN
+                    l90e := jexc90N76706;
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, l90METHOD90NAME, l90e);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                    jr90throw(jres90N75117);
+                    jr90throw(jres90N76706);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
@@ -299,8 +300,8 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l
             IF jr90exc # NIL THEN RETURN END;
             this.f90maxTextureSize := l90maxTextureSizeArray.a[0];
             this.f90initialized := TRUE;
-  END jtry90N74704;
-  PROCEDURE jtry90N75117();
+  END jtry90N762993;
+  PROCEDURE jtry90N76706();
   BEGIN
                 IF ((this.f90glShaderVersionString # NIL) & (jm90indexOf9019090hC9090cString(this.f90glShaderVersionString, 46) >= 0)) THEN
                     l90startIndex := jm90lastIndexOf9019090hC9090cString(this.f90glShaderVersionString, 32);
@@ -314,28 +315,29 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90initCapabilities9019090pO90rV*(l
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75117;
+  END jtry90N76706;
 BEGIN
         l90METHOD90NAME := jr90str("initGLCapabilities");
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N74704 := FALSE; jtcont90N74704 := FALSE; jres90N74704 := NIL;
-        jtry90N74704(); jres90N74704 := jr90takeExc();
-        IF jres90N74704 # NIL THEN
-            jexc90N74704 := jr90excObj(jres90N74704);
+        jtbrk90N762993 := FALSE; jtcont90N762993 := FALSE; jres90N762993 := NIL;
+        jtry90N762993(); jres90N762993 := jr90takeExc();
+        IF jres90N762993 # NIL THEN
+            jexc90N762993 := jr90excObj(jres90N762993);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N74704) THEN
-                l90e := jexc90N74704;
+            IF jisa90Exception(jexc90N762993) THEN
+                l90e := jexc90N762993;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, l90METHOD90NAME, l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N74704);
+                jr90throw(jres90N762993);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90initCapabilities9019090pO90rV;
+(*jparams OpenGLCapabilities__m_isExtension_1__pO_rZ OpenGLFeature*)
 PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90isExtension9019090pO90rZ*(l90gameFeature: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -432,11 +434,11 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90toString9009090p90rT*(): Object;
     l90index: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N799581: Object;
-    jexc90N799581: Object;
-    jtbrk90N799581: BOOLEAN;
-    jtcont90N799581: BOOLEAN;
-  PROCEDURE jtry90N799581();
+    jres90N81170: Object;
+    jexc90N81170: Object;
+    jtbrk90N81170: BOOLEAN;
+    jtcont90N81170: BOOLEAN;
+  PROCEDURE jtry90N81170();
   BEGIN
             l90tokenizer := Tokenizer9090new9019090hT(jgetf90SPACE9090cCommonSeps(l90commonSeps));
             IF jr90exc # NIL THEN RETURN END;
@@ -449,12 +451,12 @@ PROCEDURE (VAR this: OpenGLCapabilitiesDesc) m90toString9009090p90rT*(): Object;
                 IF jr90exc # NIL THEN RETURN END;
                 jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90NEW90LINE9090cCommonSeps(l90commonSeps));
                 IF jr90exc # NIL THEN RETURN END;
-                jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90toString9019090hU9090cStringUtil(this.f90stringUtil, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90list), l90index)));
+                jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90toString9019090hO9090cStringUtil(this.f90stringUtil, jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90list), l90index)));
                 IF jr90exc # NIL THEN RETURN END;
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N799581;
+  END jtry90N81170;
 BEGIN
         l90commonSeps := CommonSeps9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -498,19 +500,19 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str(" GL_EXTENSIONS: "));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N799581 := FALSE; jtcont90N799581 := FALSE; jres90N799581 := NIL;
-        jtry90N799581(); jres90N799581 := jr90takeExc();
-        IF jres90N799581 # NIL THEN
-            jexc90N799581 := jr90excObj(jres90N799581);
+        jtbrk90N81170 := FALSE; jtcont90N81170 := FALSE; jres90N81170 := NIL;
+        jtry90N81170(); jres90N81170 := jr90takeExc();
+        IF jres90N81170 # NIL THEN
+            jexc90N81170 := jr90excObj(jres90N81170);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N799581) THEN
-                l90e := jexc90N799581;
+            IF jisa90Exception(jexc90N81170) THEN
+                l90e := jexc90N81170;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90TOSTRING9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N799581);
+                jr90throw(jres90N81170);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

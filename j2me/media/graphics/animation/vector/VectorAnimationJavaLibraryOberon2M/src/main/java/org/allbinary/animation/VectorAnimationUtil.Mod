@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VectorAnimationUtil9090new9009090p;
+(*jparams VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI_rAI3 BasicArrayList,_*)
 PROCEDURE (VAR this: VectorAnimationUtilDesc) m90toAnimationArrayFromListOfPointListWithPointsPerFrame9029090pOI90rAI3*(l90vector: Object; l90pointsPerFrame: INTEGER): JObjArray;
   VAR
     l90size: INTEGER;
@@ -85,6 +86,7 @@ BEGIN
         RETURN l90points;
     RETURN NIL;
 END m90toAnimationArrayFromListOfPointListWithPointsPerFrame9029090pOI90rAI3;
+(*jparams VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO_rAI3 BasicArrayList*)
 PROCEDURE (VAR this: VectorAnimationUtilDesc) m90toAnimationArrayFromListOfPointList9019090pO90rAI3*(l90vector: Object): JObjArray;
   VAR
     l90size: INTEGER;
@@ -125,14 +127,15 @@ BEGIN
         RETURN l90points;
     RETURN NIL;
 END m90toAnimationArrayFromListOfPointList9019090pO90rAI3;
+(*jparams VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO_rAI2 BasicArrayList*)
 PROCEDURE (VAR this: VectorAnimationUtilDesc) m90toFrameArrayFromPointBasicArrayList9019090pO90rAI2*(l90list: Object): JObjArray;
   VAR
-    l90points: JObjArray;
+    l90points90j1: JObjArray;
     l90size: INTEGER;
     l90nextPoint: Object;
     l90index: INTEGER;
 BEGIN
-        l90points := jr90newIntArray2(jm90size9009090h9090cBasicArrayList(l90list), 2);
+        l90points90j1 := jr90newIntArray2(jm90size9009090h9090cBasicArrayList(l90list), 2);
         IF jr90exc # NIL THEN RETURN NIL END;
         l90size := jm90size9009090h9090cBasicArrayList(l90list);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -141,14 +144,14 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             l90nextPoint := jcast90GPoint(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90list), l90index));
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90points.a[l90index](JIntArray).a[0] := jm90getX9009090h9090cGPoint(l90nextPoint);
+            l90points90j1.a[l90index](JIntArray).a[0] := jm90getX9009090h9090cGPoint(l90nextPoint);
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90points.a[l90index](JIntArray).a[1] := jm90getY9009090h9090cGPoint(l90nextPoint);
+            l90points90j1.a[l90index](JIntArray).a[1] := jm90getY9009090h9090cGPoint(l90nextPoint);
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90points;
+        RETURN l90points90j1;
     RETURN NIL;
 END m90toFrameArrayFromPointBasicArrayList9019090pO90rAI2;
 

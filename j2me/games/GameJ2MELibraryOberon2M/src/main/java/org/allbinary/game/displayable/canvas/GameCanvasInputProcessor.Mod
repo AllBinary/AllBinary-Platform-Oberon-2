@@ -69,11 +69,11 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90keyPressedByDevice9029090p
     l90gameKeyEvent: Object;
     l90keyCodeAsInteger: Object;
     l90e: Object;
-    jres90N85333: Object;
-    jexc90N85333: Object;
-    jtbrk90N85333: BOOLEAN;
-    jtcont90N85333: BOOLEAN;
-  PROCEDURE jtry90N85333();
+    jres90N856994: Object;
+    jexc90N856994: Object;
+    jtbrk90N856994: BOOLEAN;
+    jtcont90N856994: BOOLEAN;
+  PROCEDURE jtry90N856994();
   BEGIN
             l90gameKey := jm90getInstanceForCanvas9029090hOI9090cInputToGameKeyMapping(this.f90inputToGameKeyMapping, this.f90allBinaryGameCanvas, l90keyCode);
             IF jr90exc # NIL THEN RETURN END;
@@ -95,40 +95,42 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90keyPressedByDevice9029090p
             IF jr90exc # NIL THEN RETURN END;
             jm90fireEventI9019090hO9090cDownKeyEventHandlerBase(jm90getInstanceForDevice9019090hI9090cDownKeyEventHandler(this.f90downKeyEventHandler, l90deviceId), l90keyCodeAsInteger);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85333;
+  END jtry90N856994;
 BEGIN
-        jtbrk90N85333 := FALSE; jtcont90N85333 := FALSE; jres90N85333 := NIL;
-        jtry90N85333(); jres90N85333 := jr90takeExc();
-        IF jres90N85333 # NIL THEN
-            jexc90N85333 := jr90excObj(jres90N85333);
+        jtbrk90N856994 := FALSE; jtcont90N856994 := FALSE; jres90N856994 := NIL;
+        jtry90N856994(); jres90N856994 := jr90takeExc();
+        IF jres90N856994 # NIL THEN
+            jexc90N856994 := jr90excObj(jres90N856994);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85333) THEN
-                l90e := jexc90N85333;
+            IF jisa90Exception(jexc90N856994) THEN
+                l90e := jexc90N856994;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Key Event Error"), this.jself, jgetf90ADD90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85333);
+                jr90throw(jres90N856994);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90keyPressedByDevice9029090pII90rV;
+(*jparams GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII_rV Canvas,_,_*)
 PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90keyReleasedByDevice9039090pOII90rV*(l90canvas: Object; l90keyCode: INTEGER; l90deviceId: INTEGER);
 BEGIN
         GameCanvasInputProcessor9090u90removeGameKeyEvent9049090hOIIZ(this.jself, l90canvas, l90keyCode, l90deviceId, FALSE);
         IF jr90exc # NIL THEN RETURN END;
 END m90keyReleasedByDevice9039090pOII90rV;
+(*jparams GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ_rV Canvas,_,_,_*)
 PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90removeGameKeyEvent9049090pOIIZ90rV*(l90canvas: Object; l90keyCode: INTEGER; l90deviceId: INTEGER; l90repeated: BOOLEAN);
   VAR
     l90gameKey: Object;
     l90gameKeyEventSourceInterface: Object;
     l90gameKeyEvent: Object;
     l90e: Object;
-    jres90N86222: Object;
-    jexc90N86222: Object;
-    jtbrk90N86222: BOOLEAN;
-    jtcont90N86222: BOOLEAN;
-  PROCEDURE jtry90N86222();
+    jres90N86583: Object;
+    jexc90N86583: Object;
+    jtbrk90N86583: BOOLEAN;
+    jtcont90N86583: BOOLEAN;
+  PROCEDURE jtry90N86583();
   BEGIN
             l90gameKey := jm90getInstanceForCanvas9029090hOI9090cInputToGameKeyMapping(this.f90inputToGameKeyMapping, l90canvas, l90keyCode);
             IF jr90exc # NIL THEN RETURN END;
@@ -146,19 +148,19 @@ PROCEDURE (VAR this: GameCanvasInputProcessorDesc) m90removeGameKeyEvent9049090p
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N86222;
+  END jtry90N86583;
 BEGIN
-        jtbrk90N86222 := FALSE; jtcont90N86222 := FALSE; jres90N86222 := NIL;
-        jtry90N86222(); jres90N86222 := jr90takeExc();
-        IF jres90N86222 # NIL THEN
-            jexc90N86222 := jr90excObj(jres90N86222);
+        jtbrk90N86583 := FALSE; jtcont90N86583 := FALSE; jres90N86583 := NIL;
+        jtry90N86583(); jres90N86583 := jr90takeExc();
+        IF jres90N86583 # NIL THEN
+            jexc90N86583 := jr90excObj(jres90N86583);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N86222) THEN
-                l90e := jexc90N86222;
+            IF jisa90Exception(jexc90N86583) THEN
+                l90e := jexc90N86583;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Key Event Error"), this.jself, jgetf90REMOVE90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N86222);
+                jr90throw(jres90N86583);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

@@ -58,6 +58,7 @@ BEGIN
         RETURN this.f90currentGameState;
     RETURN NIL;
 END m90getCurrentGameState9009090p90rO;
+(*jparams GameMidletStateFactory__m_setCurrentGameState_1__pO_rV GameState*)
 PROCEDURE (VAR this: GameMidletStateFactoryDesc) m90setCurrentGameState9019090pO90rV*(l90currentGameState: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90CURRENT9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jr90str(" GameState: ")), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90currentGameState))), this.jself, jr90str("setCurrentGameState"));

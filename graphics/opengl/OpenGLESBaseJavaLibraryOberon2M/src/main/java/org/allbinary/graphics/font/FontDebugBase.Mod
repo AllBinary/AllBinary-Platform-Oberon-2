@@ -50,12 +50,15 @@ BEGIN
         RETURN FontDebugBase9090sget90instanceBase();
     RETURN NIL;
 END FontDebugBase9090s90getInstance9009090p;
+(*jparams FontDebugBase__m_debugMetrics_4__pOFOO_rV Font,_,Object,StringMaker*)
 PROCEDURE (VAR this: FontDebugBaseDesc) m90debugMetrics9049090pOFOO90rV*(l90currentFont: Object; l90convertedTextSize: REAL; l90displayMetrics: Object; l90stringBuffer: Object);
 BEGIN
 END m90debugMetrics9049090pOFOO90rV;
+(*jparams FontDebugBase__m_debugDpi_2__pIO_rV _,StringMaker*)
 PROCEDURE (VAR this: FontDebugBaseDesc) m90debugDpi9029090pIO90rV*(l90densityDpi: INTEGER; l90stringBuffer: Object);
 BEGIN
 END m90debugDpi9029090pIO90rV;
+(*jparams FontDebugBase__m_debugDimension_4__pOFIO_rV Font,_,_,StringMaker*)
 PROCEDURE (VAR this: FontDebugBaseDesc) m90debugDimension9049090pOFIO90rV*(l90currentFont: Object; l90convertedTextSize: REAL; l90longestDimensionTotalPixels: INTEGER; l90stringBuffer: Object);
 BEGIN
 END m90debugDimension9049090pOFIO90rV;

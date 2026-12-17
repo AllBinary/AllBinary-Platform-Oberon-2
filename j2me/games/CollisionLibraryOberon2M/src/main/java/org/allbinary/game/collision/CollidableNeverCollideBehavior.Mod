@@ -35,17 +35,21 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableNeverCollideBehavior9090new9019090pZ;
+(*jparams CollidableNeverCollideBehavior__m_isCollision_2__pOO_rZ CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableNeverCollideBehaviorDesc) m90isCollision9029090pOO90rZ*(l90ownerLayer: Object; l90allbinaryCollidableLayer: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isCollision9029090pOO90rZ;
+(*jparams CollidableNeverCollideBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableNeverCollideBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90allbinaryCollidableLayer: Object);
 BEGIN
 END m90collide9029090pOO90rV;
+(*jparams CollidableNeverCollideBehavior__m_collideInterface_2__pOO_rV CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: CollidableNeverCollideBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
 BEGIN
 END m90collideInterface9029090pOO90rV;
+(*jparams CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO_rZ CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
 PROCEDURE (VAR this: CollidableNeverCollideBehaviorDesc) m90isCollisionInterface9029090pOO90rZ*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;

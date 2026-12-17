@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DestroyedEventHandler9090new9009090p;
+(*jparams DestroyedEventHandler__m_addListener_1__pO_rV CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: DestroyedEventHandlerDesc) m90addListener9019090pO90rV*(l90collidableDestroyableDamageableLayer: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90collidableDestroyableDamageableLayer)) THEN
@@ -65,6 +66,7 @@ BEGIN
         DestroyedEventHandler9090super90removeAllListeners9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams DestroyedEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: DestroyedEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90list, l90eventListenerInterface);
@@ -72,38 +74,39 @@ BEGIN
         DestroyedEventHandler9090super90removeListener9019090hO(this.jself, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListener9019090pO90rV;
+(*jparams DestroyedEventHandler__m_fireEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: DestroyedEventHandlerDesc) m90fireEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90collidableDestroyableDamageableLayer: Object;
     l90e: Object;
     l90index: INTEGER;
-    jres90N745499: Object;
-    jexc90N745499: Object;
-    jtbrk90N745499: BOOLEAN;
-    jtcont90N745499: BOOLEAN;
-  PROCEDURE jtry90N745499();
+    jres90N745899: Object;
+    jexc90N745899: Object;
+    jtbrk90N745899: BOOLEAN;
+    jtcont90N745899: BOOLEAN;
+  PROCEDURE jtry90N745899();
   BEGIN
                 l90collidableDestroyableDamageableLayer := jcast90CollidableDestroyableDamageableLayer(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(this.f90list), l90index));
                 IF jr90exc # NIL THEN RETURN END;
                 jm90onDestroyed9019090hO9090cCollidableDestroyableDamageableLayer(l90collidableDestroyableDamageableLayer, jcast90DestroyedEvent(l90eventObject));
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N745499;
+  END jtry90N745899;
 BEGIN
         l90index := jm90size9009090h9090cBasicArrayList(this.f90list);
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N745499 := FALSE; jtcont90N745499 := FALSE; jres90N745499 := NIL;
-            jtry90N745499(); jres90N745499 := jr90takeExc();
-            IF jres90N745499 # NIL THEN
-                jexc90N745499 := jr90excObj(jres90N745499);
+            jtbrk90N745899 := FALSE; jtcont90N745899 := FALSE; jres90N745899 := NIL;
+            jtry90N745899(); jres90N745899 := jr90takeExc();
+            IF jres90N745899 # NIL THEN
+                jexc90N745899 := jr90excObj(jres90N745899);
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N745499) THEN
-                    l90e := jexc90N745499;
+                IF jisa90Exception(jexc90N745899) THEN
+                    l90e := jexc90N745899;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90FIRE90EVENT9090cEventStrings(EventStrings9090s90getInstance9009090h()), l90e);
                 IF jr90exc # NIL THEN RETURN END;
                 ELSE
-                    jr90throw(jres90N745499);
+                    jr90throw(jres90N745899);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
@@ -113,6 +116,7 @@ BEGIN
         DestroyedEventHandler9090super90fireEvent9019090hO(this.jself, l90eventObject);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireEvent9019090pO90rV;
+(*jparams DestroyedEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: DestroyedEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90destroyedEventListenerInterface: Object;

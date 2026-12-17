@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BouncyCastleProvider9090new9009090p;
+(*jparams BouncyCastleProvider__m_setParameter_2__pTO_rV String,Object*)
 PROCEDURE (VAR this: BouncyCastleProviderDesc) m90setParameter9029090pTO90rV*(l90parameterName: Object; l90parameter: Object);
 BEGIN
 END m90setParameter9029090pTO90rV;

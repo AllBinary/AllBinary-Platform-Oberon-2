@@ -37,11 +37,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DemoGameMidletEvent9090new9029090pOO;
+(*jparams DemoGameMidletEvent__m_init_1__pO_rV Object*)
 PROCEDURE (VAR this: DemoGameMidletEventDesc) m90init9019090pO90rV*(l90anyType: Object);
 BEGIN
         DemoGameMidletEvent9090u90setSource9019090hO(this.jself, l90anyType);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams DemoGameMidletEvent__m_setDemoGameMidletState_1__pO_rV DemoGameMidletState*)
 PROCEDURE (VAR this: DemoGameMidletEventDesc) m90setDemoGameMidletState9019090pO90rV*(l90demoGameMidletState: Object);
 BEGIN
         this.f90demoGameMidletState := l90demoGameMidletState;

@@ -68,6 +68,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90update9009090p90rV;
+(*jparams OverlayPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: OverlayPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

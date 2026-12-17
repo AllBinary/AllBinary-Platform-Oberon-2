@@ -82,6 +82,7 @@ BEGIN
         RETURN this.f90sessionInactivityTimeout;
     RETURN 0;
 END m90getSessionInactivityTimeout9009090p90rJ;
+(*jparams BasicUserRole__m_equals_1__pO_rZ BasicUserRole*)
 PROCEDURE (VAR this: BasicUserRoleDesc) m90equals9019090pO90rZ*(l90basicUserRole: Object): BOOLEAN;
 BEGIN
         IF (BasicUserRole9090u90getRoleId9009090h(this.jself) = jm90getRoleId9009090h9090cBasicUserRole(l90basicUserRole)) THEN

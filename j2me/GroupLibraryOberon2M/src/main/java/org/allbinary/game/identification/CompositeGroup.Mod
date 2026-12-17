@@ -48,6 +48,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90list);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams CompositeGroup__m_add_1__pO_rV Group*)
 PROCEDURE (VAR this: CompositeGroupDesc) m90add9019090pO90rV*(l90groupInterface: Object);
   VAR
     l90commonStrings: Object;
@@ -73,6 +74,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90groupInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams CompositeGroup__m_isInGroup_1__pO_rZ Group*)
 PROCEDURE (VAR this: CompositeGroupDesc) m90isInGroup9019090pO90rZ*(l90groupInterface: Object): BOOLEAN;
 BEGIN
         IF jm90contains9019090hO9090cBasicArrayList(this.f90list, l90groupInterface) THEN

@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Feature9090new9019090pT;
+(*jparams Feature__s_getInstance_1__pT String*)
 PROCEDURE Feature9090s90getInstance9019090pT*(l90name: Object): Object;
 BEGIN
     Feature9090clinit();
@@ -53,6 +54,7 @@ BEGIN
         RETURN jcast90Feature(jm90get9019090hT9090cABHashtable(Feature9090sget90hashtable(), l90name));
     RETURN NIL;
 END Feature9090s90getInstance9019090pT;
+(*jparams Feature__s_add_2__pTO String,Feature*)
 PROCEDURE Feature9090s90add9029090pTO*(l90name: Object; l90gameFeature: Object);
 BEGIN
     Feature9090clinit();

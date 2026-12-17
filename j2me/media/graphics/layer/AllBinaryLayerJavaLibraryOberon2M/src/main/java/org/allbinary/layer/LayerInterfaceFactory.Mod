@@ -61,6 +61,7 @@ BEGIN
         this.f90list := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams LayerInterfaceFactory__m_getNexInstance_4__pOIII_rO ABHashtable,_,_,_*)
 PROCEDURE (VAR this: LayerInterfaceFactoryDesc) m90getNexInstance9049090pOIII90rO*(l90hashtable: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER): Object;
   VAR
     l90commonStrings: Object;
@@ -78,6 +79,7 @@ BEGIN
         RETURN jm90getNextInstance9049090hOIII9090cLayerInterfaceFactoryInterface(l90layerInterfaceFactoryInterface, l90hashtable, l90x, l90y, l90z);
     RETURN NIL;
 END m90getNexInstance9049090pOIII90rO;
+(*jparams LayerInterfaceFactory__m_add_1__pO_rV LayerInterfaceFactoryInterface*)
 PROCEDURE (VAR this: LayerInterfaceFactoryDesc) m90add9019090pO90rV*(l90layerInterfaceFactoryInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90layerInterfaceFactoryInterface);

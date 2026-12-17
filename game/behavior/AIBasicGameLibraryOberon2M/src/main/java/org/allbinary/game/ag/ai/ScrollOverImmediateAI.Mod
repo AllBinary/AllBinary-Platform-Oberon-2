@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScrollOverImmediateAI9090new9029090pOO;
+(*jparams ScrollOverImmediateAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: ScrollOverImmediateAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90ownerLayerInterface: Object;

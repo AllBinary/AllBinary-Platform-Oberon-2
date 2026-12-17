@@ -50,6 +50,7 @@ BEGIN
         RETURN GameLevelDisplayChangeEventListenersFactory9090sget90instance();
     RETURN NIL;
 END GameLevelDisplayChangeEventListenersFactory9090s90getInstance9009090p;
+(*jparams GameLevelDisplayChangeEventListenersFactory__m_add_1__pO_rV DisplayChangeEventListener*)
 PROCEDURE (VAR this: GameLevelDisplayChangeEventListenersFactoryDesc) m90add9019090pO90rV*(l90displayChangeEventListener: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90displayChangeEventListener);

@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlatformTextureBaseFactory9090new9009090p;
+(*jparams PlatformTextureBaseFactory__m_load_6__pOIIOIZ_rV GL10,_,_,Image,_,_*)
 PROCEDURE (VAR this: PlatformTextureBaseFactoryDesc) m90load9069090pOIIOIZ90rV*(l90gl: Object; l90target: INTEGER; l90level: INTEGER; l90image: Object; l90border: INTEGER; l90flip: BOOLEAN);
 BEGIN
 END m90load9069090pOIIOIZ90rV;

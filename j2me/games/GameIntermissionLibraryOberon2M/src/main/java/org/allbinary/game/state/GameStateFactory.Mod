@@ -66,6 +66,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameStateFactory9090new9009090p;
+(*jparams GameStateFactory__m_createGameState_1__pT_rO String*)
 PROCEDURE (VAR this: GameStateFactoryDesc) m90createGameState9019090pT90rO*(l90name: Object): Object;
 BEGIN
         RETURN GameState9090new9029090hTI(l90name, jr90postincI(this.f90index));

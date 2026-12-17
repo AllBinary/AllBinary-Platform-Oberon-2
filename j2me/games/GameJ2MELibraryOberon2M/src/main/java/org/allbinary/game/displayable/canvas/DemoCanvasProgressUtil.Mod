@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DemoCanvasProgressUtil9090new9009090p;
+(*jparams DemoCanvasProgressUtil__s_showProgress_1__pO DemoCanvas*)
 PROCEDURE DemoCanvasProgressUtil9090s90showProgress9019090pO*(l90demoCanvas: Object);
 BEGIN
     DemoCanvasProgressUtil9090clinit();
@@ -42,6 +43,7 @@ BEGIN
         DemoCanvasProgressUtil9090s90showProgressOptionallyInTheBackground9029090hOZ(l90demoCanvas, FALSE);
         IF jr90exc # NIL THEN RETURN END;
 END DemoCanvasProgressUtil9090s90showProgress9019090pO;
+(*jparams DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ DemoCanvas,_*)
 PROCEDURE DemoCanvasProgressUtil9090s90showProgressOptionallyInTheBackground9029090pOZ*(l90demoCanvas: Object; l90background: BOOLEAN);
   VAR
     l90progressCanvas: Object;

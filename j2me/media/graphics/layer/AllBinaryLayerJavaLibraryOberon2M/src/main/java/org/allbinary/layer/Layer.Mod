@@ -116,6 +116,7 @@ BEGIN
         RETURN this.f90visible;
     RETURN FALSE;
 END m90isVisible9009090p90rZ;
+(*jparams Layer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90commonStrings: Object;
@@ -146,6 +147,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90height := l90height;
 END m90setLayerHeight9019090pI90rV;
+(*jparams Layer__m_toStringAppend_1__pO_rV StringMaker*)
 PROCEDURE (VAR this: LayerDesc) m90toStringAppend9019090pO90rV*(l90stringBuffer: Object);
 BEGIN
 END m90toStringAppend9019090pO90rV;

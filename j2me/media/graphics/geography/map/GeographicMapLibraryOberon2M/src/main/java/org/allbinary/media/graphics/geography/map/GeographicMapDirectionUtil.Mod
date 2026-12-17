@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapDirectionUtil9090new9009090p;
+(*jparams GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO_rO GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m90getDirectionFromCellPositionToAdjacentCellPosition9029090pOO90rO*(l90fromGeographicMapCellPosition: Object; l90toGeographicMapCellPosition: Object): Object;
   VAR
     l90fromColumn: INTEGER;
@@ -92,6 +93,7 @@ BEGIN
         RETURN jgetf90NOT90BORDERED90WITH9090cDirectionFactory(l90directionFactory);
     RETURN NIL;
 END m90getDirectionFromCellPositionToAdjacentCellPosition9029090pOO90rO;
+(*jparams GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO_rO GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m90getEightDirectionFromCellPositionToAdjacentCellPosition9029090pOO90rO*(l90fromGeographicMapCellPosition: Object; l90toGeographicMapCellPosition: Object): Object;
   VAR
     l90fromColumn: INTEGER;
@@ -149,6 +151,7 @@ BEGIN
         RETURN jgetf90NOT90BORDERED90WITH9090cDirectionFactory(l90directionFactory);
     RETURN NIL;
 END m90getEightDirectionFromCellPositionToAdjacentCellPosition9029090pOO90rO;
+(*jparams GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO_rO GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m90getDirectionFromCellPositionToCellPosition9029090pOO90rO*(l90fromGeographicMapCellPosition: Object; l90toGeographicMapCellPosition: Object): Object;
   VAR
     l90fromColumn: INTEGER;
@@ -189,6 +192,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getDirectionFromCellPositionToCellPosition9029090pOO90rO;
+(*jparams GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO_rO GeographicMapCellPosition,GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapDirectionUtilDesc) m90getEightDirectionFromCellPositionToCellPosition9029090pOO90rO*(l90fromGeographicMapCellPosition: Object; l90toGeographicMapCellPosition: Object): Object;
   VAR
     l90fromColumn: INTEGER;

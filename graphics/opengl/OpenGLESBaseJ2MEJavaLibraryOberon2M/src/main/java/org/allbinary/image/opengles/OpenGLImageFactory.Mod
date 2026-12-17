@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLImageFactory9090new9009090p;
+(*jparams OpenGLImageFactory__m_getInstance_3__pOOO_rO Image,PlatformBitmapBaseFactory,PlatformTextureBaseFactory*)
 PROCEDURE (VAR this: OpenGLImageFactoryDesc) m90getInstance9039090pOOO90rO*(l90image: Object; l90bitmapFactory: Object; l90textureFactory: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

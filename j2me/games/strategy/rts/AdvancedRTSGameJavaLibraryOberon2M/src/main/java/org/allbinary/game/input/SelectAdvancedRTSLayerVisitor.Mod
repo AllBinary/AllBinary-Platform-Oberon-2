@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SelectAdvancedRTSLayerVisitor9090new9019090pO;
+(*jparams SelectAdvancedRTSLayerVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: SelectAdvancedRTSLayerVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90selectedLayer: Object;

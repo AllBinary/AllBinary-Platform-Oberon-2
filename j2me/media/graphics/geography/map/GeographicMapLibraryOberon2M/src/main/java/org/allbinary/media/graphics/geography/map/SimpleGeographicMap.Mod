@@ -77,6 +77,7 @@ BEGIN
         RETURN this.f90tiledLayer;
     RETURN NIL;
 END m90getAllBinaryTiledLayer9009090p90rO;
+(*jparams SimpleGeographicMap__m_getCellTypeAt_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: SimpleGeographicMapDesc) m90getCellTypeAt9019090pO90rO*(l90cellPosition: Object): Object;
   VAR
     l90i90column: INTEGER;
@@ -107,6 +108,7 @@ BEGIN
         RETURN this.f90foregroundBasicColor;
     RETURN NIL;
 END m90getForegroundBasicColor9009090p90rO;
+(*jparams SimpleGeographicMap__m_setForegroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: SimpleGeographicMapDesc) m90setForegroundBasicColor9019090pO90rV*(l90foregroundBasicColor: Object);
 BEGIN
         this.f90foregroundBasicColor := l90foregroundBasicColor;
@@ -116,6 +118,7 @@ BEGIN
         RETURN this.f90backgroundBasicColor;
     RETURN NIL;
 END m90getBackgroundBasicColor9009090p90rO;
+(*jparams SimpleGeographicMap__m_setBackgroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: SimpleGeographicMapDesc) m90setBackgroundBasicColor9019090pO90rV*(l90backgroundBasicColor: Object);
 BEGIN
         this.f90backgroundBasicColor := l90backgroundBasicColor;

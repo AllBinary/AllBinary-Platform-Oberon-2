@@ -64,6 +64,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LevelHudWidget9090new9039090pIII;
+(*jparams LevelHudWidget__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LevelHudWidgetDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -116,11 +117,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isComplete9009090p90rZ;
+(*jparams LevelHudWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LevelHudWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         LevelHudWidget9090super90paintDX9089090hOACIIACIII(this.jself, l90graphics, this.f90levelString, 0, jr90alen(this.f90levelString), this.f90levelNumberCharArray, 0, this.f90levelNumberTotalDigits, this.f90offset);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams LevelHudWidget__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LevelHudWidgetDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

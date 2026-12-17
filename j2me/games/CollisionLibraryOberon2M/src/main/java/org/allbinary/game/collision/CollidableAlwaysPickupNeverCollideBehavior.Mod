@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableAlwaysPickupNeverCollideBehavior9090new9009090p;
+(*jparams CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO_rO AllBinaryLayer*)
 PROCEDURE (VAR this: CollidableAlwaysPickupNeverCollideBehaviorDesc) m90getCollisionTypeWith9019090pO90rO*(l90layerInterface: Object): Object;
 BEGIN
         RETURN jgetf90PICKUP9090cCollisionTypeFactory(CollisionTypeFactory9090s90getInstance9009090h());

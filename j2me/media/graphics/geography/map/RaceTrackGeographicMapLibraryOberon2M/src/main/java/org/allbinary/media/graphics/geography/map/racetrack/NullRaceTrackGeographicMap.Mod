@@ -63,6 +63,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getAllBinaryTiledLayer9009090p90rO;
+(*jparams NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAO2AO2_rZ Layer,_,_*)
 PROCEDURE (VAR this: NullRaceTrackGeographicMapDesc) m90getCellPositionsAt9039090pOAO2AO290rZ*(l90layer: Object; l90currentCellPositionArray: JObjArray; l90cellPositionArray: JObjArray): BOOLEAN;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -93,6 +94,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getCellTypeAtXY9029090pII90rO;
+(*jparams NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NullRaceTrackGeographicMapDesc) m90getCellTypeAt9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -129,6 +131,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRaceTrackInfo9009090p90rO;
+(*jparams NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO_rV RaceTrackInfo*)
 PROCEDURE (VAR this: NullRaceTrackGeographicMapDesc) m90setRaceTrackInfo9019090pO90rV*(l90aRaceTrackInfo: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -140,6 +143,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRaceTrackData9009090p90rO;
+(*jparams NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO_rV RaceTrackData*)
 PROCEDURE (VAR this: NullRaceTrackGeographicMapDesc) m90setRaceTrackData9019090pO90rV*(l90raceTrackData: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

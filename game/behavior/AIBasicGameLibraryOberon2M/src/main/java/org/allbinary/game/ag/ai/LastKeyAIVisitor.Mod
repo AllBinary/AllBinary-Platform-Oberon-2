@@ -41,17 +41,18 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LastKeyAIVisitor9090new9009090p;
+(*jparams LastKeyAIVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: LastKeyAIVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90basicAI: Object;
     l90key: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N6991994: Object;
-    jexc90N6991994: Object;
-    jtbrk90N6991994: BOOLEAN;
-    jtcont90N6991994: BOOLEAN;
-  PROCEDURE jtry90N6991994();
+    jres90N699331: Object;
+    jexc90N699331: Object;
+    jtbrk90N699331: BOOLEAN;
+    jtcont90N699331: BOOLEAN;
+  PROCEDURE jtry90N699331();
   BEGIN
             l90basicAI := jcast90BasicAI(l90anyType);
             IF jr90exc # NIL THEN RETURN END;
@@ -62,21 +63,21 @@ PROCEDURE (VAR this: LastKeyAIVisitorDesc) m90visit9019090pO90rO*(l90anyType: Ob
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N6991994;
+  END jtry90N699331;
 BEGIN
-        jtbrk90N6991994 := FALSE; jtcont90N6991994 := FALSE; jres90N6991994 := NIL;
-        jtry90N6991994(); jres90N6991994 := jr90takeExc();
-        IF jres90N6991994 # NIL THEN
-            jexc90N6991994 := jr90excObj(jres90N6991994);
+        jtbrk90N699331 := FALSE; jtcont90N699331 := FALSE; jres90N699331 := NIL;
+        jtry90N699331(); jres90N699331 := jr90takeExc();
+        IF jres90N699331 # NIL THEN
+            jexc90N699331 := jr90excObj(jres90N699331);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N6991994) THEN
-                l90e := jexc90N6991994;
+            IF jisa90Exception(jexc90N699331) THEN
+                l90e := jexc90N699331;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90VISIT9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N6991994);
+                jr90throw(jres90N699331);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

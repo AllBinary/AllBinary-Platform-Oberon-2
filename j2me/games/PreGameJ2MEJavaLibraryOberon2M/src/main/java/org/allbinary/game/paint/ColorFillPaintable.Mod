@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ColorFillPaintable9090new9019090pO;
+(*jparams ColorFillPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ColorFillPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90setColor9019090hU9090cGraphics(l90graphics, this.f90colorP);

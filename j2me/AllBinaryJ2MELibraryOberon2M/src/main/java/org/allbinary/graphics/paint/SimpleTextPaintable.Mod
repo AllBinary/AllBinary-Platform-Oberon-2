@@ -54,6 +54,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SimpleTextPaintable9090new9029090pTO;
+(*jparams SimpleTextPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SimpleTextPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -67,6 +68,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams SimpleTextPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SimpleTextPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90width: INTEGER;
@@ -80,6 +82,7 @@ BEGIN
         jm90drawString9049090hTIII9090cGraphics(l90graphics, this.f90text, ((jr90ishr(l90width, 1)) - this.f90topScoresWidth), this.f90fontHeight, this.f90anchor);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams SimpleTextPaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: SimpleTextPaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -89,6 +92,7 @@ BEGIN
         RETURN this.f90basicColor;
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams SimpleTextPaintable__m_setText_1__pT_rV String*)
 PROCEDURE (VAR this: SimpleTextPaintableDesc) m90setText9019090pT90rV*(l90text: Object);
 BEGIN
         this.f90text := l90text;

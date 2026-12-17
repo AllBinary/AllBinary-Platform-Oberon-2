@@ -68,11 +68,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageCopyUtil9090new9009090p;
+(*jparams ImageCopyUtil__m_createImageForRotation_1__pO_rO Image*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImageForRotation9019090pO90rO*(l90originalImage: Object): Object;
 BEGIN
         RETURN ImageCopyUtil9090u90createImage9019090hO(this.jself, l90originalImage);
     RETURN NIL;
 END m90createImageForRotation9019090pO90rO;
+(*jparams ImageCopyUtil__m_createImage_1__pO_rO Image*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImage9019090pO90rO*(l90originalImage: Object): Object;
   VAR
     l90image: Object;
@@ -96,6 +98,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90createImage9019090pO90rO;
+(*jparams ImageCopyUtil__m_createImageScale_3__pOFZ_rO Image,_,_*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImageScale9039090pOFZ90rO*(l90originalImage: Object; l90canvasScale: REAL; l90resize: BOOLEAN): Object;
   VAR
     l90newWidth: INTEGER;
@@ -111,9 +114,9 @@ BEGIN
             RETURN l90originalImage;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90newWidth := jr90d2i(((jr90d2f(jm90getWidth9009090h9090cImage(l90originalImage)) * l90canvasScale)));
+        l90newWidth := jr90d2i(((jr90d2f(jr90d(jr90d2f(jm90getWidth9009090h9090cImage(l90originalImage)))) * l90canvasScale)));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90newHeight := jr90d2i(((jr90d2f(jm90getHeight9009090h9090cImage(l90originalImage)) * l90canvasScale)));
+        l90newHeight := jr90d2i(((jr90d2f(jr90d(jr90d2f(jm90getHeight9009090h9090cImage(l90originalImage)))) * l90canvasScale)));
         IF jr90exc # NIL THEN RETURN NIL END;
         IF l90resize THEN
             IF (l90newWidth < l90newHeight) THEN

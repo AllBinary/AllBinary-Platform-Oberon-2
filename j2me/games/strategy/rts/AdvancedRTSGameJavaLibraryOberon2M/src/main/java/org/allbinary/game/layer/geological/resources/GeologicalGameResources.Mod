@@ -72,6 +72,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeologicalGameResources9090new9009090p;
+(*jparams GeologicalGameResources__m_append_2__pTT_rV String,String*)
 PROCEDURE (VAR this: GeologicalGameResourcesDesc) m90append9029090pTT90rV*(l90ROOT: Object; l90sizeString: Object);
 BEGIN
         GeologicalGameResources9090super90append9029090hTT(this.jself, l90ROOT, l90sizeString);

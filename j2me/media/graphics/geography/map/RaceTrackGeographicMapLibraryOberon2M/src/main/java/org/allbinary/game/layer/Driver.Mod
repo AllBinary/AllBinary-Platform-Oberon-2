@@ -57,6 +57,7 @@ BEGIN
         RETURN this.f90turnSpeed;
     RETURN NIL;
 END m90getTurnSpeed9009090p90rO;
+(*jparams Driver__m_setTurnSpeed_1__pO_rV Integer*)
 PROCEDURE (VAR this: DriverDesc) m90setTurnSpeed9019090pO90rV*(l90turnSpeed: Object);
 BEGIN
         this.f90turnSpeed := l90turnSpeed;
@@ -66,6 +67,7 @@ BEGIN
         RETURN this.f90trackPathSelectionSkill;
     RETURN NIL;
 END m90getTrackPathSelectionSkill9009090p90rO;
+(*jparams Driver__m_setTrackPathSelectionSkill_1__pO_rV Integer*)
 PROCEDURE (VAR this: DriverDesc) m90setTrackPathSelectionSkill9019090pO90rV*(l90trackPathSelectionSkill: Object);
 BEGIN
         this.f90trackPathSelectionSkill := l90trackPathSelectionSkill;
@@ -75,6 +77,7 @@ BEGIN
         RETURN this.f90aggression;
     RETURN NIL;
 END m90getAggression9009090p90rO;
+(*jparams Driver__m_setAggression_1__pO_rV Aggression*)
 PROCEDURE (VAR this: DriverDesc) m90setAggression9019090pO90rV*(l90aggression: Object);
 BEGIN
         this.f90aggression := l90aggression;

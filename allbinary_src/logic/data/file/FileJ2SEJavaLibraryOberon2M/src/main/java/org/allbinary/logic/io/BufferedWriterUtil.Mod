@@ -59,6 +59,7 @@ BEGIN
         RETURN BufferedWriterUtil9090sget90instance();
     RETURN NIL;
 END BufferedWriterUtil9090s90getInstance9009090p;
+(*jparams BufferedWriterUtil__m_overwrite_2__pTT_rV String,String*)
 PROCEDURE (VAR this: BufferedWriterUtilDesc) m90overwrite9029090pTT90rV*(l90path: Object; l90data: Object);
   VAR
     l90abFile: Object;
@@ -98,6 +99,7 @@ BEGIN
         BufferedWriterUtil9090u90write9029090hOT(this.jself, l90abFile, l90data);
         IF jr90exc # NIL THEN RETURN END;
 END m90overwrite9029090pTT90rV;
+(*jparams BufferedWriterUtil__m_overwrite_2__pOT_rV AbFile,String*)
 PROCEDURE (VAR this: BufferedWriterUtilDesc) m90overwrite9029090pOT90rV*(l90abFile: Object; l90data: Object);
   VAR
     l90name: Object;
@@ -134,6 +136,7 @@ BEGIN
         BufferedWriterUtil9090u90write9029090hOT(this.jself, l90abFile, l90data);
         IF jr90exc # NIL THEN RETURN END;
 END m90overwrite9029090pOT90rV;
+(*jparams BufferedWriterUtil__m_write_2__pOT_rV AbFile,String*)
 PROCEDURE (VAR this: BufferedWriterUtilDesc) m90write9029090pOT90rV*(l90abFile: Object; l90data: Object);
   VAR
     l90fileOut: Object;

@@ -47,6 +47,7 @@ BEGIN
         RETURN ImageArrayRotationAnimationPool9090sget90IMAGE90ROTATION90ANIMATION90POOL();
     RETURN NIL;
 END ImageArrayRotationAnimationPool9090s90getInstance9009090p;
+(*jparams ImageArrayRotationAnimationPool__m_remove_1__pO_rO Object*)
 PROCEDURE (VAR this: ImageArrayRotationAnimationPoolDesc) m90remove9019090pO90rO*(l90key: Object): Object;
   VAR
     l90cacheableInterface: Object;

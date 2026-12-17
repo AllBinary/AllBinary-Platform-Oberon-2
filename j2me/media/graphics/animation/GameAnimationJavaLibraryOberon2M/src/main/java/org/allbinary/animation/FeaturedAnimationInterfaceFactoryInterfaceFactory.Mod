@@ -47,11 +47,13 @@ BEGIN
         RETURN FeaturedAnimationInterfaceFactoryInterfaceFactory9090sget90INSTANCE();
     RETURN NIL;
 END FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090p;
+(*jparams FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pT_rO String*)
 PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m90getRectangle9019090pT90rO*(l90resource: Object): Object;
 BEGIN
         RETURN FeaturedAnimationInterfaceFactoryInterfaceFactory9090u90getRectangleXY9039090hTII(this.jself, l90resource, 0, 0);
     RETURN NIL;
 END m90getRectangle9019090pT90rO;
+(*jparams FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pTII_rO String,_,_*)
 PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m90getRectangleXY9039090pTII90rO*(l90resource: Object; l90x: INTEGER; l90y: INTEGER): Object;
   VAR
     l90pointFactory: Object;
@@ -91,16 +93,19 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRectangleXY9039090pTII90rO;
+(*jparams FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getProcedural_1__pT_rO String*)
 PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m90getProcedural9019090pT90rO*(l90resource: Object): Object;
 BEGIN
         RETURN jcast90ProceduralAnimationInterfaceFactoryInterface(FeaturedAnimationInterfaceFactoryInterfaceFactory9090u90getBasicAnimationInterfaceFactoryInstance9019090hT(this.jself, l90resource));
     RETURN NIL;
 END m90getProcedural9019090pT90rO;
+(*jparams FeaturedAnimationInterfaceFactoryInterfaceFactory__m_get_1__pT_rO String*)
 PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m90get9019090pT90rO*(l90resource: Object): Object;
 BEGIN
         RETURN jcast90AnimationInterfaceFactoryInterface(FeaturedAnimationInterfaceFactoryInterfaceFactory9090u90getBasicAnimationInterfaceFactoryInstance9019090hT(this.jself, l90resource));
     RETURN NIL;
 END m90get9019090pT90rO;
+(*jparams FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pT_rO String*)
 PROCEDURE (VAR this: FeaturedAnimationInterfaceFactoryInterfaceFactoryDesc) m90getBasicAnimationInterfaceFactoryInstance9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90list: Object;

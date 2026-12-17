@@ -52,6 +52,7 @@ BEGIN
         this.f90positionString := PositionWidget9090s90toString9019090hI(PositionWidget9090u90get9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90set9019090pI90rV;
+(*jparams PositionWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PositionWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         PositionWidget9090super90paintString9029090hOT(this.jself, l90graphics, this.f90positionString);

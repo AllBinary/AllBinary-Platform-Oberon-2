@@ -18,6 +18,7 @@ END NullRotationAnimation9090clinit;
 PROCEDURE NullRotationAnimation9090initFields*(this: NullRotationAnimation);
 BEGIN
 END NullRotationAnimation9090initFields;
+(*jparams NullRotationAnimation__s_createTotalAngle_3__pOIO AngleInfo,_,AnimationBehavior*)
 PROCEDURE NullRotationAnimation9090s90createTotalAngle9039090pOIO*(l90angleInfo: Object; l90totalAngle: INTEGER; l90animationBehavior: Object): Object;
 BEGIN
     NullRotationAnimation9090clinit();
@@ -25,6 +26,7 @@ BEGIN
         RETURN NullRotationAnimation9090new9039090hOOO(l90angleInfo, CircularIndexUtil9090s90createInstance9019090hI(jr90idiv(l90totalAngle, jm90getAngleIncrement9009090h9090cAngleIncrementInfo(jm90getAngleIncrementInfo9009090h9090cAngleInfo(l90angleInfo)))), l90animationBehavior);
     RETURN NIL;
 END NullRotationAnimation9090s90createTotalAngle9039090pOIO;
+(*jparams NullRotationAnimation__s_createQuarter_1__pO AnimationBehavior*)
 PROCEDURE NullRotationAnimation9090s90createQuarter9019090pO*(l90animationBehavior: Object): Object;
 BEGIN
     NullRotationAnimation9090clinit();

@@ -56,6 +56,7 @@ BEGIN
         RETURN this.f90id;
     RETURN NIL;
 END m90getId9009090p90rO;
+(*jparams RaceTrackInfo__m_setId_1__pO_rV Integer*)
 PROCEDURE (VAR this: RaceTrackInfoDesc) m90setId9019090pO90rV*(l90id: Object);
 BEGIN
         this.f90id := l90id;
@@ -65,6 +66,7 @@ BEGIN
         RETURN this.f90name;
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams RaceTrackInfo__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: RaceTrackInfoDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;
@@ -101,6 +103,7 @@ BEGIN
         RETURN this.f90foregroundBasicColor;
     RETURN NIL;
 END m90getForegroundBasicColor9009090p90rO;
+(*jparams RaceTrackInfo__m_setForegroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: RaceTrackInfoDesc) m90setForegroundBasicColor9019090pO90rV*(l90foregroundBasicColor: Object);
 BEGIN
         this.f90foregroundBasicColor := l90foregroundBasicColor;
@@ -110,6 +113,7 @@ BEGIN
         RETURN this.f90backgroundBasicColor;
     RETURN NIL;
 END m90getBackgroundBasicColor9009090p90rO;
+(*jparams RaceTrackInfo__m_setBackgroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: RaceTrackInfoDesc) m90setBackgroundBasicColor9019090pO90rV*(l90backgroundBasicColor: Object);
 BEGIN
         this.f90backgroundBasicColor := l90backgroundBasicColor;
@@ -119,6 +123,7 @@ BEGIN
         RETURN this.f90raceTrackFrictionProperties;
     RETURN NIL;
 END m90getRaceTrackFrictionProperties9009090p90rO;
+(*jparams RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO_rV RaceTrackFrictionProperties*)
 PROCEDURE (VAR this: RaceTrackInfoDesc) m90setRaceTrackFrictionProperties9019090pO90rV*(l90raceTrackFrictionProperties: Object);
 BEGIN
         this.f90raceTrackFrictionProperties := l90raceTrackFrictionProperties;

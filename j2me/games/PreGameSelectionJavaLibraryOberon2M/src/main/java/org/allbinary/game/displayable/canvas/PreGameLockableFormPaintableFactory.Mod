@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PreGameLockableFormPaintableFactory9090new9019090pI;
+(*jparams PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO_rO PaintableForm*)
 PROCEDURE (VAR this: PreGameLockableFormPaintableFactoryDesc) m90getInstanceItemPaintable9019090pO90rO*(l90paintableForm: Object): Object;
 BEGIN
         RETURN PreGameLockablePaintable9090new9029090hOI(jcast90ScrollCurrentSelectionForm(l90paintableForm), this.f90lockedIndex);

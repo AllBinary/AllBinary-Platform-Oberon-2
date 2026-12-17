@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ComparableObject9090new9009090p;
+(*jparams ComparableObject__m_compareTo_1__pO_rI Object*)
 PROCEDURE (VAR this: ComparableObjectDesc) m90compareTo9019090pO90rI*(l90anyType: Object): INTEGER;
 BEGIN
         IF (jm90hashCode9019090hO9090cTsUtil(TsUtil9090s90getInstance9009090h(), this.jself) < jm90hashCode9019090hO9090cTsUtil(TsUtil9090s90getInstance9009090h(), l90anyType)) THEN

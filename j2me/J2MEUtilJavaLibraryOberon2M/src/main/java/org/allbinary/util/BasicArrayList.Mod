@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicArrayList9090new9019090pAO;
+(*jparams BasicArrayList__m_addAt_2__pIO_rV _,Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90addAt9029090pIO90rV*(l90index: INTEGER; l90element: Object);
   VAR
     l90stringBuffer: Object;
@@ -73,6 +74,7 @@ BEGIN
         this.f90objectArray.a[l90index] := l90element;
         this.f90currentIndex := this.f90currentIndex + 1;
 END m90addAt9029090pIO90rV;
+(*jparams BasicArrayList__m_add_1__pO_rZ Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90add9019090pO90rZ*(l90anyType: Object): BOOLEAN;
 BEGIN
         BasicArrayList9090u90ensureCapacity9019090hI(this.jself, (this.f90currentIndex + 1));
@@ -116,6 +118,7 @@ BEGIN
         RETURN l90oldValue;
     RETURN NIL;
 END m90removeAt9019090pI90rO;
+(*jparams BasicArrayList__m_remove_1__pO_rZ Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90remove9019090pO90rZ*(l90anyType: Object): BOOLEAN;
   VAR
     l90numMoved: INTEGER;
@@ -166,6 +169,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90remove9019090pO90rZ;
+(*jparams BasicArrayList__m_removeAll2_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90removeAll29019090pO90rZ*(l90list: Object): BOOLEAN;
   VAR
     l90result: BOOLEAN;
@@ -189,12 +193,13 @@ BEGIN
         RETURN l90result;
     RETURN FALSE;
 END m90removeAll29019090pO90rZ;
+(*jparams BasicArrayList__m_addAll2_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90addAll29019090pO90rZ*(l90list: Object): BOOLEAN;
   VAR
     l90listSize: INTEGER;
     l90index: INTEGER;
 BEGIN
-        BasicArrayList9090u90ensureCapacity9019090hU(this.jself, (this.f90currentIndex + jgetf90currentIndex9090cBasicArrayList(l90list)));
+        BasicArrayList9090u90ensureCapacity9019090hI(this.jself, (this.f90currentIndex + jgetf90currentIndex9090cBasicArrayList(l90list)));
         IF jr90exc # NIL THEN RETURN FALSE END;
         l90listSize := jgetf90currentIndex9090cBasicArrayList(l90list);
         IF jr90exc # NIL THEN RETURN FALSE END;
@@ -209,6 +214,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90addAll29019090pO90rZ;
+(*jparams BasicArrayList__m_addAllList_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90addAllList9019090pO90rZ*(l90list: Object): BOOLEAN;
   VAR
     l90newObjectArray: JObjArray;
@@ -264,6 +270,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90trimToSize9009090p90rV;
+(*jparams BasicArrayList__m_indexOf_1__pO_rI Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90indexOf9019090pO90rI*(l90anyType: Object): INTEGER;
   VAR
     l90i: INTEGER;
@@ -295,6 +302,7 @@ BEGIN
         RETURN (-1);
     RETURN 0;
 END m90indexOf9019090pO90rI;
+(*jparams BasicArrayList__m_lastIndexOf_1__pO_rI Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90lastIndexOf9019090pO90rI*(l90anyType: Object): INTEGER;
   VAR
     l90i: INTEGER;
@@ -350,6 +358,7 @@ BEGIN
         RETURN this.f90objectArray.a[l90index];
     RETURN NIL;
 END m90get9019090pI90rO;
+(*jparams BasicArrayList__m_set_2__pIO_rO _,Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90set9029090pIO90rO*(l90index: INTEGER; l90element: Object): Object;
   VAR
     l90stringBuffer: Object;
@@ -398,6 +407,7 @@ BEGIN
         RETURN (this.f90currentIndex = 0);
     RETURN FALSE;
 END m90isEmpty9009090p90rZ;
+(*jparams BasicArrayList__m_contains_1__pO_rZ Object*)
 PROCEDURE (VAR this: BasicArrayListDesc) m90contains9019090pO90rZ*(l90anyType: Object): BOOLEAN;
 BEGIN
         RETURN (BasicArrayList9090u90indexOf9019090hO(this.jself, l90anyType) >= 0);
@@ -460,7 +470,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < this.f90currentIndex) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90toString9009090h(this.f90objectArray.a[l90index]));
+            jm90append9019090hT9090cStringMaker(l90stringBuffer, jm90toString9009090h9090cObject(this.f90objectArray.a[l90index]));
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90append9019090hT9090cStringMaker(l90stringBuffer, l90COMMA90SEP);
             IF jr90exc # NIL THEN RETURN NIL END;

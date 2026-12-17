@@ -51,7 +51,7 @@ BEGIN
     this.f90MAX := jr90long(10240);
     this.f90ZERO := 0;
 END WeaponProperties9090initFields;
-PROCEDURE WeaponProperties9090init9059090pJJJII*(this: WeaponProperties; l90reloadTime: LONGINT; l90targetingTime: LONGINT; l90speed: LONGINT; l90damage: INTEGER; l90dissipation: INTEGER);
+PROCEDURE WeaponProperties9090init9059090pJJJII*(this: WeaponProperties; l90reloadTime: LONGINT; l90targetingTime: LONGINT; l90speed90j1: LONGINT; l90damage: INTEGER; l90dissipation: INTEGER);
   VAR
     l90MESSAGE: Object;
     l90commonStrings: Object;
@@ -63,12 +63,12 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     WeaponProperties9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        IF (((l90speed < this.f90MAX) & (l90speed # jr90long(0))) & (~WeaponProperties9090sget90messageSent())) THEN
+        IF (((l90speed90j1 < this.f90MAX) & (l90speed90j1 # jr90long(0))) & (~WeaponProperties9090sget90messageSent())) THEN
             l90MESSAGE := jr90str("Danger Danger Danger: Speed probably to slow if using 1 degree calculations as velocity for a single axis could be below 1024: ");
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-            PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendlong9019090hJ9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), l90MESSAGE), l90speed)), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings));
+            PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendlong9019090hJ9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), l90MESSAGE), l90speed90j1)), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
             jr90setget(WeaponProperties9090sget90messageSent(), TRUE);
             IF jr90exc # NIL THEN RETURN END;
@@ -82,7 +82,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WeaponProperties9090u90setDissipation9019090hI(this, l90dissipation);
         IF jr90exc # NIL THEN RETURN END;
-        WeaponProperties9090u90setSpeed9019090hO(this, BasicDecimal9090new9019090hJ(l90speed));
+        WeaponProperties9090u90setSpeed9019090hO(this, BasicDecimal9090new9019090hJ(l90speed90j1));
         IF jr90exc # NIL THEN RETURN END;
         IF (l90dissipation # this.f90ZERO) THEN
             l90unscaledDamage := (jm90getUnscaled9009090h9090cBasicDecimal(this.f90speed) * l90damage);
@@ -96,13 +96,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END WeaponProperties9090init9059090pJJJII;
-PROCEDURE WeaponProperties9090new9059090pJJJII*(l90reloadTime: LONGINT; l90targetingTime: LONGINT; l90speed: LONGINT; l90damage: INTEGER; l90dissipation: INTEGER): Object;
+PROCEDURE WeaponProperties9090new9059090pJJJII*(l90reloadTime: LONGINT; l90targetingTime: LONGINT; l90speed90j1: LONGINT; l90damage: INTEGER; l90dissipation: INTEGER): Object;
   VAR this: WeaponProperties;
 BEGIN
     WeaponProperties9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    WeaponProperties9090init9059090pJJJII(this, l90reloadTime, l90targetingTime, l90speed, l90damage, l90dissipation);
+    WeaponProperties9090init9059090pJJJII(this, l90reloadTime, l90targetingTime, l90speed90j1, l90damage, l90dissipation);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WeaponProperties9090new9059090pJJJII;
@@ -129,6 +129,7 @@ BEGIN
         RETURN this.f90speed;
     RETURN NIL;
 END m90getSpeed9009090p90rO;
+(*jparams WeaponProperties__m_setSpeed_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: WeaponPropertiesDesc) m90setSpeed9019090pO90rV*(l90speed: Object);
 BEGIN
         this.f90speed := l90speed;

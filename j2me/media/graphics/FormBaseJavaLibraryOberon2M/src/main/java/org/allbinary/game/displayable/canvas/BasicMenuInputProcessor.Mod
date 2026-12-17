@@ -42,17 +42,20 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicMenuInputProcessor9090new9039090pOIO;
+(*jparams BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m90onMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90motionGestureEventList, l90motionGestureEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onMotionGestureEvent9019090pO90rV;
+(*jparams BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m90onScrolledMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
 END m90onScrolledMotionGestureEvent9019090pO90rV;
-PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m90setCanvas9019090pO90rV*(l90canvas: Object);
+(*jparams BasicMenuInputProcessor__m_setCanvas_1__pO_rV MyCanvas*)
+PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m90setCanvas9019090pO90rV*(l90canvas90j1: Object);
 BEGIN
-        this.f90canvas := l90canvas;
+        this.f90canvas := l90canvas90j1;
 END m90setCanvas9019090pO90rV;
 PROCEDURE (VAR this: BasicMenuInputProcessorDesc) m90getCanvas9009090p90rO*(): Object;
 BEGIN

@@ -52,6 +52,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScrollCurrentSelectionForm9090new9089090pTAOOIIZOO;
+(*jparams ScrollCurrentSelectionForm__m_init_2__pOO_rV Rectangle,FormType*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90init9029090pOO90rV*(l90rectangle: Object; l90formType: Object);
   VAR
     l90formTypeFactory: Object;
@@ -83,6 +84,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90init9029090pOO90rV;
+(*jparams ScrollCurrentSelectionForm__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
 BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
@@ -172,21 +174,25 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processVerticalForm9009090p90rV;
+(*jparams ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90getXTempHorizontalForm9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN ScrollCurrentSelectionForm9090u90getDiffX9019090hO(this.jself, l90item);
     RETURN 0;
 END m90getXTempHorizontalForm9049090pIOII90rI;
+(*jparams ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90getXHorizontalForm9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN 0;
     RETURN 0;
 END m90getXHorizontalForm9049090pIOII90rI;
+(*jparams ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90getXVerticalForm9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN (ScrollCurrentSelectionForm9090u90getDiffX9019090hO(this.jself, l90item) + this.f90halfBorder);
     RETURN 0;
 END m90getXVerticalForm9049090pIOII90rI;
+(*jparams ScrollCurrentSelectionForm__m_getDiffX_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90getDiffX9019090pO90rI*(l90item: Object): INTEGER;
 BEGIN
         RETURN (jr90ishr(((this.f90maxWidth - jm90getMinimumWidth9009090h9090cABCustomItem(l90item))), 1));
@@ -202,6 +208,7 @@ BEGIN
         RETURN this.f90dy;
     RETURN 0;
 END m90getDy9009090p90rI;
+(*jparams ScrollCurrentSelectionForm__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90delta: INTEGER;
@@ -213,11 +220,11 @@ PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90paint9019090pO90rV*(l90g
     l90diffX: INTEGER;
     l90index: INTEGER;
     l90e: Object;
-    jres90N78181: Object;
-    jexc90N78181: Object;
-    jtbrk90N78181: BOOLEAN;
-    jtcont90N78181: BOOLEAN;
-  PROCEDURE jtry90N78181();
+    jres90N78216: Object;
+    jexc90N78216: Object;
+    jtbrk90N78216: BOOLEAN;
+    jtcont90N78216: BOOLEAN;
+  PROCEDURE jtry90N78216();
   BEGIN
             jm90process9009090h9090cProcessor(this.f90processor);
             IF jr90exc # NIL THEN RETURN END;
@@ -263,19 +270,19 @@ PROCEDURE (VAR this: ScrollCurrentSelectionFormDesc) m90paint9019090pO90rV*(l90g
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N78181;
+  END jtry90N78216;
 BEGIN
-        jtbrk90N78181 := FALSE; jtcont90N78181 := FALSE; jres90N78181 := NIL;
-        jtry90N78181(); jres90N78181 := jr90takeExc();
-        IF jres90N78181 # NIL THEN
-            jexc90N78181 := jr90excObj(jres90N78181);
+        jtbrk90N78216 := FALSE; jtcont90N78216 := FALSE; jres90N78216 := NIL;
+        jtry90N78216(); jres90N78216 := jr90takeExc();
+        IF jres90N78216 # NIL THEN
+            jexc90N78216 := jr90excObj(jres90N78216);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N78181) THEN
-                l90e := jexc90N78181;
+            IF jisa90Exception(jexc90N78216) THEN
+                l90e := jexc90N78216;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90PAINT9090cCanvasStrings(this.f90canvasStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N78181);
+                jr90throw(jres90N78216);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

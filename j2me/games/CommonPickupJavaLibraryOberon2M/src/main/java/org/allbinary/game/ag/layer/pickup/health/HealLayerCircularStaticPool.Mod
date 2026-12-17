@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HealLayerCircularStaticPool9090new9029090pOI;
+(*jparams HealLayerCircularStaticPool__m_visit_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: HealLayerCircularStaticPoolDesc) m90visit9019090pO90rV*(l90sourceLayerInterface: Object);
   VAR
     l90healLayer: Object;

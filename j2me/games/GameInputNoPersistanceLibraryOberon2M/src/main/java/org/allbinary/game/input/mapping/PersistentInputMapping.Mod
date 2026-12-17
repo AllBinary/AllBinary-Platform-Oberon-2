@@ -88,6 +88,7 @@ BEGIN
         RETURN InputToGameKeyMapping9090s90getNullInstance9009090h();
     RETURN NIL;
 END m90getDefault9009090p90rO;
+(*jparams PersistentInputMapping__m_setDefault_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90setDefault9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         jm90removeAll9009090h9090cInputToGameKeyMapping(PersistentInputMapping9090u90getInputMapping9009090h(this.jself));
@@ -97,6 +98,7 @@ BEGIN
         PersistentInputMapping9090u90save9019090hO(this.jself, l90abeClientInformation);
         IF jr90exc # NIL THEN RETURN END;
 END m90setDefault9019090pO90rV;
+(*jparams PersistentInputMapping__m_update_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90update9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         jm90deleteAll9019090hO9090cInputPersistance(this.f90inputPersistance, l90abeClientInformation);
@@ -104,6 +106,7 @@ BEGIN
         PersistentInputMapping9090u90save9019090hO(this.jself, l90abeClientInformation);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
+(*jparams PersistentInputMapping__m_save_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90save9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         jm90save9029090hOO9090cInputPersistance(this.f90inputPersistance, l90abeClientInformation, jm90getHashtable9009090h9090cInputToGameKeyMapping(PersistentInputMapping9090u90getInputMapping9009090h(this.jself)));
@@ -116,6 +119,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90save9019090pO90rV;
+(*jparams PersistentInputMapping__m_init_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90init9019090pO90rV*(l90abeClientInformation: Object);
   VAR
     l90e: Object;
@@ -128,25 +132,25 @@ PROCEDURE (VAR this: PersistentInputMappingDesc) m90init9019090pO90rV*(l90abeCli
     l90gameActionInput: Object;
     l90index: INTEGER;
     l90stringBuffer: Object;
-    jres90N71834: Object;
-    jexc90N71834: Object;
-    jtbrk90N71834: BOOLEAN;
-    jtcont90N71834: BOOLEAN;
-  PROCEDURE jtry90N71834();
+    jres90N7199997: Object;
+    jexc90N7199997: Object;
+    jtbrk90N7199997: BOOLEAN;
+    jtcont90N7199997: BOOLEAN;
+  PROCEDURE jtry90N7199997();
   BEGIN
             jm90loadAll9019090hO9090cInputPersistance(this.f90inputPersistance, l90abeClientInformation);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71834;
+  END jtry90N7199997;
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N71834 := FALSE; jtcont90N71834 := FALSE; jres90N71834 := NIL;
-        jtry90N71834(); jres90N71834 := jr90takeExc();
-        IF jres90N71834 # NIL THEN
-            jexc90N71834 := jr90excObj(jres90N71834);
+        jtbrk90N7199997 := FALSE; jtcont90N7199997 := FALSE; jres90N7199997 := NIL;
+        jtry90N7199997(); jres90N7199997 := jr90takeExc();
+        IF jres90N7199997 # NIL THEN
+            jexc90N7199997 := jr90excObj(jres90N7199997);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N71834) THEN
-                l90e := jexc90N71834;
+            IF jisa90Exception(jexc90N7199997) THEN
+                l90e := jexc90N7199997;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             jm90deleteRecoreStore9019090hO9090cInputPersistance(this.f90inputPersistance, l90abeClientInformation);
@@ -156,7 +160,7 @@ BEGIN
             jm90loadAll9019090hO9090cInputPersistance(this.f90inputPersistance, l90abeClientInformation);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N71834);
+                jr90throw(jres90N7199997);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -204,6 +208,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(l90stringBuffer), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO_rV InputMappingEventListenerInterface*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90setInputMappingEventListenerInterface9019090pO90rV*(l90inputMappingEventListenerInterface: Object);
 BEGIN
         this.f90inputMappingEventListenerInterface := l90inputMappingEventListenerInterface;
@@ -218,12 +223,14 @@ BEGIN
         RETURN this.f90inputMapping;
     RETURN NIL;
 END m90getInputMapping9009090p90rO;
+(*jparams PersistentInputMapping__m_isDelete_1__pO_rZ Input*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90isDelete9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isDelete9019090pO90rZ;
+(*jparams PersistentInputMapping__m_isSystemInput_1__pO_rZ Input*)
 PROCEDURE (VAR this: PersistentInputMappingDesc) m90isSystemInput9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));

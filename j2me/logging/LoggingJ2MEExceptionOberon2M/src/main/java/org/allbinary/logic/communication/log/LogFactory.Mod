@@ -54,6 +54,7 @@ BEGIN
         RETURN Log9090new9049090hTOTO(jgetf90EMPTY90STRING9090cStringUtil(l90stringUtil), jgetf90NULL90OBJECT9090cNullUtil(l90nullUtil), jgetf90EMPTY90STRING9090cStringUtil(l90stringUtil), jgetf90NULL90OBJECT9090cNullUtil(l90nullUtil));
     RETURN NIL;
 END LogFactory9090s90getInstanceD9009090p;
+(*jparams LogFactory__s_getInstance_4__pTOTO String,Object,String,Object*)
 PROCEDURE LogFactory9090s90getInstance9049090pTOTO*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object; l90exception: Object): Object;
 BEGIN
     LogFactory9090clinit();
@@ -61,6 +62,7 @@ BEGIN
         RETURN Log9090new9049090hTOTO(l90specialMessage, l90anyType, l90functionName, l90exception);
     RETURN NIL;
 END LogFactory9090s90getInstance9049090pTOTO;
+(*jparams LogFactory__s_getInstanceF_3__pTOT String,Object,String*)
 PROCEDURE LogFactory9090s90getInstanceF9039090pTOT*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object): Object;
 BEGIN
     LogFactory9090clinit();

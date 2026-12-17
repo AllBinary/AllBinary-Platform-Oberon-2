@@ -40,6 +40,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90buffers);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams BasicArrayListPool__m_remove_1__pO_rO Object*)
 PROCEDURE (VAR this: BasicArrayListPoolDesc) m90remove9019090pO90rO*(l90key: Object): Object;
   VAR
     l90size: INTEGER;
@@ -54,6 +55,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90remove9019090pO90rO;
+(*jparams BasicArrayListPool__m_addAll_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListPoolDesc) m90addAll9019090pO90rV*(l90usedList: Object);
   VAR
     l90anyType: Object;
@@ -72,6 +74,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(l90usedList);
         IF jr90exc # NIL THEN RETURN END;
 END m90addAll9019090pO90rV;
+(*jparams BasicArrayListPool__m_releaseUsedBackToPool_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListPoolDesc) m90releaseUsedBackToPool9019090pO90rV*(l90usedList: Object);
   VAR
     l90list: Object;

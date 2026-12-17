@@ -60,10 +60,12 @@ BEGIN
         RETURN this.f90pathFindingNodeCostInfoP;
     RETURN NIL;
 END m90getPathFindingNodeCostInfo9009090p90rO;
+(*jparams PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO_rV PathFindingNodeCostInfo*)
 PROCEDURE (VAR this: PathFindingNodeCostDesc) m90setPathFindingNodeCostInfo9019090pO90rV*(l90pathFindingNodeCostInfo: Object);
 BEGIN
         this.f90pathFindingNodeCostInfoP := l90pathFindingNodeCostInfo;
 END m90setPathFindingNodeCostInfo9019090pO90rV;
+(*jparams PathFindingNodeCost__m_compareTo_1__pO_rI PathFindingNodeCost*)
 PROCEDURE (VAR this: PathFindingNodeCostDesc) m90compareTo9019090pO90rI*(l90pathFindingNodeCost: Object): INTEGER;
 BEGIN
         RETURN jm90compareTo9019090hO9090cPathFindingNodeCostInfo(this.f90pathFindingNodeCostInfoP, jgetf90pathFindingNodeCostInfoP9090cPathFindingNodeCost(l90pathFindingNodeCost));

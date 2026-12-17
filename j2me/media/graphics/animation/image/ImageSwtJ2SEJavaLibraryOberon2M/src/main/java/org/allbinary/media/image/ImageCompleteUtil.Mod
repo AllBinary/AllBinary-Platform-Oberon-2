@@ -47,6 +47,7 @@ BEGIN
         RETURN ImageCompleteUtil9090sget90instance();
     RETURN NIL;
 END ImageCompleteUtil9090s90getInstance9009090p;
+(*jparams ImageCompleteUtil__m_waitForImage_2__pOT_rV Image,String*)
 PROCEDURE (VAR this: ImageCompleteUtilDesc) m90waitForImage9029090pOT90rV*(l90image: Object; l90name: Object);
 BEGIN
 END m90waitForImage9029090pOT90rV;

@@ -47,6 +47,7 @@ BEGIN
         RETURN VectorUtil9090sget90instance();
     RETURN NIL;
 END VectorUtil9090s90getInstance9009090p;
+(*jparams VectorUtil__m_getSize_1__pO_rI Object*)
 PROCEDURE (VAR this: VectorUtilDesc) m90getSize9019090pO90rI*(l90anyType: Object): INTEGER;
   VAR
     l90vector: Object;
@@ -56,6 +57,7 @@ BEGIN
         RETURN jm90size9009090h9090cVector(l90vector);
     RETURN 0;
 END m90getSize9019090pO90rI;
+(*jparams VectorUtil__m_elementAt_2__pOI_rO Object,_*)
 PROCEDURE (VAR this: VectorUtilDesc) m90elementAt9029090pOI90rO*(l90anyType: Object; l90index: INTEGER): Object;
   VAR
     l90vector: Object;

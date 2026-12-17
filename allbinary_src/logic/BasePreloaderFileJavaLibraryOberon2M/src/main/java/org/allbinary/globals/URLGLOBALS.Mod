@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END URLGLOBALS9090new9009090p;
+(*jparams URLGLOBALS__s_init_1__pO UrlGlobalsInterface*)
 PROCEDURE URLGLOBALS9090s90init9019090pO*(l90urlGlobalsInterface: Object);
 BEGIN
     URLGLOBALS9090clinit();

@@ -56,18 +56,19 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END KeySpecFactory9090new9009090p;
+(*jparams KeySpecFactory__m_getInstance_2__pTAB_rO String,_*)
 PROCEDURE (VAR this: KeySpecFactoryDesc) m90getInstance9029090pTAB90rO*(l90algorithm: Object; l90keyData: JIntArray): Object;
   VAR
     l90tsUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N67043: Object;
-    jexc90N67043: Object;
-    jtbrk90N67043: BOOLEAN;
-    jtcont90N67043: BOOLEAN;
+    jres90N670799: Object;
+    jexc90N670799: Object;
+    jtbrk90N670799: BOOLEAN;
+    jtcont90N670799: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N67043();
+  PROCEDURE jtry90N670799();
   BEGIN
             l90tsUtil := TsUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -80,15 +81,15 @@ PROCEDURE (VAR this: KeySpecFactoryDesc) m90getInstance9029090pTAB90rO*(l90algor
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N67043;
+  END jtry90N670799;
 BEGIN
-        jtbrk90N67043 := FALSE; jtcont90N67043 := FALSE; jres90N67043 := NIL;
-        jtry90N67043(); jres90N67043 := jr90takeExc();
-        IF jres90N67043 # NIL THEN
-            jexc90N67043 := jr90excObj(jres90N67043);
+        jtbrk90N670799 := FALSE; jtcont90N670799 := FALSE; jres90N670799 := NIL;
+        jtry90N670799(); jres90N670799 := jr90takeExc();
+        IF jres90N670799 # NIL THEN
+            jexc90N670799 := jr90excObj(jres90N670799);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N67043) THEN
-                l90e := jexc90N67043;
+            IF jisa90Exception(jexc90N670799) THEN
+                l90e := jexc90N670799;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings), l90e);
@@ -96,7 +97,7 @@ BEGIN
             jr90throw(RuntimeException9090new9009090h());
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N67043);
+                jr90throw(jres90N670799);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

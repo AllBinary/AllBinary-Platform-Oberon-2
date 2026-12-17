@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ArcedMultiBeamWeaponPart9090new9079090pOOOIOOO;
+(*jparams ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO_rV AllBinaryLayerManager,_,_,WeaponProperties,ScoreableInterface*)
 PROCEDURE (VAR this: ArcedMultiBeamWeaponPartDesc) m90processScore9059090pOIIOO90rV*(l90allbinaryLayerManager: Object; l90angle: INTEGER; l90otherAngle: INTEGER; l90weaponProperties: Object; l90scoreableInterface: Object);
   VAR
     l90increment: INTEGER;

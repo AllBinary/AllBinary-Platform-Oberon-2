@@ -80,6 +80,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isGameOver9009090p90rZ;
+(*jparams NullGameCanvasRunnable__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
 END m90initCommands9019090pO90rV;
@@ -93,6 +94,7 @@ BEGIN
         RETURN jgetf90NULL90TABLE9090cStdUtil(StdUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getLoadStateHashtable9009090p90rO;
+(*jparams NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO_rV ABHashtable*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90setLoadStateHashtable9019090pO90rV*(l90hashtable: Object);
 BEGIN
 END m90setLoadStateHashtable9019090pO90rV;
@@ -101,6 +103,7 @@ BEGIN
         RETURN (-1);
     RETURN 0;
 END m90getType9009090p90rI;
+(*jparams NullGameCanvasRunnable__m_setGameState_1__pO_rV GameState*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90setGameState9019090pO90rV*(l90gameState: Object);
 BEGIN
 END m90setGameState9019090pO90rV;
@@ -109,12 +112,15 @@ BEGIN
         RETURN jgetf90NO90GAME90STATE9090cGameStateFactory(this.f90gameStateFactory);
     RETURN NIL;
 END m90getGameState9009090p90rO;
+(*jparams NullGameCanvasRunnable__m_itemStateChanged_1__pO_rV LcduiItem*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90itemStateChanged9019090pO90rV*(l90item: Object);
 BEGIN
 END m90itemStateChanged9019090pO90rV;
+(*jparams NullGameCanvasRunnable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams NullGameCanvasRunnable__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;
@@ -126,6 +132,7 @@ END m90isRunning9009090p90rZ;
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90setRunning9019090pZ90rV*(l90isRunning: BOOLEAN);
 BEGIN
 END m90setRunning9019090pZ90rV;
+(*jparams NullGameCanvasRunnable__m_setThread_1__pO_rV Thread*)
 PROCEDURE (VAR this: NullGameCanvasRunnableDesc) m90setThread9019090pO90rV*(l90thread: Object);
 BEGIN
 END m90setThread9019090pO90rV;

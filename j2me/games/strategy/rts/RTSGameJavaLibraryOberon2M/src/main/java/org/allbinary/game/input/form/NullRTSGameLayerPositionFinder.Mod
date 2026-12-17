@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullRTSGameLayerPositionFinder9090new9009090p;
+(*jparams NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: NullRTSGameLayerPositionFinderDesc) m90getLayerInterface9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
   VAR
     l90layerInterface: Object;

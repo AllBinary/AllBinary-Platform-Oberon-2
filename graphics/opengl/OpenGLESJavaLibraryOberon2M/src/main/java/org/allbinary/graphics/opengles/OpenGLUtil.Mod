@@ -81,14 +81,15 @@ BEGIN
         RETURN OpenGLUtil9090sget90instance();
     RETURN NIL;
 END OpenGLUtil9090s90getInstance9009090p;
+(*jparams OpenGLUtil__m_onSurfaceCreated_1__pO_rV GL10*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90onSurfaceCreated9019090pO90rV*(l90gl: Object);
   VAR
     l90e: Object;
-    jres90N88882: Object;
-    jexc90N88882: Object;
-    jtbrk90N88882: BOOLEAN;
-    jtcont90N88882: BOOLEAN;
-  PROCEDURE jtry90N88882();
+    jres90N899048: Object;
+    jexc90N899048: Object;
+    jtbrk90N899048: BOOLEAN;
+    jtcont90N899048: BOOLEAN;
+  PROCEDURE jtry90N899048();
   BEGIN
             IF (~this.f90created) THEN
                 this.f90created := TRUE;
@@ -96,55 +97,57 @@ PROCEDURE (VAR this: OpenGLUtilDesc) m90onSurfaceCreated9019090pO90rV*(l90gl: Ob
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N88882;
+  END jtry90N899048;
 BEGIN
-        jtbrk90N88882 := FALSE; jtcont90N88882 := FALSE; jres90N88882 := NIL;
-        jtry90N88882(); jres90N88882 := jr90takeExc();
-        IF jres90N88882 # NIL THEN
-            jexc90N88882 := jr90excObj(jres90N88882);
+        jtbrk90N899048 := FALSE; jtcont90N899048 := FALSE; jres90N899048 := NIL;
+        jtry90N899048(); jres90N899048 := jr90takeExc();
+        IF jres90N899048 # NIL THEN
+            jexc90N899048 := jr90excObj(jres90N899048);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N88882) THEN
-                l90e := jexc90N88882;
+            IF jisa90Exception(jexc90N899048) THEN
+                l90e := jexc90N899048;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90SURFACE90CREATED9090cRendererStrings(this.f90renderStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N88882);
+                jr90throw(jres90N899048);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onSurfaceCreated9019090pO90rV;
+(*jparams OpenGLUtil__m_onSurfaceCreated_2__pOO_rV GL10,LoadTextures*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90onSurfaceCreated9029090pOO90rV*(l90gl: Object; l90loadTextures: Object);
   VAR
     l90e: Object;
-    jres90N899200: Object;
-    jexc90N899200: Object;
-    jtbrk90N899200: BOOLEAN;
-    jtcont90N899200: BOOLEAN;
-  PROCEDURE jtry90N899200();
+    jres90N899366: Object;
+    jexc90N899366: Object;
+    jtbrk90N899366: BOOLEAN;
+    jtcont90N899366: BOOLEAN;
+  PROCEDURE jtry90N899366();
   BEGIN
             jm90load9019090hO9090cLoadTextures(l90loadTextures, l90gl);
             IF jr90exc # NIL THEN RETURN END;
             jm90logError9019090hO9090cOpenGLLogUtil(OpenGLLogUtil9090s90getInstance9009090h(), l90gl);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N899200;
+  END jtry90N899366;
 BEGIN
-        jtbrk90N899200 := FALSE; jtcont90N899200 := FALSE; jres90N899200 := NIL;
-        jtry90N899200(); jres90N899200 := jr90takeExc();
-        IF jres90N899200 # NIL THEN
-            jexc90N899200 := jr90excObj(jres90N899200);
+        jtbrk90N899366 := FALSE; jtcont90N899366 := FALSE; jres90N899366 := NIL;
+        jtry90N899366(); jres90N899366 := jr90takeExc();
+        IF jres90N899366 # NIL THEN
+            jexc90N899366 := jr90excObj(jres90N899366);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N899200) THEN
-                l90e := jexc90N899200;
+            IF jisa90Exception(jexc90N899366) THEN
+                l90e := jexc90N899366;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90SURFACE90CREATED9090cRendererStrings(this.f90renderStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N899200);
+                jr90throw(jres90N899366);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onSurfaceCreated9029090pOO90rV;
+(*jparams OpenGLUtil__m_onSurfaceChanged_2__pOO_rV GL10,OpenGLESGraphics*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90onSurfaceChanged9029090pOO90rV*(l90gl: Object; l90graphics: Object);
   VAR
     l90progressCanvas: Object;
@@ -168,6 +171,7 @@ BEGIN
         OpenGLUtil9090u90set9019090hO(this.jself, l90gl);
         IF jr90exc # NIL THEN RETURN END;
 END m90onSurfaceChanged9029090pOO90rV;
+(*jparams OpenGLUtil__m_addImage_1__pO_rO Image*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90addImage9019090pO90rO*(l90image: Object): Object;
   VAR
     l90encapsulateImage: Object;
@@ -192,6 +196,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90clear9009090p90rV;
+(*jparams OpenGLUtil__m_addRunnable_1__pO_rV Runnable*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90addRunnable9019090pO90rV*(l90runnable: Object);
 BEGIN
         IF TRUE THEN
@@ -228,10 +233,11 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90processRunnables9009090p90rV;
+(*jparams OpenGLUtil__m_set_1__pO_rV GL10*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90set9019090pO90rV*(l90gl: Object);
   VAR
     l90size: INTEGER;
-    l90image: Object;
+    l90image90j1: Object;
     l90index2: INTEGER;
 BEGIN
         l90size := jm90size9009090h9090cBasicArrayList(this.f90list);
@@ -240,9 +246,9 @@ BEGIN
         l90index2 := 0;
         WHILE (l90index2 < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90image := jcast90OpenGLESImage(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index2));
+            l90image90j1 := jcast90OpenGLESImage(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index2));
             IF jr90exc # NIL THEN RETURN END;
-            jm90set9019090hO9090cOpenGLESImage(l90image, l90gl);
+            jm90set9019090hO9090cOpenGLESImage(l90image90j1, l90gl);
             IF jr90exc # NIL THEN RETURN END;
             l90index2 := l90index2 + 1;
         END;

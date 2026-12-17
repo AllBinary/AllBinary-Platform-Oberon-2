@@ -106,6 +106,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RunnableCanvas9090new9039090pOOZ;
+(*jparams RunnableCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: RunnableCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("initCommands"));
@@ -121,6 +122,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isMainCanvas9009090p90rZ;
+(*jparams RunnableCanvas__m_setThread_1__pO_rV Thread*)
 PROCEDURE (VAR this: RunnableCanvasDesc) m90setThread9019090pO90rV*(l90thread: Object);
 BEGIN
         this.f90thread := l90thread;
@@ -201,27 +203,27 @@ END m90setCurrentThreadFake9009090p90rV;
 PROCEDURE (VAR this: RunnableCanvasDesc) m90showNotify9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N81161: Object;
-    jexc90N81161: Object;
-    jtbrk90N81161: BOOLEAN;
-    jtcont90N81161: BOOLEAN;
-  PROCEDURE jtry90N81161();
+    jres90N81381: Object;
+    jexc90N81381: Object;
+    jtbrk90N81381: BOOLEAN;
+    jtcont90N81381: BOOLEAN;
+  PROCEDURE jtry90N81381();
   BEGIN
             RunnableCanvas9090u90stopWaiting9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N81161;
+  END jtry90N81381;
 BEGIN
-        jtbrk90N81161 := FALSE; jtcont90N81161 := FALSE; jres90N81161 := NIL;
-        jtry90N81161(); jres90N81161 := jr90takeExc();
-        IF jres90N81161 # NIL THEN
-            jexc90N81161 := jr90excObj(jres90N81161);
+        jtbrk90N81381 := FALSE; jtcont90N81381 := FALSE; jres90N81381 := NIL;
+        jtry90N81381(); jres90N81381 := jr90takeExc();
+        IF jres90N81381 # NIL THEN
+            jexc90N81381 := jr90excObj(jres90N81381);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N81161) THEN
-                l90e := jexc90N81161;
+            IF jisa90Exception(jexc90N81381) THEN
+                l90e := jexc90N81381;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("showNotify"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N81161);
+                jr90throw(jres90N81381);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -237,11 +239,11 @@ BEGIN
         RunnableCanvas9090u90repaint9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90stopWaiting9009090p90rV;
-PROCEDURE (VAR this: RunnableCanvasDesc) m90waitOnNotify9019090pJ90rV*(l90wait: LONGINT);
+PROCEDURE (VAR this: RunnableCanvasDesc) m90waitOnNotify9019090pJ90rV*(l90wait90j1: LONGINT);
 BEGIN
         IF (~this.f90notified) THEN
-            IF (l90wait > 0) THEN
-                jm90waitObjectFor9029090hOJ9090cThreadObjectUtil(this.f90threadObjectUtil, this.jself, l90wait);
+            IF (l90wait90j1 > 0) THEN
+                jm90waitObjectFor9029090hOJ9090cThreadObjectUtil(this.f90threadObjectUtil, this.jself, l90wait90j1);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
                 jm90waitObject9019090hO9090cThreadObjectUtil(this.f90threadObjectUtil, this.jself);
@@ -271,7 +273,7 @@ PROCEDURE (VAR this: RunnableCanvasDesc) m90processLoopSleep9009090p90rV*();
     l90stringMaker: Object;
     l90currentTimeMillis: LONGINT;
     l90elapsedTime: LONGINT;
-    l90wait: LONGINT;
+    l90wait90j1: LONGINT;
 BEGIN
         jm90process9009090h9090cProcessor(this.f90runnableCanvasRefreshHelper);
         IF jr90exc # NIL THEN RETURN END;
@@ -305,12 +307,12 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90elapsedTime := jm90getElapsedTNT9009090h9090cTimeDelayHelper(this.f90loopTimeHelper);
         IF jr90exc # NIL THEN RETURN END;
-        l90wait := jgetf90delay9090cTimeDelayHelper(this.f90loopTimeHelper);
+        l90wait90j1 := jgetf90delay9090cTimeDelayHelper(this.f90loopTimeHelper);
         IF jr90exc # NIL THEN RETURN END;
-        IF (l90elapsedTime > l90wait) THEN
-            l90elapsedTime := l90wait;
+        IF (l90elapsedTime > l90wait90j1) THEN
+            l90elapsedTime := l90wait90j1;
         ELSE
-            RunnableCanvas9090u90processGameSleep9019090hJ(this.jself, (l90wait - l90elapsedTime));
+            RunnableCanvas9090u90processGameSleep9019090hJ(this.jself, (l90wait90j1 - l90elapsedTime));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

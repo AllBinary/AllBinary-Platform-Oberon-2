@@ -52,11 +52,11 @@ PROCEDURE (VAR this: CreateGameRunnableDesc) m90run9009090p90rV*();
   VAR
     l90progressCanvas: Object;
     l90e: Object;
-    jres90N85284: Object;
-    jexc90N85284: Object;
-    jtbrk90N85284: BOOLEAN;
-    jtcont90N85284: BOOLEAN;
-  PROCEDURE jtry90N85284();
+    jres90N85611: Object;
+    jexc90N85611: Object;
+    jtbrk90N85611: BOOLEAN;
+    jtcont90N85611: BOOLEAN;
+  PROCEDURE jtry90N85611();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START90RUNNABLE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -76,19 +76,19 @@ PROCEDURE (VAR this: CreateGameRunnableDesc) m90run9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90END90RUNNABLE9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85284;
+  END jtry90N85611;
 BEGIN
-        jtbrk90N85284 := FALSE; jtcont90N85284 := FALSE; jres90N85284 := NIL;
-        jtry90N85284(); jres90N85284 := jr90takeExc();
-        IF jres90N85284 # NIL THEN
-            jexc90N85284 := jr90excObj(jres90N85284);
+        jtbrk90N85611 := FALSE; jtcont90N85611 := FALSE; jres90N85611 := NIL;
+        jtry90N85611(); jres90N85611 := jr90takeExc();
+        IF jres90N85611 # NIL THEN
+            jexc90N85611 := jr90excObj(jres90N85611);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85284) THEN
-                l90e := jexc90N85284;
+            IF jisa90Exception(jexc90N85611) THEN
+                l90e := jexc90N85611;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85284);
+                jr90throw(jres90N85611);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

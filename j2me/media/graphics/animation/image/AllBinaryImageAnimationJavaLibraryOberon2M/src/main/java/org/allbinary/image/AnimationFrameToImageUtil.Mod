@@ -47,6 +47,7 @@ BEGIN
         RETURN AnimationFrameToImageUtil9090sget90instance();
     RETURN NIL;
 END AnimationFrameToImageUtil9090s90getInstance9009090p;
+(*jparams AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO_rO _,_,Animation*)
 PROCEDURE (VAR this: AnimationFrameToImageUtilDesc) m90getInstanceTranslate9039090pIIO90rO*(l90width: INTEGER; l90height: INTEGER; l90animationInterface: Object): Object;
   VAR
     l90image: Object;
@@ -71,6 +72,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90getInstanceTranslate9039090pIIO90rO;
+(*jparams AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO_rO _,_,Animation*)
 PROCEDURE (VAR this: AnimationFrameToImageUtilDesc) m90getInstanceWH9039090pIIO90rO*(l90width: INTEGER; l90height: INTEGER; l90animationInterface: Object): Object;
   VAR
     l90image: Object;

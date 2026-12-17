@@ -44,6 +44,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ConstantVelocityNotifyViewChangeMovement9090new9009090p;
+(*jparams ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII_rV BasicDecimal,_,_*)
 PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m90init9039090pOII90rV*(l90speedBasicDecimal: Object; l90angle: INTEGER; l90otherAngle: INTEGER);
   VAR
     l90angleFactory: Object;
@@ -54,6 +55,7 @@ BEGIN
         jm90setVelocityWithBigDecimal9039090hOOO9090cBasicVelocityProperties(this.f90basicVelocityProperties, l90speedBasicDecimal, jm90getAt9019090hI9090cAngleFactory(l90angleFactory, l90angle), jm90getAt9019090hI9090cAngleFactory(l90angleFactory, l90otherAngle));
         IF jr90exc # NIL THEN RETURN END;
 END m90init9039090pOII90rV;
+(*jparams ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOJII_rV AllBinaryLayer,_,_,_*)
 PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m90moveOutsideRadius9049090pOJII90rV*(l90layer: Object; l90radius: LONGINT; l90angle: INTEGER; l90otherAngle: INTEGER);
   VAR
     l90scaleFactorValue: INTEGER;
@@ -72,7 +74,8 @@ BEGIN
         jm90moveDXYZ9039090hIII9090cAllBinaryLayer(l90layer, l90xVector, l90yVector, l90zVector);
         IF jr90exc # NIL THEN RETURN END;
 END m90moveOutsideRadius9049090pOJII90rV;
-PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m90process9019090pO90rV*(l90layer: Object);
+(*jparams ConstantVelocityNotifyViewChangeMovement__m_process_1__pO_rV AllBinaryGameLayer*)
+PROCEDURE (VAR this: ConstantVelocityNotifyViewChangeMovementDesc) m90process9019090pO90rV*(l90layer90j1: Object);
   VAR
     l90x: INTEGER;
     l90y: INTEGER;
@@ -84,10 +87,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90z := jm90getScaled9009090h9090cBasicDecimal(jm90getVelocityZBasicDecimalP9009090h9090cBasicVelocityProperties(this.f90basicVelocityProperties));
         IF jr90exc # NIL THEN RETURN END;
-        jm90moveDXYZ9039090hIII9090cAllBinaryGameLayer(l90layer, l90x, l90y, l90z);
+        jm90moveDXYZ9039090hIII9090cAllBinaryGameLayer(l90layer90j1, l90x, l90y, l90z);
         IF jr90exc # NIL THEN RETURN END;
         IF (((l90x # 0) OR (l90y # 0)) OR (l90z # 0)) THEN
-            jm90onViewPositionChangeEvent9009090h9090cAllBinaryGameLayer(l90layer);
+            jm90onViewPositionChangeEvent9009090h9090cAllBinaryGameLayer(l90layer90j1);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

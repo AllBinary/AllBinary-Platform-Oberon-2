@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RectangleCollisionPointUtil9090new9009090p;
+(*jparams RectangleCollisionPointUtil__s_allPointsInside_5__pIIIIO _,_,_,_,BasicArrayList*)
 PROCEDURE RectangleCollisionPointUtil9090s90allPointsInside9059090pIIIIO*(l90rectX1: INTEGER; l90rectY1: INTEGER; l90rectX2: INTEGER; l90rectY2: INTEGER; l90list: Object): BOOLEAN;
   VAR
     l90rectangleCollisionUtil: Object;
@@ -61,6 +62,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END RectangleCollisionPointUtil9090s90allPointsInside9059090pIIIIO;
+(*jparams RectangleCollisionPointUtil__s_allPointsInsideCell_7__pIIIIOII _,_,_,_,BasicArrayList,_,_*)
 PROCEDURE RectangleCollisionPointUtil9090s90allPointsInsideCell9079090pIIIIOII*(l90rectX1: INTEGER; l90rectY1: INTEGER; l90rectX2: INTEGER; l90rectY2: INTEGER; l90list: Object; l90xCellSize: INTEGER; l90yCellSize: INTEGER): BOOLEAN;
   VAR
     l90rectangleCollisionUtil: Object;

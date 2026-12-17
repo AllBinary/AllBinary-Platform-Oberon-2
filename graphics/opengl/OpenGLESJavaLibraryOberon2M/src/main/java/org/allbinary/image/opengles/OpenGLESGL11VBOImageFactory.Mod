@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESGL11VBOImageFactory9090new9009090p;
+(*jparams OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO_rO Image,PlatformBitmapBaseFactory,PlatformTextureBaseFactory*)
 PROCEDURE (VAR this: OpenGLESGL11VBOImageFactoryDesc) m90getInstance9039090pOOO90rO*(l90image: Object; l90bitmapFactory: Object; l90textureFactory: Object): Object;
 BEGIN
         RETURN OpenGLESGL10Image9090new9039090hOOO(l90image, l90bitmapFactory, l90textureFactory);

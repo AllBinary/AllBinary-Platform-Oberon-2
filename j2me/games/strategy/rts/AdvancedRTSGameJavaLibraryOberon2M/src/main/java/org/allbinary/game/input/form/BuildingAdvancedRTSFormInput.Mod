@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BuildingAdvancedRTSFormInput9090new9029090pAOZ;
+(*jparams BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: BuildingAdvancedRTSFormInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -69,6 +70,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isPositionBlocked9009090p90rZ;
+(*jparams BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO_rZ RTSPlayerLayerInterface,RTSLayer*)
 PROCEDURE (VAR this: BuildingAdvancedRTSFormInputDesc) m90isBuildAttemptValid9029090pOO90rZ*(l90rtsPlayerLayerInterface: Object; l90layerInterface: Object): BOOLEAN;
   VAR
     l90advancedRTSPlayerLayerInterface: Object;
@@ -95,6 +97,7 @@ BEGIN
         RETURN BuildingAdvancedRTSFormInput9090super90isBuildAttemptValid9029090hOO(this.jself, l90rtsPlayerLayerInterface, l90layerInterface);
     RETURN FALSE;
 END m90isBuildAttemptValid9029090pOO90rZ;
+(*jparams BuildingAdvancedRTSFormInput__m_add_3__pOOO_rV RTSPlayerLayerInterface,AllBinaryLayerManager,RTSLayer*)
 PROCEDURE (VAR this: BuildingAdvancedRTSFormInputDesc) m90add9039090pOOO90rV*(l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90layerInterface: Object);
 BEGIN
         jm90setRtsLayer9019090hO9090cRTSLayerEvent(this.f90BUILD90BUILDING90RTS90LAYER90EVENT, l90layerInterface);

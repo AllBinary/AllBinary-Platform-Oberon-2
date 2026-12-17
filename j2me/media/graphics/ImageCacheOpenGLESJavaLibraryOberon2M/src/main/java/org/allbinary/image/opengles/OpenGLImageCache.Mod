@@ -53,11 +53,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLImageCache9090new9009090p;
-PROCEDURE (VAR this: OpenGLImageCacheDesc) m90addListener9019090pO90rV*(l90renderer: Object);
+(*jparams OpenGLImageCache__m_addListener_1__pO_rV Object*)
+PROCEDURE (VAR this: OpenGLImageCacheDesc) m90addListener9019090pO90rV*(l90renderer90j1: Object);
 BEGIN
-        this.f90renderer := jcast90AllBinaryRendererBase3(l90renderer);
+        this.f90renderer := jcast90AllBinaryRendererBase3(l90renderer90j1);
         IF jr90exc # NIL THEN RETURN END;
 END m90addListener9019090pO90rV;
+(*jparams OpenGLImageCache__m_update_1__pO_rV GL10*)
 PROCEDURE (VAR this: OpenGLImageCacheDesc) m90update9019090pO90rV*(l90gl: Object);
   VAR
     l90openGLESImage: Object;
@@ -81,6 +83,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90update9019090pO90rV;
+(*jparams OpenGLImageCache__m_createImage_3__pTII_rO String,_,_*)
 PROCEDURE (VAR this: OpenGLImageCacheDesc) m90createImage9039090pTII90rO*(l90caller: Object; l90width: INTEGER; l90height: INTEGER): Object;
   VAR
     l90textureSize: INTEGER;
@@ -113,6 +116,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90createImage9039090pTII90rO;
+(*jparams OpenGLImageCache__m_createImageFromInputStream_2__pOO_rO Object,InputStream*)
 PROCEDURE (VAR this: OpenGLImageCacheDesc) m90createImageFromInputStream9029090pOO90rO*(l90key: Object; l90inputStream: Object): Object;
   VAR
     l90cachedImage: Object;
@@ -137,14 +141,15 @@ BEGIN
         RETURN this.f90gl;
     RETURN NIL;
 END m90getGlP9009090p90rO;
+(*jparams OpenGLImageCache__m_init_1__pO_rV Image*)
 PROCEDURE (VAR this: OpenGLImageCacheDesc) m90init9019090pO90rV*(l90image: Object);
   VAR
     l90e: Object;
-    jres90N799303: Object;
-    jexc90N799303: Object;
-    jtbrk90N799303: BOOLEAN;
-    jtcont90N799303: BOOLEAN;
-  PROCEDURE jtry90N799303();
+    jres90N799540: Object;
+    jexc90N799540: Object;
+    jtbrk90N799540: BOOLEAN;
+    jtcont90N799540: BOOLEAN;
+  PROCEDURE jtry90N799540();
   BEGIN
             IF TRUE THEN
                 IF jm90contains9019090hO9090cBasicArrayList(this.f90list, l90image) THEN
@@ -157,19 +162,19 @@ PROCEDURE (VAR this: OpenGLImageCacheDesc) m90init9019090pO90rV*(l90image: Objec
             END;
             jm90add9019090hO9090cAllBinaryRendererBase3(this.f90renderer, l90image);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N799303;
+  END jtry90N799540;
 BEGIN
-        jtbrk90N799303 := FALSE; jtcont90N799303 := FALSE; jres90N799303 := NIL;
-        jtry90N799303(); jres90N799303 := jr90takeExc();
-        IF jres90N799303 # NIL THEN
-            jexc90N799303 := jr90excObj(jres90N799303);
+        jtbrk90N799540 := FALSE; jtcont90N799540 := FALSE; jres90N799540 := NIL;
+        jtry90N799540(); jres90N799540 := jr90takeExc();
+        IF jres90N799540 # NIL THEN
+            jexc90N799540 := jr90excObj(jres90N799540);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N799303) THEN
-                l90e := jexc90N799303;
+            IF jisa90Exception(jexc90N799540) THEN
+                l90e := jexc90N799540;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N799303);
+                jr90throw(jres90N799540);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

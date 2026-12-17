@@ -57,11 +57,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerManager9090new9019090pO;
+(*jparams LayerManager__m_contains_1__pO_rZ AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerDesc) m90contains9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90list, l90layerInterface);
     RETURN FALSE;
 END m90contains9019090pO90rZ;
+(*jparams LayerManager__m_update_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerDesc) m90update9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90had: BOOLEAN;
@@ -93,6 +95,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90update9019090pO90rV;
+(*jparams LayerManager__m_insert_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerDesc) m90insert9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90nextLayerInterface: Object;
@@ -119,6 +122,7 @@ BEGIN
         LayerManager9090u90append9019090hO(this.jself, l90layerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90insert9019090pO90rV;
+(*jparams LayerManager__m_append_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerDesc) m90append9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         jm90append9019090hO9090cLayerManagerLoggingBase(this.f90layerManagerLogging, l90layerInterface);
@@ -126,6 +130,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90layerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90append9019090pO90rV;
+(*jparams LayerManager__m_appendAt_2__pOI_rV AllBinaryLayer,_*)
 PROCEDURE (VAR this: LayerManagerDesc) m90appendAt9029090pOI90rV*(l90layerInterface: Object; l90index: INTEGER);
 BEGIN
         jm90appendAt9029090hOI9090cLayerManagerLoggingBase(this.f90layerManagerLogging, l90layerInterface, l90index);
@@ -133,6 +138,7 @@ BEGIN
         jm90addAt9029090hIO9090cBasicArrayList(this.f90list, l90index, l90layerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90appendAt9029090pOI90rV;
+(*jparams LayerManager__m_remove_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: LayerManagerDesc) m90remove9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90result: BOOLEAN;
@@ -169,6 +175,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90cleanup9009090p90rV;
+(*jparams LayerManager__m_paint_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: LayerManagerDesc) m90paint9039090pOII90rV*(l90g: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90comp: Object;

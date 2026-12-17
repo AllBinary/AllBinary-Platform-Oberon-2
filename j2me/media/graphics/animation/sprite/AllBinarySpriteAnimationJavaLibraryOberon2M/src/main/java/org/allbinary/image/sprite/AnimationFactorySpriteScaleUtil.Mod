@@ -62,6 +62,7 @@ BEGIN
         RETURN AnimationFactorySpriteScaleUtil9090sget90instance();
     RETURN NIL;
 END AnimationFactorySpriteScaleUtil9090s90getInstance9009090p;
+(*jparams AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII_rO Image,_,_,_,_*)
 PROCEDURE (VAR this: AnimationFactorySpriteScaleUtilDesc) m90createImage9059090pOIIII90rO*(l90image: Object; l90width: INTEGER; l90height: INTEGER; l90scaleWidth: INTEGER; l90scaleHeight: INTEGER): Object;
   VAR
     l90spriteFactory: Object;
@@ -92,21 +93,21 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
                 IF jm90isCustomScaling9019090hO9090cOpenGLESImageExclusionUtil(this.f90openGLESImageExclusionUtil, l90image) THEN
-                    l90width2 := jm90round9019090hF9090cJ2SEMath(this.f90j2seMath, (jr90d2f((l90scaleWidth)) - 0.5E0));
+                    l90width2 := jm90round9019090hF9090cJ2SEMath(this.f90j2seMath, (jr90d2f(jr90d(jr90d2f((l90scaleWidth)))) - 0.5E0));
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    l90height2 := jm90round9019090hF9090cJ2SEMath(this.f90j2seMath, (jr90d2f((l90scaleHeight)) - 0.5E0));
+                    l90height2 := jm90round9019090hF9090cJ2SEMath(this.f90j2seMath, (jr90d2f(jr90d(jr90d2f((l90scaleHeight)))) - 0.5E0));
                     IF jr90exc # NIL THEN RETURN NIL END;
                     l90multiplesOf16Width := jr90idiv(l90width2, 16);
                     IF jr90exc # NIL THEN RETURN NIL END;
                     l90by16Width := (l90multiplesOf16Width * 16);
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    l90scaleX := ((jr90d2f(l90by16Width)) / jr90d2f(l90width));
+                    l90scaleX := ((jr90d2f(l90by16Width)) / jr90d2f(jr90d(jr90d2f(l90width))));
                     IF jr90exc # NIL THEN RETURN NIL END;
                     l90multiplesOf16Height := jr90idiv(l90height2, 16);
                     IF jr90exc # NIL THEN RETURN NIL END;
                     l90by16Height := (l90multiplesOf16Height * 16);
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    l90scaleY := ((jr90d2f(l90by16Height)) / jr90d2f(l90height));
+                    l90scaleY := ((jr90d2f(l90by16Height)) / jr90d2f(jr90d(jr90d2f(l90height))));
                     IF jr90exc # NIL THEN RETURN NIL END;
                     IF (l90scaleWidth < l90width) THEN
                         l90scaleX := (l90scaleX * 2.35E0);
@@ -122,7 +123,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90scaledImage := jm90createImage29079090hOOFFFFZ9090cImageScaleUtil(this.f90imageScaleUtil, this.f90imageCache, l90image, l90scaleX, 1.0E0, l90scaleY, 1.0E0, TRUE);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                l90sprite := jm90createSprite9039090hOII9090cSpriteFactory(l90spriteFactory, l90scaledImage, jr90d2i(((jr90d2f(l90width) * l90scaleX))), jr90d2i(((jr90d2f(l90height) * l90scaleY))));
+                l90sprite := jm90createSprite9039090hOII9090cSpriteFactory(l90spriteFactory, l90scaledImage, jr90d2i(((jr90d2f(jr90d(jr90d2f(l90width))) * l90scaleX))), jr90d2i(((jr90d2f(jr90d(jr90d2f(l90height))) * l90scaleY))));
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

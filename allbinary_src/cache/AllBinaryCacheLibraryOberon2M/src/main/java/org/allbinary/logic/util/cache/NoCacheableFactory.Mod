@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoCacheableFactory9090new9009090p;
+(*jparams NoCacheableFactory__m_getInstance_1__pO_rO Object*)
 PROCEDURE (VAR this: NoCacheableFactoryDesc) m90getInstance9019090pO90rO*(l90key: Object): Object;
 BEGIN
         jr90throw(Exception9090new9019090hT(jr90str("This Factory Does Not")));

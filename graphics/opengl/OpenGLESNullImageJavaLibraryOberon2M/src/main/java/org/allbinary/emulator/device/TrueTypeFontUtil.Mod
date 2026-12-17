@@ -62,6 +62,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m90getCellSize9019090pI90rI;
+(*jparams TrueTypeFontUtil__m_getFontBitmap_4__pTIIO_rO String,_,_,BasicColor*)
 PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmap9049090pTIIO90rO*(l90filename: Object; l90fontSize: INTEGER; l90cellSize: INTEGER; l90basicColor: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -71,12 +72,14 @@ END m90getFontBitmap9049090pTIIO90rO;
 PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90saveFontAtlasAsFile9009090p90rV*();
 BEGIN
 END m90saveFontAtlasAsFile9009090p90rV;
+(*jparams TrueTypeFontUtil__m_getFontBitmapGL_4__pOTIO_rO GL10,String,_,BasicColor*)
 PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmapGL9049090pOTIO90rO*(l90gl: Object; l90filename: Object; l90cellSize: INTEGER; l90basicColor: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getFontBitmapGL9049090pOTIO90rO;
+(*jparams TrueTypeFontUtil__m_getFontWidths_2__pTI_rAI String,_*)
 PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontWidths9029090pTI90rAI*(l90filename: Object; l90fontSize: INTEGER): JIntArray;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

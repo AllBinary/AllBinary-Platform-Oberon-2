@@ -50,6 +50,7 @@ BEGIN
         RETURN LevelLayersFinder9090sget90instance();
     RETURN NIL;
 END LevelLayersFinder9090s90getInstance9009090p;
+(*jparams LevelLayersFinder__m_get_1__pO_rO ABHashtable*)
 PROCEDURE (VAR this: LevelLayersFinderDesc) m90get9019090pO90rO*(l90hashtable: Object): Object;
   VAR
     l90smallIntegerSingletonFactory: Object;

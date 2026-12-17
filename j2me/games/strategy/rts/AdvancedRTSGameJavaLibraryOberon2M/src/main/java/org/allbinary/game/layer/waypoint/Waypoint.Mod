@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Waypoint9090new9029090pOO;
+(*jparams Waypoint__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: WaypointDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -101,11 +102,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90releaseCachedPaths9009090p90rV;
+(*jparams Waypoint__m_getPathsListFromCacheOnly_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointDesc) m90getPathsListFromCacheOnly9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
 BEGIN
         RETURN this.f90paths.a[jm90getColumn9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition)](JObjArray).a[jm90getRow9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition)];
     RETURN NIL;
 END m90getPathsListFromCacheOnly9019090pO90rO;
+(*jparams Waypoint__m_getPathsListRunnable_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointDesc) m90getPathsListRunnable9019090pO90rO*(l90geographicMapCellPosition: Object): Object;
   VAR
     l90pathsList: Object;
@@ -122,6 +125,7 @@ BEGIN
         RETURN l90pathsList;
     RETURN NIL;
 END m90getPathsListRunnable9019090pO90rO;
+(*jparams Waypoint__m_getEndGeographicMapCellPosition_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointDesc) m90getEndGeographicMapCellPosition9019090pO90rO*(l90startGeographicMapCellPosition: Object): Object;
   VAR
     l90endGeographicMapCellPosition: Object;
@@ -148,6 +152,7 @@ BEGIN
         RETURN l90endGeographicMapCellPosition;
     RETURN NIL;
 END m90getEndGeographicMapCellPosition9019090pO90rO;
+(*jparams Waypoint__m_createPaths_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointDesc) m90createPaths9019090pO90rO*(l90startGeographicMapCellPosition: Object): Object;
   VAR
     l90endGeographicMapCellPosition: Object;
@@ -210,11 +215,13 @@ BEGIN
         RETURN l90list;
     RETURN NIL;
 END m90createPaths9019090pO90rO;
+(*jparams Waypoint__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: WaypointDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams Waypoint__m_onBuildingEvent_1__pO_rV RTSLayerEvent*)
 PROCEDURE (VAR this: WaypointDesc) m90onBuildingEvent9019090pO90rV*(l90event: Object);
 BEGIN
         Waypoint9090u90clearPaths9009090h(this.jself);
@@ -247,6 +254,7 @@ BEGIN
         Waypoint9090u90releaseCachedPaths9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90reset9009090p90rV;
+(*jparams Waypoint__m_visit_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointDesc) m90visit9019090pO90rV*(l90unitLayer: Object);
   VAR
     l90size: INTEGER;

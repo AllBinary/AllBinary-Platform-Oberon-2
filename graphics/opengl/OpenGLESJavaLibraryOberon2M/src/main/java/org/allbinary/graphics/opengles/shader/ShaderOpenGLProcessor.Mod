@@ -35,18 +35,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ShaderOpenGLProcessor9090new9009090p;
+(*jparams ShaderOpenGLProcessor__m_process0_1__pO_rV GL10*)
 PROCEDURE (VAR this: ShaderOpenGLProcessorDesc) m90process09019090pO90rV*(l90gl: Object);
 BEGIN
 END m90process09019090pO90rV;
+(*jparams ShaderOpenGLProcessor__m_process1_1__pO_rV GL10*)
 PROCEDURE (VAR this: ShaderOpenGLProcessorDesc) m90process19019090pO90rV*(l90gl: Object);
 BEGIN
 END m90process19019090pO90rV;
+(*jparams ShaderOpenGLProcessor__m_process_1__pO_rV GL10*)
 PROCEDURE (VAR this: ShaderOpenGLProcessorDesc) m90process9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90process9019090pO90rV;
+(*jparams ShaderOpenGLProcessor__m_process2_1__pO_rV GL10*)
 PROCEDURE (VAR this: ShaderOpenGLProcessorDesc) m90process29019090pO90rV*(l90gl: Object);
 BEGIN
 END m90process29019090pO90rV;
+(*jparams ShaderOpenGLProcessor__m_process3_1__pO_rV GL10*)
 PROCEDURE (VAR this: ShaderOpenGLProcessorDesc) m90process39019090pO90rV*(l90gl: Object);
 BEGIN
 END m90process39019090pO90rV;

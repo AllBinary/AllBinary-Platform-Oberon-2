@@ -114,6 +114,7 @@ BEGIN
         RETURN this.f90multiTouchDistinct;
     RETURN FALSE;
 END m90isMultiTouchDistinct9009090p90rZ;
+(*jparams TouchScreenFactory__m_setTouchScreenType_1__pO_rV TouchScreenType*)
 PROCEDURE (VAR this: TouchScreenFactoryDesc) m90setTouchScreenType9019090pO90rV*(l90touchScreenType: Object);
 BEGIN
         this.f90touchScreenType := l90touchScreenType;

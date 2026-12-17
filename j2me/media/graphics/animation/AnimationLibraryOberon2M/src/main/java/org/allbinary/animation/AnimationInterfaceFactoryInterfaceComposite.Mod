@@ -47,6 +47,7 @@ BEGIN
         RETURN this.f90animationInterfaceFactoryInterfaceArray;
     RETURN NIL;
 END m90getAnimationInterfaceFactoryInterfaceArray9009090p90rAO;
+(*jparams AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: AnimationInterfaceFactoryInterfaceCompositeDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

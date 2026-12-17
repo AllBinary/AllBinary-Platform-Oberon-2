@@ -60,11 +60,12 @@ BEGIN
         RETURN (StaticTileLayerIntoPositionViewPosition9090super90getZ9009090h(this.jself) - jm90getZP9009090h9090cLayer(StaticTileLayerIntoPositionViewPosition9090sget90tiledLayer()));
     RETURN 0;
 END m90getZ9009090p90rI;
-PROCEDURE StaticTileLayerIntoPositionViewPosition9090s90setTiledLayer9019090pO*(l90tiledLayer: Object);
+(*jparams StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO AllBinaryTiledLayer*)
+PROCEDURE StaticTileLayerIntoPositionViewPosition9090s90setTiledLayer9019090pO*(l90tiledLayer90j1: Object);
 BEGIN
     StaticTileLayerIntoPositionViewPosition9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jr90setget(StaticTileLayerIntoPositionViewPosition9090sget90tiledLayer(), l90tiledLayer);
+        jr90setget(StaticTileLayerIntoPositionViewPosition9090sget90tiledLayer(), l90tiledLayer90j1);
         IF jr90exc # NIL THEN RETURN END;
 END StaticTileLayerIntoPositionViewPosition9090s90setTiledLayer9019090pO;
 

@@ -53,29 +53,29 @@ PROCEDURE (VAR this: TouchButtonsMappingPaintableDesc) m90init9009090p90rV*();
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N70030: Object;
-    jexc90N70030: Object;
-    jtbrk90N70030: BOOLEAN;
-    jtcont90N70030: BOOLEAN;
-  PROCEDURE jtry90N70030();
+    jres90N70057: Object;
+    jexc90N70057: Object;
+    jtbrk90N70057: BOOLEAN;
+    jtcont90N70057: BOOLEAN;
+  PROCEDURE jtry90N70057();
   BEGIN
             this.f90paintableTable := TouchButtonsMappingPaintable9090u90createPaintableTable9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70030;
+  END jtry90N70057;
 BEGIN
-        jtbrk90N70030 := FALSE; jtcont90N70030 := FALSE; jres90N70030 := NIL;
-        jtry90N70030(); jres90N70030 := jr90takeExc();
-        IF jres90N70030 # NIL THEN
-            jexc90N70030 := jr90excObj(jres90N70030);
+        jtbrk90N70057 := FALSE; jtcont90N70057 := FALSE; jres90N70057 := NIL;
+        jtry90N70057(); jres90N70057 := jr90takeExc();
+        IF jres90N70057 # NIL THEN
+            jexc90N70057 := jr90excObj(jres90N70057);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N70030) THEN
-                l90e := jexc90N70030;
+            IF jisa90Exception(jexc90N70057) THEN
+                l90e := jexc90N70057;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("updateRectangle"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N70030);
+                jr90throw(jres90N70057);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -120,6 +120,7 @@ BEGIN
         RETURN l90paintableTable;
     RETURN NIL;
 END m90createPaintableTable9009090p90rAO2;
+(*jparams TouchButtonsMappingPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TouchButtonsMappingPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90totalColumns: INTEGER;
@@ -139,7 +140,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         WHILE (l90rowIndex >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-                jm90paint9019090hO(this.f90paintableTable.a[l90index](JObjArray).a[l90rowIndex], l90graphics);
+                jm90paint9019090hO9090cPaintable(this.f90paintableTable.a[l90index](JObjArray).a[l90rowIndex], l90graphics);
                 IF jr90exc # NIL THEN RETURN END;
             l90rowIndex := l90rowIndex - 1;
             END;

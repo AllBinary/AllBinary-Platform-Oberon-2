@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CommandTextItemArrayFactory9090new9019090pO;
+(*jparams CommandTextItemArrayFactory__m_getInstance_3__pOOO_rAO Object,BasicColor,BasicColor*)
 PROCEDURE (VAR this: CommandTextItemArrayFactoryDesc) m90getInstance9039090pOOO90rAO*(l90vector: Object; l90backgroundBasicColor: Object; l90foregroundBasicColor: Object): JObjArray;
   VAR
     l90vectorUtil: Object;

@@ -120,13 +120,13 @@ PROCEDURE (VAR this: CommandFormInputProcessorDesc) m90processInputList9009090p9
     l90gameKeyEvent: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N844998: Object;
-    jexc90N844998: Object;
-    jtbrk90N844998: BOOLEAN;
-    jtcont90N844998: BOOLEAN;
+    jres90N84647: Object;
+    jexc90N84647: Object;
+    jtbrk90N84647: BOOLEAN;
+    jtcont90N84647: BOOLEAN;
     jret: BOOLEAN;
     jretv: INTEGER;
-  PROCEDURE jtry90N844998();
+  PROCEDURE jtry90N84647();
   BEGIN
             l90motionInputsIndex := CommandFormInputProcessor9090u90processMotionInputs9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
@@ -161,20 +161,20 @@ PROCEDURE (VAR this: CommandFormInputProcessorDesc) m90processInputList9009090p9
                 jretv := (-1); jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N844998;
+  END jtry90N84647;
 BEGIN
-        jtbrk90N844998 := FALSE; jtcont90N844998 := FALSE; jres90N844998 := NIL;
-        jtry90N844998(); jres90N844998 := jr90takeExc();
-        IF jres90N844998 # NIL THEN
-            jexc90N844998 := jr90excObj(jres90N844998);
+        jtbrk90N84647 := FALSE; jtcont90N84647 := FALSE; jres90N84647 := NIL;
+        jtry90N84647(); jres90N84647 := jr90takeExc();
+        IF jres90N84647 # NIL THEN
+            jexc90N84647 := jr90excObj(jres90N84647);
             IF jr90exc # NIL THEN RETURN 0 END;
-            IF jisa90Exception(jexc90N844998) THEN
-                l90e := jexc90N844998;
+            IF jisa90Exception(jexc90N84647) THEN
+                l90e := jexc90N84647;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90PROCESS90INPUT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN 0 END;
             RETURN (-1);
             ELSE
-                jr90throw(jres90N844998);
+                jr90throw(jres90N84647);
                 IF jr90exc # NIL THEN RETURN 0 END;
             END;
             IF jr90exc # NIL THEN RETURN 0 END;
@@ -201,6 +201,7 @@ BEGIN
         RETURN l90lastIndex;
     RETURN 0;
 END m90processMotionInputs9009090p90rI;
+(*jparams CommandFormInputProcessor__m_processMotionInput_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: CommandFormInputProcessorDesc) m90processMotionInput9019090pO90rV*(l90motionGestureEvent: Object);
   VAR
     l90touchMotionGestureFactory: Object;

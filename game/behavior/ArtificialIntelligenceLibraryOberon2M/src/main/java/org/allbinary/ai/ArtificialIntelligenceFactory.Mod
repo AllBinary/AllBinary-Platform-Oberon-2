@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ArtificialIntelligenceFactory9090new9009090p;
+(*jparams ArtificialIntelligenceFactory__m_getInstance_1__pO_rO Object*)
 PROCEDURE (VAR this: ArtificialIntelligenceFactoryDesc) m90getInstance9019090pO90rO*(l90anyType: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

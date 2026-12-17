@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullIndexedAnimationInner9090new9009090p;
+(*jparams NullIndexedAnimationInner__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: NullIndexedAnimationInnerDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintXY9039090pOII90rV;

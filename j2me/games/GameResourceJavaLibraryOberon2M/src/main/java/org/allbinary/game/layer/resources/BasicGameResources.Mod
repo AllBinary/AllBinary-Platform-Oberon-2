@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicGameResources9090new9009090p;
+(*jparams BasicGameResources__m_init_2__pTAT_rV String,_*)
 PROCEDURE (VAR this: BasicGameResourcesDesc) m90init9029090pTAT90rV*(l90ROOT: Object; l90SIZE: JObjArray);
   VAR
     l90scale: INTEGER;
@@ -90,6 +91,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90init9029090pTAT90rV;
+(*jparams BasicGameResources__m_append_2__pTT_rV String,String*)
 PROCEDURE (VAR this: BasicGameResourcesDesc) m90append9029090pTT90rV*(l90ROOT: Object; l90sizeString: Object);
   VAR
     l90DESTROY: Object;

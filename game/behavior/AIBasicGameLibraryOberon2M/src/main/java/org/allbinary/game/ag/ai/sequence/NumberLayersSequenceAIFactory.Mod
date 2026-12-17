@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NumberLayersSequenceAIFactory9090new9009090p;
+(*jparams NumberLayersSequenceAIFactory__m_getInstance_4__pIAOOO_rO _,_,AllBinaryLayer,GameInput*)
 PROCEDURE (VAR this: NumberLayersSequenceAIFactoryDesc) m90getInstance9049090pIAOOO90rO*(l90numberOfEnemiesLeft: INTEGER; l90artificialIntelligenceInterface: JObjArray; l90ownerLayerInterface: Object; l90gameInput: Object): Object;
 BEGIN
         RETURN NumberLayersSequenceAI9090new9049090hIAOOO(l90numberOfEnemiesLeft, l90artificialIntelligenceInterface, l90ownerLayerInterface, l90gameInput);

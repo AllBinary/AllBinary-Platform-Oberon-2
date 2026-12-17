@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbFileInputStream9090new9019090pT;
+(*jparams AbFileInputStream__s_createFromAbFile_1__pO AbFile*)
 PROCEDURE AbFileInputStream9090s90createFromAbFile9019090pO*(l90file: Object): Object;
 BEGIN
     AbFileInputStream9090clinit();
@@ -42,11 +43,12 @@ BEGIN
         RETURN AbFileInputStream9090new9019090hT(jm90getPath9009090h9090cFile(AbFileNativeUtil9090s90get9019090hO(l90file)));
     RETURN NIL;
 END AbFileInputStream9090s90createFromAbFile9019090pO;
-PROCEDURE AbFileInputStream9090s90createFromFile9019090pO*(l90file: Object): Object;
+(*jparams AbFileInputStream__s_createFromFile_1__pO File*)
+PROCEDURE AbFileInputStream9090s90createFromFile9019090pO*(l90file90j1: Object): Object;
 BEGIN
     AbFileInputStream9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN AbFileInputStream9090new9019090hT(jm90getPath9009090h9090cFile(l90file));
+        RETURN AbFileInputStream9090new9019090hT(jm90getPath9009090h9090cFile(l90file90j1));
     RETURN NIL;
 END AbFileInputStream9090s90createFromFile9019090pO;
 

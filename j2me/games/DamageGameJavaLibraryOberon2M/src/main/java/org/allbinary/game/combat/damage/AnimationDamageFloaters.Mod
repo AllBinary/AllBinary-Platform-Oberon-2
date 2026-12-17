@@ -39,7 +39,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90setFrame9019090hI(this.f90animationInterfaceArray.a[l90index], (jm90getSize9009090h(this.f90animationInterfaceArray.a[l90index]) - 1));
+            jm90setFrame9019090hI9090cIndexedAnimation(this.f90animationInterfaceArray.a[l90index], (jm90getSize9009090h9090cIndexedAnimation(this.f90animationInterfaceArray.a[l90index]) - 1));
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;
@@ -66,11 +66,12 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m90add9019090pI90rV*(l90damage
 BEGIN
         l90i := jm90getIndex9009090h9090cCircularIndexUtil(this.f90circularIndexUtil);
         IF jr90exc # NIL THEN RETURN END;
-        jm90setFrame9019090hI(this.f90animationInterfaceArray.a[l90i], 0);
+        jm90setFrame9019090hI9090cIndexedAnimation(this.f90animationInterfaceArray.a[l90i], 0);
         IF jr90exc # NIL THEN RETURN END;
         jm90next9009090h9090cCircularIndexUtil(this.f90circularIndexUtil);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pI90rV;
+(*jparams AnimationDamageFloaters__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AnimationDamageFloatersDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -82,11 +83,11 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m90paint9019090pO90rV*(l90grap
     l90commonStrings: Object;
     l90canvasStrings: Object;
     l90e: Object;
-    jres90N72206: Object;
-    jexc90N72206: Object;
-    jtbrk90N72206: BOOLEAN;
-    jtcont90N72206: BOOLEAN;
-  PROCEDURE jtry90N72206();
+    jres90N72232: Object;
+    jexc90N72232: Object;
+    jtbrk90N72232: BOOLEAN;
+    jtcont90N72232: BOOLEAN;
+  PROCEDURE jtry90N72232();
   BEGIN
             l90viewPosition := jm90getViewPosition9009090h9090cAllBinaryLayer(this.f90layerInterface);
             IF jr90exc # NIL THEN RETURN END;
@@ -110,15 +111,15 @@ PROCEDURE (VAR this: AnimationDamageFloatersDesc) m90paint9019090pO90rV*(l90grap
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72206;
+  END jtry90N72232;
 BEGIN
-        jtbrk90N72206 := FALSE; jtcont90N72206 := FALSE; jres90N72206 := NIL;
-        jtry90N72206(); jres90N72206 := jr90takeExc();
-        IF jres90N72206 # NIL THEN
-            jexc90N72206 := jr90excObj(jres90N72206);
+        jtbrk90N72232 := FALSE; jtcont90N72232 := FALSE; jres90N72232 := NIL;
+        jtry90N72232(); jres90N72232 := jr90takeExc();
+        IF jres90N72232 # NIL THEN
+            jexc90N72232 := jr90excObj(jres90N72232);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N72206) THEN
-                l90e := jexc90N72206;
+            IF jisa90Exception(jexc90N72232) THEN
+                l90e := jexc90N72232;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             l90canvasStrings := CanvasStrings9090s90getInstance9009090h();
@@ -126,7 +127,7 @@ BEGIN
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90PAINT9090cCanvasStrings(l90canvasStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N72206);
+                jr90throw(jres90N72232);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

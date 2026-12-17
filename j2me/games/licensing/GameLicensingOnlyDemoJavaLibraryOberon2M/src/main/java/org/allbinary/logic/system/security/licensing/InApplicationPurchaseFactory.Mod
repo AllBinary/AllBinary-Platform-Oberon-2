@@ -47,18 +47,22 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InApplicationPurchaseFactory9090new9009090p;
+(*jparams InApplicationPurchaseFactory__m_init_2__pOO_rV Object,Object*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90init9029090pOO90rV*(l90anyType: Object; l90stateObject: Object);
 BEGIN
 END m90init9029090pOO90rV;
+(*jparams InApplicationPurchaseFactory__m_onCreate_2__pOO_rV Object,Object*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90onCreate9029090pOO90rV*(l90anyType: Object; l90stateObject: Object);
 BEGIN
 END m90onCreate9029090pOO90rV;
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90onStart9009090p90rV*();
 BEGIN
 END m90onStart9009090p90rV;
+(*jparams InApplicationPurchaseFactory__m_onResult_3__pIIO_rV _,_,Object*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90onResult9039090pIIO90rV*(l90requestCode: INTEGER; l90resultCode: INTEGER; l90data: Object);
 BEGIN
 END m90onResult9039090pIIO90rV;
+(*jparams InApplicationPurchaseFactory__m_onSaveState_1__pO_rV Object*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90onSaveState9019090pO90rV*(l90anyType: Object);
 BEGIN
 END m90onSaveState9019090pO90rV;
@@ -68,14 +72,17 @@ END m90onStop9009090p90rV;
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90onDestroy9009090p90rV*();
 BEGIN
 END m90onDestroy9009090p90rV;
+(*jparams InApplicationPurchaseFactory__m_purchase_1__pO_rV LockableFeature*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90purchase9019090pO90rV*(l90lockableFeature: Object);
 BEGIN
 END m90purchase9019090pO90rV;
+(*jparams InApplicationPurchaseFactory__m_isPurchased_1__pO_rZ LockableFeature*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90isPurchased9019090pO90rZ*(l90lockableFeature: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isPurchased9019090pO90rZ;
+(*jparams InApplicationPurchaseFactory__m_add_1__pO_rV LockableFeature*)
 PROCEDURE (VAR this: InApplicationPurchaseFactoryDesc) m90add9019090pO90rV*(l90lockableFeature: Object);
 BEGIN
 END m90add9019090pO90rV;

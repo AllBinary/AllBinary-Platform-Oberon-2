@@ -22,6 +22,7 @@ BEGIN
     this.f90allBinaryImageRotationAnimationInfo := jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h());
     IF jr90exc # NIL THEN RETURN END;
 END PooledImageArrayRotationAnimationFactory9090initFields;
+(*jparams PooledImageArrayRotationAnimationFactory__s_createFactory_2__pOO Image,AnimationBehaviorFactory*)
 PROCEDURE PooledImageArrayRotationAnimationFactory9090s90createFactory9029090pOO*(l90image: Object; l90animationBehaviorFactory: Object): Object;
   VAR
     l90totalAngle: INTEGER;
@@ -36,6 +37,7 @@ BEGIN
         RETURN PooledImageArrayRotationAnimationFactory9090new9079090hOIIIIIO(l90image, jm90getWidth9009090h9090cImage(l90image), jm90getHeight9009090h9090cImage(l90image), (-(jr90ishr(jm90getWidth9009090h9090cImage(l90image), 2))), (-(jr90ishr(jm90getHeight9009090h9090cImage(l90image), 2))), l90angleIncrement, l90animationBehaviorFactory);
     RETURN NIL;
 END PooledImageArrayRotationAnimationFactory9090s90createFactory9029090pOO;
+(*jparams PooledImageArrayRotationAnimationFactory__s_createDXY_4__pOIIO Image,_,_,AnimationBehaviorFactory*)
 PROCEDURE PooledImageArrayRotationAnimationFactory9090s90createDXY9049090pOIIO*(l90image: Object; l90dx: INTEGER; l90dy: INTEGER; l90animationBehaviorFactory: Object): Object;
   VAR
     l90totalAngle: INTEGER;
@@ -82,6 +84,7 @@ BEGIN
         RETURN AdjustedImageArrayRotationAnimation9090s90createAdjustedImageArrayRotationAnimationInfo9029090hOO(this.f90allBinaryImageRotationAnimationInfo, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: PooledImageArrayRotationAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

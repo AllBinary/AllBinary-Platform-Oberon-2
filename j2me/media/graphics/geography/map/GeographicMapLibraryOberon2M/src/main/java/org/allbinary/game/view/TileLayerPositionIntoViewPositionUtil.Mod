@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TileLayerPositionIntoViewPositionUtil9090new9009090p;
+(*jparams TileLayerPositionIntoViewPositionUtil__s_init_2__pOO AllBinaryGameCanvas,TileLayerPositionIntoViewPosition*)
 PROCEDURE TileLayerPositionIntoViewPositionUtil9090s90init9029090pOO*(l90gameCanvasInterface: Object; l90viewPosition: Object);
   VAR
     l90geographicMapCompositeInterface: Object;

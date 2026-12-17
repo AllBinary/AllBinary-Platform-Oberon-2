@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WaypointInfoHudPaintable9090new9009090p;
+(*jparams WaypointInfoHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: WaypointInfoHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -66,6 +67,7 @@ BEGIN
         jm90update9019090hT9090cKeyValueDrawString(this.f90keyvalueDrawString, jm90getName9009090h9090cPathFindingLayerInterface(jm90getParentLayer9009090h9090cRTSLayer(l90rtsLayer)));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateSelectionInfo9009090p90rV;
+(*jparams WaypointInfoHudPaintable__m_setRtsLayer_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: WaypointInfoHudPaintableDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         this.f90rtsLayerP := l90rtsLayer;
@@ -75,6 +77,7 @@ BEGIN
         RETURN this.f90rtsLayerP;
     RETURN NIL;
 END m90getRtsLayer9009090p90rO;
+(*jparams WaypointInfoHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: WaypointInfoHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         WaypointInfoHudPaintable9090super90paint9019090hO(this.jself, l90graphics);

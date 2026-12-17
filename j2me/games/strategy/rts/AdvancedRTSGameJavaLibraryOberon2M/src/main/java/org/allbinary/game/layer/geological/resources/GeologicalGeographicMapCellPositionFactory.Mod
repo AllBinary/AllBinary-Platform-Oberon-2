@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeologicalGeographicMapCellPositionFactory9090new9019090pAI;
+(*jparams GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII_rO BasicGeographicMap,_,_,_,_,_,_*)
 PROCEDURE (VAR this: GeologicalGeographicMapCellPositionFactoryDesc) m90getInstance9079090pOIIIIII90rO*(l90geographicMapInterface: Object; l90i90column: INTEGER; l90i90row: INTEGER; l90columns: INTEGER; l90rows: INTEGER; l90width: INTEGER; l90height: INTEGER): Object;
   VAR
     l90tiledLayer: Object;

@@ -83,11 +83,13 @@ END m90getAt9019090pI90rO;
 PROCEDURE (VAR this: IndexedBasicArrayListCacheDesc) m90addDefault9009090p90rV*();
 BEGIN
 END m90addDefault9009090p90rV;
+(*jparams IndexedBasicArrayListCache__m_addObject_1__pO_rV Object*)
 PROCEDURE (VAR this: IndexedBasicArrayListCacheDesc) m90addObject9019090pO90rV*(l90anyType: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90anyType);
         IF jr90exc # NIL THEN RETURN END;
 END m90addObject9019090pO90rV;
+(*jparams IndexedBasicArrayListCache__m_add_1__pO_rV CacheableInterface*)
 PROCEDURE (VAR this: IndexedBasicArrayListCacheDesc) m90add9019090pO90rV*(l90cacheableInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90cacheableInterface);

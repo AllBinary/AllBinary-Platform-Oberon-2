@@ -127,7 +127,7 @@ BEGIN
         WHILE (l90index < jr90alen(l90soundInterfaceArray)) DO
             IF jr90exc # NIL THEN RETURN END;
             IF (l90soundInterfaceArray.a[l90index] # NIL) THEN
-                l90player := jm90getPlayerP9009090h(l90soundInterfaceArray.a[l90index]);
+                l90player := jm90getPlayerP9009090h9090cSound(l90soundInterfaceArray.a[l90index]);
                 IF jr90exc # NIL THEN RETURN END;
                 IF (l90player # NIL) THEN
                     jm90stop9009090h9090cPlayer(l90player);
@@ -160,7 +160,7 @@ BEGIN
         WHILE (l90index < jr90alen(l90soundInterfaceArray)) DO
             IF jr90exc # NIL THEN RETURN END;
             IF (l90soundInterfaceArray.a[l90index] # NIL) THEN
-                l90player := jm90getPlayerP9009090h(l90soundInterfaceArray.a[l90index]);
+                l90player := jm90getPlayerP9009090h9090cSound(l90soundInterfaceArray.a[l90index]);
                 IF jr90exc # NIL THEN RETURN END;
                 IF (l90player # NIL) THEN
                     jm90close9009090h9090cPlayer(l90player);

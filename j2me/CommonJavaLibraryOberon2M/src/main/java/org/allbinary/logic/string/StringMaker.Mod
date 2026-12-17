@@ -39,6 +39,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StringMaker9090new9009090p;
+(*jparams StringMaker__m_append_1__pT_rO String*)
 PROCEDURE (VAR this: StringMakerDesc) m90append9019090pT90rO*(l90string: Object): Object;
   VAR
     l90stringLength: INTEGER;
@@ -87,9 +88,9 @@ BEGIN
         RETURN this.jself;
     RETURN NIL;
 END m90appendbyte9019090pI90rO;
-PROCEDURE (VAR this: StringMakerDesc) m90appendshort9019090pI90rO*(l90b: INTEGER): Object;
+PROCEDURE (VAR this: StringMakerDesc) m90appendshort9019090pI90rO*(l90b90j1: INTEGER): Object;
 BEGIN
-        StringMaker9090u90append9019090hT(this.jself, Integer9090s90toString9019090hI(l90b));
+        StringMaker9090u90append9019090hT(this.jself, Integer9090s90toString9019090hI(l90b90j1));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN this.jself;
     RETURN NIL;
@@ -172,12 +173,12 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
 END m90ensureCapacity9019090pI90rV;
 PROCEDURE (VAR this: StringMakerDesc) m90min9029090pII90rI*(l90value: INTEGER; l90value2: INTEGER): INTEGER;
-  PROCEDURE jif90N699462(): INTEGER;
+  PROCEDURE jif90N70281(): INTEGER;
   BEGIN
     IF ((l90value <= l90value2)) THEN RETURN l90value ELSE RETURN l90value2 END;
-  END jif90N699462;
+  END jif90N70281;
 BEGIN
-        RETURN jif90N699462();
+        RETURN jif90N70281();
     RETURN 0;
 END m90min9029090pII90rI;
 PROCEDURE (VAR this: StringMakerDesc) m90delete9029090pII90rO*(l90start: INTEGER; l90end: INTEGER): Object;

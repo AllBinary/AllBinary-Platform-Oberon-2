@@ -63,6 +63,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerCollisionUtil9090new9009090p;
+(*jparams LayerCollisionUtil__m_isCollision_2__pOO_rZ AllBinaryLayer,AllBinaryLayer*)
 PROCEDURE (VAR this: LayerCollisionUtilDesc) m90isCollision9029090pOO90rZ*(l90myLayer: Object; l90myLayer2: Object): BOOLEAN;
 BEGIN
         RETURN jm90isCollision9029090hOO9090cCollisionProcessor(this.f90collisionProcessor, l90myLayer, l90myLayer2);

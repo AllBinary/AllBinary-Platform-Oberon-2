@@ -24,20 +24,21 @@ BEGIN
     this.f90logUtil := LogUtil9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END BasicTopViewGeographicMapCellType9090initFields;
+(*jparams BasicTopViewGeographicMapCellType__s_createType_3__pTII String,_,_*)
 PROCEDURE BasicTopViewGeographicMapCellType9090s90createType9039090pTII*(l90name: Object; l90type: INTEGER; l90cost: INTEGER): Object;
   VAR
-    l90types: Object;
+    l90types90j1: Object;
 BEGIN
     BasicTopViewGeographicMapCellType9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        l90types := BasicArrayListS9090new9019090hI(1);
+        l90types90j1 := BasicArrayListS9090new9019090hI(1);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90add9019090hI9090cBasicArrayList(l90types, l90type);
+        jm90add9019090hI9090cBasicArrayList(l90types90j1, l90type);
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN BasicTopViewGeographicMapCellType9090new9039090hTOI(l90name, l90types, l90cost);
+        RETURN BasicTopViewGeographicMapCellType9090new9039090hTOI(l90name, l90types90j1, l90cost);
     RETURN NIL;
 END BasicTopViewGeographicMapCellType9090s90createType9039090pTII;
-PROCEDURE BasicTopViewGeographicMapCellType9090init9039090pTOI*(this: BasicTopViewGeographicMapCellType; l90name: Object; l90types: Object; l90cost: INTEGER);
+PROCEDURE BasicTopViewGeographicMapCellType9090init9039090pTOI*(this: BasicTopViewGeographicMapCellType; l90name: Object; l90types90j1: Object; l90cost: INTEGER);
   VAR
     l90size: INTEGER;
     l90typeArray: JIntArray;
@@ -49,7 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     BasicTopViewGeographicMapCellType9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        l90size := jm90size9009090h9090cBasicArrayList(l90types);
+        l90size := jm90size9009090h9090cBasicArrayList(l90types90j1);
         IF jr90exc # NIL THEN RETURN END;
         l90typeArray := jr90newIntArray(l90size);
         IF jr90exc # NIL THEN RETURN END;
@@ -58,7 +59,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90typeAsInteger := (jcast90Integer(jm90get9019090hI9090cBasicArrayList(l90types, l90index)));
+            l90typeAsInteger := (jcast90Integer(jm90get9019090hI9090cBasicArrayList(l90types90j1, l90index)));
             IF jr90exc # NIL THEN RETURN END;
             l90type := jm90intValue9009090h9090cInteger(l90typeAsInteger);
             IF jr90exc # NIL THEN RETURN END;
@@ -76,19 +77,20 @@ BEGIN
         this.f90cost := l90cost;
         this.f90types := l90typeArray;
 END BasicTopViewGeographicMapCellType9090init9039090pTOI;
-PROCEDURE BasicTopViewGeographicMapCellType9090new9039090pTOI*(l90name: Object; l90types: Object; l90cost: INTEGER): Object;
+PROCEDURE BasicTopViewGeographicMapCellType9090new9039090pTOI*(l90name: Object; l90types90j1: Object; l90cost: INTEGER): Object;
   VAR this: BasicTopViewGeographicMapCellType;
 BEGIN
     BasicTopViewGeographicMapCellType9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    BasicTopViewGeographicMapCellType9090init9039090pTOI(this, l90name, l90types, l90cost);
+    BasicTopViewGeographicMapCellType9090init9039090pTOI(this, l90name, l90types90j1, l90cost);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicTopViewGeographicMapCellType9090new9039090pTOI;
-PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeDesc) m90isType9019090pO90rZ*(l90type: Object): BOOLEAN;
+(*jparams BasicTopViewGeographicMapCellType__m_isType_1__pO_rZ GeographicMapCellType*)
+PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeDesc) m90isType9019090pO90rZ*(l90type90j1: Object): BOOLEAN;
 BEGIN
-        RETURN BasicTopViewGeographicMapCellType9090u90hasType9019090hI(this.jself, jm90getType9009090h9090cGeographicMapCellType(l90type));
+        RETURN BasicTopViewGeographicMapCellType9090u90hasType9019090hI(this.jself, jm90getType9009090h9090cGeographicMapCellType(l90type90j1));
     RETURN FALSE;
 END m90isType9019090pO90rZ;
 PROCEDURE (VAR this: BasicTopViewGeographicMapCellTypeDesc) m90hasType9019090pI90rZ*(l90type: INTEGER): BOOLEAN;

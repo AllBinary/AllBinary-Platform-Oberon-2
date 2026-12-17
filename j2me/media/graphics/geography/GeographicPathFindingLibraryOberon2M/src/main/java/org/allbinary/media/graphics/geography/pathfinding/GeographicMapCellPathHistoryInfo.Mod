@@ -55,6 +55,7 @@ BEGIN
         RETURN this.f90previousGeographicMapCellPosition;
     RETURN NIL;
 END m90getPreviousGeographicMapCellPosition9009090p90rO;
+(*jparams GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellPathHistoryInfoDesc) m90setPreviousGeographicMapCellPosition9019090pO90rV*(l90previousGeographicMapCellPosition: Object);
 BEGIN
         this.f90previousGeographicMapCellPosition := l90previousGeographicMapCellPosition;
@@ -64,6 +65,7 @@ BEGIN
         RETURN this.f90previousOnPathGeographicMapCellPosition;
     RETURN NIL;
 END m90getPreviousOnPathGeographicMapCellPosition9009090p90rO;
+(*jparams GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellPathHistoryInfoDesc) m90setPreviousOnPathGeographicMapCellPosition9019090pO90rV*(l90previousOnPathGeographicMapCellPosition: Object);
 BEGIN
         this.f90previousOnPathGeographicMapCellPosition := l90previousOnPathGeographicMapCellPosition;
@@ -73,6 +75,7 @@ BEGIN
         RETURN this.f90nextUnvisitedOnPathGeographicMapCellPosition;
     RETURN NIL;
 END m90getNextUnvisitedOnPathGeographicMapCellPosition9009090p90rO;
+(*jparams GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellPathHistoryInfoDesc) m90setNextUnvisitedOnPathGeographicMapCellPosition9019090pO90rV*(l90nextUnvisitedOnPathGeographicMapCellPosition: Object);
 BEGIN
         this.f90nextUnvisitedOnPathGeographicMapCellPosition := l90nextUnvisitedOnPathGeographicMapCellPosition;
@@ -82,6 +85,7 @@ BEGIN
         RETURN this.f90nextOnPathGeographicMapCellPosition;
     RETURN NIL;
 END m90getNextOnPathGeographicMapCellPosition9009090p90rO;
+(*jparams GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellPathHistoryInfoDesc) m90setNextOnPathGeographicMapCellPosition9019090pO90rV*(l90nextOnPathGeographicMapCellPosition: Object);
 BEGIN
         this.f90nextOnPathGeographicMapCellPosition := l90nextOnPathGeographicMapCellPosition;
@@ -91,6 +95,7 @@ BEGIN
         RETURN this.f90nextChosenOnPathGeographicMapCellPosition;
     RETURN NIL;
 END m90getNextChosenOnPathGeographicMapCellPosition9009090p90rO;
+(*jparams GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapCellPathHistoryInfoDesc) m90setNextChosenOnPathGeographicMapCellPosition9019090pO90rV*(l90nextChosenOnPathGeographicMapCellPosition: Object);
 BEGIN
         this.f90nextChosenOnPathGeographicMapCellPosition := l90nextChosenOnPathGeographicMapCellPosition;

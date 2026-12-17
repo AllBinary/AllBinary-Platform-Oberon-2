@@ -148,6 +148,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90list);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams FeaturedResourceFactory__m_add_1__pO_rV GameFeatureControlledInterface*)
 PROCEDURE (VAR this: FeaturedResourceFactoryDesc) m90add9019090pO90rV*(l90featureInterface: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90featureInterface))), this.jself, jgetf90ADD9090cCommonStrings(this.f90commonStrings));

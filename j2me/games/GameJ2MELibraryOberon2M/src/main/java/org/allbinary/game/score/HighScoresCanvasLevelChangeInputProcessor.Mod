@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresCanvasLevelChangeInputProcessor9090new9019090pO;
+(*jparams HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoresCanvasLevelChangeInputProcessorDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -105,6 +106,7 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(l90list);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoresCanvasLevelChangeInputProcessorDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90width: INTEGER;

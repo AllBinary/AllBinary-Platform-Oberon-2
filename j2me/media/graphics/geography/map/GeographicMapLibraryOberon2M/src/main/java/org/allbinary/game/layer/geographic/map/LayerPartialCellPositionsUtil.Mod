@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerPartialCellPositionsUtil9090new9009090p;
+(*jparams LayerPartialCellPositionsUtil__m_getAll_3__pOOO_rO BasicGeographicMap,AllBinaryLayer,BasicArrayList*)
 PROCEDURE (VAR this: LayerPartialCellPositionsUtilDesc) m90getAll9039090pOOO90rO*(l90geographicMapInterface: Object; l90layerInterface: Object; l90reusableList: Object): Object;
   VAR
     l90topLeftGeographicMapCellPosition: Object;
@@ -80,6 +81,7 @@ BEGIN
         RETURN l90reusableList;
     RETURN NIL;
 END m90getAll9039090pOOO90rO;
+(*jparams LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO_rO BasicGeographicMap,AllBinaryLayer,_,_,BasicArrayList*)
 PROCEDURE (VAR this: LayerPartialCellPositionsUtilDesc) m90getAllDXY9059090pOOIIO90rO*(l90geographicMapInterface: Object; l90layerInterface: Object; l90dx: INTEGER; l90dy: INTEGER; l90reusableList: Object): Object;
   VAR
     l90topLeftGeographicMapCellPosition: Object;

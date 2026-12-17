@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MineLayerCircularStaticPool9090new9009090p;
+(*jparams MineLayerCircularStaticPool__s_init_1__pO ViewPositionFactoryInterface*)
 PROCEDURE MineLayerCircularStaticPool9090s90init9019090pO*(l90viewPositionFactoryInterface: Object);
 BEGIN
     MineLayerCircularStaticPool9090clinit();

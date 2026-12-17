@@ -29,6 +29,7 @@ BEGIN
     this.f90listener := NoCompleteMotionGestureInputEventListener9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END AllBinaryOrientationSensor9090initFields;
+(*jparams AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO_rV CompleteMotionGestureInputEventListenerInterface*)
 PROCEDURE (VAR this: AllBinaryOrientationSensorDesc) m90setCompleteMotionGestureInputEventListener9019090pO90rV*(l90completeMotionGestureInputEventListenerInterface: Object);
 BEGIN
         this.f90listener := l90completeMotionGestureInputEventListenerInterface;

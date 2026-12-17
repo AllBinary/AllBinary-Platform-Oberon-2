@@ -48,6 +48,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapTopViewGameLayerBehavior29090new9039090pIZI;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAOAOO_rV VelocityProperties,_,_,GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90gravity9049090pOAOAOO90rV*(l90velocityProperties: Object; l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90geographicMapCellPosition: Object);
   VAR
     l90hasSolidBlock: BOOLEAN;
@@ -70,6 +71,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90gravity9049090pOAOAOO90rV;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getPositionTopLeft_4__pAOOII_rO _,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getPositionTopLeft9049090pAOOII90rO*(l90geographicMapInterfaceArray: JObjArray; l90layer: Object; l90x: INTEGER; l90y: INTEGER): Object;
   VAR
     l90xCellPosition: INTEGER;
@@ -79,9 +81,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90yCellPosition := (jm90getYP9009090h9090cAllBinaryLayer(l90layer) + (-l90y));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getCellPositionAtXYNoThrow9029090hII(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
+        RETURN jm90getCellPositionAtXYNoThrow9029090hII9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
     RETURN NIL;
 END m90getPositionTopLeft9049090pAOOII90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getPositionTopRight_4__pAOOII_rO _,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getPositionTopRight9049090pAOOII90rO*(l90geographicMapInterfaceArray: JObjArray; l90layer: Object; l90x: INTEGER; l90y: INTEGER): Object;
   VAR
     l90xCellPosition: INTEGER;
@@ -91,9 +94,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90yCellPosition := (jm90getYP9009090h9090cAllBinaryLayer(l90layer) + (-l90y));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getCellPositionAtXYNoThrow9029090hII(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
+        RETURN jm90getCellPositionAtXYNoThrow9029090hII9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
     RETURN NIL;
 END m90getPositionTopRight9049090pAOOII90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomLeft_4__pAOOII_rO _,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getPositionBottomLeft9049090pAOOII90rO*(l90geographicMapInterfaceArray: JObjArray; l90layer: Object; l90x: INTEGER; l90y: INTEGER): Object;
   VAR
     l90xCellPosition: INTEGER;
@@ -103,9 +107,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90yCellPosition := ((jm90getYP9009090h9090cAllBinaryLayer(l90layer) + (-l90y)) + jm90getHeight9009090h9090cAllBinaryLayer(l90layer));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getCellPositionAtXYNoThrow9029090hII(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
+        RETURN jm90getCellPositionAtXYNoThrow9029090hII9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
     RETURN NIL;
 END m90getPositionBottomLeft9049090pAOOII90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getPositionBottomRight_4__pAOOII_rO _,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getPositionBottomRight9049090pAOOII90rO*(l90geographicMapInterfaceArray: JObjArray; l90layer: Object; l90x: INTEGER; l90y: INTEGER): Object;
   VAR
     l90xCellPosition: INTEGER;
@@ -115,9 +120,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90yCellPosition := ((jm90getYP9009090h9090cAllBinaryLayer(l90layer) + (-l90y)) + jm90getHeight9009090h9090cAllBinaryLayer(l90layer));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getCellPositionAtXYNoThrow9029090hII(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
+        RETURN jm90getCellPositionAtXYNoThrow9029090hII9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
     RETURN NIL;
 END m90getPositionBottomRight9049090pAOOII90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getLeftPosition_2__pAOO_rO _,AllBinaryLayer*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getLeftPosition9029090pAOO90rO*(l90geographicMapInterfaceArray: JObjArray; l90layer: Object): Object;
   VAR
     l90xCellPosition: INTEGER;
@@ -127,9 +133,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90yCellPosition := (jm90getYP9009090h9090cAllBinaryLayer(l90layer) + jm90getHeight9009090h9090cAllBinaryLayer(l90layer));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getCellPositionAtXYNoThrow9029090hII(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
+        RETURN jm90getCellPositionAtXYNoThrow9029090hII9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
     RETURN NIL;
 END m90getLeftPosition9029090pAOO90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getRightPosition_2__pAOO_rO _,AllBinaryLayer*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getRightPosition9029090pAOO90rO*(l90geographicMapInterfaceArray: JObjArray; l90layer: Object): Object;
   VAR
     l90xCellPosition: INTEGER;
@@ -139,9 +146,10 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90yCellPosition := (jm90getYP9009090h9090cAllBinaryLayer(l90layer) + jm90getHeight9009090h9090cAllBinaryLayer(l90layer));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN jm90getCellPositionAtXYNoThrow9029090hII(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
+        RETURN jm90getCellPositionAtXYNoThrow9029090hII9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0], l90xCellPosition, l90yCellPosition);
     RETURN NIL;
 END m90getRightPosition9029090pAOO90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAOAOOOII_rO _,_,VelocityProperties,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation9069090pAOAOOOII90rO*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90velocityProperties: Object; l90layer: Object; l90x: INTEGER; l90y: INTEGER): Object;
   VAR
     l90geographicMapCellPosition: Object;
@@ -187,6 +195,7 @@ BEGIN
         RETURN l90geographicMapCellPosition;
     RETURN NIL;
 END m90getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation9069090pAOAOOOII90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAOAOOOO_rO _,_,GeographicMapCellPosition,VelocityProperties,AllBinaryLayer*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getGeographicMapCellPositionIfNotSolidBlockOrOffMap9059090pAOAOOOO90rO*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90geographicMapCellPosition: Object; l90velocityProperties: Object; l90layer: Object): Object;
   VAR
     l90possibleStepGeographicMapCellPosition: Object;
@@ -196,7 +205,7 @@ PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90getGeographi
 BEGIN
         IF (l90geographicMapCellPosition # SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION()) THEN
             l90possibleStepGeographicMapCellPosition := l90geographicMapCellPosition;
-            l90tiledLayer := jm90getAllBinaryTiledLayer9009090h(l90geographicMapInterfaceArray.a[0]);
+            l90tiledLayer := jm90getAllBinaryTiledLayer9009090h9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0]);
             IF jr90exc # NIL THEN RETURN NIL END;
             IF ((((jm90getColumn9009090h9090cGeographicMapCellPosition(l90possibleStepGeographicMapCellPosition) > 0) & (jm90getRow9009090h9090cGeographicMapCellPosition(l90possibleStepGeographicMapCellPosition) > 0)) & (jm90getColumn9009090h9090cGeographicMapCellPosition(l90possibleStepGeographicMapCellPosition) < jm90getColumns9009090h9090cAllBinaryTiledLayer(l90tiledLayer))) & (jm90getRow9009090h9090cGeographicMapCellPosition(l90possibleStepGeographicMapCellPosition) < jm90getRows9009090h9090cAllBinaryTiledLayer(l90tiledLayer))) THEN
                 jm90getCellTypeAt9039090hAOAOO9090cMultiGeographicMapBehavior(this.f90geographicMapBehavior, l90geographicMapInterfaceArray, l90geographicMapCellTypeArray, l90possibleStepGeographicMapCellPosition);
@@ -224,6 +233,7 @@ BEGIN
         RETURN SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION();
     RETURN NIL;
 END m90getGeographicMapCellPositionIfNotSolidBlockOrOffMap9059090pAOAOOOO90rO;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_moveAndLand_7__pAOAOOOOII_rV _,_,GeographicMapCellPosition,VelocityProperties,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90moveAndLand9079090pAOAOOOOII90rV*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90geographicMapCellPosition: Object; l90velocityProperties: Object; l90layer: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90topViewCharacterInterface: Object;
@@ -237,6 +247,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90moveAndLand9079090pAOAOOOOII90rV;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_move_6__pAOAOOOII_rZ _,_,VelocityProperties,AllBinaryLayer,_,_*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90move9069090pAOAOOOII90rZ*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90velocityProperties: Object; l90layer: Object; l90x: INTEGER; l90y: INTEGER): BOOLEAN;
   VAR
     l90geographicMapCellPosition: Object;
@@ -253,6 +264,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90move9069090pAOAOOOII90rZ;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_left_4__pAOAOOO_rV _,_,VelocityProperties,AllBinaryLayer*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90left9049090pAOAOOO90rV*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90velocityProperties: Object; l90layer: Object);
   VAR
     l90geographicMapCellPosition: Object;
@@ -263,7 +275,7 @@ BEGIN
         l90geographicMapCellPosition := GeographicMapTopViewGameLayerBehavior29090u90getLeftPosition9029090hAOO(this.jself, l90geographicMapInterfaceArray, l90layer);
         IF jr90exc # NIL THEN RETURN END;
         IF (l90geographicMapCellPosition # SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION()) THEN
-            l90possibleStepGeographicMapCellPosition := jm90getAt9029090hII(jm90getGeographicMapCellPositionFactory9009090h(l90geographicMapInterfaceArray.a[0]), jm90getColumn9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition) - 1));
+            l90possibleStepGeographicMapCellPosition := jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(jm90getGeographicMapCellPositionFactory9009090h9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0]), jm90getColumn9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition) - 1));
             IF jr90exc # NIL THEN RETURN END;
             jm90getCellTypeAt9039090hAOAOO9090cMultiGeographicMapBehavior(this.f90geographicMapBehavior, l90geographicMapInterfaceArray, l90geographicMapCellTypeArray, l90possibleStepGeographicMapCellPosition);
             IF jr90exc # NIL THEN RETURN END;
@@ -288,6 +300,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90left9049090pAOAOOO90rV;
+(*jparams GeographicMapTopViewGameLayerBehavior2__m_right_4__pAOAOOO_rV _,_,VelocityProperties,AllBinaryLayer*)
 PROCEDURE (VAR this: GeographicMapTopViewGameLayerBehavior2Desc) m90right9049090pAOAOOO90rV*(l90geographicMapInterfaceArray: JObjArray; l90geographicMapCellTypeArray: JObjArray; l90velocityProperties: Object; l90layer: Object);
   VAR
     l90geographicMapCellPosition: Object;
@@ -298,7 +311,7 @@ BEGIN
         l90geographicMapCellPosition := GeographicMapTopViewGameLayerBehavior29090u90getRightPosition9029090hAOO(this.jself, l90geographicMapInterfaceArray, l90layer);
         IF jr90exc # NIL THEN RETURN END;
         IF (l90geographicMapCellPosition # SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION()) THEN
-            l90possibleStepGeographicMapCellPosition := jm90getAt9029090hII(jm90getGeographicMapCellPositionFactory9009090h(l90geographicMapInterfaceArray.a[0]), jm90getColumn9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition) - 1));
+            l90possibleStepGeographicMapCellPosition := jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(jm90getGeographicMapCellPositionFactory9009090h9090cBasicGeographicMap(l90geographicMapInterfaceArray.a[0]), jm90getColumn9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition) - 1));
             IF jr90exc # NIL THEN RETURN END;
             jm90getCellTypeAt9039090hAOAOO9090cMultiGeographicMapBehavior(this.f90geographicMapBehavior, l90geographicMapInterfaceArray, l90geographicMapCellTypeArray, l90possibleStepGeographicMapCellPosition);
             IF jr90exc # NIL THEN RETURN END;

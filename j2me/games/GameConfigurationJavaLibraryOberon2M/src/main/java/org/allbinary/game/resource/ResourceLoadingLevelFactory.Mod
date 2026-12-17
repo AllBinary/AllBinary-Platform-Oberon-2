@@ -75,8 +75,8 @@ BEGIN
         l90index := 0;
         WHILE (l90index < jr90alen(this.f90RESOURCE90LOADING90LEVEL90ARRAY)) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF (l90level = jm90getLevel9009090h(this.f90RESOURCE90LOADING90LEVEL90ARRAY.a[l90index])) THEN
-                RETURN jm90getName9009090h(this.f90RESOURCE90LOADING90LEVEL90ARRAY.a[l90index]);
+            IF (l90level = jm90getLevel9009090h9090cResourceLoadingLevel(this.f90RESOURCE90LOADING90LEVEL90ARRAY.a[l90index])) THEN
+                RETURN jm90getName9009090h9090cResourceLoadingLevel(this.f90RESOURCE90LOADING90LEVEL90ARRAY.a[l90index]);
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;

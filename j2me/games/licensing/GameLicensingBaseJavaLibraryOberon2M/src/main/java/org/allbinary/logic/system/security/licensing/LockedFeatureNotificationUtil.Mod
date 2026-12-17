@@ -57,6 +57,7 @@ BEGIN
         jm90fireEvent9019090hO9090cGameNotificationEventHandler(GameNotificationEventHandler9090s90getInstance9009090h(), this.f90gameNotificationEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90fire9009090p90rV;
+(*jparams LockedFeatureNotificationUtil__m_fireWithColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: LockedFeatureNotificationUtilDesc) m90fireWithColor9019090pO90rV*(l90basicColor: Object);
 BEGIN
         jm90add9019090hO9090cPlayerQueue(PrimaryPlayerQueueFactory9090s90getInstance9009090h(), ErrorSound9090s90getInstance9009090h());

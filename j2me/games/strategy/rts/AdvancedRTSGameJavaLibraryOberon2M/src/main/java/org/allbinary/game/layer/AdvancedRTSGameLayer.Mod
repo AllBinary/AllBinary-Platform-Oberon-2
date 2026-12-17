@@ -70,6 +70,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AdvancedRTSGameLayer9090new90189090pOOOAOTTOOOOOOOOOIIO;
+(*jparams AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO_rV BasicGeographicMap*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90updateWaypointBehavior9019090pO90rV*(l90geographicMapInterface: Object);
 BEGIN
         AdvancedRTSGameLayer9090super90updateWaypointBehavior9019090hO(this.jself, l90geographicMapInterface);
@@ -77,6 +78,7 @@ BEGIN
         jm90setAllBinaryGameLayerManager9019090hU9090cWaypointBase(jm90getWaypoint9009090h9090cWaypointBehaviorBase(AdvancedRTSGameLayer9090u90getWaypointBehavior9009090h(this.jself)), this.f90allBinaryGameLayerManagerP);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateWaypointBehavior9019090pO90rV;
+(*jparams AdvancedRTSGameLayer__m_initVisibility_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90initVisibility9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
   VAR
     l90advancedRTSPlayerLayerInterface: Object;
@@ -92,6 +94,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90initVisibility9019090pO90rV;
+(*jparams AdvancedRTSGameLayer__m_construct_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90construct9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
 BEGIN
         AdvancedRTSGameLayer9090super90construct9019090hO(this.jself, l90rtsPlayerLayerInterface);
@@ -122,6 +125,7 @@ BEGIN
         RETURN this.f90parentLayer;
     RETURN NIL;
 END m90getParentLayer9009090p90rO;
+(*jparams AdvancedRTSGameLayer__m_setParentLayer_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90setParentLayer9019090pO90rV*(l90parentLayer: Object);
 BEGIN
         this.f90parentLayer := l90parentLayer;
@@ -131,6 +135,7 @@ BEGIN
         RETURN jcast90WaypointBehaviorBase(this.f90waypointBehaviorBase);
     RETURN NIL;
 END m90getWaypointBehavior9009090p90rO;
+(*jparams AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO_rV WaypointBehaviorBase*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90setWaypointBehavior9019090pO90rV*(l90unitWaypointHelper: Object);
 BEGIN
         this.f90waypointBehaviorBase := l90unitWaypointHelper;
@@ -175,6 +180,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isWaypointListEmptyOrOnlyTargets9009090p90rZ;
+(*jparams AdvancedRTSGameLayer__m_buildingChase_2__pOO_rZ AllBinaryLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90buildingChase9029090pOO90rZ*(l90allbinaryLayer: Object; l90cellPosition: Object): BOOLEAN;
   VAR
     l90geographicMapCellPosition: Object;
@@ -328,16 +334,17 @@ BEGIN
             END;
         END;
 END m90setSelected9019090pZ90rV;
+(*jparams AdvancedRTSGameLayer__m_onDestroyed_1__pO_rV DestroyedEvent*)
 PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90onDestroyed9019090pO90rV*(l90destroyedEvent: Object);
   VAR
     l90layerInterface: Object;
     l90waypoint: Object;
     l90e: Object;
-    jres90N9999158: Object;
-    jexc90N9999158: Object;
-    jtbrk90N9999158: BOOLEAN;
-    jtcont90N9999158: BOOLEAN;
-  PROCEDURE jtry90N9999158();
+    jres90N9999352: Object;
+    jexc90N9999352: Object;
+    jtbrk90N9999352: BOOLEAN;
+    jtcont90N9999352: BOOLEAN;
+  PROCEDURE jtry90N9999352();
   BEGIN
             l90layerInterface := jm90getLayerInterface9009090h9090cDestroyedEvent(l90destroyedEvent);
             IF jr90exc # NIL THEN RETURN END;
@@ -350,19 +357,19 @@ PROCEDURE (VAR this: AdvancedRTSGameLayerDesc) m90onDestroyed9019090pO90rV*(l90d
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N9999158;
+  END jtry90N9999352;
 BEGIN
-        jtbrk90N9999158 := FALSE; jtcont90N9999158 := FALSE; jres90N9999158 := NIL;
-        jtry90N9999158(); jres90N9999158 := jr90takeExc();
-        IF jres90N9999158 # NIL THEN
-            jexc90N9999158 := jr90excObj(jres90N9999158);
+        jtbrk90N9999352 := FALSE; jtcont90N9999352 := FALSE; jres90N9999352 := NIL;
+        jtry90N9999352(); jres90N9999352 := jr90takeExc();
+        IF jres90N9999352 # NIL THEN
+            jexc90N9999352 := jr90excObj(jres90N9999352);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N9999158) THEN
-                l90e := jexc90N9999158;
+            IF jisa90Exception(jexc90N9999352) THEN
+                l90e := jexc90N9999352;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onDestroyed"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N9999158);
+                jr90throw(jres90N9999352);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

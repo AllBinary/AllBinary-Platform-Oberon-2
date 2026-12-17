@@ -50,6 +50,7 @@ BEGIN
         RETURN AnimationFactoryImageScaleUtil9090sget90instance();
     RETURN NIL;
 END AnimationFactoryImageScaleUtil9090s90getInstance9009090p;
+(*jparams AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII_rO Image,_,_,_,_*)
 PROCEDURE (VAR this: AnimationFactoryImageScaleUtilDesc) m90createImage9059090pOIIII90rO*(l90image: Object; l90width: INTEGER; l90height: INTEGER; l90scaleWidth: INTEGER; l90scaleHeight: INTEGER): Object;
   VAR
     l90scaledImage: Object;
@@ -67,9 +68,9 @@ BEGIN
             IF ((((l90scaleX = 1.0E0) & (l90scaleY = 1.0E0))) OR (((l90scaleX = 0.0E0) OR (l90scaleY = 0.0E0)))) THEN
                 l90scaledImage := l90image;
             ELSE
-                l90scaledWidth := jr90d2i(((l90scaleX * jr90d2f(l90width))));
+                l90scaledWidth := jr90d2i(((l90scaleX * jr90d2f(jr90d(jr90d2f(l90width))))));
                 IF jr90exc # NIL THEN RETURN NIL END;
-                l90scaledHeight := jr90d2i(((l90scaleY * jr90d2f(l90height))));
+                l90scaledHeight := jr90d2i(((l90scaleY * jr90d2f(jr90d(jr90d2f(l90height))))));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90scaledImage := jm90scale9039090hOII9090cImageJ2MEScaleUtil(this.f90imageScaleUtil, l90image, l90scaledWidth, l90scaledHeight);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -82,6 +83,7 @@ BEGIN
         RETURN l90scaledImage;
     RETURN NIL;
 END m90createImage9059090pOIIII90rO;
+(*jparams AnimationFactoryImageScaleUtil__m_processAdjust_1__pO_rV BaseImageAnimationFactory*)
 PROCEDURE (VAR this: AnimationFactoryImageScaleUtilDesc) m90processAdjust9019090pO90rV*(l90baseImageAnimationFactory: Object);
   VAR
     l90scaleProperties: Object;
@@ -100,9 +102,9 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             IF ((((l90scaleX = 1.0E0) & (l90scaleY = 1.0E0))) OR (((l90scaleX = 0.0E0) OR (l90scaleY = 0.0E0)))) THEN
             ELSE
-                jr90setget(jgetf90dx9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor), jr90d2i(((jr90d2f(jgetf90originalDx9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor)) * l90scaleX))));
+                jr90setget(jgetf90dx9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor), jr90d2i(((jr90d2f(jr90d(jr90d2f(jgetf90originalDx9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor)))) * l90scaleX))));
                 IF jr90exc # NIL THEN RETURN END;
-                jr90setget(jgetf90dy9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor), jr90d2i(((jr90d2f(jgetf90originalDy9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor)) * l90scaleY))));
+                jr90setget(jgetf90dy9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor), jr90d2i(((jr90d2f(jr90d(jr90d2f(jgetf90originalDy9090cAnimationFactoryInitializationVisitor(l90animationFactoryInitializationVisitor)))) * l90scaleY))));
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

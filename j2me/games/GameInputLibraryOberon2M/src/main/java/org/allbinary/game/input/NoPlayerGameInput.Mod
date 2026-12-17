@@ -47,9 +47,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoPlayerGameInput9090new9009090p;
+(*jparams NoPlayerGameInput__m_onDownGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: NoPlayerGameInputDesc) m90onDownGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
 END m90onDownGameKeyEvent9019090pO90rV;
+(*jparams NoPlayerGameInput__m_onUpGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: NoPlayerGameInputDesc) m90onUpGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
 END m90onUpGameKeyEvent9019090pO90rV;

@@ -47,16 +47,19 @@ BEGIN
         RETURN FileFactory9090sget90instance();
     RETURN NIL;
 END FileFactory9090s90getInstance9009090p;
+(*jparams FileFactory__m_getInstance_1__pT_rO String*)
 PROCEDURE (VAR this: FileFactoryDesc) m90getInstance9019090pT90rO*(l90filePath: Object): Object;
 BEGIN
         RETURN AbFile9090s90createAbFileFromRawPath9019090hT(l90filePath);
     RETURN NIL;
 END m90getInstance9019090pT90rO;
+(*jparams FileFactory__m_getInstance_2__pOT_rO AbFile,String*)
 PROCEDURE (VAR this: FileFactoryDesc) m90getInstance9029090pOT90rO*(l90file: Object; l90childFilePath: Object): Object;
 BEGIN
         RETURN AbFile9090s90createAbFileWithChild9029090hOT(l90file, l90childFilePath);
     RETURN NIL;
 END m90getInstance9029090pOT90rO;
+(*jparams FileFactory__m_isFile_1__pT_rZ String*)
 PROCEDURE (VAR this: FileFactoryDesc) m90isFile9019090pT90rZ*(l90path: Object): BOOLEAN;
   VAR
     l90file: Object;

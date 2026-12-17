@@ -77,10 +77,12 @@ BEGIN
         RETURN this.f90raceTrackInfo;
     RETURN NIL;
 END m90getRaceTrackInfo9009090p90rO;
+(*jparams BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO_rV RaceTrackInfo*)
 PROCEDURE (VAR this: BaseRaceTrackGeographicMapDesc) m90setRaceTrackInfo9019090pO90rV*(l90aRaceTrackInfo: Object);
 BEGIN
         this.f90raceTrackInfo := l90aRaceTrackInfo;
 END m90setRaceTrackInfo9019090pO90rV;
+(*jparams BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO_rV BasicGeographicMap*)
 PROCEDURE (VAR this: BaseRaceTrackGeographicMapDesc) m90setMiniBasicGeographicMap9019090pO90rV*(l90miniBasicGeographicMap: Object);
 BEGIN
         this.f90miniGeographicMap := l90miniBasicGeographicMap;
@@ -95,6 +97,7 @@ BEGIN
         RETURN this.f90raceTrackData;
     RETURN NIL;
 END m90getRaceTrackData9009090p90rO;
+(*jparams BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO_rV RaceTrackData*)
 PROCEDURE (VAR this: BaseRaceTrackGeographicMapDesc) m90setRaceTrackData9019090pO90rV*(l90raceTrackData: Object);
 BEGIN
         this.f90raceTrackData := l90raceTrackData;
@@ -124,6 +127,7 @@ BEGIN
         RETURN BaseRaceTrackGeographicMap9090super90getCellTypeFromMapCellTypeInt9019090hI(this.jself, l90cellTypeId);
     RETURN 0;
 END m90getCellTypeFromMapCellTypeInt9019090pI90rI;
+(*jparams BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO_rO GeographicMapCellPosition*)
 PROCEDURE (VAR this: BaseRaceTrackGeographicMapDesc) m90getCellTypeAt9019090pO90rO*(l90cellPosition: Object): Object;
 BEGIN
         RETURN BaseRaceTrackGeographicMap9090super90getCellTypeAt9019090hO(this.jself, l90cellPosition);

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RectangleLayerBounds9090new9019090pO;
+(*jparams RectangleLayerBounds__m_visit_1__pO_rV BoundsVisitorInterface*)
 PROCEDURE (VAR this: RectangleLayerBoundsDesc) m90visit9019090pO90rV*(l90boundsVisitorInterface: Object);
 BEGIN
         IF (jm90getX9009090h9090cBoundsVisitorInterface(l90boundsVisitorInterface) > jm90getMaxX9009090h9090cRectangle(this.f90rectangle)) THEN

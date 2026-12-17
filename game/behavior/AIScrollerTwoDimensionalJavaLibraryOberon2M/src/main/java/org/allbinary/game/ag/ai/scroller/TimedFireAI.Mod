@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TimedFireAI9090new9039090pIOO;
+(*jparams TimedFireAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: TimedFireAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90timeFiredInterface: Object;

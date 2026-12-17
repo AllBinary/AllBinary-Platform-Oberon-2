@@ -50,11 +50,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicColorCacheFactory9090new9009090p;
+(*jparams BasicColorCacheFactory__m_add_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: BasicColorCacheFactoryDesc) m90add9019090pO90rV*(l90basicDefaultColor: Object);
 BEGIN
         jm90put9029090hOO9090cABHashtable(this.f90hashtable, Integer9090new9019090hI(jm90intValue9009090h9090cBasicColor(l90basicDefaultColor)), l90basicDefaultColor);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams BasicColorCacheFactory__m_getAndOrCreate_1__pO_rO Integer*)
 PROCEDURE (VAR this: BasicColorCacheFactoryDesc) m90getAndOrCreate9019090pO90rO*(l90integer: Object): Object;
   VAR
     l90basicColor: Object;

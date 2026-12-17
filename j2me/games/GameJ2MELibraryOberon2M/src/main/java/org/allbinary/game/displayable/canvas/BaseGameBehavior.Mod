@@ -56,6 +56,7 @@ BEGIN
         jm90playingAdState9009090h9090cGameAdState(l90gameAdState);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams BaseGameBehavior__m_pause_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90pause9019090pO90rV*(l90allBinaryGameCanvas: Object);
   VAR
     l90features: Object;
@@ -71,6 +72,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90pause9019090pO90rV;
+(*jparams BaseGameBehavior__m_unPause_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90unPause9019090pO90rV*(l90allBinaryGameCanvas: Object);
   VAR
     l90currentDisplayableFactory: Object;
@@ -85,41 +87,49 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90unPause9019090pO90rV;
+(*jparams BaseGameBehavior__m_updateTouch_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90updateTouch9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90updateTouch29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateTouch9019090pO90rV;
+(*jparams BaseGameBehavior__m_updateScreenButtonPaintable_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90updateScreenButtonPaintable9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90updateScreenButtonPaintable29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateScreenButtonPaintable9019090pO90rV;
+(*jparams BaseGameBehavior__m_setGameState_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90setGameState9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90updateGameState9009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90setGameState9019090pO90rV;
+(*jparams BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90removeAllGameKeyInputListeners9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90removeAllGameKeyInputListeners29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllGameKeyInputListeners9019090pO90rV;
+(*jparams BaseGameBehavior__m_updateEndGameProcessor_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90updateEndGameProcessor9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90updateEndGameProcessor29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateEndGameProcessor9019090pO90rV;
+(*jparams BaseGameBehavior__m_buildGame_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90buildGame9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90buildGame29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90buildGame9019090pO90rV;
+(*jparams BaseGameBehavior__m_run_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90run9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90run29009090h9090cAllBinaryGameCanvas(l90allBinaryGameCanvas);
         IF jr90exc # NIL THEN RETURN END;
 END m90run9019090pO90rV;
+(*jparams BaseGameBehavior__m_setHighScore_6__pOOTJZZ_rV AbeClientInformationInterface,AllBinaryGameCanvas,String,_,_,_*)
 PROCEDURE (VAR this: BaseGameBehaviorDesc) m90setHighScore9069090pOOTJZZ90rV*(l90abeClientInformation: Object; l90allBinaryGameCanvas: Object; l90name: Object; l90score: LONGINT; l90autoSubmit: BOOLEAN; l90isLast: BOOLEAN);
 BEGIN
         jm90setHighScore29059090hOTJZZ9090cAllBinaryGameCanvas(l90allBinaryGameCanvas, l90abeClientInformation, l90name, l90score, l90autoSubmit, l90isLast);

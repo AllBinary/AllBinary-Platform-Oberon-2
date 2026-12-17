@@ -64,11 +64,11 @@ END OpenGLConfiguration9090s90getInstance9009090p;
 PROCEDURE OpenGLConfiguration9090init9009090p*(this: OpenGLConfiguration);
   VAR
     l90e: Object;
-    jres90N73340: Object;
-    jexc90N73340: Object;
-    jtbrk90N73340: BOOLEAN;
-    jtcont90N73340: BOOLEAN;
-  PROCEDURE jtry90N73340();
+    jres90N73640: Object;
+    jexc90N73640: Object;
+    jtbrk90N73640: BOOLEAN;
+    jtcont90N73640: BOOLEAN;
+  PROCEDURE jtry90N73640();
   BEGIN
             IF jm90isFile9019090hT9090cFileFactory(FileFactory9090s90getInstance9009090h(), this.f90FILE) THEN
                 OpenGLConfiguration9090u90read9009090h(this);
@@ -78,23 +78,23 @@ PROCEDURE OpenGLConfiguration9090init9009090p*(this: OpenGLConfiguration);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N73340;
+  END jtry90N73640;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     OpenGLConfiguration9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N73340 := FALSE; jtcont90N73340 := FALSE; jres90N73340 := NIL;
-        jtry90N73340(); jres90N73340 := jr90takeExc();
-        IF jres90N73340 # NIL THEN
-            jexc90N73340 := jr90excObj(jres90N73340);
+        jtbrk90N73640 := FALSE; jtcont90N73640 := FALSE; jres90N73640 := NIL;
+        jtry90N73640(); jres90N73640 := jr90takeExc();
+        IF jres90N73640 # NIL THEN
+            jexc90N73640 := jr90excObj(jres90N73640);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N73340) THEN
-                l90e := jexc90N73340;
+            IF jisa90Exception(jexc90N73640) THEN
+                l90e := jexc90N73640;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N73340);
+                jr90throw(jres90N73640);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -118,9 +118,9 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m90read9009090p90rV*();
     l90dataInputStream: Object;
     l90openGLValue: INTEGER;
     l90version: Object;
-    l90type: Object;
-    l90imageColor: Object;
-    l90color: Object;
+    l90type90j1: Object;
+    l90imageColor90j1: Object;
+    l90color90j1: Object;
 BEGIN
         l90openGLFeatureFactory := OpenGLFeatureFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
@@ -156,12 +156,12 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        l90type := jm90readUTF9009090h9090cDataInputStream(l90dataInputStream);
+        l90type90j1 := jm90readUTF9009090h9090cDataInputStream(l90dataInputStream);
         IF jr90exc # NIL THEN RETURN END;
-        IF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90type, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90AS90GAME90THREAD9090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        IF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90type90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90AS90GAME90THREAD9090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setType9019090hO(this.jself, jgetf90OPENGL90AS90GAME90THREAD9090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
-        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90type, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90AND90GAME90HAVE90DIFFERENT90THREADS9090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90type90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90AND90GAME90HAVE90DIFFERENT90THREADS9090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setType9019090hO(this.jself, jgetf90OPENGL90AND90GAME90HAVE90DIFFERENT90THREADS9090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
@@ -169,35 +169,35 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        l90imageColor := jm90readUTF9009090h9090cDataInputStream(l90dataInputStream);
+        l90imageColor90j1 := jm90readUTF9009090h9090cDataInputStream(l90dataInputStream);
         IF jr90exc # NIL THEN RETURN END;
-        IF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90imageColor, jm90getName9009090h9090cOpenGLFeature(jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        IF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90imageColor90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setImageColor9019090hO(this.jself, jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
-        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90imageColor, jm90getName9009090h9090cOpenGLFeature(jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90imageColor90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setImageColor9019090hO(this.jself, jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
-        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90imageColor, jm90getName9009090h9090cOpenGLFeature(jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90imageColor90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setImageColor9019090hO(this.jself, jgetf90IMAGE90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
-            jr90throw(Exception9090new9019090hT(jr90concat(jr90str("OpenGLConfiguration: Error reading image color: "), l90imageColor)));
+            jr90throw(Exception9090new9019090hT(jr90concat(jr90str("OpenGLConfiguration: Error reading image color: "), l90imageColor90j1)));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        l90color := jm90readUTF9009090h9090cDataInputStream(l90dataInputStream);
+        l90color90j1 := jm90readUTF9009090h9090cDataInputStream(l90dataInputStream);
         IF jr90exc # NIL THEN RETURN END;
-        IF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90color, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        IF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90color90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setColor9019090hO(this.jself, jgetf90OPENGL90COLOR90DEPTH9044449090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
-        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90color, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90COLOR90DEPTH905659090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90color90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90COLOR90DEPTH905659090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setColor9019090hO(this.jself, jgetf90OPENGL90COLOR90DEPTH905659090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
-        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90color, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90COLOR90DEPTH9088889090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
+        ELSIF (jm90compareTo9029090hTT9090cTsUtil(this.f90tsUtil, l90color90j1, jm90getName9009090h9090cOpenGLFeature(jgetf90OPENGL90COLOR90DEPTH9088889090cOpenGLFeatureFactory(l90openGLFeatureFactory))) = 0) THEN
             OpenGLConfiguration9090u90setColor9019090hO(this.jself, jgetf90OPENGL90COLOR90DEPTH9088889090cOpenGLFeatureFactory(l90openGLFeatureFactory));
             IF jr90exc # NIL THEN RETURN END;
         ELSE
-            jr90throw(Exception9090new9019090hT(jr90concat(jr90str("OpenGLConfiguration: Error reading color: "), l90color)));
+            jr90throw(Exception9090new9019090hT(jr90concat(jr90str("OpenGLConfiguration: Error reading color: "), l90color90j1)));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
@@ -211,11 +211,11 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m90write9009090p90rV*();
     l90fileOutputStream: Object;
     l90dataOutputStream: Object;
     l90e: Object;
-    jres90N75558: Object;
-    jexc90N75558: Object;
-    jtbrk90N75558: BOOLEAN;
-    jtcont90N75558: BOOLEAN;
-  PROCEDURE jtry90N75558();
+    jres90N75858: Object;
+    jexc90N75858: Object;
+    jtbrk90N75858: BOOLEAN;
+    jtcont90N75858: BOOLEAN;
+  PROCEDURE jtry90N75858();
   BEGIN
             PreLogUtil9090s90put9039090hTOT(jr90concat(jr90str("Write Configuration: "), OpenGLConfiguration9090u90toString9009090h(this.jself)), this.jself, jr90str("write"));
             IF jr90exc # NIL THEN RETURN END;
@@ -244,23 +244,23 @@ PROCEDURE (VAR this: OpenGLConfigurationDesc) m90write9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90flush9009090h9090cAbDataOutputStream(l90dataOutputStream);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N75558;
+  END jtry90N75858;
 BEGIN
         l90closeable := NullCloseable9090sget90NULL90CLOSEABLE();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N75558 := FALSE; jtcont90N75558 := FALSE; jres90N75558 := NIL;
-        jtry90N75558(); jres90N75558 := jr90takeExc();
-        IF jres90N75558 # NIL THEN
-            jexc90N75558 := jr90excObj(jres90N75558);
+        jtbrk90N75858 := FALSE; jtcont90N75858 := FALSE; jres90N75858 := NIL;
+        jtry90N75858(); jres90N75858 := jr90takeExc();
+        IF jres90N75858 # NIL THEN
+            jexc90N75858 := jr90excObj(jres90N75858);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N75558) THEN
-                l90e := jexc90N75558;
+            IF jisa90Exception(jexc90N75858) THEN
+                l90e := jexc90N75858;
             jr90throw(l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
             jm90close9019090hO9090cStreamUtil(StreamUtil9090s90getInstance9009090h(), l90closeable);
             IF jr90exc # NIL THEN RETURN END;
-                jr90throw(jres90N75558);
+                jr90throw(jres90N75858);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -324,6 +324,7 @@ BEGIN
         PreLogUtil9090s90put9039090hTOT(OpenGLConfiguration9090u90toString9009090h(this.jself), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams OpenGLConfiguration__m_update_2__pOZ_rV Feature,_*)
 PROCEDURE (VAR this: OpenGLConfigurationDesc) m90update9029090pOZ90rV*(l90gameFeature: Object; l90colorLocked: BOOLEAN);
   VAR
     l90features: Object;
@@ -426,6 +427,7 @@ BEGIN
         RETURN this.f90opengl;
     RETURN FALSE;
 END m90isOpenGL9009090p90rZ;
+(*jparams OpenGLConfiguration__m_setImageColor_1__pO_rV OpenGLFeature*)
 PROCEDURE (VAR this: OpenGLConfigurationDesc) m90setImageColor9019090pO90rV*(l90imageColor: Object);
 BEGIN
         this.f90imageColor := l90imageColor;
@@ -435,6 +437,7 @@ BEGIN
         RETURN this.f90imageColor;
     RETURN NIL;
 END m90getImageColor9009090p90rO;
+(*jparams OpenGLConfiguration__m_setColor_1__pO_rV OpenGLFeature*)
 PROCEDURE (VAR this: OpenGLConfigurationDesc) m90setColor9019090pO90rV*(l90color: Object);
 BEGIN
         this.f90color := l90color;
@@ -444,6 +447,7 @@ BEGIN
         RETURN this.f90color;
     RETURN NIL;
 END m90getColor9009090p90rO;
+(*jparams OpenGLConfiguration__m_setVersionSelector_1__pO_rV OpenGLFeature*)
 PROCEDURE (VAR this: OpenGLConfigurationDesc) m90setVersionSelector9019090pO90rV*(l90versionSelector: Object);
 BEGIN
         this.f90versionSelector := l90versionSelector;
@@ -453,6 +457,7 @@ BEGIN
         RETURN this.f90versionSelector;
     RETURN NIL;
 END m90getVersionSelector9009090p90rO;
+(*jparams OpenGLConfiguration__m_setType_1__pO_rV OpenGLFeature*)
 PROCEDURE (VAR this: OpenGLConfigurationDesc) m90setType9019090pO90rV*(l90type: Object);
 BEGIN
         this.f90type := l90type;

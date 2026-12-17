@@ -46,9 +46,11 @@ END m90write9019090pI90rV;
 PROCEDURE (VAR this: NullWriterDesc) m90write9039090pACII90rV*(l90cbuf: JIntArray; l90off: INTEGER; l90len: INTEGER);
 BEGIN
 END m90write9039090pACII90rV;
+(*jparams NullWriter__m_write_1__pT_rV String*)
 PROCEDURE (VAR this: NullWriterDesc) m90write9019090pT90rV*(l90str: Object);
 BEGIN
 END m90write9019090pT90rV;
+(*jparams NullWriter__m_write_3__pTII_rV String,_,_*)
 PROCEDURE (VAR this: NullWriterDesc) m90write9039090pTII90rV*(l90str: Object; l90off: INTEGER; l90len: INTEGER);
 BEGIN
 END m90write9039090pTII90rV;

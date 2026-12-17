@@ -77,6 +77,7 @@ BEGIN
         RETURN this.f90velocityZBasicDecimal;
     RETURN NIL;
 END m90getVelocityZBasicDecimalP9009090p90rO;
+(*jparams BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO_rV BasicDecimal,Direction,Direction*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90setVelocityWithBigDecimalAndDirection9039090pOOO90rV*(l90magnitudeBasicDecimal: Object; l90direction: Object; l90otherDirection: Object);
   VAR
     l90angle: Object;
@@ -89,6 +90,7 @@ BEGIN
         BasicVelocityProperties9090u90setVelocityWithBigDecimal9039090hOOO(this.jself, l90magnitudeBasicDecimal, l90angle, l90otherAngle);
         IF jr90exc # NIL THEN RETURN END;
 END m90setVelocityWithBigDecimalAndDirection9039090pOOO90rV;
+(*jparams BasicVelocityProperties__m_setVelocityWithDirection_3__pJOO_rV _,Direction,Direction*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90setVelocityWithDirection9039090pJOO90rV*(l90magnitude: LONGINT; l90direction: Object; l90otherDirection: Object);
   VAR
     l90angle: Object;
@@ -101,6 +103,7 @@ BEGIN
         BasicVelocityProperties9090u90setVelocity9039090hJOO(this.jself, l90magnitude, l90angle, l90otherAngle);
         IF jr90exc # NIL THEN RETURN END;
 END m90setVelocityWithDirection9039090pJOO90rV;
+(*jparams BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO_rV BasicDecimal,Direction,Direction*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90addVelocityWithBigDecimalAndDirection9039090pOOO90rV*(l90magnitudeBasicDecimal: Object; l90direction: Object; l90otherDirection: Object);
   VAR
     l90angle: Object;
@@ -113,6 +116,7 @@ BEGIN
         BasicVelocityProperties9090u90addVelocityWithBigDecimal9039090hOOO(this.jself, l90magnitudeBasicDecimal, l90angle, l90otherAngle);
         IF jr90exc # NIL THEN RETURN END;
 END m90addVelocityWithBigDecimalAndDirection9039090pOOO90rV;
+(*jparams BasicVelocityProperties__m_addVelocityWithDirection_3__pJOO_rV _,Direction,Direction*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90addVelocityWithDirection9039090pJOO90rV*(l90magnitude: LONGINT; l90direction: Object; l90otherDirection: Object);
   VAR
     l90angle: Object;
@@ -125,6 +129,7 @@ BEGIN
         BasicVelocityProperties9090u90addVelocity9039090hJOO(this.jself, l90magnitude, l90angle, l90otherAngle);
         IF jr90exc # NIL THEN RETURN END;
 END m90addVelocityWithDirection9039090pJOO90rV;
+(*jparams BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO_rV BasicDecimal,Angle,Angle*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90setVelocityWithBigDecimal9039090pOOO90rV*(l90magnitudeBasicDecimal: Object; l90angle: Object; l90otherAngle: Object);
   VAR
     l90magnitude: LONGINT;
@@ -134,6 +139,7 @@ BEGIN
         BasicVelocityProperties9090u90setVelocity9039090hJOO(this.jself, l90magnitude, l90angle, l90otherAngle);
         IF jr90exc # NIL THEN RETURN END;
 END m90setVelocityWithBigDecimal9039090pOOO90rV;
+(*jparams BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO_rV BasicDecimal,Angle,Angle*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90addVelocityWithBigDecimal9039090pOOO90rV*(l90magnitudeBasicDecimal: Object; l90angle: Object; l90otherAngle: Object);
   VAR
     l90magnitude: LONGINT;
@@ -143,27 +149,29 @@ BEGIN
         BasicVelocityProperties9090u90addVelocity9039090hJOO(this.jself, l90magnitude, l90angle, l90otherAngle);
         IF jr90exc # NIL THEN RETURN END;
 END m90addVelocityWithBigDecimal9039090pOOO90rV;
+(*jparams BasicVelocityProperties__m_setVelocity_3__pJOO_rV _,Angle,Angle*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90setVelocity9039090pJOO90rV*(l90magnitude: LONGINT; l90angle: Object; l90otherAngle: Object);
 BEGIN
         BasicVelocityProperties9090u90setVelocityi9039090hJII(this.jself, l90magnitude, jm90getValue9009090h9090cAngle(l90angle), jm90getValue9009090h9090cAngle(l90otherAngle));
         IF jr90exc # NIL THEN RETURN END;
 END m90setVelocity9039090pJOO90rV;
+(*jparams BasicVelocityProperties__m_addVelocity_3__pJOO_rV _,Angle,Angle*)
 PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90addVelocity9039090pJOO90rV*(l90magnitude: LONGINT; l90angle: Object; l90otherAngle: Object);
 BEGIN
         BasicVelocityProperties9090u90addVelocityi9039090hJII(this.jself, l90magnitude, jm90getValue9009090h9090cAngle(l90angle), jm90getValue9009090h9090cAngle(l90otherAngle));
         IF jr90exc # NIL THEN RETURN END;
 END m90addVelocity9039090pJOO90rV;
-PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90setVelocityi9039090pJII90rV*(l90magnitude: LONGINT; l90angle: INTEGER; l90otherAngle: INTEGER);
+PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90setVelocityi9039090pJII90rV*(l90magnitude: LONGINT; l90angle90j1: INTEGER; l90otherAngle90j1: INTEGER);
   VAR
     l90xVector: LONGINT;
     l90yVector: LONGINT;
     l90zVector: LONGINT;
 BEGIN
-        l90xVector := (jr90ldiv(jm90calculateX9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityXBasicDecimal)));
+        l90xVector := (jr90ldiv(jm90calculateX9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle90j1), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityXBasicDecimal)));
         IF jr90exc # NIL THEN RETURN END;
-        l90yVector := (jr90ldiv(jm90calculateY9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityYBasicDecimal)));
+        l90yVector := (jr90ldiv(jm90calculateY9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle90j1), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityYBasicDecimal)));
         IF jr90exc # NIL THEN RETURN END;
-        l90zVector := (jr90ldiv(jm90calculateZ9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90otherAngle), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityZBasicDecimal)));
+        l90zVector := (jr90ldiv(jm90calculateZ9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90otherAngle90j1), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityZBasicDecimal)));
         IF jr90exc # NIL THEN RETURN END;
         jm90setlong9019090hJ9090cBasicDecimal(this.f90velocityXBasicDecimal, l90xVector);
         IF jr90exc # NIL THEN RETURN END;
@@ -172,17 +180,17 @@ BEGIN
         jm90setlong9019090hJ9090cBasicDecimal(this.f90velocityZBasicDecimal, l90zVector);
         IF jr90exc # NIL THEN RETURN END;
 END m90setVelocityi9039090pJII90rV;
-PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90addVelocityi9039090pJII90rV*(l90magnitude: LONGINT; l90angle: INTEGER; l90otherAngle: INTEGER);
+PROCEDURE (VAR this: BasicVelocityPropertiesDesc) m90addVelocityi9039090pJII90rV*(l90magnitude: LONGINT; l90angle90j1: INTEGER; l90otherAngle90j1: INTEGER);
   VAR
     l90xVector: LONGINT;
     l90yVector: LONGINT;
     l90zVector: LONGINT;
 BEGIN
-        l90xVector := (jr90ldiv(jm90calculateX9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityXBasicDecimal)));
+        l90xVector := (jr90ldiv(jm90calculateX9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle90j1), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityXBasicDecimal)));
         IF jr90exc # NIL THEN RETURN END;
-        l90yVector := (jr90ldiv(jm90calculateY9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityYBasicDecimal)));
+        l90yVector := (jr90ldiv(jm90calculateY9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90angle90j1), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityYBasicDecimal)));
         IF jr90exc # NIL THEN RETURN END;
-        l90zVector := (jr90ldiv(jm90calculateZ9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90otherAngle), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityZBasicDecimal)));
+        l90zVector := (jr90ldiv(jm90calculateZ9029090hJI9090cAxisMathVectorUtil(this.f90axisMathVectorUtil, l90magnitude, l90otherAngle90j1), jm90getScaledFactorValue9009090h9090cBasicDecimal(this.f90velocityZBasicDecimal)));
         IF jr90exc # NIL THEN RETURN END;
         jm90addlong9019090hJ9090cBasicDecimal(this.f90velocityXBasicDecimal, l90xVector);
         IF jr90exc # NIL THEN RETURN END;

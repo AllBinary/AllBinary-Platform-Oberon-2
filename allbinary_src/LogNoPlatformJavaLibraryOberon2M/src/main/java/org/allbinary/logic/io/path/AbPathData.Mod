@@ -55,6 +55,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbPathData9090new9009090p;
+(*jparams AbPathData__m_getExtensionIndex_1__pT_rI String*)
 PROCEDURE (VAR this: AbPathDataDesc) m90getExtensionIndex9019090pT90rI*(l90filePath: Object): INTEGER;
   VAR
     l90indexOfFileExtensionDelmiter: INTEGER;
@@ -75,6 +76,7 @@ BEGIN
         RETURN l90indexOfFileExtensionDelmiter;
     RETURN 0;
 END m90getExtensionIndex9019090pT90rI;
+(*jparams AbPathData__m_getExtensionWithDot_1__pT_rT String*)
 PROCEDURE (VAR this: AbPathDataDesc) m90getExtensionWithDot9019090pT90rT*(l90filePath: Object): Object;
   VAR
     l90indexOfFileExtensionDelmiter: INTEGER;
@@ -92,6 +94,7 @@ BEGIN
         RETURN l90extension;
     RETURN NIL;
 END m90getExtensionWithDot9019090pT90rT;
+(*jparams AbPathData__m_getExtension_1__pT_rT String*)
 PROCEDURE (VAR this: AbPathDataDesc) m90getExtension9019090pT90rT*(l90filePath: Object): Object;
   VAR
     l90indexOfFileExtensionDelmiter: INTEGER;
@@ -109,6 +112,7 @@ BEGIN
         RETURN l90extension;
     RETURN NIL;
 END m90getExtension9019090pT90rT;
+(*jparams AbPathData__m_getNameFromPath_1__pT_rT String*)
 PROCEDURE (VAR this: AbPathDataDesc) m90getNameFromPath9019090pT90rT*(l90path: Object): Object;
   VAR
     l90endIndex: INTEGER;
@@ -137,6 +141,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getNameFromPath9019090pT90rT;
+(*jparams AbPathData__m_removeNameFromPath_1__pT_rT String*)
 PROCEDURE (VAR this: AbPathDataDesc) m90removeNameFromPath9019090pT90rT*(l90path: Object): Object;
   VAR
     l90endIndex: INTEGER;

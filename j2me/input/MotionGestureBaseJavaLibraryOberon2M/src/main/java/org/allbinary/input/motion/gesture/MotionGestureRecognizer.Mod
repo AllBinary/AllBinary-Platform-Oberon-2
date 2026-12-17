@@ -40,24 +40,24 @@ BEGIN
 END MotionGestureRecognizer9090initFields;
 PROCEDURE MotionGestureRecognizer9090init9019090pI*(this: MotionGestureRecognizer; l90id: INTEGER);
   VAR
-    l90motionGesturesHandler: Object;
+    l90motionGesturesHandler90j1: Object;
     l90movedMotionGesturesHandler: Object;
     l90scrolledMotionGesturesHandler: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N70350: Object;
-    jexc90N70350: Object;
-    jtbrk90N70350: BOOLEAN;
-    jtcont90N70350: BOOLEAN;
-  PROCEDURE jtry90N70350();
+    jres90N745994: Object;
+    jexc90N745994: Object;
+    jtbrk90N745994: BOOLEAN;
+    jtcont90N745994: BOOLEAN;
+  PROCEDURE jtry90N745994();
   BEGIN
-            l90motionGesturesHandler := BasicMotionGesturesHandler9090s90getInstance9009090h();
+            l90motionGesturesHandler90j1 := BasicMotionGesturesHandler9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             l90movedMotionGesturesHandler := MovedMotionGesturesHandler9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             l90scrolledMotionGesturesHandler := ScrolledMotionGesturesHandler9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70350;
+  END jtry90N745994;
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -65,28 +65,28 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
         this.f90motionEventCircularPool := MotionEventCircularPool9090s90createPool9019090hI(l90id);
         IF jr90exc # NIL THEN RETURN END;
-        l90motionGesturesHandler := BasicEventHandler9090new9009090h();
+        l90motionGesturesHandler90j1 := BasicEventHandler9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        l90movedMotionGesturesHandler := l90motionGesturesHandler;
-        l90scrolledMotionGesturesHandler := l90motionGesturesHandler;
-        jtbrk90N70350 := FALSE; jtcont90N70350 := FALSE; jres90N70350 := NIL;
-        jtry90N70350(); jres90N70350 := jr90takeExc();
-        IF jres90N70350 # NIL THEN
-            jexc90N70350 := jr90excObj(jres90N70350);
+        l90movedMotionGesturesHandler := l90motionGesturesHandler90j1;
+        l90scrolledMotionGesturesHandler := l90motionGesturesHandler90j1;
+        jtbrk90N745994 := FALSE; jtcont90N745994 := FALSE; jres90N745994 := NIL;
+        jtry90N745994(); jres90N745994 := jr90takeExc();
+        IF jres90N745994 # NIL THEN
+            jexc90N745994 := jr90excObj(jres90N745994);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N70350) THEN
-                l90e := jexc90N70350;
+            IF jisa90Exception(jexc90N745994) THEN
+                l90e := jexc90N745994;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N70350);
+                jr90throw(jres90N745994);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
-        this.f90motionGesturesHandler := jcast90BasicMotionGesturesHandler(l90motionGesturesHandler);
+        this.f90motionGesturesHandler := jcast90BasicMotionGesturesHandler(l90motionGesturesHandler90j1);
         IF jr90exc # NIL THEN RETURN END;
         this.f90movedMotionGesturesHandler := l90movedMotionGesturesHandler;
         this.f90scrolledMotionGesturesHandler := l90scrolledMotionGesturesHandler;
@@ -101,6 +101,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MotionGestureRecognizer9090new9019090pI;
+(*jparams MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII_rZ GPoint,_,_*)
 PROCEDURE (VAR this: MotionGestureRecognizerDesc) m90processPressedMotionEvent9039090pOII90rZ*(l90current: Object; l90deviceId: INTEGER; l90button: INTEGER): BOOLEAN;
   VAR
     l90event: Object;
@@ -118,6 +119,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90processPressedMotionEvent9039090pOII90rZ;
+(*jparams MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII_rZ GPoint,_,_*)
 PROCEDURE (VAR this: MotionGestureRecognizerDesc) m90processReleasedMotionEvent9039090pOII90rZ*(l90current: Object; l90deviceId: INTEGER; l90button: INTEGER): BOOLEAN;
   VAR
     l90event: Object;
@@ -133,6 +135,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90processReleasedMotionEvent9039090pOII90rZ;
+(*jparams MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII_rV GPoint,_,_*)
 PROCEDURE (VAR this: MotionGestureRecognizerDesc) m90processDraggedMotionEvent9039090pOII90rV*(l90current: Object; l90deviceId: INTEGER; l90buttonMask: INTEGER);
   VAR
     l90minimumMotionGesture: INTEGER;
@@ -157,7 +160,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90minimumMotionGesture := jm90getMinimumMotionGesture9009090h9090cMotionGestureConfiguration(MotionGestureConfigurationFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
-        IF ((jm90abs9019090hF9090cJ2SEMath(this.f90j2seMath, jr90d2f(jm90getDeltaX9009090h9090cLine(this.f90line))) < l90minimumMotionGesture) & (jm90abs9019090hF9090cJ2SEMath(this.f90j2seMath, jr90d2f(jm90getDeltaY9009090h9090cLine(this.f90line))) < l90minimumMotionGesture)) THEN
+        IF ((jm90abs9019090hF9090cJ2SEMath(this.f90j2seMath, jr90d2f(jm90getDeltaX9009090h9090cLine(this.f90line))) < jr90d2f(jr90d(l90minimumMotionGesture))) & (jm90abs9019090hF9090cJ2SEMath(this.f90j2seMath, jr90d2f(jm90getDeltaY9009090h9090cLine(this.f90line))) < jr90d2f(jr90d(l90minimumMotionGesture)))) THEN
             this.f90intermediate := l90current;
             RETURN;
         END;
@@ -182,7 +185,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
         IF (l90absGradient > Math9090s90tan9019090hD(Math9090s90toRadians9019090hD(l90diagonalToleranceHigher))) THEN
-            IF (jm90getDeltaY9009090h9090cLine(this.f90line) > 0.0D0) THEN
+            IF (jm90getDeltaY9009090h9090cLine(this.f90line) > jr90d(0.0D0)) THEN
                 l90newMotionGesture := jgetf90UP9090cTouchMotionGestureFactory(l90touchMotionGestureFactory);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
@@ -192,7 +195,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         ELSE
             IF (l90absGradient < Math9090s90tan9019090hD(Math9090s90toRadians9019090hD(l90diagonalToleranceLower))) THEN
-                IF (jm90getDeltaX9009090h9090cLine(this.f90line) > 0.0D0) THEN
+                IF (jm90getDeltaX9009090h9090cLine(this.f90line) > jr90d(0.0D0)) THEN
                     l90newMotionGesture := jgetf90LEFT9090cTouchMotionGestureFactory(l90touchMotionGestureFactory);
                     IF jr90exc # NIL THEN RETURN END;
                 ELSE
@@ -201,8 +204,8 @@ BEGIN
                 END;
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                IF (l90gradient > 0.0D0) THEN
-                    IF (jm90getDeltaX9009090h9090cLine(this.f90line) > 0.0D0) THEN
+                IF (l90gradient > jr90d(0.0D0)) THEN
+                    IF (jm90getDeltaX9009090h9090cLine(this.f90line) > jr90d(0.0D0)) THEN
                         l90newMotionGesture := jgetf90DIAGONAL90UP90LEFT9090cTouchMotionGestureFactory(l90touchMotionGestureFactory);
                         IF jr90exc # NIL THEN RETURN END;
                     ELSE
@@ -211,7 +214,7 @@ BEGIN
                     END;
                     IF jr90exc # NIL THEN RETURN END;
                 ELSE
-                    IF (jm90getDeltaX9009090h9090cLine(this.f90line) > 0.0D0) THEN
+                    IF (jm90getDeltaX9009090h9090cLine(this.f90line) > jr90d(0.0D0)) THEN
                         l90newMotionGesture := jgetf90DIAGONAL90DOWN90LEFT9090cTouchMotionGestureFactory(l90touchMotionGestureFactory);
                         IF jr90exc # NIL THEN RETURN END;
                     ELSE
@@ -237,6 +240,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         RETURN;
 END m90processDraggedMotionEvent9039090pOII90rV;
+(*jparams MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII_rZ GPoint,_,_*)
 PROCEDURE (VAR this: MotionGestureRecognizerDesc) m90processMovedMotionEvent9039090pOII90rZ*(l90current: Object; l90deviceId: INTEGER; l90button: INTEGER): BOOLEAN;
   VAR
     l90event: Object;
@@ -252,6 +256,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90processMovedMotionEvent9039090pOII90rZ;
+(*jparams MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII_rZ GPoint,_,_*)
 PROCEDURE (VAR this: MotionGestureRecognizerDesc) m90processScrolledMotionEvent9039090pOII90rZ*(l90current: Object; l90deviceId: INTEGER; l90button: INTEGER): BOOLEAN;
   VAR
     l90touchMotionGestureFactory: Object;

@@ -103,6 +103,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicTouchInputFactory9090new9009090p;
+(*jparams BasicTouchInputFactory__m_init_1__pO_rV InputToGameKeyMapping*)
 PROCEDURE (VAR this: BasicTouchInputFactoryDesc) m90init9019090pO90rV*(l90inputToGameKeyMapping: Object);
 BEGIN
         IF (~this.f90initialized) THEN
@@ -138,11 +139,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams BasicTouchInputFactory__m_updateAll_1__pO_rV InputToGameKeyMapping*)
 PROCEDURE (VAR this: BasicTouchInputFactoryDesc) m90updateAll9019090pO90rV*(l90inputToGameKeyMapping: Object);
 BEGIN
         BasicTouchInputFactory9090u90updateAllFromList9029090hOO(this.jself, this.f90list, l90inputToGameKeyMapping);
         IF jr90exc # NIL THEN RETURN END;
 END m90updateAll9019090pO90rV;
+(*jparams BasicTouchInputFactory__m_updateAllFromList_2__pOO_rV BasicArrayList,InputToGameKeyMapping*)
 PROCEDURE (VAR this: BasicTouchInputFactoryDesc) m90updateAllFromList9029090pOO90rV*(l90list: Object; l90inputToGameKeyMapping: Object);
   VAR
     l90touchButtonInput: Object;

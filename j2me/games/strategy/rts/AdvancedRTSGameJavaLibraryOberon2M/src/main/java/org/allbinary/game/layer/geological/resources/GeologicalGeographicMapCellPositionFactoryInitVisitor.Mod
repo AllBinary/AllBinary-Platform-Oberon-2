@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeologicalGeographicMapCellPositionFactoryInitVisitor9090new9009090p;
+(*jparams GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO_rV AllBinaryTiledLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: GeologicalGeographicMapCellPositionFactoryInitVisitorDesc) m90visit9029090pOO90rV*(l90tiledLayer: Object; l90cellPosition: Object);
   VAR
     l90geologicalGeographicMapCellPosition: Object;

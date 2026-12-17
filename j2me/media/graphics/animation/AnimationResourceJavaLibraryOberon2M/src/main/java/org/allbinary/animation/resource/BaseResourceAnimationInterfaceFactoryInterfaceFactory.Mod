@@ -66,9 +66,11 @@ BEGIN
         BaseResourceAnimationInterfaceFactoryInterfaceFactory9090u90setInitialized9019090hZ(this.jself, TRUE);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pI90rV;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI_rV ImageCache,_*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90initImageCache9029090pOI90rV*(l90imageCache: Object; l90level: INTEGER);
 BEGIN
 END m90initImageCache9029090pOI90rV;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pTO_rV String,BasicAnimationInterfaceFactoryInterface*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90add9029090pTO90rV*(l90resource: Object; l90animationInterfaceFactoryInterface: Object);
 BEGIN
         IF jm90containsKey9019090hO9090cABHashtable(this.f90hashtable, l90resource) THEN
@@ -79,6 +81,7 @@ BEGIN
         jm90put9029090hTO9090cABHashtable(this.f90hashtable, l90resource, l90animationInterfaceFactoryInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9029090pTO90rV;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pT_rO String*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90getBasicAnimationInterfaceFactoryInstance9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90basicAnimationInterfaceFactoryInterfaceCanBeNull: Object;
@@ -92,6 +95,7 @@ BEGIN
         RETURN jcast90BasicAnimationInterfaceFactoryInterface(l90basicAnimationInterfaceFactoryInterfaceCanBeNull);
     RETURN NIL;
 END m90getBasicAnimationInterfaceFactoryInstance9019090pT90rO;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pT_rO String*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90getRectangle9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90rectangleCanBeNull: Object;
@@ -105,11 +109,13 @@ BEGIN
         RETURN jcast90Rectangle(l90rectangleCanBeNull);
     RETURN NIL;
 END m90getRectangle9019090pT90rO;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pTO_rV String,Rectangle*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90addRectangle9029090pTO90rV*(l90resource: Object; l90rectangle: Object);
 BEGIN
         jm90put9029090hTO9090cABHashtable(this.f90rectangleHashtable, l90resource, l90rectangle);
         IF jr90exc # NIL THEN RETURN END;
 END m90addRectangle9029090pTO90rV;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pT_rAO2 String*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90getRectangleArrayOfArrays9019090pT90rAO2*(l90resource: Object): JObjArray;
   VAR
     l90valueCanBeNull: Object;
@@ -127,6 +133,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRectangleArrayOfArrays9019090pT90rAO2;
+(*jparams BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pTAO2_rV String,_*)
 PROCEDURE (VAR this: BaseResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90addRectangleArrayOfArrays9029090pTAO290rV*(l90resource: Object; l90rectangleArrayOfArrays: JObjArray);
 BEGIN
         jm90put9029090hTAO29090cABHashtable(this.f90rectangleArrayOfArraysHashtable, l90resource, l90rectangleArrayOfArrays);

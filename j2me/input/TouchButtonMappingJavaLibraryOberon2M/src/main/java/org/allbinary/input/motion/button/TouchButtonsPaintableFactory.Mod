@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TouchButtonsPaintableFactory9090new9009090p;
+(*jparams TouchButtonsPaintableFactory__s_getInstance_1__pO BasicColor*)
 PROCEDURE TouchButtonsPaintableFactory9090s90getInstance9019090pO*(l90basicColor: Object): Object;
 BEGIN
     TouchButtonsPaintableFactory9090clinit();

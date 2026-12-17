@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AutomaticCacheInterfaceFactory9090new9009090p;
+(*jparams AutomaticCacheInterfaceFactory__s_getInstance_3__pOOO CacheableInterfaceFactoryInterface,CacheType,CachePolicy*)
 PROCEDURE AutomaticCacheInterfaceFactory9090s90getInstance9039090pOOO*(l90cacheableInterfaceFactoryInterface: Object; l90cacheType: Object; l90cachePolicy: Object): Object;
 BEGIN
     AutomaticCacheInterfaceFactory9090clinit();

@@ -20,6 +20,7 @@ END AdjustedCircleAnimation9090clinit;
 PROCEDURE AdjustedCircleAnimation9090initFields*(this: AdjustedCircleAnimation);
 BEGIN
 END AdjustedCircleAnimation9090initFields;
+(*jparams AdjustedCircleAnimation__s_createAnimation_5__pIIIIO _,_,_,_,BasicColor*)
 PROCEDURE AdjustedCircleAnimation9090s90createAnimation9059090pIIIIO*(l90width: INTEGER; l90height: INTEGER; l90xAdjustment: INTEGER; l90yAdjustment: INTEGER; l90basicColor: Object): Object;
   VAR
     l90adjustedCircleAnimation: Object;
@@ -33,6 +34,7 @@ BEGIN
         RETURN l90adjustedCircleAnimation;
     RETURN NIL;
 END AdjustedCircleAnimation9090s90createAnimation9059090pIIIIO;
+(*jparams AdjustedCircleAnimation__s_createW_4__pIIIO _,_,_,BasicColor*)
 PROCEDURE AdjustedCircleAnimation9090s90createW9049090pIIIO*(l90width: INTEGER; l90height: INTEGER; l90innerWidth: INTEGER; l90basicColor: Object): Object;
   VAR
     l90adjustedCircleAnimation: Object;
@@ -85,6 +87,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pI90rV;
+(*jparams AdjustedCircleAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: AdjustedCircleAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setBasicColorP39039090hOOI9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, AdjustedCircleAnimation9090u90getBasicColorP9009090h(this.jself), AdjustedCircleAnimation9090u90getColor9009090h(this.jself));

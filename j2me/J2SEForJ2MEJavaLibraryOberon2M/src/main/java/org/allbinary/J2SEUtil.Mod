@@ -47,29 +47,32 @@ BEGIN
         RETURN J2SEUtil9090sget90instance();
     RETURN NIL;
 END J2SEUtil9090s90getInstance9009090p;
+(*jparams J2SEUtil__m_getHashMapAsArray_1__pO_rAO HashMap*)
 PROCEDURE (VAR this: J2SEUtilDesc) m90getHashMapAsArray9019090pO90rAO*(l90hashMap: Object): JObjArray;
   VAR
     l90objectArray: JObjArray;
 BEGIN
-        l90objectArray := jm90toArray9009090h9090cSet(jm90keySet9009090h9090cHashMap(l90hashMap));
+        l90objectArray := jr90toObjArray(jm90toArray9009090h9090cSet(jm90keySet9009090h9090cHashMap(l90hashMap)));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90objectArray;
     RETURN NIL;
 END m90getHashMapAsArray9019090pO90rAO;
+(*jparams J2SEUtil__m_getMapAsArray_1__pO_rAO Map*)
 PROCEDURE (VAR this: J2SEUtilDesc) m90getMapAsArray9019090pO90rAO*(l90map: Object): JObjArray;
   VAR
     l90objectArray: JObjArray;
 BEGIN
-        l90objectArray := jm90toArray9009090h9090cSet(jm90keySet9009090h9090cMap(l90map));
+        l90objectArray := jr90toObjArray(jm90toArray9009090h9090cSet(jm90keySet9009090h9090cMap(l90map)));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90objectArray;
     RETURN NIL;
 END m90getMapAsArray9019090pO90rAO;
+(*jparams J2SEUtil__m_getSetAsArray_1__pO_rAO Set*)
 PROCEDURE (VAR this: J2SEUtilDesc) m90getSetAsArray9019090pO90rAO*(l90set: Object): JObjArray;
   VAR
     l90objectArray: JObjArray;
 BEGIN
-        l90objectArray := jm90toArray9009090h9090cSet(l90set);
+        l90objectArray := jr90toObjArray(jm90toArray9009090h9090cSet(l90set));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90objectArray;
     RETURN NIL;

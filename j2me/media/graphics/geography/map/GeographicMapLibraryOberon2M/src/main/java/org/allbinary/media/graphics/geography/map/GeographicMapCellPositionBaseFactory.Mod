@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellPositionBaseFactory9090new9009090p;
+(*jparams GeographicMapCellPositionBaseFactory__m_getInstance_1__pO_rO BasicGeographicMap*)
 PROCEDURE (VAR this: GeographicMapCellPositionBaseFactoryDesc) m90getInstance9019090pO90rO*(l90geographicMapInterface: Object): Object;
 BEGIN
         RETURN BasicGeographicMapCellPositionFactory9090new9019090hO(l90geographicMapInterface);

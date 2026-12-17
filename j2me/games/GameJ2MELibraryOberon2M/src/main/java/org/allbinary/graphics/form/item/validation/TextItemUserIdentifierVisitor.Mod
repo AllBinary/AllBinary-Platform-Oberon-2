@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TextItemUserIdentifierVisitor9090new9009090p;
+(*jparams TextItemUserIdentifierVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: TextItemUserIdentifierVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90value: Object;
@@ -45,15 +46,15 @@ PROCEDURE (VAR this: TextItemUserIdentifierVisitorDesc) m90visit9019090pO90rO*(l
     l90stringValidationUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N689986: Object;
-    jexc90N689986: Object;
-    jtbrk90N689986: BOOLEAN;
-    jtcont90N689986: BOOLEAN;
-  PROCEDURE jtry90N689986();
+    jres90N699123: Object;
+    jexc90N699123: Object;
+    jtbrk90N699123: BOOLEAN;
+    jtcont90N699123: BOOLEAN;
+  PROCEDURE jtry90N699123();
   BEGIN
                     jm90fireError9019090hT9090cTextNotificationUtil(TextNotificationUtil9090s90getInstance9009090h(), jr90str("Only Letters & Numbers Allowed"));
                     IF jr90exc # NIL THEN RETURN END;
-  END jtry90N689986;
+  END jtry90N699123;
 BEGIN
         l90value := jcast90String(l90anyType);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -67,19 +68,19 @@ BEGIN
             ELSIF TextItemUserIdentifierVisitor9090u90isLetter9019090hC(this.jself, l90charValue) THEN
                 RETURN jgetf90TRUE9090cBooleanFactory(BooleanFactory9090s90getInstance9009090h());
             ELSE
-                jtbrk90N689986 := FALSE; jtcont90N689986 := FALSE; jres90N689986 := NIL;
-                jtry90N689986(); jres90N689986 := jr90takeExc();
-                IF jres90N689986 # NIL THEN
-                    jexc90N689986 := jr90excObj(jres90N689986);
+                jtbrk90N699123 := FALSE; jtcont90N699123 := FALSE; jres90N699123 := NIL;
+                jtry90N699123(); jres90N699123 := jr90takeExc();
+                IF jres90N699123 # NIL THEN
+                    jexc90N699123 := jr90excObj(jres90N699123);
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    IF jisa90Exception(jexc90N689986) THEN
-                        l90e := jexc90N689986;
+                    IF jisa90Exception(jexc90N699123) THEN
+                        l90e := jexc90N699123;
                     l90commonStrings := CommonStrings9090s90getInstance9009090h();
                     IF jr90exc # NIL THEN RETURN NIL END;
                     jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90VISIT9090cCommonStrings(l90commonStrings), l90e);
                     IF jr90exc # NIL THEN RETURN NIL END;
                     ELSE
-                        jr90throw(jres90N689986);
+                        jr90throw(jres90N699123);
                         IF jr90exc # NIL THEN RETURN NIL END;
                     END;
                     IF jr90exc # NIL THEN RETURN NIL END;
@@ -95,10 +96,10 @@ BEGIN
 END m90visit9019090pO90rO;
 PROCEDURE (VAR this: TextItemUserIdentifierVisitorDesc) m90isLetter9019090pC90rZ*(l90charValue: INTEGER): BOOLEAN;
   VAR
-    l90value: INTEGER;
+    l90value90j1: INTEGER;
 BEGIN
-        l90value := l90charValue;
-        RETURN ((((l90value > 64) & (l90value < 91))) OR (((l90value > 96) & (l90value < 123))));
+        l90value90j1 := l90charValue;
+        RETURN ((((l90value90j1 > 64) & (l90value90j1 < 91))) OR (((l90value90j1 > 96) & (l90value90j1 < 123))));
     RETURN FALSE;
 END m90isLetter9019090pC90rZ;
 

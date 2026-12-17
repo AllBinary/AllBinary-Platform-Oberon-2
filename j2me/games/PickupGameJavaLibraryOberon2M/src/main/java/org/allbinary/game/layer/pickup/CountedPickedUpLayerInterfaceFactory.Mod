@@ -18,7 +18,7 @@ BEGIN
     CountedPickedUpLayerInterfaceFactory9090sinit := TRUE;
     PickedUpLayerInterfaceFactory9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-    CountedPickedUpLayerInterfaceFactory9090sv90NULL90COUNTED90PICKUP90LAYER90FACTORY := CountedPickedUpLayerInterfaceFactory9090new9039090hOOU(jgetf90NONE9090cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory9090s90getInstance9009090h()), IconLayer9090sget90NULL90ICON90LAYER(), jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0));
+    CountedPickedUpLayerInterfaceFactory9090sv90NULL90COUNTED90PICKUP90LAYER90FACTORY := CountedPickedUpLayerInterfaceFactory9090new9039090hOOO(jgetf90NONE9090cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory9090s90getInstance9009090h()), IconLayer9090sget90NULL90ICON90LAYER(), jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0));
     IF jr90exc # NIL THEN RETURN END;
 END CountedPickedUpLayerInterfaceFactory9090clinit;
 PROCEDURE CountedPickedUpLayerInterfaceFactory9090initFields*(this: CountedPickedUpLayerInterfaceFactory);
@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CountedPickedUpLayerInterfaceFactory9090new9039090pOOO;
+(*jparams CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII_rO ABHashtable,_,_,_*)
 PROCEDURE (VAR this: CountedPickedUpLayerInterfaceFactoryDesc) m90getNextInstance9049090pOIII90rO*(l90hashtable: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER): Object;
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(CommonStrings9090s90getInstance9009090h())));

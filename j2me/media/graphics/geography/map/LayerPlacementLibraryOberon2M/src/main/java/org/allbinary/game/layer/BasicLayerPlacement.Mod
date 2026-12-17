@@ -56,6 +56,7 @@ BEGIN
         RETURN this.f90layerType;
     RETURN NIL;
 END m90getLayerType9009090p90rO;
+(*jparams BasicLayerPlacement__m_setLayerType_1__pO_rV LayerPlacementType*)
 PROCEDURE (VAR this: BasicLayerPlacementDesc) m90setLayerType9019090pO90rV*(l90layerType: Object);
 BEGIN
         this.f90layerType := l90layerType;

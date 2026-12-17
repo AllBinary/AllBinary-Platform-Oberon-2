@@ -47,11 +47,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicColorSetUtil9090new9009090p;
+(*jparams BasicColorSetUtil__m_setBasicColorP_2__pOO_rV Graphics,BasicColor*)
 PROCEDURE (VAR this: BasicColorSetUtilDesc) m90setBasicColorP9029090pOO90rV*(l90graphics: Object; l90basicColor: Object);
 BEGIN
         jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h9090cBasicColor(l90basicColor));
         IF jr90exc # NIL THEN RETURN END;
 END m90setBasicColorP9029090pOO90rV;
+(*jparams BasicColorSetUtil__m_setBasicColorP3_3__pOOI_rV Graphics,BasicColor,_*)
 PROCEDURE (VAR this: BasicColorSetUtilDesc) m90setBasicColorP39039090pOOI90rV*(l90graphics: Object; l90basicColor: Object; l90value: INTEGER);
 BEGIN
         jm90setColor9019090hI9090cGraphics(l90graphics, l90value);

@@ -53,6 +53,7 @@ BEGIN
         RETURN ColorFromEventUtil9090sget90instance();
     RETURN NIL;
 END ColorFromEventUtil9090s90getInstance9009090p;
+(*jparams ColorFromEventUtil__m_getForegroundColor_1__pO_rO AllBinaryGameCanvas*)
 PROCEDURE (VAR this: ColorFromEventUtilDesc) m90getForegroundColor9019090pO90rO*(l90gameCanvasInterface: Object): Object;
   VAR
     l90color: Object;

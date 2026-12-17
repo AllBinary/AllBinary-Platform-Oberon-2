@@ -50,6 +50,7 @@ BEGIN
         RETURN AlwaysRepaintBehavior9090sget90instanceC();
     RETURN NIL;
 END AlwaysRepaintBehavior9090s90getInstance9009090p;
+(*jparams AlwaysRepaintBehavior__m_repaint_1__pO_rV Canvas*)
 PROCEDURE (VAR this: AlwaysRepaintBehaviorDesc) m90repaint9019090pO90rV*(l90canvas: Object);
   VAR
     l90features: Object;
@@ -71,6 +72,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90repaint9019090pO90rV;
+(*jparams AlwaysRepaintBehavior__m_onChangeRepaint_1__pO_rV Canvas*)
 PROCEDURE (VAR this: AlwaysRepaintBehaviorDesc) m90onChangeRepaint9019090pO90rV*(l90canvas: Object);
 BEGIN
 END m90onChangeRepaint9019090pO90rV;

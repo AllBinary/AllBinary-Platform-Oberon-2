@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TextItemVisitor9090new9009090p;
+(*jparams TextItemVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: TextItemVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
   VAR
     l90value: Object;

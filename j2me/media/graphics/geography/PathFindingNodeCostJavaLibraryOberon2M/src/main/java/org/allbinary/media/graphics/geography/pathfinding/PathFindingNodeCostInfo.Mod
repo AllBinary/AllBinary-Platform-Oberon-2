@@ -72,6 +72,7 @@ BEGIN
         this.f90costFromStartP := (this.f90costFromStartP + l90cost);
         IF jr90exc # NIL THEN RETURN END;
 END m90addCostFromStart9019090pJ90rV;
+(*jparams PathFindingNodeCostInfo__m_compareTo_1__pO_rI PathFindingNodeCostInfo*)
 PROCEDURE (VAR this: PathFindingNodeCostInfoDesc) m90compareTo9019090pO90rI*(l90pathFindingNodeCostInfo: Object): INTEGER;
 BEGIN
         IF (this.f90totalCostP < jgetf90totalCostP9090cPathFindingNodeCostInfo(l90pathFindingNodeCostInfo)) THEN

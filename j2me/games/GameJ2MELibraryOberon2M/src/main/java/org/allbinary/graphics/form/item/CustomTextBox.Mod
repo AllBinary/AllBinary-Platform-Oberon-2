@@ -81,13 +81,13 @@ PROCEDURE (VAR this: CustomTextBoxDesc) m90keyPressedByDevice9029090pII90rV*(l90
     l90platformKeyFactory: Object;
     l90input: Object;
     l90e: Object;
-    jres90N85840: Object;
-    jexc90N85840: Object;
-    jtbrk90N85840: BOOLEAN;
-    jtcont90N85840: BOOLEAN;
-  PROCEDURE jtry90N85840();
+    jres90N86006: Object;
+    jexc90N86006: Object;
+    jtbrk90N86006: BOOLEAN;
+    jtcont90N86006: BOOLEAN;
+  PROCEDURE jtry90N86006();
   BEGIN
-            jm90putF9039090hTOU9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), l90keyCode)), this.jself, jgetf90KEY90PRESSED9090cGameInputStrings(this.f90gameInputStrings));
+            jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90SPACE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), l90keyCode)), this.jself, jgetf90KEY90PRESSED9090cGameInputStrings(this.f90gameInputStrings));
             IF jr90exc # NIL THEN RETURN END;
             l90platformKeyFactory := PlatformKeyFactory9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -101,19 +101,19 @@ PROCEDURE (VAR this: CustomTextBoxDesc) m90keyPressedByDevice9029090pII90rV*(l90
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85840;
+  END jtry90N86006;
 BEGIN
-        jtbrk90N85840 := FALSE; jtcont90N85840 := FALSE; jres90N85840 := NIL;
-        jtry90N85840(); jres90N85840 := jr90takeExc();
-        IF jres90N85840 # NIL THEN
-            jexc90N85840 := jr90excObj(jres90N85840);
+        jtbrk90N86006 := FALSE; jtcont90N86006 := FALSE; jres90N86006 := NIL;
+        jtry90N86006(); jres90N86006 := jr90takeExc();
+        IF jres90N86006 # NIL THEN
+            jexc90N86006 := jr90excObj(jres90N86006);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N85840) THEN
-                l90e := jexc90N85840;
-            jm90put9049090hTOUU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90KEY90PRESSED9090cGameInputStrings(this.f90gameInputStrings), l90e);
+            IF jisa90Exception(jexc90N86006) THEN
+                l90e := jexc90N86006;
+            jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90KEY90PRESSED9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N85840);
+                jr90throw(jres90N86006);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -122,6 +122,7 @@ END m90keyPressedByDevice9029090pII90rV;
 PROCEDURE (VAR this: CustomTextBoxDesc) m90keyReleasedByDevice9029090pII90rV*(l90keyCode: INTEGER; l90deviceId: INTEGER);
 BEGIN
 END m90keyReleasedByDevice9029090pII90rV;
+(*jparams CustomTextBox__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CustomTextBoxDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90setColor9019090hU9090cGraphics(l90graphics, this.f90backgroundColor);
@@ -140,6 +141,7 @@ BEGIN
         CustomTextBox9090super90paint9019090hO(this.jself, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams CustomTextBox__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: CustomTextBoxDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90paintXY9039090hOII9090cABTextFieldItem(this.f90textFieldItem, l90graphics, l90x, l90y);

@@ -142,6 +142,7 @@ BEGIN
         RETURN l90clientInfoHashtable;
     RETURN NIL;
 END m90toHashtable9009090p90rO;
+(*jparams ClientInformation__m_isSameId_1__pT_rZ String*)
 PROCEDURE (VAR this: ClientInformationDesc) m90isSameId9019090pT90rZ*(l90alicenseId: Object): BOOLEAN;
 BEGIN
         IF (jm90compareTo9029090hOT9090cTsUtil(this.f90tsUtil, ClientInformation9090u90getLicenseId9009090h(this.jself), l90alicenseId) = 0) THEN
@@ -152,6 +153,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isSameId9019090pT90rZ;
+(*jparams ClientInformation__m_isLargerOrDifferentServerList_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: ClientInformationDesc) m90isLargerOrDifferentServerList9019090pO90rZ*(l90list: Object): BOOLEAN;
   VAR
     l90size: INTEGER;
@@ -201,14 +203,17 @@ BEGIN
         RETURN this.f90hardSale;
     RETURN FALSE;
 END m90isHardSale9009090p90rZ;
+(*jparams ClientInformation__m_setOperatingSystemInterface_1__pO_rV GenericOperatingSystem*)
 PROCEDURE (VAR this: ClientInformationDesc) m90setOperatingSystemInterface9019090pO90rV*(l90operatingSystemInterface: Object);
 BEGIN
         this.f90operatingSystemInterface := l90operatingSystemInterface;
 END m90setOperatingSystemInterface9019090pO90rV;
+(*jparams ClientInformation__m_setLicenseId_1__pT_rV String*)
 PROCEDURE (VAR this: ClientInformationDesc) m90setLicenseId9019090pT90rV*(l90licenseId: Object);
 BEGIN
         this.f90licenseId := l90licenseId;
 END m90setLicenseId9019090pT90rV;
+(*jparams ClientInformation__m_setLicenseServers_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: ClientInformationDesc) m90setLicenseServers9019090pO90rV*(l90licenseServers: Object);
 BEGIN
         this.f90licenseServers := l90licenseServers;

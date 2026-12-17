@@ -21,22 +21,22 @@ BEGIN
     this.f90basicTerrainInfo := BasicTerrainInfo9090sget90NULL90BASIC90TERRAIN90INFO();
     IF jr90exc # NIL THEN RETURN END;
 END TerrainEvent9090initFields;
-PROCEDURE TerrainEvent9090init9019090pO*(this: TerrainEvent; l90basicTerrainInfo: Object);
+PROCEDURE TerrainEvent9090init9019090pO*(this: TerrainEvent; l90basicTerrainInfo90j1: Object);
 BEGIN
-        AllBinaryEventObject9090init9019090hO(this, l90basicTerrainInfo);
+        AllBinaryEventObject9090init9019090hO(this, l90basicTerrainInfo90j1);
         IF jr90exc # NIL THEN RETURN END;
         TerrainEvent9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
         TerrainEvent9090u90setBasicTerrainInfo9019090hO(this, this.f90basicTerrainInfo);
         IF jr90exc # NIL THEN RETURN END;
 END TerrainEvent9090init9019090pO;
-PROCEDURE TerrainEvent9090new9019090pO*(l90basicTerrainInfo: Object): Object;
+PROCEDURE TerrainEvent9090new9019090pO*(l90basicTerrainInfo90j1: Object): Object;
   VAR this: TerrainEvent;
 BEGIN
     TerrainEvent9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    TerrainEvent9090init9019090pO(this, l90basicTerrainInfo);
+    TerrainEvent9090init9019090pO(this, l90basicTerrainInfo90j1);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TerrainEvent9090new9019090pO;
@@ -60,10 +60,12 @@ BEGIN
         RETURN this.f90basicTerrainInfo;
     RETURN NIL;
 END m90getBasicTerrainInfo9009090p90rO;
+(*jparams TerrainEvent__m_setBasicTerrainInfo_1__pO_rV BasicTerrainInfo*)
 PROCEDURE (VAR this: TerrainEventDesc) m90setBasicTerrainInfo9019090pO90rV*(l90basicTerrainInfo: Object);
 BEGIN
         this.f90basicTerrainInfo := l90basicTerrainInfo;
 END m90setBasicTerrainInfo9019090pO90rV;
+(*jparams TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO_rV BasicTerrainInfo*)
 PROCEDURE (VAR this: TerrainEventDesc) m90setBasicTerrainInfoForCircularStaticPool9019090pO90rV*(l90basicTerrainInfo: Object);
 BEGIN
         this.f90basicTerrainInfo := l90basicTerrainInfo;

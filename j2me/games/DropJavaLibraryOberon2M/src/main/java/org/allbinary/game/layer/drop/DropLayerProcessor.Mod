@@ -47,6 +47,7 @@ BEGIN
         RETURN DropLayerProcessor9090sget90LAYER90PROCESSOR();
     RETURN NIL;
 END DropLayerProcessor9090s90getInstance9009090p;
+(*jparams DropLayerProcessor__m_process_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: DropLayerProcessorDesc) m90process9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90list: Object;

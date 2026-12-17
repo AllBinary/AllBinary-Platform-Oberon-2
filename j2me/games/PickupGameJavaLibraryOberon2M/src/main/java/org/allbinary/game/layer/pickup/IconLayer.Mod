@@ -18,7 +18,7 @@ BEGIN
     IconLayer9090sinit := TRUE;
     AllBinaryLayer9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-    IconLayer9090sv90NULL90ICON90LAYER := IconLayer9090new9039090hUII(jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0), 0, 0);
+    IconLayer9090sv90NULL90ICON90LAYER := IconLayer9090new9039090hOII(jm90getInstance9019090hI9090cNullAnimationFactory(NullAnimationFactory9090s90getFactoryInstance9009090h(), 0), 0, 0);
     IF jr90exc # NIL THEN RETURN END;
 END IconLayer9090clinit;
 PROCEDURE IconLayer9090initFields*(this: IconLayer);
@@ -42,11 +42,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END IconLayer9090new9039090pOII;
+(*jparams IconLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: IconLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintXY9039090hOUU9090cAnimation(this.f90animationInterface, l90graphics, this.f90x, this.f90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams IconLayer__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: IconLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paintThreedXYZ9049090hOUUU9090cAnimation(this.f90animationInterface, l90graphics, this.f90x, this.f90y, this.f90z);

@@ -61,6 +61,7 @@ BEGIN
         RETURN NullGameCanvasRunnable9090sget90NULL90GAME90CANVAS90RUNNABLE();
     RETURN NIL;
 END m90createDemoGameCanvasRunnableInterface9009090p90rO;
+(*jparams DemoGameMidlet__m_createGameCanvasRunnable_1__pO_rO AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: DemoGameMidletDesc) m90createGameCanvasRunnable9019090pO90rO*(l90allBinaryGameLayerManager: Object): Object;
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings)));

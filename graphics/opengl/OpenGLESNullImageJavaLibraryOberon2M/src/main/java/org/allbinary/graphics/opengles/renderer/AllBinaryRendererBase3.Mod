@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryRendererBase39090new9009090p;
+(*jparams AllBinaryRendererBase3__m_update_1__pO_rV GL10*)
 PROCEDURE (VAR this: AllBinaryRendererBase3Desc) m90update9019090pO90rV*(l90gl: Object);
   VAR
     l90openGLESImage: Object;
@@ -54,6 +55,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
+(*jparams AllBinaryRendererBase3__m_add_1__pO_rV Image*)
 PROCEDURE (VAR this: AllBinaryRendererBase3Desc) m90add9019090pO90rV*(l90image: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90image);

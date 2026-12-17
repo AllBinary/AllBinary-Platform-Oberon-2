@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellPositionTracking9090new9009090p;
+(*jparams GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO_rO BasicGeographicMap*)
 PROCEDURE (VAR this: GeographicMapCellPositionTrackingDesc) m90getCurrentOverCellType9019090pO90rO*(l90geographicMap: Object): Object;
   VAR
     l90geographicMapCellPosition: Object;
@@ -60,6 +61,7 @@ BEGIN
         RETURN this.f90currentCellType;
     RETURN NIL;
 END m90getCurrentOverCellType9019090pO90rO;
+(*jparams GeographicMapCellPositionTracking__m_updateStart_2__pOO_rZ AllBinaryGameCanvasInterface,AllBinaryLayer*)
 PROCEDURE (VAR this: GeographicMapCellPositionTrackingDesc) m90updateStart9029090pOO90rZ*(l90gameCanvasInterface: Object; l90layer: Object): BOOLEAN;
   VAR
     l90geographicMapCompositeInterface: Object;

@@ -55,6 +55,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicHighScoresFactory9090new9029090pOO;
+(*jparams BasicHighScoresFactory__m_fetchHighScores_2__pOO_rV GameInfo,HighScoresResultsListener*)
 PROCEDURE (VAR this: BasicHighScoresFactoryDesc) m90fetchHighScores9029090pOO90rV*(l90gameInfo: Object; l90highScoresResultsListener: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Getting Local HighScores"), this.jself, this.f90FETCH);
@@ -62,6 +63,7 @@ BEGIN
         BasicHighScoresFactory9090u90fetchHighScoresPreload9039090hOOZ(this.jself, l90gameInfo, l90highScoresResultsListener, TRUE);
         IF jr90exc # NIL THEN RETURN END;
 END m90fetchHighScores9029090pOO90rV;
+(*jparams BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ_rV GameInfo,HighScoresResultsListener,_*)
 PROCEDURE (VAR this: BasicHighScoresFactoryDesc) m90fetchHighScoresPreload9039090pOOZ90rV*(l90gameInfo: Object; l90highScoresResultsListener: Object; l90preload: BOOLEAN);
   VAR
     l90e: Object;

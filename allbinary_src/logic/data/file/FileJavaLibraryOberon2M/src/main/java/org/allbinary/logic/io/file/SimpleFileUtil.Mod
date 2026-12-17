@@ -86,11 +86,13 @@ BEGIN
         RETURN NullReader9090sget90NULL90READER();
     RETURN NIL;
 END SimpleFileUtil9090s90nullReader9009090p;
+(*jparams SimpleFileUtil__m_loadFileAsList_3__pOIAB_rO InputStream,_,_*)
 PROCEDURE (VAR this: SimpleFileUtilDesc) m90loadFileAsList9039090pOIAB90rO*(l90inputStream: Object; l90max: INTEGER; l90byteArray1: JIntArray): Object;
 BEGIN
         RETURN SimpleFileUtil9090u90loadFileAsListReturnLine9049090hOIABI(this.jself, l90inputStream, l90max, l90byteArray1, 0);
     RETURN NIL;
 END m90loadFileAsList9039090pOIAB90rO;
+(*jparams SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIABI_rO InputStream,_,_,_*)
 PROCEDURE (VAR this: SimpleFileUtilDesc) m90loadFileAsListReturnLine9049090pOIABI90rO*(l90inputStream: Object; l90max: INTEGER; l90byteArray1: JIntArray; l90includeReturnLine: INTEGER): Object;
   VAR
     l90stringList: Object;
@@ -102,11 +104,11 @@ PROCEDURE (VAR this: SimpleFileUtilDesc) m90loadFileAsListReturnLine9049090pOIAB
     l90startIndex: INTEGER;
     l90returnLine: INTEGER;
     l90s: Object;
-    jres90N70838: Object;
-    jexc90N70838: Object;
-    jtbrk90N70838: BOOLEAN;
-    jtcont90N70838: BOOLEAN;
-  PROCEDURE jtry90N70838();
+    jres90N73151: Object;
+    jexc90N73151: Object;
+    jtbrk90N73151: BOOLEAN;
+    jtcont90N73151: BOOLEAN;
+  PROCEDURE jtry90N73151();
   BEGIN
             l90outputStream2 := ByteArrayOutputStream9090new9019090hI(l90max);
             IF jr90exc # NIL THEN RETURN END;
@@ -114,7 +116,7 @@ PROCEDURE (VAR this: SimpleFileUtilDesc) m90loadFileAsListReturnLine9049090pOIAB
             IF jr90exc # NIL THEN RETURN END;
             jm90close9019090hO9090cStreamUtil(this.f90streamUtil, l90inputStream);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70838;
+  END jtry90N73151;
 BEGIN
         l90stringList := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -124,19 +126,19 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90byteArray := jgetf90NULL90BYTE90ARRAY9090cNullUtil(this.f90nullUtil);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N70838 := FALSE; jtcont90N70838 := FALSE; jres90N70838 := NIL;
-        jtry90N70838(); jres90N70838 := jr90takeExc();
-        IF jres90N70838 # NIL THEN
-            jexc90N70838 := jr90excObj(jres90N70838);
+        jtbrk90N73151 := FALSE; jtcont90N73151 := FALSE; jres90N73151 := NIL;
+        jtry90N73151(); jres90N73151 := jr90takeExc();
+        IF jres90N73151 # NIL THEN
+            jexc90N73151 := jr90excObj(jres90N73151);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70838) THEN
-                l90e := jexc90N70838;
+            IF jisa90Exception(jexc90N73151) THEN
+                l90e := jexc90N73151;
             jm90close9019090hO9090cStreamUtil(this.f90streamUtil, l90inputStream);
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ADD9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N70838);
+                jr90throw(jres90N73151);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

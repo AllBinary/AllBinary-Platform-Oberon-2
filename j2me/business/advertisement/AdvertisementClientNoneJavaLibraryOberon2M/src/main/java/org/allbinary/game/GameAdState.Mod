@@ -37,9 +37,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameAdState9090new9019090pO;
+(*jparams GameAdState__m_onVirtualKeyboardEvent_1__pO_rV VirtualKeyboardEvent*)
 PROCEDURE (VAR this: GameAdStateDesc) m90onVirtualKeyboardEvent9019090pO90rV*(l90virtualKeyboardEvent: Object);
 BEGIN
 END m90onVirtualKeyboardEvent9019090pO90rV;
+(*jparams GameAdState__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: GameAdStateDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         GameAdState9090super90onEvent9019090hO(this.jself, l90eventObject);

@@ -50,11 +50,13 @@ BEGIN
         RETURN BuildingPropertiesFactory9090sget90instance();
     RETURN NIL;
 END BuildingPropertiesFactory9090s90getInstance9009090p;
+(*jparams BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO_rI BuildingLayer*)
 PROCEDURE (VAR this: BuildingPropertiesFactoryDesc) m90getEfficiencyPerLevel9019090pO90rI*(l90buildingLayer: Object): INTEGER;
 BEGIN
         RETURN (jr90idiv(10000, jm90getMaxLevel9009090h9090cBuildingLayer(l90buildingLayer)) + jr90irem(10000, jm90getMaxLevel9009090h9090cBuildingLayer(l90buildingLayer)));
     RETURN 0;
 END m90getEfficiencyPerLevel9019090pO90rI;
+(*jparams BuildingPropertiesFactory__m_getDamageFloaters_1__pO_rO BuildingLayer*)
 PROCEDURE (VAR this: BuildingPropertiesFactoryDesc) m90getDamageFloaters9019090pO90rO*(l90buildingLayer: Object): Object;
   VAR
     l90damageFloaters: Object;
@@ -73,6 +75,7 @@ BEGIN
         RETURN l90damageFloaters;
     RETURN NIL;
 END m90getDamageFloaters9019090pO90rO;
+(*jparams BuildingPropertiesFactory__m_getHealthBar_1__pO_rO BuildingLayer*)
 PROCEDURE (VAR this: BuildingPropertiesFactoryDesc) m90getHealthBar9019090pO90rO*(l90buildingLayer: Object): Object;
   VAR
     l90healthBar: Object;
@@ -92,6 +95,7 @@ BEGIN
         RETURN jm90createHashtable9009090h9090cStdUtil(StdUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getHashtable9009090p90rO;
+(*jparams BuildingPropertiesFactory__m_getTrackingEvent_1__pO_rO BuildingLayer*)
 PROCEDURE (VAR this: BuildingPropertiesFactoryDesc) m90getTrackingEvent9019090pO90rO*(l90buildingLayer: Object): Object;
 BEGIN
         RETURN TrackingEvent9090new9019090hO(l90buildingLayer);

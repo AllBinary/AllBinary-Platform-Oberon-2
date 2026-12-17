@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryLayerCircularPool9090new9009090p;
+(*jparams AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI_rV AllBinaryLayerFactoryInterface,_*)
 PROCEDURE (VAR this: AllBinaryLayerCircularPoolDesc) m90initAllBinaryLayerCircularPool9029090pOI90rV*(l90allbinaryLayerFactoryInterface: Object; l90total: INTEGER);
   VAR
     l90localIndex: INTEGER;

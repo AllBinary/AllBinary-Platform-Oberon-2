@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PrimaryThreadPool9090new9039090pTII;
+(*jparams PrimaryThreadPool__m_runTask_1__pO_rV Runnable*)
 PROCEDURE (VAR this: PrimaryThreadPoolDesc) m90runTask9019090pO90rV*(l90task: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendlong9019090hJ9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90task)), System9090s90currentTimeMillis9009090h())), this.jself, jgetf90ADD90TASK9090cThreadPoolStrings(this.f90threadPoolStrings));
@@ -54,11 +55,13 @@ BEGIN
         PrimaryThreadPool9090super90runTask9019090hO(this.jself, l90task);
         IF jr90exc # NIL THEN RETURN END;
 END m90runTask9019090pO90rV;
+(*jparams PrimaryThreadPool__m_startTask_1__pO_rV Runnable*)
 PROCEDURE (VAR this: PrimaryThreadPoolDesc) m90startTask9019090pO90rV*(l90task: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90TASK9090cThreadPoolStrings(this.f90threadPoolStrings)), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90task))), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
 END m90startTask9019090pO90rV;
+(*jparams PrimaryThreadPool__m_completedTask_1__pO_rV Runnable*)
 PROCEDURE (VAR this: PrimaryThreadPoolDesc) m90completedTask9019090pO90rV*(l90task: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90COMPLETE90TASK9090cThreadPoolStrings(this.f90threadPoolStrings)), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90task))), this.jself, jgetf90RUN9090cCommonStrings(this.f90commonStrings));

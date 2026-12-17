@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BufferedIOUtil9090new9009090p;
+(*jparams BufferedIOUtil__s_copy_2__pOO AbFile,AbFile*)
 PROCEDURE BufferedIOUtil9090s90copy9029090pOO*(l90backupFile: Object; l90backupFileBak: Object);
   VAR
     l90line: Object;

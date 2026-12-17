@@ -49,11 +49,11 @@ PROCEDURE (VAR this: GameCanvasPauseRunnableDesc) m90processLoopSleep9009090p90r
     l90isOpenGL: BOOLEAN;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N83185: Object;
-    jexc90N83185: Object;
-    jtbrk90N83185: BOOLEAN;
-    jtcont90N83185: BOOLEAN;
-  PROCEDURE jtry90N83185();
+    jres90N83318: Object;
+    jexc90N83318: Object;
+    jtbrk90N83318: BOOLEAN;
+    jtcont90N83318: BOOLEAN;
+  PROCEDURE jtry90N83318();
   BEGIN
             l90features := Features9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -63,21 +63,21 @@ PROCEDURE (VAR this: GameCanvasPauseRunnableDesc) m90processLoopSleep9009090p90r
                 jm90processSleep9009090h9090cAllBinaryGameCanvas(this.f90allBinaryGameCanvas);
                 IF jr90exc # NIL THEN RETURN END;
             END;
-  END jtry90N83185;
+  END jtry90N83318;
 BEGIN
-        jtbrk90N83185 := FALSE; jtcont90N83185 := FALSE; jres90N83185 := NIL;
-        jtry90N83185(); jres90N83185 := jr90takeExc();
-        IF jres90N83185 # NIL THEN
-            jexc90N83185 := jr90excObj(jres90N83185);
+        jtbrk90N83318 := FALSE; jtcont90N83318 := FALSE; jres90N83318 := NIL;
+        jtry90N83318(); jres90N83318 := jr90takeExc();
+        IF jres90N83318 # NIL THEN
+            jexc90N83318 := jr90excObj(jres90N83318);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N83185) THEN
-                l90e := jexc90N83185;
+            IF jisa90Exception(jexc90N83318) THEN
+                l90e := jexc90N83318;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N83185);
+                jr90throw(jres90N83318);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

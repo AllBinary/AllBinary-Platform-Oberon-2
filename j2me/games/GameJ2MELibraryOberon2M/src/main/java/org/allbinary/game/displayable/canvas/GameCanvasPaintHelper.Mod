@@ -40,6 +40,7 @@ END GameCanvasPaintHelper9090new9019090pO;
 PROCEDURE (VAR this: GameCanvasPaintHelperDesc) m90process9009090p90rV*();
 BEGIN
 END m90process9009090p90rV;
+(*jparams GameCanvasPaintHelper__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GameCanvasPaintHelperDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90draw9019090hO9090cAllBinaryGameCanvas(this.f90gameCanvas, l90graphics);

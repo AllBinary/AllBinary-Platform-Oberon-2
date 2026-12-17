@@ -48,6 +48,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInput9090new9029090pOO;
+(*jparams GameInput__m_add_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: GameInputDesc) m90add9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         IF (this.f90isRemoveDuplicateKeyPresses & jm90contains9019090hO9090cBasicArrayList(this.f90gameKeyEventList, l90gameKeyEvent)) THEN
@@ -63,11 +64,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams GameInput__m_addForRemoval_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: GameInputDesc) m90addForRemoval9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90removalGameKeyEventList, l90gameKeyEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90addForRemoval9019090pO90rV;
+(*jparams GameInput__m_isForRemoval_1__pO_rZ GameKeyEvent*)
 PROCEDURE (VAR this: GameInputDesc) m90isForRemoval9019090pO90rZ*(l90gameKeyEvent: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90removalGameKeyEventList, l90gameKeyEvent);

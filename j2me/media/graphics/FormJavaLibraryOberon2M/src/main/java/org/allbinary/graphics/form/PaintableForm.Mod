@@ -65,6 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PaintableForm9090new9049090pTAOOO;
+(*jparams PaintableForm__m_init_2__pOO_rV Rectangle,FormType*)
 PROCEDURE (VAR this: PaintableFormDesc) m90init9029090pOO90rV*(l90rectangle: Object; l90formType: Object);
   VAR
     l90point: Object;

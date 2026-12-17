@@ -20,7 +20,7 @@ BEGIN
 END OpenGLESGL10Image9090clinit;
 PROCEDURE OpenGLESGL10Image9090initFields*(this: OpenGLESGL10Image);
 BEGIN
-    this.f90textureVertexFloatBuffer := jm90asFloatBuffer9009090h(jm90order9019090hU(ByteBuffer9090s90allocateDirect9019090hI(((4 * 4) * 2)), ByteOrder9090s90nativeOrder9009090h()));
+    this.f90textureVertexFloatBuffer := jm90asFloatBuffer9009090h9090cByteBuffer(jm90order9019090hO9090cByteBuffer(ByteBuffer9090s90allocateDirect9019090hI(((4 * 4) * 2)), ByteOrder9090s90nativeOrder9009090h()));
     IF jr90exc # NIL THEN RETURN END;
     this.f90realOpenGLESImageDraw := OpenGLESGL10Image9019090anew(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -67,11 +67,12 @@ BEGIN
         jm90rewind9009090h9090cFloatBuffer(this.f90textureVertexFloatBuffer);
         IF jr90exc # NIL THEN RETURN END;
 END m90initVertices9009090p90rV;
-PROCEDURE (VAR this: OpenGLESGL10ImageDesc) m90set9019090pO90rV*(l90gl: Object);
+(*jparams OpenGLESGL10Image__m_set_1__pO_rV GL*)
+PROCEDURE (VAR this: OpenGLESGL10ImageDesc) m90set9019090pO90rV*(l90gl90j1: Object);
   VAR
     l90gl10: Object;
 BEGIN
-        l90gl10 := jcast90GL10(l90gl);
+        l90gl10 := jcast90GL10(l90gl90j1);
         IF jr90exc # NIL THEN RETURN END;
         IF OpenGLESGL10Image9090super90initTexture9019090hO(this.jself, l90gl10) THEN
             jm90load9069090hOIIOIZ9090cPlatformTextureBaseFactory(this.f90textureFactory, l90gl10, GL109090sget90GL90TEXTURE902D(), 0, this.jself, 0, TRUE);
@@ -84,11 +85,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90set9019090pO90rV;
+(*jparams OpenGLESGL10Image__m_drawRegion_9__pOIFFFFIII_rV GL10,_,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: OpenGLESGL10ImageDesc) m90drawRegion90999090pOIFFFFIII90rV*(l90gl: Object; l90viewHeight: INTEGER; l90x90src: REAL; l90y90src: REAL; l90width: REAL; l90height: REAL; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
         jm90drawRegion90999090hOIFFFFIII9090cOpenGLESImageDraw(this.f90openGLESImageDraw, l90gl, l90viewHeight, l90x90src, l90y90src, l90width, l90height, l90x, l90y, l90z);
         IF jr90exc # NIL THEN RETURN END;
 END m90drawRegion90999090pOIFFFFIII90rV;
+(*jparams OpenGLESGL10Image__m_draw_4__pOIII_rV GL10,_,_,_*)
 PROCEDURE (VAR this: OpenGLESGL10ImageDesc) m90draw9049090pOIII90rV*(l90gl: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
 BEGIN
         jm90draw9049090hOIII9090cOpenGLESImageDraw(this.f90openGLESImageDraw, l90gl, l90x, l90y, l90z);
@@ -123,11 +126,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     this.f90regionTextureRectangleFloatArray := jr90newFloatArray(8);
     IF jr90exc # NIL THEN RETURN END;
-    this.f90regionTextureVertexFloatBuffer := jm90asFloatBuffer9009090h(jm90order9019090hU(ByteBuffer9090s90allocateDirect9019090hI(((4 * 4) * 2)), ByteOrder9090s90nativeOrder9009090h()));
+    this.f90regionTextureVertexFloatBuffer := jm90asFloatBuffer9009090h9090cByteBuffer(jm90order9019090hO9090cByteBuffer(ByteBuffer9090s90allocateDirect9019090hI(((4 * 4) * 2)), ByteOrder9090s90nativeOrder9009090h()));
     IF jr90exc # NIL THEN RETURN END;
     this.f90regionRectangleFloatArray := jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90putFloat(jr90newFloatArray(12), 0, 0.0E0), 1, 0.0E0), 2, 0.0E0), 3, 0.0E0), 4, 0.0E0), 5, 0.0E0), 6, 0.0E0), 7, 0.0E0), 8, 0.0E0), 9, 0.0E0), 10, 0.0E0), 11, 0.0E0);
     IF jr90exc # NIL THEN RETURN END;
-    this.f90regionRectangleVertexFloatBuffer := jm90asFloatBuffer9009090h(jm90order9019090hU(ByteBuffer9090s90allocateDirect9019090hI(((4 * 4) * 3)), ByteOrder9090s90nativeOrder9009090h()));
+    this.f90regionRectangleVertexFloatBuffer := jm90asFloatBuffer9009090h9090cByteBuffer(jm90order9019090hO9090cByteBuffer(ByteBuffer9090s90allocateDirect9019090hI(((4 * 4) * 3)), ByteOrder9090s90nativeOrder9009090h()));
     IF jr90exc # NIL THEN RETURN END;
     this.f90openGLESImageProperties := jgetf90openGLESImageProperties(this.f90jouter90OpenGLESGL10Image901);
     IF jr90exc # NIL THEN RETURN END;
@@ -143,6 +146,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLESGL10Image9019090anew;
+(*jparams OpenGLESGL10Image_1__m_drawRegion_9__pOIFFFFIII_rV GL10,_,_,_,_,_,_,_,_*)
 PROCEDURE (VAR this: OpenGLESGL10Image901Desc) m90drawRegion90999090pOIFFFFIII90rV*(l90gl: Object; l90viewHeight: INTEGER; l90x90src: REAL; l90y90src: REAL; l90width: REAL; l90height: REAL; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
   VAR
     l90imageWidth: INTEGER;
@@ -163,15 +167,15 @@ BEGIN
             this.f90regionRectangleFloatArray.a[4] := this.f90regionRectangleFloatArray.a[1];
             this.f90regionRectangleFloatArray.a[9] := this.f90regionRectangleFloatArray.a[3];
             this.f90regionRectangleFloatArray.a[10] := this.f90regionRectangleFloatArray.a[7];
-            this.f90regionTextureRectangleFloatArray.a[0] := jr90idiv(l90x90src, l90imageWidth);
+            this.f90regionTextureRectangleFloatArray.a[0] := (l90x90src / jr90d2f(jr90d(l90imageWidth)));
             IF jr90exc # NIL THEN RETURN END;
-            this.f90regionTextureRectangleFloatArray.a[1] := jr90idiv(((l90y90src + l90height)), l90imageHeight);
+            this.f90regionTextureRectangleFloatArray.a[1] := (((l90y90src + l90height)) / jr90d2f(jr90d(l90imageHeight)));
             IF jr90exc # NIL THEN RETURN END;
-            this.f90regionTextureRectangleFloatArray.a[2] := jr90idiv(((l90x90src + l90width)), l90imageWidth);
+            this.f90regionTextureRectangleFloatArray.a[2] := (((l90x90src + l90width)) / jr90d2f(jr90d(l90imageWidth)));
             IF jr90exc # NIL THEN RETURN END;
             this.f90regionTextureRectangleFloatArray.a[3] := this.f90regionTextureRectangleFloatArray.a[1];
             this.f90regionTextureRectangleFloatArray.a[4] := this.f90regionTextureRectangleFloatArray.a[0];
-            this.f90regionTextureRectangleFloatArray.a[5] := jr90idiv(l90y90src, l90imageHeight);
+            this.f90regionTextureRectangleFloatArray.a[5] := (l90y90src / jr90d2f(jr90d(l90imageHeight)));
             IF jr90exc # NIL THEN RETURN END;
             this.f90regionTextureRectangleFloatArray.a[6] := this.f90regionTextureRectangleFloatArray.a[2];
             this.f90regionTextureRectangleFloatArray.a[7] := this.f90regionTextureRectangleFloatArray.a[5];
@@ -185,13 +189,13 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90imageProcessor := jgetf90imageProcessor(this.f90jouter90OpenGLESGL10Image901);
             IF jr90exc # NIL THEN RETURN END;
-            jm90translate9049090hUOFF9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901, jr90d2f(l90x), jr90d2f((-l90y)));
+            jm90translate9049090hOOFF9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901, jr90d2f(l90x), jr90d2f((-l90y)));
             IF jr90exc # NIL THEN RETURN END;
-            jm90scale9039090hUFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90scaleX9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90scaleY9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
+            jm90scale9039090hOFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90scaleX9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90scaleY9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
             IF jr90exc # NIL THEN RETURN END;
-            jm90colorMask9059090hUFFFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90redf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90greenf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90bluef9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90alphaf9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
+            jm90colorMask9059090hOFFFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90redf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90greenf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90bluef9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90alphaf9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
             IF jr90exc # NIL THEN RETURN END;
-            jm90translate29029090hUO9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901);
+            jm90translate29029090hOO9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901);
             IF jr90exc # NIL THEN RETURN END;
             jm90put9019090hU(this.f90regionRectangleVertexFloatBuffer, this.f90regionRectangleFloatArray);
             IF jr90exc # NIL THEN RETURN END;
@@ -224,21 +228,22 @@ BEGIN
             jm90glPopMatrix9009090h9090cGL10(l90gl);
             IF jr90exc # NIL THEN RETURN END;
 END m90drawRegion90999090pOIFFFFIII90rV;
+(*jparams OpenGLESGL10Image_1__m_draw_4__pOIII_rV GL10,_,_,_*)
 PROCEDURE (VAR this: OpenGLESGL10Image901Desc) m90draw9049090pOIII90rV*(l90gl: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
   VAR
-    l90width: INTEGER;
-    l90height: INTEGER;
+    l90width90j1: INTEGER;
+    l90height90j1: INTEGER;
     l90imageProcessor: Object;
 BEGIN
-            l90width := jm90getWidth9009090h(this.f90jouter90OpenGLESGL10Image901);
+            l90width90j1 := jm90getWidth9009090h(this.f90jouter90OpenGLESGL10Image901);
             IF jr90exc # NIL THEN RETURN END;
-            l90height := jm90getHeight9009090h(this.f90jouter90OpenGLESGL10Image901);
+            l90height90j1 := jm90getHeight9009090h(this.f90jouter90OpenGLESGL10Image901);
             IF jr90exc # NIL THEN RETURN END;
             this.f90regionRectangleFloatArray.a[7] := jr90d2f(jm90getLastHeight9009090h(this.f90displayInfoSingleton));
             IF jr90exc # NIL THEN RETURN END;
-            this.f90regionRectangleFloatArray.a[1] := (this.f90regionRectangleFloatArray.a[7] - l90height);
+            this.f90regionRectangleFloatArray.a[1] := (this.f90regionRectangleFloatArray.a[7] - jr90d2f(jr90d(l90height90j1)));
             IF jr90exc # NIL THEN RETURN END;
-            this.f90regionRectangleFloatArray.a[3] := jr90d2f(l90width);
+            this.f90regionRectangleFloatArray.a[3] := jr90d2f(l90width90j1);
             IF jr90exc # NIL THEN RETURN END;
             this.f90regionRectangleFloatArray.a[4] := this.f90regionRectangleFloatArray.a[1];
             this.f90regionRectangleFloatArray.a[9] := this.f90regionRectangleFloatArray.a[3];
@@ -253,15 +258,15 @@ BEGIN
             this.f90regionTextureRectangleFloatArray.a[7] := 0.0E0;
             jm90glPushMatrix9009090h9090cGL10(l90gl);
             IF jr90exc # NIL THEN RETURN END;
-            jm90translate9049090hUOFF9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901, jr90d2f(l90x), jr90d2f((-l90y)));
+            jm90translate9049090hOOFF9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901, jr90d2f(l90x), jr90d2f((-l90y)));
             IF jr90exc # NIL THEN RETURN END;
             l90imageProcessor := jgetf90imageProcessor(this.f90jouter90OpenGLESGL10Image901);
             IF jr90exc # NIL THEN RETURN END;
-            jm90scale9039090hUFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90scaleX9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90scaleY9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
+            jm90scale9039090hOFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90scaleX9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90scaleY9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
             IF jr90exc # NIL THEN RETURN END;
-            jm90colorMask9059090hUFFFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90redf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90greenf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90bluef9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90alphaf9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
+            jm90colorMask9059090hOFFFF9090cOpenGLESImageProcessor(l90imageProcessor, l90gl, jgetf90redf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90greenf9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90bluef9090cOpenGLESImageProperties(this.f90openGLESImageProperties), jgetf90alphaf9090cOpenGLESImageProperties(this.f90openGLESImageProperties));
             IF jr90exc # NIL THEN RETURN END;
-            jm90translate29029090hUO9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901);
+            jm90translate29029090hOO9090cOpenGLESImageTranslate(jgetf90openGLESImageTranslate(this.f90jouter90OpenGLESGL10Image901), l90gl, this.f90jouter90OpenGLESGL10Image901);
             IF jr90exc # NIL THEN RETURN END;
             jm90put9019090hU(this.f90regionRectangleVertexFloatBuffer, this.f90regionRectangleFloatArray);
             IF jr90exc # NIL THEN RETURN END;

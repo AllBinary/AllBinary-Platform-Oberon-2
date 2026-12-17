@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AbCrypt9090new9019090pT;
+(*jparams AbCrypt__m_init_1__pT_rV String*)
 PROCEDURE (VAR this: AbCryptDesc) m90init9019090pT90rV*(l90keyAsString: Object);
   VAR
     l90commonStrings: Object;
@@ -52,29 +53,29 @@ PROCEDURE (VAR this: AbCryptDesc) m90init9019090pT90rV*(l90keyAsString: Object);
     l90keyFactory: Object;
     l90secretKey: Object;
     l90cipher: Object;
-    jres90N70088: Object;
-    jexc90N70088: Object;
-    jtbrk90N70088: BOOLEAN;
-    jtcont90N70088: BOOLEAN;
-    jres90N700996: Object;
-    jexc90N700996: Object;
-    jtbrk90N700996: BOOLEAN;
-    jtcont90N700996: BOOLEAN;
-  PROCEDURE ^ jtry90N70088();
-  PROCEDURE ^ jtry90N700996();
-  PROCEDURE jtry90N70088();
+    jres90N7029999: Object;
+    jexc90N7029999: Object;
+    jtbrk90N7029999: BOOLEAN;
+    jtcont90N7029999: BOOLEAN;
+    jres90N70307: Object;
+    jexc90N70307: Object;
+    jtbrk90N70307: BOOLEAN;
+    jtcont90N70307: BOOLEAN;
+  PROCEDURE ^ jtry90N7029999();
+  PROCEDURE ^ jtry90N70307();
+  PROCEDURE jtry90N7029999();
   BEGIN
-            jtbrk90N700996 := FALSE; jtcont90N700996 := FALSE; jres90N700996 := NIL;
-            jtry90N700996(); jres90N700996 := jr90takeExc();
-            IF jres90N700996 # NIL THEN
-                jexc90N700996 := jr90excObj(jres90N700996);
+            jtbrk90N70307 := FALSE; jtcont90N70307 := FALSE; jres90N70307 := NIL;
+            jtry90N70307(); jres90N70307 := jr90takeExc();
+            IF jres90N70307 # NIL THEN
+                jexc90N70307 := jr90excObj(jres90N70307);
                 IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N700996) THEN
-                    l90e := jexc90N700996;
+            IF jisa90Exception(jexc90N70307) THEN
+                    l90e := jexc90N70307;
                 PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(l90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                    jr90throw(jres90N700996);
+                    jr90throw(jres90N70307);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
@@ -91,26 +92,26 @@ PROCEDURE (VAR this: AbCryptDesc) m90init9019090pT90rV*(l90keyAsString: Object);
             IF jr90exc # NIL THEN RETURN END;
             this.f90secretComposite := SecretComposite9090new9039090hOOAB(l90secretKey, l90cipher, l90key);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70088;
-  PROCEDURE jtry90N700996();
+  END jtry90N7029999;
+  PROCEDURE jtry90N70307();
   BEGIN
                 Security9090s90addProvider9019090hO(BouncyCastleProvider9090new9009090h());
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N700996;
+  END jtry90N70307;
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N70088 := FALSE; jtcont90N70088 := FALSE; jres90N70088 := NIL;
-        jtry90N70088(); jres90N70088 := jr90takeExc();
-        IF jres90N70088 # NIL THEN
-            jexc90N70088 := jr90excObj(jres90N70088);
+        jtbrk90N7029999 := FALSE; jtcont90N7029999 := FALSE; jres90N7029999 := NIL;
+        jtry90N7029999(); jres90N7029999 := jr90takeExc();
+        IF jres90N7029999 # NIL THEN
+            jexc90N7029999 := jr90excObj(jres90N7029999);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N70088) THEN
-                l90e := jexc90N70088;
+            IF jisa90Exception(jexc90N7029999) THEN
+                l90e := jexc90N7029999;
             PreLogUtil9090s90putOE9049090hTOTU(jr90str("init Failed"), this.jself, jgetf90INIT9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N70088);
+                jr90throw(jres90N7029999);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -119,29 +120,29 @@ END m90init9019090pT90rV;
 PROCEDURE (VAR this: AbCryptDesc) m90encrypt9019090pAB90rAB*(l90array: JIntArray): JIntArray;
   VAR
     l90e: Object;
-    jres90N70780: Object;
-    jexc90N70780: Object;
-    jtbrk90N70780: BOOLEAN;
-    jtcont90N70780: BOOLEAN;
+    jres90N7099991: Object;
+    jexc90N7099991: Object;
+    jtbrk90N7099991: BOOLEAN;
+    jtcont90N7099991: BOOLEAN;
     jret: BOOLEAN;
     jretv: JIntArray;
-  PROCEDURE jtry90N70780();
+  PROCEDURE jtry90N7099991();
   BEGIN
             jretv := jm90encrypt9019090hAB9090cBaseSecretComposite(this.f90secretComposite, l90array); jret := TRUE; RETURN;
-  END jtry90N70780;
+  END jtry90N7099991;
 BEGIN
-        jtbrk90N70780 := FALSE; jtcont90N70780 := FALSE; jres90N70780 := NIL;
-        jtry90N70780(); jres90N70780 := jr90takeExc();
-        IF jres90N70780 # NIL THEN
-            jexc90N70780 := jr90excObj(jres90N70780);
+        jtbrk90N7099991 := FALSE; jtcont90N7099991 := FALSE; jres90N7099991 := NIL;
+        jtry90N7099991(); jres90N7099991 := jr90takeExc();
+        IF jres90N7099991 # NIL THEN
+            jexc90N7099991 := jr90excObj(jres90N7099991);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70780) THEN
-                l90e := jexc90N70780;
+            IF jisa90Exception(jexc90N7099991) THEN
+                l90e := jexc90N7099991;
             PreLogUtil9090s90putOE9049090hTOTU(jr90str("Encrypt Failed"), this.jself, jr90str("encrypt"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jgetf90NULL90BYTE90ARRAY9090cNullUtil(NullUtil9090s90getInstance9009090h());
             ELSE
-                jr90throw(jres90N70780);
+                jr90throw(jres90N7099991);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -152,29 +153,29 @@ END m90encrypt9019090pAB90rAB;
 PROCEDURE (VAR this: AbCryptDesc) m90decrypt9019090pAB90rAB*(l90array: JIntArray): JIntArray;
   VAR
     l90e: Object;
-    jres90N71004: Object;
-    jexc90N71004: Object;
-    jtbrk90N71004: BOOLEAN;
-    jtcont90N71004: BOOLEAN;
+    jres90N71215: Object;
+    jexc90N71215: Object;
+    jtbrk90N71215: BOOLEAN;
+    jtcont90N71215: BOOLEAN;
     jret: BOOLEAN;
     jretv: JIntArray;
-  PROCEDURE jtry90N71004();
+  PROCEDURE jtry90N71215();
   BEGIN
             jretv := jm90decrypt9019090hAB9090cBaseSecretComposite(this.f90secretComposite, l90array); jret := TRUE; RETURN;
-  END jtry90N71004;
+  END jtry90N71215;
 BEGIN
-        jtbrk90N71004 := FALSE; jtcont90N71004 := FALSE; jres90N71004 := NIL;
-        jtry90N71004(); jres90N71004 := jr90takeExc();
-        IF jres90N71004 # NIL THEN
-            jexc90N71004 := jr90excObj(jres90N71004);
+        jtbrk90N71215 := FALSE; jtcont90N71215 := FALSE; jres90N71215 := NIL;
+        jtry90N71215(); jres90N71215 := jr90takeExc();
+        IF jres90N71215 # NIL THEN
+            jexc90N71215 := jr90excObj(jres90N71215);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N71004) THEN
-                l90e := jexc90N71004;
+            IF jisa90Exception(jexc90N71215) THEN
+                l90e := jexc90N71215;
             PreLogUtil9090s90putOE9049090hTOTU(jr90str("decrypt Failed"), this.jself, jr90str("decrypt"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jgetf90NULL90BYTE90ARRAY9090cNullUtil(NullUtil9090s90getInstance9009090h());
             ELSE
-                jr90throw(jres90N71004);
+                jr90throw(jres90N71215);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

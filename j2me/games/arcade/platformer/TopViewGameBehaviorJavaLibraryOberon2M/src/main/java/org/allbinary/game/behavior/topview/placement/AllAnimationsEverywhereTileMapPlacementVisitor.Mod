@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllAnimationsEverywhereTileMapPlacementVisitor9090new9009090p;
+(*jparams AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOAI2_rV TiledMap,_*)
 PROCEDURE (VAR this: AllAnimationsEverywhereTileMapPlacementVisitorDesc) m90visit9029090pOAI290rV*(l90lastMap: Object; l90mapData: JObjArray);
   VAR
     l90size: INTEGER;

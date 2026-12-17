@@ -47,6 +47,7 @@ BEGIN
         RETURN MidletExitProcessorFactory9090sget90instance();
     RETURN NIL;
 END MidletExitProcessorFactory9090s90getInstance9009090p;
+(*jparams MidletExitProcessorFactory__m_getExitInstance_1__pO_rO MIDlet*)
 PROCEDURE (VAR this: MidletExitProcessorFactoryDesc) m90getExitInstance9019090pO90rO*(l90midlet: Object): Object;
 BEGIN
         IF (AppletUtil9090s90isAppletLoader9019090hO(l90midlet) OR J2MEUtil9090s90isJ2ME9009090h()) THEN

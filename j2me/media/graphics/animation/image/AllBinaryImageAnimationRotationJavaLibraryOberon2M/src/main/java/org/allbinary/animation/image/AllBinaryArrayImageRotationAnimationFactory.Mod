@@ -22,6 +22,7 @@ BEGIN
     this.f90imageArray := NullImage9090sget90NULL90IMAGE90ARRAY();
     IF jr90exc # NIL THEN RETURN END;
 END AllBinaryArrayImageRotationAnimationFactory9090initFields;
+(*jparams AllBinaryArrayImageRotationAnimationFactory__s_createFactory_3__pOII Image,_,_*)
 PROCEDURE AllBinaryArrayImageRotationAnimationFactory9090s90createFactory9039090pOII*(l90image: Object; l90dx: INTEGER; l90dy: INTEGER): Object;
   VAR
     l90arrayImageRotationAnimationFactory: Object;
@@ -35,6 +36,7 @@ BEGIN
         RETURN l90arrayImageRotationAnimationFactory;
     RETURN NIL;
 END AllBinaryArrayImageRotationAnimationFactory9090s90createFactory9039090pOII;
+(*jparams AllBinaryArrayImageRotationAnimationFactory__s_createFactoryA_4__pOIII Image,_,_,_*)
 PROCEDURE AllBinaryArrayImageRotationAnimationFactory9090s90createFactoryA9049090pOIII*(l90image: Object; l90dx: INTEGER; l90dy: INTEGER; l90angleIncrement: INTEGER): Object;
   VAR
     l90arrayImageRotationAnimationFactory: Object;
@@ -108,9 +110,9 @@ BEGIN
         IF ((jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor) # 0) OR (jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor) # 0)) THEN
             jm90processAdjust9019090hO9090cAnimationFactoryImageScaleUtil(this.f90animationFactoryImageScaleUtil, this.jself);
             IF jr90exc # NIL THEN RETURN NIL END;
-            RETURN AdjustedImageArrayRotationAnimation9090new9069090hAOOIIIU(l90scaledImageArray, AngleInfo9090s90getInstance9019090hI(jr90i16(AllBinaryArrayImageRotationAnimationFactory9090u90getAngleIncrement9009090h(this.jself))), jgetf90TOTAL90ANGLE9090cAngleFactory(AngleFactory9090s90getInstance9009090h()), jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+            RETURN AdjustedImageArrayRotationAnimation9090new9069090hAOOIIIO(l90scaledImageArray, AngleInfo9090s90getInstance9019090hI(jr90i16(AllBinaryArrayImageRotationAnimationFactory9090u90getAngleIncrement9009090h(this.jself))), jgetf90TOTAL90ANGLE9090cAngleFactory(AngleFactory9090s90getInstance9009090h()), jgetf90dx9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90dy9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
         ELSE
-            RETURN ImageArrayRotationAnimation9090new9049090hAOOIU(l90scaledImageArray, AngleInfo9090s90getInstance9019090hI(jr90i16(AllBinaryArrayImageRotationAnimationFactory9090u90getAngleIncrement9009090h(this.jself))), jgetf90TOTAL90ANGLE9090cAngleFactory(AngleFactory9090s90getInstance9009090h()), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+            RETURN ImageArrayRotationAnimation9090new9049090hAOOIO(l90scaledImageArray, AngleInfo9090s90getInstance9019090hI(jr90i16(AllBinaryArrayImageRotationAnimationFactory9090u90getAngleIncrement9009090h(this.jself))), jgetf90TOTAL90ANGLE9090cAngleFactory(AngleFactory9090s90getInstance9009090h()), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;

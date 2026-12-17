@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MyFontProcessor9090new9009090p;
+(*jparams MyFontProcessor__s_defaultCharWidth_1__pO Font*)
 PROCEDURE MyFontProcessor9090s90defaultCharWidth9019090pO*(l90font: Object): INTEGER;
 BEGIN
     MyFontProcessor9090clinit();
@@ -47,6 +48,7 @@ BEGIN
         RETURN jm90charWidth9019090hC9090cFont(l90font, 67);
     RETURN 0;
 END MyFontProcessor9090s90defaultCharWidth9019090pO;
+(*jparams MyFontProcessor__s_defaultStringWidth_2__pOI Font,_*)
 PROCEDURE MyFontProcessor9090s90defaultStringWidth9029090pOI*(l90font: Object; l90size: INTEGER): INTEGER;
 BEGIN
     MyFontProcessor9090clinit();
@@ -61,6 +63,7 @@ BEGIN
         RETURN MyFontProcessor9090sget90instance();
     RETURN NIL;
 END MyFontProcessor9090s90getInstance9009090p;
+(*jparams MyFontProcessor__m_process_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MyFontProcessorDesc) m90process9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90process9019090pO90rV;

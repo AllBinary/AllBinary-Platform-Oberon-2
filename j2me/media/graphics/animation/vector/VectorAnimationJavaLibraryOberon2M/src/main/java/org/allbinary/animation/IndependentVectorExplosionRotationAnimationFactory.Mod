@@ -54,6 +54,7 @@ BEGIN
         this.f90framePoints := jm90getInstance9019090hO9090cVectorRotationGenerator(VectorRotationGenerator9090s90getInstance9009090h(), this.f90vectorInfo);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO_rO Animation*)
 PROCEDURE (VAR this: IndependentVectorExplosionRotationAnimationFactoryDesc) m90getInstanceAnimation9019090pO90rO*(l90animationInterface: Object): Object;
   VAR
     l90frame: INTEGER;

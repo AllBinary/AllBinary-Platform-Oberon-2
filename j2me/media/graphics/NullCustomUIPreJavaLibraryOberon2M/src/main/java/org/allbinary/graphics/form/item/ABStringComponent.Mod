@@ -50,6 +50,7 @@ BEGIN
         RETURN jgetf90WHITE9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h());
     RETURN NIL;
 END m90getForegroundBasicColor9009090p90rO;
+(*jparams ABStringComponent__m_setForegroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ABStringComponentDesc) m90setForegroundBasicColor9019090pO90rV*(l90foregroundBasicColor: Object);
 BEGIN
 END m90setForegroundBasicColor9019090pO90rV;

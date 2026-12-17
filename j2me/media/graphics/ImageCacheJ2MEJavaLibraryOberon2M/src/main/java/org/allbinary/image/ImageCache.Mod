@@ -46,9 +46,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageCache9090new9009090p;
+(*jparams ImageCache__m_addListener_1__pO_rV Object*)
 PROCEDURE (VAR this: ImageCacheDesc) m90addListener9019090pO90rV*(l90renderer: Object);
 BEGIN
 END m90addListener9019090pO90rV;
+(*jparams ImageCache__m_getIndex_1__pO_rI Object*)
 PROCEDURE (VAR this: ImageCacheDesc) m90getIndex9019090pO90rI*(l90key: Object): INTEGER;
   VAR
     l90gdResources: Object;
@@ -78,6 +80,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m90getIndex9019090pO90rI;
+(*jparams ImageCache__m_get_3__pTII_rO String,_,_*)
 PROCEDURE (VAR this: ImageCacheDesc) m90get9039090pTII90rO*(l90caller: Object; l90width: INTEGER; l90height: INTEGER): Object;
   VAR
     l90foundIndex: INTEGER;
@@ -108,7 +111,7 @@ BEGIN
                     this.f90nextIndex := this.f90nextIndex + 1;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jm90add9019090hO(this.f90listOfList.a[l90foundIndex], l90image);
+                jm90add9019090hO9090cBasicArrayList(this.f90listOfList.a[l90foundIndex], l90image);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -117,21 +120,22 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90get9039090pTII90rO;
+(*jparams ImageCache__m_getWithKey_1__pO_rO Object*)
 PROCEDURE (VAR this: ImageCacheDesc) m90getWithKey9019090pO90rO*(l90key: Object): Object;
   VAR
     l90image: Object;
     l90resourceUtil: Object;
     l90resourceInputStream: Object;
     l90e: Object;
-    jres90N77441: Object;
-    jexc90N77441: Object;
-    jtbrk90N77441: BOOLEAN;
-    jtcont90N77441: BOOLEAN;
-  PROCEDURE jtry90N77441();
+    jres90N77847: Object;
+    jexc90N77847: Object;
+    jtbrk90N77847: BOOLEAN;
+    jtcont90N77847: BOOLEAN;
+  PROCEDURE jtry90N77847();
   BEGIN
                 l90image := ImageCache9090u90createImageFromInputStream9029090hOO(this.jself, l90key, l90resourceInputStream);
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N77441;
+  END jtry90N77847;
 BEGIN
         l90image := ImageCache9090u90getImage9019090hO(this.jself, l90key);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -145,13 +149,13 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            jtbrk90N77441 := FALSE; jtcont90N77441 := FALSE; jres90N77441 := NIL;
-            jtry90N77441(); jres90N77441 := jr90takeExc();
-            IF jres90N77441 # NIL THEN
-                jexc90N77441 := jr90excObj(jres90N77441);
+            jtbrk90N77847 := FALSE; jtcont90N77847 := FALSE; jres90N77847 := NIL;
+            jtry90N77847(); jres90N77847 := jr90takeExc();
+            IF jres90N77847 # NIL THEN
+                jexc90N77847 := jr90excObj(jres90N77847);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90Exception(jexc90N77441) THEN
-                    l90e := jexc90N77441;
+                IF jisa90Exception(jexc90N77847) THEN
+                    l90e := jexc90N77847;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Exception: Trying Again After GC"), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("InputStream: ")), jm90toString9019090hO9090cStringUtil(StringUtil9090s90getInstance9009090h(), l90resourceInputStream))), this.jself, jgetf90GET9090cCommonStrings(this.f90commonStrings));
@@ -167,7 +171,7 @@ BEGIN
                 l90image := ImageCache9090u90createImageFromInputStream9029090hOO(this.jself, l90key, l90resourceInputStream);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 ELSE
-                    jr90throw(jres90N77441);
+                    jr90throw(jres90N77847);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;

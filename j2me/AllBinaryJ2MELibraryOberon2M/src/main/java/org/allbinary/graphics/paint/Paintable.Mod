@@ -35,12 +35,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Paintable9090new9009090p;
+(*jparams Paintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: PaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
 END m90setBasicColorP9019090pO90rV;
+(*jparams Paintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams Paintable__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PaintableDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

@@ -125,6 +125,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90nameP := this.f90EMPTY90STRING;
 END m90init9009090p90rV;
+(*jparams AbPath__m_getSchema_1__pT_rT String*)
 PROCEDURE (VAR this: AbPathDesc) m90getSchema9019090pT90rT*(l90aPath: Object): Object;
   VAR
     l90beginIndex: INTEGER;
@@ -145,6 +146,7 @@ BEGIN
         RETURN this.f90hasSchemaP;
     RETURN FALSE;
 END m90hasSchema9009090p90rZ;
+(*jparams AbPath__m_getPathFromPath_1__pT_rT String*)
 PROCEDURE (VAR this: AbPathDesc) m90getPathFromPath9019090pT90rT*(l90aPath: Object): Object;
   VAR
     l90filePathData: Object;
@@ -182,6 +184,7 @@ BEGIN
         RETURN l90tempPath;
     RETURN NIL;
 END m90getPathFromPath9019090pT90rT;
+(*jparams AbPath__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: AbPathDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90nameP := l90name;
@@ -243,6 +246,7 @@ BEGIN
         RETURN this.f90path;
     RETURN NIL;
 END m90getPath9009090p90rT;
+(*jparams AbPath__m_setPath_1__pT_rV String*)
 PROCEDURE (VAR this: AbPathDesc) m90setPath9019090pT90rV*(l90path: Object);
 BEGIN
         this.f90path := l90path;

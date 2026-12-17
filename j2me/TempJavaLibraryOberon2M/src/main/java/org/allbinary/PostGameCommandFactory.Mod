@@ -48,6 +48,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END PostGameCommandFactory9090s90getInstance9009090p;
+(*jparams PostGameCommandFactory__m_addCommands_1__pO_rV Canvas*)
 PROCEDURE (VAR this: PostGameCommandFactoryDesc) m90addCommands9019090pO90rV*(l90canvas: Object);
 BEGIN
 END m90addCommands9019090pO90rV;

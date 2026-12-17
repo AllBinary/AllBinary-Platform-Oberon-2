@@ -40,9 +40,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NullInputMappingEventListener9090new9009090p;
+(*jparams NullInputMappingEventListener__m_onInputMappingEvent_1__pO_rV InputMappingEvent*)
 PROCEDURE (VAR this: NullInputMappingEventListenerDesc) m90onInputMappingEvent9019090pO90rV*(l90inputMappingEvent: Object);
 BEGIN
 END m90onInputMappingEvent9019090pO90rV;
+(*jparams NullInputMappingEventListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: NullInputMappingEventListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
 END m90onEvent9019090pO90rV;

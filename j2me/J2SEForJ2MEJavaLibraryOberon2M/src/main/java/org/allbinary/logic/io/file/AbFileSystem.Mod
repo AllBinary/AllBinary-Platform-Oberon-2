@@ -53,6 +53,7 @@ BEGIN
         RETURN AbFileSystem9090sget90instance();
     RETURN NIL;
 END AbFileSystem9090s90getInstance9009090p;
+(*jparams AbFileSystem__m_isDirectoryOrFile_1__pT_rZ String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90isDirectoryOrFile9019090pT90rZ*(l90path: Object): BOOLEAN;
   VAR
     l90file: Object;
@@ -62,11 +63,13 @@ BEGIN
         RETURN (jm90isDirectory9009090h9090cFile(l90file) OR jm90isFile9009090h9090cFile(l90file));
     RETURN FALSE;
 END m90isDirectoryOrFile9019090pT90rZ;
+(*jparams AbFileSystem__m_isDirectory_1__pT_rZ String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90isDirectory9019090pT90rZ*(l90path: Object): BOOLEAN;
 BEGIN
         RETURN jm90isDirectory9009090h9090cFile(File9090new9019090hT(l90path));
     RETURN FALSE;
 END m90isDirectory9019090pT90rZ;
+(*jparams AbFileSystem__m_getFilesAsStringArrayForPath_1__pT_rAT String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90getFilesAsStringArrayForPath9019090pT90rAT*(l90currentDirPath: Object): JObjArray;
   VAR
     l90file: Object;
@@ -81,6 +84,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getFilesAsStringArrayForPath9019090pT90rAT;
+(*jparams AbFileSystem__m_readAsString_1__pT_rT String*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90readAsString9019090pT90rT*(l90fileName: Object): Object;
   VAR
     l90bytes: JIntArray;
@@ -90,19 +94,20 @@ BEGIN
         RETURN AbFileSystem9090u90readAsString9029090hTAB(this.jself, l90fileName, l90bytes);
     RETURN NIL;
 END m90readAsString9019090pT90rT;
+(*jparams AbFileSystem__m_readAsString_2__pTAB_rT String,_*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90readAsString9029090pTAB90rT*(l90fileName: Object; l90bytes: JIntArray): Object;
   VAR
     l90closeable: Object;
     l90idFile: Object;
     l90size: INTEGER;
     l90e: Object;
-    jres90N72436: Object;
-    jexc90N72436: Object;
-    jtbrk90N72436: BOOLEAN;
-    jtcont90N72436: BOOLEAN;
+    jres90N72750: Object;
+    jexc90N72750: Object;
+    jtbrk90N72750: BOOLEAN;
+    jtcont90N72750: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72436();
+  PROCEDURE jtry90N72750();
   BEGIN
             l90idFile := FileInputStream9090new9019090hT(l90fileName);
             IF jr90exc # NIL THEN RETURN END;
@@ -113,23 +118,23 @@ PROCEDURE (VAR this: AbFileSystemDesc) m90readAsString9029090pTAB90rT*(l90fileNa
                 jretv := String9090new9039090hABII(l90bytes, 0, l90size); jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72436;
+  END jtry90N72750;
 BEGIN
         l90closeable := jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N72436 := FALSE; jtcont90N72436 := FALSE; jres90N72436 := NIL;
-        jtry90N72436(); jres90N72436 := jr90takeExc();
-        IF jres90N72436 # NIL THEN
-            jexc90N72436 := jr90excObj(jres90N72436);
+        jtbrk90N72750 := FALSE; jtcont90N72750 := FALSE; jres90N72750 := NIL;
+        jtry90N72750(); jres90N72750 := jr90takeExc();
+        IF jres90N72750 # NIL THEN
+            jexc90N72750 := jr90excObj(jres90N72750);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N72436) THEN
-                l90e := jexc90N72436;
+            IF jisa90Exception(jexc90N72750) THEN
+                l90e := jexc90N72750;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("readAsString"), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
             AbFileSystem9090u90close9019090hO(this.jself, l90closeable);
             IF jr90exc # NIL THEN RETURN NIL END;
-                jr90throw(jres90N72436);
+                jr90throw(jres90N72750);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -140,17 +145,18 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90readAsString9029090pTAB90rT;
+(*jparams AbFileSystem__m_close_1__pO_rZ Object*)
 PROCEDURE (VAR this: AbFileSystemDesc) m90close9019090pO90rZ*(l90closeable: Object): BOOLEAN;
   VAR
     l90inputStream: Object;
     l90e: Object;
-    jres90N728991: Object;
-    jexc90N728991: Object;
-    jtbrk90N728991: BOOLEAN;
-    jtcont90N728991: BOOLEAN;
+    jres90N73205: Object;
+    jexc90N73205: Object;
+    jtbrk90N73205: BOOLEAN;
+    jtcont90N73205: BOOLEAN;
     jret: BOOLEAN;
     jretv: BOOLEAN;
-  PROCEDURE jtry90N728991();
+  PROCEDURE jtry90N73205();
   BEGIN
             IF (l90closeable # NIL) THEN
                 l90inputStream := (jcast90InputStream(l90closeable));
@@ -160,20 +166,20 @@ PROCEDURE (VAR this: AbFileSystemDesc) m90close9019090pO90rZ*(l90closeable: Obje
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := TRUE; jret := TRUE; RETURN;
-  END jtry90N728991;
+  END jtry90N73205;
 BEGIN
-        jtbrk90N728991 := FALSE; jtcont90N728991 := FALSE; jres90N728991 := NIL;
-        jtry90N728991(); jres90N728991 := jr90takeExc();
-        IF jres90N728991 # NIL THEN
-            jexc90N728991 := jr90excObj(jres90N728991);
+        jtbrk90N73205 := FALSE; jtcont90N73205 := FALSE; jres90N73205 := NIL;
+        jtry90N73205(); jres90N73205 := jr90takeExc();
+        IF jres90N73205 # NIL THEN
+            jexc90N73205 := jr90excObj(jres90N73205);
             IF jr90exc # NIL THEN RETURN FALSE END;
-            IF jisa90Exception(jexc90N728991) THEN
-                l90e := jexc90N728991;
+            IF jisa90Exception(jexc90N73205) THEN
+                l90e := jexc90N73205;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90CLOSE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN FALSE END;
             RETURN FALSE;
             ELSE
-                jr90throw(jres90N728991);
+                jr90throw(jres90N73205);
                 IF jr90exc # NIL THEN RETURN FALSE END;
             END;
             IF jr90exc # NIL THEN RETURN FALSE END;

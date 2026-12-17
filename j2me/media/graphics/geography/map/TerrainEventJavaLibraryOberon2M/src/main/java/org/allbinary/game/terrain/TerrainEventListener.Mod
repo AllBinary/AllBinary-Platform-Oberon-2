@@ -38,11 +38,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TerrainEventListener9090new9009090p;
+(*jparams TerrainEventListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: TerrainEventListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams TerrainEventListener__m_onTerrainEvent_1__pO_rV TerrainEvent*)
 PROCEDURE (VAR this: TerrainEventListenerDesc) m90onTerrainEvent9019090pO90rV*(l90terrainEvent: Object);
 BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90list);

@@ -48,7 +48,7 @@ BEGIN
     this.f90inputFactory := InputFactory9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END GameInputMappingCanvas9090initFields;
-PROCEDURE GameInputMappingCanvas9090init9049090pOOOO*(this: GameInputMappingCanvas; l90abeClientInformation: Object; l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90helpPaintable: Object);
+PROCEDURE GameInputMappingCanvas9090init9049090pOOOO*(this: GameInputMappingCanvas; l90abeClientInformation: Object; l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90helpPaintable90j1: Object);
 BEGIN
         GameCommandCanvas9090init9049090hOTOO(this, l90commandListener, GameInputMappingCanvas9090sget90NAME(), jm90getBackgroundBasicColor9009090h9090cAllBinaryGameLayerManager(l90allBinaryGameLayerManager), jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(l90allBinaryGameLayerManager));
         IF jr90exc # NIL THEN RETURN END;
@@ -56,13 +56,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-        IF (l90helpPaintable = NIL) THEN
+        IF (l90helpPaintable90j1 = NIL) THEN
             jr90throw(Exception9090new9019090hT(jr90str("Help Paintable Exception")));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
         this.f90abeClientInformation := l90abeClientInformation;
-        this.f90helpPaintable := jcast90InputMappingHelpPaintable(l90helpPaintable);
+        this.f90helpPaintable := jcast90InputMappingHelpPaintable(l90helpPaintable90j1);
         IF jr90exc # NIL THEN RETURN END;
         this.f90inputMapping := jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
@@ -71,13 +71,13 @@ BEGIN
         this.f90colorFillPaintable := jm90getInstance9029090hOZ9090cColorFillPaintableFactory(ColorFillPaintableFactory9090s90getInstance9009090h(), jm90getBackgroundBasicColor9009090h9090cAllBinaryGameLayerManager(l90allBinaryGameLayerManager), FALSE);
         IF jr90exc # NIL THEN RETURN END;
 END GameInputMappingCanvas9090init9049090pOOOO;
-PROCEDURE GameInputMappingCanvas9090new9049090pOOOO*(l90abeClientInformation: Object; l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90helpPaintable: Object): Object;
+PROCEDURE GameInputMappingCanvas9090new9049090pOOOO*(l90abeClientInformation: Object; l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90helpPaintable90j1: Object): Object;
   VAR this: GameInputMappingCanvas;
 BEGIN
     GameInputMappingCanvas9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    GameInputMappingCanvas9090init9049090pOOOO(this, l90abeClientInformation, l90commandListener, l90allBinaryGameLayerManager, l90helpPaintable);
+    GameInputMappingCanvas9090init9049090pOOOO(this, l90abeClientInformation, l90commandListener, l90allBinaryGameLayerManager, l90helpPaintable90j1);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInputMappingCanvas9090new9049090pOOOO;
@@ -92,6 +92,7 @@ BEGIN
         GameInputMappingCanvas9090u90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90close9009090p90rV;
+(*jparams GameInputMappingCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         GameInputMappingCanvas9090u90removeAllCommands9009090h(this.jself);
@@ -132,11 +133,11 @@ PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90addGameKey9029090pIZ90rV*(l9
     l90gameKey: Object;
     l90input: Object;
     l90e: Object;
-    jres90N866995: Object;
-    jexc90N866995: Object;
-    jtbrk90N866995: BOOLEAN;
-    jtcont90N866995: BOOLEAN;
-  PROCEDURE jtry90N866995();
+    jres90N870992: Object;
+    jexc90N870992: Object;
+    jtbrk90N870992: BOOLEAN;
+    jtcont90N870992: BOOLEAN;
+  PROCEDURE jtry90N870992();
   BEGIN
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Raw Device Key Code: ")), Integer9090s90toHexString9019090hI(l90keyCode))), this.jself, jgetf90ADD90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings));
             IF jr90exc # NIL THEN RETURN END;
@@ -146,24 +147,25 @@ PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90addGameKey9029090pIZ90rV*(l9
             IF jr90exc # NIL THEN RETURN END;
             GameInputMappingCanvas9090u90processInputMapping9029090hOO(this.jself, l90gameKey, l90input);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N866995;
+  END jtry90N870992;
 BEGIN
-        jtbrk90N866995 := FALSE; jtcont90N866995 := FALSE; jres90N866995 := NIL;
-        jtry90N866995(); jres90N866995 := jr90takeExc();
-        IF jres90N866995 # NIL THEN
-            jexc90N866995 := jr90excObj(jres90N866995);
+        jtbrk90N870992 := FALSE; jtcont90N870992 := FALSE; jres90N870992 := NIL;
+        jtry90N870992(); jres90N870992 := jr90takeExc();
+        IF jres90N870992 # NIL THEN
+            jexc90N870992 := jr90excObj(jres90N870992);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N866995) THEN
-                l90e := jexc90N866995;
+            IF jisa90Exception(jexc90N870992) THEN
+                l90e := jexc90N870992;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Key Event Error"), this.jself, jgetf90ADD90KEY90EVENT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N866995);
+                jr90throw(jres90N870992);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90addGameKey9029090pIZ90rV;
+(*jparams GameInputMappingCanvas__m_processInputMapping_2__pOO_rV GameKey,Input*)
 PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90processInputMapping9029090pOO90rV*(l90gameKey: Object; l90input: Object);
   VAR
     l90stringBuffer: Object;
@@ -189,6 +191,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processInputMapping9029090pOO90rV;
+(*jparams GameInputMappingCanvas__m_setSelectedAction_1__pO_rV GameKey*)
 PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90setSelectedAction9019090pO90rV*(l90gameKey: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Selected GameKey: ")), jm90toString9019090hO9090cStringUtil(this.f90stringUtil, l90gameKey))), this.jself, jr90str("setSelectedAction"));
@@ -200,6 +203,7 @@ BEGIN
         jm90onChangeRepaint9019090hO9090cRepaintBehavior(this.f90repaintBehavior, this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90setSelectedAction9019090pO90rV;
+(*jparams GameInputMappingCanvas__m_gameActionCrud_2__pOO_rV GameKey,Input*)
 PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90gameActionCrud9029090pOO90rV*(l90gameKey: Object; l90input: Object);
   VAR
     l90stringBuffer: Object;
@@ -244,6 +248,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90gameActionCrud9029090pOO90rV;
+(*jparams GameInputMappingCanvas__m_addNewMapping_2__pOO_rV GameKey,Input*)
 PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90addNewMapping9029090pOO90rV*(l90gameKey: Object; l90input: Object);
   VAR
     l90METHOD90NAME: Object;
@@ -336,6 +341,7 @@ BEGIN
         jm90onChangeRepaint9019090hO9090cRepaintBehavior(this.f90repaintBehavior, this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams GameInputMappingCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: GameInputMappingCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cColorFillBasePaintable(this.f90colorFillPaintable, l90graphics);

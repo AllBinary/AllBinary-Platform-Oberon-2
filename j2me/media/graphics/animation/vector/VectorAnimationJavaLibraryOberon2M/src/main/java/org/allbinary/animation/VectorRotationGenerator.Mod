@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VectorRotationGenerator9090new9009090p;
+(*jparams VectorRotationGenerator__m_getInstance_1__pO_rAI3 VectorInfo*)
 PROCEDURE (VAR this: VectorRotationGeneratorDesc) m90getInstance9019090pO90rAI3*(l90vectorRotationInfo: Object): JObjArray;
 BEGIN
         RETURN VectorRotationGenerator9090u90getInstanceFrames9049090hIIAI2I(this.jself, jm90getWidth9009090h9090cVectorInfo(l90vectorRotationInfo), jm90getHeight9009090h9090cVectorInfo(l90vectorRotationInfo), jm90getPoints9009090h9090cVectorInfo(l90vectorRotationInfo), jm90getTotalFrames9009090h9090cVectorInfo(l90vectorRotationInfo));
@@ -73,13 +74,13 @@ PROCEDURE (VAR this: VectorRotationGeneratorDesc) m90getInstanceFrames9049090pII
     l90newPoints: JObjArray;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N699142: Object;
-    jexc90N699142: Object;
-    jtbrk90N699142: BOOLEAN;
-    jtcont90N699142: BOOLEAN;
+    jres90N699262: Object;
+    jexc90N699262: Object;
+    jtbrk90N699262: BOOLEAN;
+    jtcont90N699262: BOOLEAN;
     jret: BOOLEAN;
     jretv: JObjArray;
-  PROCEDURE jtry90N699142();
+  PROCEDURE jtry90N699262();
   BEGIN
             l90totalAngle := jgetf90TOTAL90ANGLE9090cAngleFactory(this.f90angleFactory);
             IF jr90exc # NIL THEN RETURN END;
@@ -96,7 +97,7 @@ PROCEDURE (VAR this: VectorRotationGeneratorDesc) m90getInstanceFrames9049090pII
             l90index := 0;
             WHILE (l90index < l90size) DO
                 IF jr90exc # NIL THEN RETURN END;
-                jm90add9019090hO9090cBasicArrayList(l90pointBasicArrayList, jm90createXY9029090hUU9090cPointFactory(l90pointFactory, l90points.a[l90index](JIntArray).a[0], l90points.a[l90index](JIntArray).a[1]));
+                jm90add9019090hO9090cBasicArrayList(l90pointBasicArrayList, jm90createXY9029090hII9090cPointFactory(l90pointFactory, l90points.a[l90index](JIntArray).a[0], l90points.a[l90index](JIntArray).a[1]));
                 IF jr90exc # NIL THEN RETURN END;
                 l90index := l90index + 1;
             END;
@@ -113,22 +114,22 @@ PROCEDURE (VAR this: VectorRotationGeneratorDesc) m90getInstanceFrames9049090pII
             l90newPoints := jm90toAnimationArrayFromListOfPointListWithPointsPerFrame9029090hOI9090cVectorAnimationUtil(this.f90vectorAnimationUtil, l90pointsBasicArrayList, jm90size9009090h9090cBasicArrayList(l90pointBasicArrayList));
             IF jr90exc # NIL THEN RETURN END;
             jretv := l90newPoints; jret := TRUE; RETURN;
-  END jtry90N699142;
+  END jtry90N699262;
 BEGIN
-        jtbrk90N699142 := FALSE; jtcont90N699142 := FALSE; jres90N699142 := NIL;
-        jtry90N699142(); jres90N699142 := jr90takeExc();
-        IF jres90N699142 # NIL THEN
-            jexc90N699142 := jr90excObj(jres90N699142);
+        jtbrk90N699262 := FALSE; jtcont90N699262 := FALSE; jres90N699262 := NIL;
+        jtry90N699262(); jres90N699262 := jr90takeExc();
+        IF jres90N699262 # NIL THEN
+            jexc90N699262 := jr90excObj(jres90N699262);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N699142) THEN
-                l90e := jexc90N699142;
+            IF jisa90Exception(jexc90N699262) THEN
+                l90e := jexc90N699262;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jgetf90NULL90INT90ARRAY90ARRAY90ARRAY9090cNullUtil(NullUtil9090s90getInstance9009090h());
             ELSE
-                jr90throw(jres90N699142);
+                jr90throw(jres90N699262);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -136,6 +137,7 @@ BEGIN
         IF jret THEN RETURN jretv END;
     RETURN NIL;
 END m90getInstanceFrames9049090pIIAI2I90rAI3;
+(*jparams VectorRotationGenerator__m_getListAtAngle_4__pIIOO_rO _,_,BasicArrayList,Angle*)
 PROCEDURE (VAR this: VectorRotationGeneratorDesc) m90getListAtAngle9049090pIIOO90rO*(l90width: INTEGER; l90height: INTEGER; l90pointBasicArrayList: Object; l90angle: Object): Object;
   VAR
     l90graphicsPipe: Object;

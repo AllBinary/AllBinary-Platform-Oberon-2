@@ -66,6 +66,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SelectionHudPaintable9090new9009090p;
+(*jparams SelectionHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SelectionHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90commonButtons: Object;
@@ -75,7 +76,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90font := jm90getFont9009090h9090cGraphics(l90graphics);
         IF jr90exc # NIL THEN RETURN END;
-        SelectionHudPaintable9090u90setHeight9019090hU(this.jself, (jgetf90STANDARD90BUTTON90SIZE9090cCommonButtons(l90commonButtons) + jm90getHeight9009090h9090cFont(l90font)));
+        SelectionHudPaintable9090u90setHeight9019090hI(this.jself, (jgetf90STANDARD90BUTTON90SIZE9090cCommonButtons(l90commonButtons) + jm90getHeight9009090h9090cFont(l90font)));
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
@@ -113,6 +114,7 @@ BEGIN
         RETURN this.f90primitiveLongUtil;
     RETURN NIL;
 END m90getPrimitiveLongUtil9009090p90rO;
+(*jparams SelectionHudPaintable__m_setAnimationInterface_1__pO_rV Animation*)
 PROCEDURE (VAR this: SelectionHudPaintableDesc) m90setAnimationInterface9019090pO90rV*(l90animationInterface: Object);
 BEGIN
         this.f90animationInterface := l90animationInterface;
@@ -122,6 +124,7 @@ BEGIN
         RETURN this.f90animationInterface;
     RETURN NIL;
 END m90getAnimationInterface9009090p90rO;
+(*jparams SelectionHudPaintable__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: SelectionHudPaintableDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;
@@ -131,6 +134,7 @@ BEGIN
         RETURN this.f90name;
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams SelectionHudPaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: SelectionHudPaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -170,6 +174,7 @@ BEGIN
         RETURN this.f90x;
     RETURN 0;
 END m90getX9009090p90rI;
+(*jparams SelectionHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SelectionHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);

@@ -46,6 +46,7 @@ BEGIN
         jr90setget(AppletUtil9090sget90applet(), TRUE);
         IF jr90exc # NIL THEN RETURN END;
 END AppletUtil9090s90setApplet9009090p;
+(*jparams AppletUtil__s_isAppletLoader_1__pO Object*)
 PROCEDURE AppletUtil9090s90isAppletLoader9019090pO*(l90anyType: Object): BOOLEAN;
 BEGIN
     AppletUtil9090clinit();

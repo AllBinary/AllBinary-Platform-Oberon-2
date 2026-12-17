@@ -47,6 +47,7 @@ BEGIN
         RETURN FontDebugFactory9090sget90instance();
     RETURN NIL;
 END FontDebugFactory9090s90getInstance9009090p;
+(*jparams FontDebugFactory__m_setFont_2__pOO_rV Font,Graphics*)
 PROCEDURE (VAR this: FontDebugFactoryDesc) m90setFont9029090pOO90rV*(l90font: Object; l90graphics: Object);
 BEGIN
         jm90setFont9019090hO9090cGraphics(l90graphics, l90font);

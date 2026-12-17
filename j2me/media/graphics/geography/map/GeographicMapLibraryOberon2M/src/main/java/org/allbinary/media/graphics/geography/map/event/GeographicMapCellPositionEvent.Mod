@@ -39,14 +39,16 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellPositionEvent9090new9029090pOO;
+(*jparams GeographicMapCellPositionEvent__m_init_1__pO_rV Object*)
 PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m90init9019090pO90rV*(l90anyType: Object);
 BEGIN
         GeographicMapCellPositionEvent9090u90setSource9019090hO(this.jself, l90anyType);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
-PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m90setGeographicMapCellPosition9019090pO90rV*(l90geographicMapCellPosition: Object);
+(*jparams GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
+PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m90setGeographicMapCellPosition9019090pO90rV*(l90geographicMapCellPosition90j1: Object);
 BEGIN
-        this.f90geographicMapCellPosition := l90geographicMapCellPosition;
+        this.f90geographicMapCellPosition := l90geographicMapCellPosition90j1;
 END m90setGeographicMapCellPosition9019090pO90rV;
 PROCEDURE (VAR this: GeographicMapCellPositionEventDesc) m90getGeographicMapCellPosition9009090p90rO*(): Object;
 BEGIN

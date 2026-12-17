@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicRandomAI9090new9049090pOOOO;
+(*jparams BasicRandomAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: BasicRandomAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90repeat: BOOLEAN;
@@ -63,7 +64,7 @@ BEGIN
             l90repeat := FALSE;
             l90repeatLikelyhoodIntegerArray := jm90getRepeatLikelyhoodIntegerArray9009090h9090cInputProbability(this.f90inputProbability);
             IF jr90exc # NIL THEN RETURN END;
-            IF ((BasicRandomAI9090u90getLastKey9009090h(this.jself) # (-1)) & (jm90intValue9009090h(l90repeatLikelyhoodIntegerArray.a[BasicRandomAI9090u90getLastKey9009090h(this.jself)]) >= this.f90i90random)) THEN
+            IF ((BasicRandomAI9090u90getLastKey9009090h(this.jself) # (-1)) & (jm90intValue9009090h9090cInteger(l90repeatLikelyhoodIntegerArray.a[BasicRandomAI9090u90getLastKey9009090h(this.jself)]) >= this.f90i90random)) THEN
                 l90repeat := TRUE;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -83,7 +84,7 @@ BEGIN
                     l90likelyhoodIntegerKeyArray := jr90toObjArray(l90likelyhoodIntegerArray.a[l90key]);
                     IF jr90exc # NIL THEN RETURN END;
                     IF ((jr90alen(l90likelyhoodIntegerArray) >= l90key) & (l90likelyhoodIntegerKeyArray.a[0] # NIL)) THEN
-                        IF ((this.f90i90random >= jm90intValue9009090h(l90likelyhoodIntegerKeyArray.a[0])) & (this.f90i90random < jm90intValue9009090h(l90likelyhoodIntegerKeyArray.a[1]))) THEN
+                        IF ((this.f90i90random >= jm90intValue9009090h9090cInteger(l90likelyhoodIntegerKeyArray.a[0])) & (this.f90i90random < jm90intValue9009090h9090cInteger(l90likelyhoodIntegerKeyArray.a[1]))) THEN
                             BasicRandomAI9090u90setLastKey9019090hI(this.jself, l90key);
                             IF jr90exc # NIL THEN RETURN END;
                             EXIT;

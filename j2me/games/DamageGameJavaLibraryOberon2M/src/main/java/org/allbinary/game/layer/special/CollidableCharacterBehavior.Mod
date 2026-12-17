@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CollidableCharacterBehavior9090new9019090pZ;
+(*jparams CollidableCharacterBehavior__m_collide_2__pOO_rV CollidableCompositeLayer,CollidableCompositeLayer*)
 PROCEDURE (VAR this: CollidableCharacterBehaviorDesc) m90collide9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
   VAR
     l90collisionTypeFactory: Object;
@@ -56,7 +57,8 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90collide9029090pOO90rV;
-PROCEDURE (VAR this: CollidableCharacterBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface: Object);
+(*jparams CollidableCharacterBehavior__m_collideInterface_2__pOO_rV CollidableCompositeLayer,CollidableInterfaceCompositeInterface*)
+PROCEDURE (VAR this: CollidableCharacterBehaviorDesc) m90collideInterface9029090pOO90rV*(l90ownerLayer: Object; l90collidableInterfaceCompositeInterface90j1: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself);
         IF jr90exc # NIL THEN RETURN END;

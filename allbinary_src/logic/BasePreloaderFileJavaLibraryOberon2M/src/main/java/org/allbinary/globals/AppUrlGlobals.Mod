@@ -53,6 +53,7 @@ BEGIN
         RETURN this.f90path;
     RETURN NIL;
 END m90getWebappPath9009090p90rT;
+(*jparams AppUrlGlobals__m_setWebappPath_1__pT_rV String*)
 PROCEDURE (VAR this: AppUrlGlobalsDesc) m90setWebappPath9019090pT90rV*(l90path: Object);
 BEGIN
         this.f90path := l90path;

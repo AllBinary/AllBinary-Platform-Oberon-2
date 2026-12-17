@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HardwareFactory9090new9009090p;
+(*jparams HardwareFactory__m_getInstance_1__pO_rO OperatingSystemInterface*)
 PROCEDURE (VAR this: HardwareFactoryDesc) m90getInstance9019090pO90rO*(l90os: Object): Object;
   VAR
     l90e: Object;

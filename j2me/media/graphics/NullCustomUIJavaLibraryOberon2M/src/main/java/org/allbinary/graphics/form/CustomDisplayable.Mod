@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomDisplayable9090new9009090p;
+(*jparams CustomDisplayable__m_setTitle_1__pT_rV String*)
 PROCEDURE (VAR this: CustomDisplayableDesc) m90setTitle9019090pT90rV*(l90title: Object);
 BEGIN
 END m90setTitle9019090pT90rV;

@@ -48,6 +48,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UnitItemArrayFactory9090new9019090pAO;
+(*jparams UnitItemArrayFactory__m_createFlagItem_2__pOO_rO FlagGameResources,LayerInterfaceFactoryInterface*)
 PROCEDURE (VAR this: UnitItemArrayFactoryDesc) m90createFlagItem9029090pOO90rO*(l90flagResources: Object; l90layerInterfaceFactoryInterface: Object): Object;
   VAR
     l90name: Object;
@@ -65,6 +66,7 @@ BEGIN
         RETURN UnitItemArrayFactory9090u90createNamedFlagItem9039090hOTO(this.jself, l90flagResources, l90name, l90layerInterfaceFactoryInterface);
     RETURN NIL;
 END m90createFlagItem9029090pOO90rO;
+(*jparams UnitItemArrayFactory__m_createNamedFlagItem_3__pOTO_rO FlagGameResources,String,LayerInterfaceFactoryInterface*)
 PROCEDURE (VAR this: UnitItemArrayFactoryDesc) m90createNamedFlagItem9039090pOTO90rO*(l90flagResources: Object; l90name: Object; l90layerInterfaceFactoryInterface: Object): Object;
   VAR
     l90IMAGE90CACHE: Object;
@@ -90,6 +92,7 @@ BEGIN
         RETURN this.f90resources;
     RETURN NIL;
 END m90getResources9009090p90rAO;
+(*jparams UnitItemArrayFactory__m_indexOf_1__pO_rI BasicGameResources*)
 PROCEDURE (VAR this: UnitItemArrayFactoryDesc) m90indexOf9019090pO90rI*(l90basicGameResources: Object): INTEGER;
   VAR
     l90index: INTEGER;

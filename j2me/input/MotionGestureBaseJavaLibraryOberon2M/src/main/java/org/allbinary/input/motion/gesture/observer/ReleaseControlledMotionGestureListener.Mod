@@ -53,51 +53,61 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ReleaseControlledMotionGestureListener9090new9019090pO;
+(*jparams ReleaseControlledMotionGestureListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90NOT90IMPLEMENTED9090cCommonStrings(this.f90commonStrings), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onUpMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onUpMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onDownMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDownMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onLeftMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onLeftMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onRightMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onRightMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onDiagonalDownRightMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalDownRightMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onDiagonalDownLeftMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalDownLeftMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onDiagonalUpRightMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalUpRightMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onDiagonalUpLeftMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onDiagonalUpLeftMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onPressedMotionGestureEvent9019090pO90rV*(l90ev: Object);
 BEGIN
         this.f90isMouseGestureOccurring := TRUE;
@@ -106,9 +116,11 @@ BEGIN
         ReleaseControlledMotionGestureListener9090u90onMotionGestureEvent9019090hO(this.jself, l90ev);
         IF jr90exc # NIL THEN RETURN END;
 END m90onPressedMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onScrolledMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
 END m90onScrolledMotionGestureEvent9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_released_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90released9019090pO90rV*(l90ev: Object);
   VAR
     l90e: Object;
@@ -147,6 +159,7 @@ BEGIN
         END;
         IF jret THEN RETURN END;
 END m90released9019090pO90rV;
+(*jparams ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ReleaseControlledMotionGestureListenerDesc) m90onMotionGestureEvent9019090pO90rV*(l90ev: Object);
   VAR
     l90motionGestureInput: Object;

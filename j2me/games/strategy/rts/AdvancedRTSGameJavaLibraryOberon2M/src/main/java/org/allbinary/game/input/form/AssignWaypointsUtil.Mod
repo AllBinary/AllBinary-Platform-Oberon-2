@@ -53,6 +53,7 @@ BEGIN
         RETURN AssignWaypointsUtil9090sget90instance();
     RETURN NIL;
 END AssignWaypointsUtil9090s90getInstance9009090p;
+(*jparams AssignWaypointsUtil__m_set_2__pOO_rV UnitLayer,AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: AssignWaypointsUtilDesc) m90set9029090pOO90rV*(l90unitLayer: Object; l90ownerAdvancedRTSGameLayer: Object);
   VAR
     l90list: Object;
@@ -62,11 +63,11 @@ PROCEDURE (VAR this: AssignWaypointsUtilDesc) m90set9029090pOO90rV*(l90unitLayer
     l90waypointLayer: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N799378: Object;
-    jexc90N799378: Object;
-    jtbrk90N799378: BOOLEAN;
-    jtcont90N799378: BOOLEAN;
-  PROCEDURE jtry90N799378();
+    jres90N799404: Object;
+    jexc90N799404: Object;
+    jtbrk90N799404: BOOLEAN;
+    jtcont90N799404: BOOLEAN;
+  PROCEDURE jtry90N799404();
   BEGIN
             l90list := jm90getOwnedWaypointList9009090h9090cWaypointBehaviorBase(jm90getWaypointBehavior9009090h9090cAdvancedRTSGameLayer(l90ownerAdvancedRTSGameLayer));
             IF jr90exc # NIL THEN RETURN END;
@@ -94,21 +95,21 @@ PROCEDURE (VAR this: AssignWaypointsUtilDesc) m90set9029090pOO90rV*(l90unitLayer
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N799378;
+  END jtry90N799404;
 BEGIN
-        jtbrk90N799378 := FALSE; jtcont90N799378 := FALSE; jres90N799378 := NIL;
-        jtry90N799378(); jres90N799378 := jr90takeExc();
-        IF jres90N799378 # NIL THEN
-            jexc90N799378 := jr90excObj(jres90N799378);
+        jtbrk90N799404 := FALSE; jtcont90N799404 := FALSE; jres90N799404 := NIL;
+        jtry90N799404(); jres90N799404 := jr90takeExc();
+        IF jres90N799404 # NIL THEN
+            jexc90N799404 := jr90excObj(jres90N799404);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N799378) THEN
-                l90e := jexc90N799378;
+            IF jisa90Exception(jexc90N799404) THEN
+                l90e := jexc90N799404;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("set"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N799378);
+                jr90throw(jres90N799404);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

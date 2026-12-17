@@ -56,6 +56,7 @@ BEGIN
         RETURN BasicArrayListUtil9090sget90instance();
     RETURN NIL;
 END BasicArrayListUtil9090s90getInstance9009090p;
+(*jparams BasicArrayListUtil__m_getRandom_1__pO_rO BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListUtilDesc) m90getRandom9019090pO90rO*(l90list: Object): Object;
   VAR
     l90i90random: INTEGER;
@@ -65,11 +66,13 @@ BEGIN
         RETURN jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(l90list), l90i90random);
     RETURN NIL;
 END m90getRandom9019090pO90rO;
+(*jparams BasicArrayListUtil__m_getRandomIndex_1__pO_rI BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListUtilDesc) m90getRandomIndex9019090pO90rI*(l90list: Object): INTEGER;
 BEGIN
         RETURN jm90getAbsoluteNextInt9019090hI9090cMyRandomFactory(this.f90myRandomFactory, jm90size9009090h9090cBasicArrayList(l90list));
     RETURN 0;
 END m90getRandomIndex9019090pO90rI;
+(*jparams BasicArrayListUtil__m_reverse_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListUtilDesc) m90reverse9019090pO90rV*(l90list: Object);
   VAR
     l90lastMinusOneIndex: INTEGER;
@@ -99,6 +102,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90reverse9019090pO90rV;
+(*jparams BasicArrayListUtil__m_log_1__pO_rT BasicArrayList*)
 PROCEDURE (VAR this: BasicArrayListUtilDesc) m90log9019090pO90rT*(l90list: Object): Object;
   VAR
     l90S90LABEL: Object;

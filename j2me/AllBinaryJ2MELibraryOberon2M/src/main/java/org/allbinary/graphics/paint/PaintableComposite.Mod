@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PaintableComposite9090new9019090pAO;
+(*jparams PaintableComposite__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PaintableCompositeDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90index: INTEGER;
@@ -45,12 +46,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90paint9019090hO(this.f90paintableArray.a[l90index], l90graphics);
+            jm90paint9019090hO9090cPaintableInterface(this.f90paintableArray.a[l90index], l90graphics);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams PaintableComposite__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PaintableCompositeDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
   VAR
     l90index: INTEGER;
@@ -59,7 +61,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90paintThreed9019090hO(this.f90paintableArray.a[l90index], l90graphics);
+            jm90paintThreed9019090hO9090cPaintableInterface(this.f90paintableArray.a[l90index], l90graphics);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;

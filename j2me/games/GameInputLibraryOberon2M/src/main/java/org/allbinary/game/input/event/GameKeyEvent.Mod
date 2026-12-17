@@ -28,6 +28,7 @@ END GameKeyEvent9090clinit;
 PROCEDURE GameKeyEvent9090initFields*(this: GameKeyEvent);
 BEGIN
 END GameKeyEvent9090initFields;
+(*jparams GameKeyEvent__s_createEvent_3__pOII Object,_,_*)
 PROCEDURE GameKeyEvent9090s90createEvent9039090pOII*(l90anyType: Object; l90sourceId: INTEGER; l90key: INTEGER): Object;
 BEGIN
     GameKeyEvent9090clinit();
@@ -60,6 +61,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameKeyEvent9090new9069090pOIIIIZ;
+(*jparams GameKeyEvent__m_init_1__pO_rV Object*)
 PROCEDURE (VAR this: GameKeyEventDesc) m90init9019090pO90rV*(l90anyType: Object);
 BEGIN
         GameKeyEvent9090u90setSource9019090hO(this.jself, l90anyType);

@@ -52,16 +52,18 @@ BEGIN
         RETURN Double9090s90longBitsToDouble9019090hJ(l90bits);
     RETURN 0.0D0;
 END m90longBitsToDouble9019090pJ90rD;
-PROCEDURE (VAR this: TsUtilDesc) m90intBitsToFloat9019090pI90rF*(l90bits: INTEGER): REAL;
+PROCEDURE (VAR this: TsUtilDesc) m90intBitsToFloat9019090pI90rF*(l90bits90j1: INTEGER): REAL;
 BEGIN
-        RETURN Float9090s90intBitsToFloat9019090hI(l90bits);
+        RETURN Float9090s90intBitsToFloat9019090hI(l90bits90j1);
     RETURN 0.0E0;
 END m90intBitsToFloat9019090pI90rF;
+(*jparams TsUtil__m_hashCode_1__pO_rI Object*)
 PROCEDURE (VAR this: TsUtilDesc) m90hashCode9019090pO90rI*(l90anyType: Object): INTEGER;
 BEGIN
         RETURN jm90hashCode9009090h9090cObject(l90anyType);
     RETURN 0;
 END m90hashCode9019090pO90rI;
+(*jparams TsUtil__m_waitFor_2__pOJ_rV Object,_*)
 PROCEDURE (VAR this: TsUtilDesc) m90waitFor9029090pOJ90rV*(l90any: Object; l90timeoutMillis: LONGINT);
   VAR
     l90anyType: Object;
@@ -70,6 +72,7 @@ BEGIN
         jm90wait9019090hJ9090cObject(l90anyType, l90timeoutMillis);
         IF jr90exc # NIL THEN RETURN END;
 END m90waitFor9029090pOJ90rV;
+(*jparams TsUtil__m_compareTo_2__pTT_rI String,String*)
 PROCEDURE (VAR this: TsUtilDesc) m90compareTo9029090pTT90rI*(l90a: Object; l90b: Object): INTEGER;
 BEGIN
         RETURN jm90compareTo9019090hT9090cString(l90a, l90b);

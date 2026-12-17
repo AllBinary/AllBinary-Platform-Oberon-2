@@ -24,13 +24,15 @@ END AbFile9090clinit;
 PROCEDURE AbFile9090initFields*(this: AbFile);
 BEGIN
 END AbFile9090initFields;
-PROCEDURE AbFile9090s90createAbFileWithChild9029090pOT*(l90file: Object; l90childPathName: Object): Object;
+(*jparams AbFile__s_createAbFileWithChild_2__pOT AbFile,String*)
+PROCEDURE AbFile9090s90createAbFileWithChild9029090pOT*(l90file90j1: Object; l90childPathName: Object): Object;
 BEGIN
     AbFile9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN AbFile9090new9019090hO(File9090new9029090hOT(jm90getFile9009090h9090cAbFile(l90file), l90childPathName));
+        RETURN AbFile9090new9019090hO(File9090new9029090hOT(jm90getFile9009090h9090cAbFile(l90file90j1), l90childPathName));
     RETURN NIL;
 END AbFile9090s90createAbFileWithChild9029090pOT;
+(*jparams AbFile__s_createAbFile_1__pT String*)
 PROCEDURE AbFile9090s90createAbFile9019090pT*(l90filePath: Object): Object;
 BEGIN
     AbFile9090clinit();
@@ -38,6 +40,7 @@ BEGIN
         RETURN AbFile9090new9019090hO(File9090new9019090hT(jm90toFileSystemString9009090h9090cAbPath(AbPath9090new9029090hTT(l90filePath, jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h())))));
     RETURN NIL;
 END AbFile9090s90createAbFile9019090pT;
+(*jparams AbFile__s_createAbFilePathAndName_2__pTT String,String*)
 PROCEDURE AbFile9090s90createAbFilePathAndName9029090pTT*(l90filePath: Object; l90fileName: Object): Object;
 BEGIN
     AbFile9090clinit();
@@ -45,6 +48,7 @@ BEGIN
         RETURN AbFile9090new9019090hO(File9090new9029090hTT(jm90toFileSystemString9009090h9090cAbPath(AbPath9090new9029090hTT(l90filePath, jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h()))), l90fileName));
     RETURN NIL;
 END AbFile9090s90createAbFilePathAndName9029090pTT;
+(*jparams AbFile__s_createAbFileFromAbPath_1__pO AbPath*)
 PROCEDURE AbFile9090s90createAbFileFromAbPath9019090pO*(l90abPath: Object): Object;
 BEGIN
     AbFile9090clinit();
@@ -52,6 +56,7 @@ BEGIN
         RETURN AbFile9090new9019090hO(File9090new9019090hT(jm90toFileSystemString9009090h9090cAbPath(l90abPath)));
     RETURN NIL;
 END AbFile9090s90createAbFileFromAbPath9019090pO;
+(*jparams AbFile__s_createAbFileFromRawPath_1__pT String*)
 PROCEDURE AbFile9090s90createAbFileFromRawPath9019090pT*(l90filePath: Object): Object;
 BEGIN
     AbFile9090clinit();
@@ -192,6 +197,7 @@ BEGIN
         RETURN jm90list9009090h9090cFile(this.f90file);
     RETURN NIL;
 END m90list9009090p90rAT;
+(*jparams AbFile__m_listWithFilter_1__pO_rAT FilenameFilter*)
 PROCEDURE (VAR this: AbFileDesc) m90listWithFilter9019090pO90rAT*(l90filter: Object): JObjArray;
 BEGIN
         RETURN jm90list9019090hO9090cFile(this.f90file, l90filter);
@@ -202,14 +208,16 @@ BEGIN
         RETURN jr90toObjArray(jm90listFiles9009090h9090cFile(this.f90file));
     RETURN NIL;
 END m90listFiles9009090p90rAO;
+(*jparams AbFile__m_listFilesFileNameFilter_1__pO_rAO FilenameFilter*)
 PROCEDURE (VAR this: AbFileDesc) m90listFilesFileNameFilter9019090pO90rAO*(l90filter: Object): JObjArray;
 BEGIN
         RETURN jr90toObjArray(jm90listFiles9019090hO9090cFile(this.f90file, l90filter));
     RETURN NIL;
 END m90listFilesFileNameFilter9019090pO90rAO;
-PROCEDURE (VAR this: AbFileDesc) m90listFilesFileFilter9019090pO90rAO*(l90filter: Object): JObjArray;
+(*jparams AbFile__m_listFilesFileFilter_1__pO_rAO FileFilter*)
+PROCEDURE (VAR this: AbFileDesc) m90listFilesFileFilter9019090pO90rAO*(l90filter90j1: Object): JObjArray;
 BEGIN
-        RETURN jr90toObjArray(jm90listFiles9019090hO9090cFile(this.f90file, l90filter));
+        RETURN jr90toObjArray(jm90listFiles9019090hO9090cFile(this.f90file, l90filter90j1));
     RETURN NIL;
 END m90listFilesFileFilter9019090pO90rAO;
 PROCEDURE (VAR this: AbFileDesc) m90mkdir9009090p90rZ*(): BOOLEAN;
@@ -222,6 +230,7 @@ BEGIN
         RETURN jm90mkdirs9009090h9090cFile(this.f90file);
     RETURN FALSE;
 END m90mkdirs9009090p90rZ;
+(*jparams AbFile__m_renameTo_1__pO_rZ AbFile*)
 PROCEDURE (VAR this: AbFileDesc) m90renameTo9019090pO90rZ*(l90dest: Object): BOOLEAN;
 BEGIN
         RETURN jm90renameTo9019090hO9090cFile(this.f90file, jm90getFile9009090h9090cAbFile(l90dest));
@@ -287,11 +296,13 @@ BEGIN
         RETURN jm90getUsableSpace9009090h9090cFile(this.f90file);
     RETURN 0;
 END m90getUsableSpace9009090p90rJ;
+(*jparams AbFile__m_compareTo_1__pO_rI File*)
 PROCEDURE (VAR this: AbFileDesc) m90compareTo9019090pO90rI*(l90pathname: Object): INTEGER;
 BEGIN
         RETURN jm90compareTo9019090hO9090cFile(this.f90file, l90pathname);
     RETURN 0;
 END m90compareTo9019090pO90rI;
+(*jparams AbFile__m_equals_1__pO_rZ Object*)
 PROCEDURE (VAR this: AbFileDesc) m90equals9019090pO90rZ*(l90obj: Object): BOOLEAN;
 BEGIN
         RETURN jm90equalsNotstring9029090hOO9090cTsUtil(TsUtil9090s90getInstance9009090h(), this.f90file, l90obj);

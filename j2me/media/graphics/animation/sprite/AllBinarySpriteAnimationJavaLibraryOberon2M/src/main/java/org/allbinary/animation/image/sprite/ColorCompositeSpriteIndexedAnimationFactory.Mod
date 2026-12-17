@@ -46,9 +46,10 @@ PROCEDURE (VAR this: ColorCompositeSpriteIndexedAnimationFactoryDesc) m90getInst
 BEGIN
         l90sprite := jm90createImage9059090hOIIII9090cAnimationFactorySpriteScaleUtil(this.f90animationFactorySpriteScaleUtil, ColorCompositeSpriteIndexedAnimationFactory9090u90getImage9009090h(this.jself), jgetf90width9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90height9090cAnimationFactoryInitializationVisitor(this.f90animationFactoryInitializationVisitor), jgetf90scaleWidth9090cScaleProperties(this.f90scaleProperties), jgetf90scaleHeight9090cScaleProperties(this.f90scaleProperties));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN SpriteIndexedAnimation9090new9049090hOOAOU(l90sprite, ColorCompositeSpriteIndexedAnimationFactory9090u90getImage9009090h(this.jself), this.f90basicColorArray, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+        RETURN SpriteIndexedAnimation9090new9049090hOOAOO(l90sprite, ColorCompositeSpriteIndexedAnimationFactory9090u90getImage9009090h(this.jself), this.f90basicColorArray, jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO_rO Animation*)
 PROCEDURE (VAR this: ColorCompositeSpriteIndexedAnimationFactoryDesc) m90getInstanceAnimation9019090pO90rO*(l90animationInterface: Object): Object;
 BEGIN
         RETURN ColorCompositeSpriteIndexedAnimationFactory9090u90getInstance9019090hI(this.jself, 0);

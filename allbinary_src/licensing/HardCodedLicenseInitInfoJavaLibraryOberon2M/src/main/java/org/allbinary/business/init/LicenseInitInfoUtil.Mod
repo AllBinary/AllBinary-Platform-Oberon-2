@@ -42,6 +42,7 @@ BEGIN
         RETURN LicenseInitInfoUtil9090sget90instance();
     RETURN NIL;
 END LicenseInitInfoUtil9090s90getInstance9009090p;
+(*jparams LicenseInitInfoUtil__m_setFilePath_1__pT_rV String*)
 PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m90setFilePath9019090pT90rV*(l90filePath: Object);
 BEGIN
 END m90setFilePath9019090pT90rV;
@@ -62,6 +63,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LicenseInitInfoUtil9090new9009090p;
+(*jparams LicenseInitInfoUtil__m_write_1__pO_rV LicenseInitInfo*)
 PROCEDURE (VAR this: LicenseInitInfoUtilDesc) m90write9019090pO90rV*(l90initData: Object);
 BEGIN
 END m90write9019090pO90rV;

@@ -89,7 +89,7 @@ BEGIN
 END m90sqrt9019090pI90rI;
 PROCEDURE (VAR this: MathUtilDesc) m90sqrtd9019090pI90rD*(l90x: INTEGER): LONGREAL;
   VAR
-    l90result: LONGREAL;
+    l90result90j1: LONGREAL;
     l90index: INTEGER;
 BEGIN
         IF (l90x = 0) THEN
@@ -100,17 +100,17 @@ BEGIN
             RETURN jr90d((-1.0E0));
         END;
         IF jr90exc # NIL THEN RETURN 0.0 END;
-        l90result := jr90d(l90x);
+        l90result90j1 := jr90d(l90x);
         IF jr90exc # NIL THEN RETURN 0.0 END;
         l90index := 0;
         WHILE (l90index < this.f90ACCURACY) DO
             IF jr90exc # NIL THEN RETURN 0.0 END;
-            l90result := (((l90result + ((jr90d(l90x) / l90result)))) / 2.0D0);
+            l90result90j1 := (((l90result90j1 + ((jr90d(jr90d(l90x)) / l90result90j1)))) / jr90d(2.0D0));
             IF jr90exc # NIL THEN RETURN 0.0 END;
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN 0.0 END;
-        RETURN l90result;
+        RETURN l90result90j1;
     RETURN 0.0D0;
 END m90sqrtd9019090pI90rD;
 PROCEDURE (VAR this: MathUtilDesc) m90abs9019090pI90rI*(l90value: INTEGER): INTEGER;
@@ -122,10 +122,10 @@ BEGIN
         RETURN jif90N66654();
     RETURN 0;
 END m90abs9019090pI90rI;
-PROCEDURE (VAR this: MathUtilDesc) m90abslong9019090pJ90rJ*(l90value: LONGINT): LONGINT;
+PROCEDURE (VAR this: MathUtilDesc) m90abslong9019090pJ90rJ*(l90value90j1: LONGINT): LONGINT;
   PROCEDURE jif90N66746(): LONGINT;
   BEGIN
-    IF ((l90value < 0)) THEN RETURN (-l90value) ELSE RETURN l90value END;
+    IF ((l90value90j1 < 0)) THEN RETURN (-l90value90j1) ELSE RETURN l90value90j1 END;
   END jif90N66746;
 BEGIN
         RETURN jif90N66746();

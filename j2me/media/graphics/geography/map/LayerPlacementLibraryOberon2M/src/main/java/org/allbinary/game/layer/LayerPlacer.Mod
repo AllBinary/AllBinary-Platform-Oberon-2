@@ -42,6 +42,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LayerPlacer9090new9029090pOO;
+(*jparams LayerPlacer__m_processList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: LayerPlacerDesc) m90processList9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -62,6 +63,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processList9019090pO90rV;
+(*jparams LayerPlacer__m_process_1__pO_rV LayerPlacementInterface*)
 PROCEDURE (VAR this: LayerPlacerDesc) m90process9019090pO90rV*(l90layerPlacementInterface: Object);
   VAR
     l90relativePoint: Object;
@@ -108,6 +110,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90process9019090pO90rV;
+(*jparams LayerPlacer__m_getPoint_1__pO_rO LayerPlacementInterface*)
 PROCEDURE (VAR this: LayerPlacerDesc) m90getPoint9019090pO90rO*(l90layerPlacementInterface: Object): Object;
   VAR
     l90pointFactory: Object;

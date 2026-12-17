@@ -58,11 +58,13 @@ BEGIN
         RETURN jm90size9009090h9090cABHashtable(this.f90hashtable);
     RETURN 0;
 END m90getSize9009090p90rI;
+(*jparams PathCacheFactory__m_add_2__pOO_rV Integer,BasicArrayList*)
 PROCEDURE (VAR this: PathCacheFactoryDesc) m90add9029090pOO90rV*(l90pathId: Object; l90list: Object);
 BEGIN
         jm90put9029090hOO9090cABHashtable(this.f90hashtable, l90pathId, l90list);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9029090pOO90rV;
+(*jparams PathCacheFactory__m_remove_1__pO_rV Integer*)
 PROCEDURE (VAR this: PathCacheFactoryDesc) m90remove9019090pO90rV*(l90pathId: Object);
 BEGIN
         jm90remove9019090hO9090cABHashtable(this.f90hashtable, l90pathId);
@@ -78,6 +80,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAll9009090p90rV;
+(*jparams PathCacheFactory__m_getOrCreate_1__pO_rO Integer*)
 PROCEDURE (VAR this: PathCacheFactoryDesc) m90getOrCreate9019090pO90rO*(l90pathIdInteger: Object): Object;
   VAR
     l90listCanBeNull: Object;

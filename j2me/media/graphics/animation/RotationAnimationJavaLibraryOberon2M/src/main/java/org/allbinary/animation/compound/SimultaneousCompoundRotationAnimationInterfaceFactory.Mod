@@ -47,7 +47,7 @@ BEGIN
 END m90createArray9019090pI90rAO;
 PROCEDURE (VAR this: SimultaneousCompoundRotationAnimationInterfaceFactoryDesc) m90createAnimation9019090pAO90rO*(l90animationInterfaceArray: JObjArray): Object;
 BEGIN
-        RETURN SimultaneousCompoundRotationAnimation9090new9029090hAOU(jr90toObjArray(l90animationInterfaceArray), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
+        RETURN SimultaneousCompoundRotationAnimation9090new9029090hAOO(jr90toObjArray(l90animationInterfaceArray), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90createAnimation9019090pAO90rO;
 

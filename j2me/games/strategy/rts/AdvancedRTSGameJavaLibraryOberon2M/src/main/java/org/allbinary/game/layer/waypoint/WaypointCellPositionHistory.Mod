@@ -53,6 +53,7 @@ BEGIN
         RETURN WaypointCellPositionHistory9090sget90SINGLETON();
     RETURN NIL;
 END WaypointCellPositionHistory9090s90getInstance9009090p;
+(*jparams WaypointCellPositionHistory__m_add_2__pOO_rV CellPosition,AllBinaryLayer*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90add9029090pOO90rV*(l90cellPosition: Object; l90layerInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90positionList, l90cellPosition);
@@ -60,6 +61,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90layerList, l90layerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9029090pOO90rV;
+(*jparams WaypointCellPositionHistory__m_addList_2__pOO_rV BasicArrayList,AllBinaryLayer*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90addList9029090pOO90rV*(l90list: Object; l90layerInterface: Object);
   VAR
     l90index: INTEGER;
@@ -74,6 +76,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addList9029090pOO90rV;
+(*jparams WaypointCellPositionHistory__m_remove_1__pO_rV CellPosition*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90remove9019090pO90rV*(l90cellPosition: Object);
   VAR
     l90index: INTEGER;
@@ -88,6 +91,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90remove9019090pO90rV;
+(*jparams WaypointCellPositionHistory__m_removeLayer_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90removeLayer9019090pO90rV*(l90layerInterface: Object);
   VAR
     l90index: INTEGER;
@@ -114,11 +118,13 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90layerList);
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO_rZ CellPosition*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90isCellPositionWithDrop9019090pO90rZ*(l90cellPosition: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90positionList, l90cellPosition);
     RETURN FALSE;
 END m90isCellPositionWithDrop9019090pO90rZ;
+(*jparams WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO_rZ BasicArrayList*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90anyCellPositionWithDrop9019090pO90rZ*(l90list: Object): BOOLEAN;
   VAR
     l90index: INTEGER;
@@ -137,6 +143,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90anyCellPositionWithDrop9019090pO90rZ;
+(*jparams WaypointCellPositionHistory__m_getLayerInterface_1__pO_rO CellPosition*)
 PROCEDURE (VAR this: WaypointCellPositionHistoryDesc) m90getLayerInterface9019090pO90rO*(l90cellPosition: Object): Object;
   VAR
     l90index: INTEGER;

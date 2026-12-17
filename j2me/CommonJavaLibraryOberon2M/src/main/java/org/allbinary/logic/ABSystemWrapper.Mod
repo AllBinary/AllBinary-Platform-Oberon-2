@@ -47,6 +47,7 @@ BEGIN
         RETURN ABSystemWrapper9090sget90instance();
     RETURN NIL;
 END ABSystemWrapper9090s90getInstance9009090p;
+(*jparams ABSystemWrapper__m_arraycopy_5__pOIOII_rV Object,_,Object,_,_*)
 PROCEDURE (VAR this: ABSystemWrapperDesc) m90arraycopy9059090pOIOII90rV*(l90src: Object; l90srcPos: INTEGER; l90dest: Object; l90destPos: INTEGER; l90length: INTEGER);
 BEGIN
         System9090s90arraycopy9059090hOIOII(l90src, l90srcPos, l90dest, l90destPos, l90length);

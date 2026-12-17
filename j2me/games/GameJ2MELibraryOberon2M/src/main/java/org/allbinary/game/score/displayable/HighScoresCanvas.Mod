@@ -45,7 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     this.f90hasPainted := FALSE;
 END HighScoresCanvas9090initFields;
-PROCEDURE HighScoresCanvas9090init9069090pOOOOOO*(this: HighScoresCanvas; l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90gameInfo: Object; l90paintable: Object; l90highScoresFactoryInterface: Object; l90highScoresCanvasInputProcessorFactoryInterface: Object);
+PROCEDURE HighScoresCanvas9090init9069090pOOOOOO*(this: HighScoresCanvas; l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90gameInfo: Object; l90paintable90j1: Object; l90highScoresFactoryInterface: Object; l90highScoresCanvasInputProcessorFactoryInterface: Object);
 BEGIN
         GameCommandCanvas9090init9049090hOTOO(this, l90commandListener, HighScoresCanvas9090sget90NAME(), jm90getBackgroundBasicColor9009090h9090cAllBinaryGameLayerManager(l90allBinaryGameLayerManager), jm90getForegroundBasicColor9009090h9090cAllBinaryGameLayerManager(l90allBinaryGameLayerManager));
         IF jr90exc # NIL THEN RETURN END;
@@ -53,7 +53,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(this.f90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90highScoresPaintable := l90paintable;
+        this.f90highScoresPaintable := l90paintable90j1;
         this.f90highScoresFactoryInterface := l90highScoresFactoryInterface;
         this.f90highScoresCanvasInputProcessor := jm90getInstance9019090hO9090cHighScoresCanvasInputProcessorFactoryInterface(l90highScoresCanvasInputProcessorFactoryInterface, this);
         IF jr90exc # NIL THEN RETURN END;
@@ -79,16 +79,17 @@ BEGIN
         jm90runTask9019090hO9090cThreadPool(SecondaryThreadPool9090s90getInstance9009090h(), HighScoreRunnable9090new9019090hO(this));
         IF jr90exc # NIL THEN RETURN END;
 END HighScoresCanvas9090init9069090pOOOOOO;
-PROCEDURE HighScoresCanvas9090new9069090pOOOOOO*(l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90gameInfo: Object; l90paintable: Object; l90highScoresFactoryInterface: Object; l90highScoresCanvasInputProcessorFactoryInterface: Object): Object;
+PROCEDURE HighScoresCanvas9090new9069090pOOOOOO*(l90commandListener: Object; l90allBinaryGameLayerManager: Object; l90gameInfo: Object; l90paintable90j1: Object; l90highScoresFactoryInterface: Object; l90highScoresCanvasInputProcessorFactoryInterface: Object): Object;
   VAR this: HighScoresCanvas;
 BEGIN
     HighScoresCanvas9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HighScoresCanvas9090init9069090pOOOOOO(this, l90commandListener, l90allBinaryGameLayerManager, l90gameInfo, l90paintable, l90highScoresFactoryInterface, l90highScoresCanvasInputProcessorFactoryInterface);
+    HighScoresCanvas9090init9069090pOOOOOO(this, l90commandListener, l90allBinaryGameLayerManager, l90gameInfo, l90paintable90j1, l90highScoresFactoryInterface, l90highScoresCanvasInputProcessorFactoryInterface);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresCanvas9090new9069090pOOOOOO;
+(*jparams HighScoresCanvas__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: HighScoresCanvasDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         HighScoresCanvas9090u90removeAllCommands9009090h(this.jself);
@@ -112,6 +113,7 @@ BEGIN
         jm90close9009090h9090cHighScoresCanvasInputProcessor(this.f90highScoresCanvasInputProcessor);
         IF jr90exc # NIL THEN RETURN END;
 END m90close9009090p90rV;
+(*jparams HighScoresCanvas__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoresCanvasDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cColorFillBasePaintable(this.f90colorFillPaintable, l90graphics);
@@ -130,27 +132,27 @@ END m90paint9019090pO90rV;
 PROCEDURE (VAR this: HighScoresCanvasDesc) m90executeUpdate9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N87333: Object;
-    jexc90N87333: Object;
-    jtbrk90N87333: BOOLEAN;
-    jtcont90N87333: BOOLEAN;
-  PROCEDURE jtry90N87333();
+    jres90N87507: Object;
+    jexc90N87507: Object;
+    jtbrk90N87507: BOOLEAN;
+    jtcont90N87507: BOOLEAN;
+  PROCEDURE jtry90N87507();
   BEGIN
             jm90fetchHighScores9029090hOO9090cHighScoresFactoryInterface(this.f90highScoresFactoryInterface, HighScoresCanvas9090u90getGameInfo9009090h(this.jself), this.jself);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N87333;
+  END jtry90N87507;
 BEGIN
-        jtbrk90N87333 := FALSE; jtcont90N87333 := FALSE; jres90N87333 := NIL;
-        jtry90N87333(); jres90N87333 := jr90takeExc();
-        IF jres90N87333 # NIL THEN
-            jexc90N87333 := jr90excObj(jres90N87333);
+        jtbrk90N87507 := FALSE; jtcont90N87507 := FALSE; jres90N87507 := NIL;
+        jtry90N87507(); jres90N87507 := jr90takeExc();
+        IF jres90N87507 # NIL THEN
+            jexc90N87507 := jr90excObj(jres90N87507);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N87333) THEN
-                l90e := jexc90N87333;
+            IF jisa90Exception(jexc90N87507) THEN
+                l90e := jexc90N87507;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90UPDATE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N87333);
+                jr90throw(jres90N87507);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -164,11 +166,11 @@ END m90getHighScoresPaintable9009090p90rO;
 PROCEDURE (VAR this: HighScoresCanvasDesc) m90setHighScoresArray9019090pAO90rV*(l90highScoresArray: JObjArray);
   VAR
     l90e: Object;
-    jres90N87560: Object;
-    jexc90N87560: Object;
-    jtbrk90N87560: BOOLEAN;
-    jtcont90N87560: BOOLEAN;
-  PROCEDURE jtry90N87560();
+    jres90N87734: Object;
+    jexc90N87734: Object;
+    jtbrk90N87734: BOOLEAN;
+    jtcont90N87734: BOOLEAN;
+  PROCEDURE jtry90N87734();
   BEGIN
             IF (l90highScoresArray # NIL) THEN
                 jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START9090cCommonStrings(this.f90commonStrings)), jr90alen(l90highScoresArray))), this.jself, jr90str("setHighScoresArray"));
@@ -184,24 +186,25 @@ PROCEDURE (VAR this: HighScoresCanvasDesc) m90setHighScoresArray9019090pAO90rV*(
             IF jr90exc # NIL THEN RETURN END;
             HighScoresCanvas9090u90setPaintable9019090hO(this.jself, HighScoresCanvas9090u90getHighScoresPaintable9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N87560;
+  END jtry90N87734;
 BEGIN
-        jtbrk90N87560 := FALSE; jtcont90N87560 := FALSE; jres90N87560 := NIL;
-        jtry90N87560(); jres90N87560 := jr90takeExc();
-        IF jres90N87560 # NIL THEN
-            jexc90N87560 := jr90excObj(jres90N87560);
+        jtbrk90N87734 := FALSE; jtcont90N87734 := FALSE; jres90N87734 := NIL;
+        jtry90N87734(); jres90N87734 := jr90takeExc();
+        IF jres90N87734 # NIL THEN
+            jexc90N87734 := jr90excObj(jres90N87734);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N87560) THEN
-                l90e := jexc90N87560;
+            IF jisa90Exception(jexc90N87734) THEN
+                l90e := jexc90N87734;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90UPDATE9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N87560);
+                jr90throw(jres90N87734);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90setHighScoresArray9019090pAO90rV;
+(*jparams HighScoresCanvas__m_updateCommand_1__pO_rV Command*)
 PROCEDURE (VAR this: HighScoresCanvasDesc) m90updateCommand9019090pO90rV*(l90command: Object);
   VAR
     l90gameCommandsFactory: Object;
@@ -237,7 +240,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
                 HighScoresCanvas9090u90addCommand9019090hO(this.jself, jgetf90CLOSE90AND90SHOW90GAME90CANVAS9090cGameCommandsFactory(l90gameCommandsFactory));
                 IF jr90exc # NIL THEN RETURN END;
-                HighScoresCanvas9090u90addCommand9019090hU(this.jself, jr90elemObjArray(jgetf90HIGH90SCORE90COMMANDS9090cHighScoreCommandsFactory(this.f90highScoreCommandsFactory), l90nextIndex));
+                HighScoresCanvas9090u90addCommand9019090hO(this.jself, jr90elemObjArray(jgetf90HIGH90SCORE90COMMANDS9090cHighScoreCommandsFactory(this.f90highScoreCommandsFactory), l90nextIndex));
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -258,6 +261,7 @@ BEGIN
         RETURN this.f90gameInfo;
     RETURN NIL;
 END m90getGameInfo9009090p90rO;
+(*jparams HighScoresCanvas__m_setPaintable_1__pO_rV Paintable*)
 PROCEDURE (VAR this: HighScoresCanvasDesc) m90setPaintable9019090pO90rV*(l90paintable: Object);
 BEGIN
         this.f90paintable := l90paintable;

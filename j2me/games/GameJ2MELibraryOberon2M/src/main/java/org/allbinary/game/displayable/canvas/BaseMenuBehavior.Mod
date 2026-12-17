@@ -47,23 +47,29 @@ BEGIN
         RETURN BaseMenuBehavior9090sget90instance();
     RETURN NIL;
 END BaseMenuBehavior9090s90getInstance9009090p;
+(*jparams BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO_rV AllBinaryGameCanvas,DisplayChangeEvent*)
 PROCEDURE (VAR this: BaseMenuBehaviorDesc) m90onDisplayChangeEvent9029090pOO90rV*(l90allBinaryGameCanvas: Object; l90displayChangeEvent: Object);
 BEGIN
 END m90onDisplayChangeEvent9029090pOO90rV;
+(*jparams BaseMenuBehavior__m_initSpecialPaint_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseMenuBehaviorDesc) m90initSpecialPaint9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90setNonBotPaintableP9019090hO9090cAllBinaryGameCanvas(l90allBinaryGameCanvas, NullPaintable9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90initSpecialPaint9019090pO90rV;
+(*jparams BaseMenuBehavior__m_initMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseMenuBehaviorDesc) m90initMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90initMenu9019090pO90rV;
+(*jparams BaseMenuBehavior__m_updateMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseMenuBehaviorDesc) m90updateMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90updateMenu9019090pO90rV;
+(*jparams BaseMenuBehavior__m_popupMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseMenuBehaviorDesc) m90popupMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90popupMenu9019090pO90rV;
+(*jparams BaseMenuBehavior__m_closeMenu_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: BaseMenuBehaviorDesc) m90closeMenu9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90closeMenu9019090pO90rV;

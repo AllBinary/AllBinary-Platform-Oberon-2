@@ -197,9 +197,10 @@ BEGIN
 END m90initInputProcessors9009090p90rV;
 PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m90processInputKey9019090pI90rV*(l90key: INTEGER);
 BEGIN
-        jm90processEvent9029090hOO(this.f90inputProcessorArray.a[l90key], AllBinaryGameLayerManager9090s90getNullInstance9009090h(), GameKeyEvent9090sget90NONE());
+        jm90processEvent9029090hOO9090cGameInputProcessor(this.f90inputProcessorArray.a[l90key], AllBinaryGameLayerManager9090s90getNullInstance9009090h(), GameKeyEvent9090sget90NONE());
         IF jr90exc # NIL THEN RETURN END;
 END m90processInputKey9019090pI90rV;
+(*jparams ScrollMapPlayerGameInput__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
   VAR
     l90size: INTEGER;
@@ -207,11 +208,11 @@ PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m90processInput9019090pO90rV*
     l90gameKeyEvent: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N83122: Object;
-    jexc90N83122: Object;
-    jtbrk90N83122: BOOLEAN;
-    jtcont90N83122: BOOLEAN;
-  PROCEDURE jtry90N83122();
+    jres90N83247: Object;
+    jexc90N83247: Object;
+    jtbrk90N83247: BOOLEAN;
+    jtcont90N83247: BOOLEAN;
+  PROCEDURE jtry90N83247();
   BEGIN
             l90size := jm90size9009090h9090cBasicArrayList(this.f90inputList);
             IF jr90exc # NIL THEN RETURN END;
@@ -235,19 +236,19 @@ PROCEDURE (VAR this: ScrollMapPlayerGameInputDesc) m90processInput9019090pO90rV*
                 ScrollMapPlayerGameInput9090u90update9009090h(this.jself);
                 IF jr90exc # NIL THEN RETURN END;
             END;
-  END jtry90N83122;
+  END jtry90N83247;
 BEGIN
-        jtbrk90N83122 := FALSE; jtcont90N83122 := FALSE; jres90N83122 := NIL;
-        jtry90N83122(); jres90N83122 := jr90takeExc();
-        IF jres90N83122 # NIL THEN
-            jexc90N83122 := jr90excObj(jres90N83122);
+        jtbrk90N83247 := FALSE; jtcont90N83247 := FALSE; jres90N83247 := NIL;
+        jtry90N83247(); jres90N83247 := jr90takeExc();
+        IF jres90N83247 # NIL THEN
+            jexc90N83247 := jr90excObj(jres90N83247);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N83122) THEN
-                l90e := jexc90N83122;
+            IF jisa90Exception(jexc90N83247) THEN
+                l90e := jexc90N83247;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90PROCESS90INPUT9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N83122);
+                jr90throw(jres90N83247);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

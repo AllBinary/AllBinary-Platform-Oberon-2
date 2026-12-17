@@ -65,6 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OwnershipPaintable9090new9009090p;
+(*jparams OwnershipPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: OwnershipPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -78,6 +79,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams OwnershipPaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: OwnershipPaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -89,6 +91,7 @@ BEGIN
         RETURN this.f90basicColor;
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams OwnershipPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: OwnershipPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90halfWidth: INTEGER;

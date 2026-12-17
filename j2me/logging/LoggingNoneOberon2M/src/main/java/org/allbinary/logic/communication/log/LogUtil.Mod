@@ -47,15 +47,19 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LogUtil9090new9009090p;
+(*jparams LogUtil__m_putP_1__pO_rV Log*)
 PROCEDURE (VAR this: LogUtilDesc) m90putP9019090pO90rV*(l90log: Object);
 BEGIN
 END m90putP9019090pO90rV;
+(*jparams LogUtil__m_putF_3__pTOT_rV String,Object,String*)
 PROCEDURE (VAR this: LogUtilDesc) m90putF9039090pTOT90rV*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object);
 BEGIN
 END m90putF9039090pTOT90rV;
+(*jparams LogUtil__m_putFS_3__pTTT_rV String,String,String*)
 PROCEDURE (VAR this: LogUtilDesc) m90putFS9039090pTTT90rV*(l90specialMessage: Object; l90className: Object; l90functionName: Object);
 BEGIN
 END m90putFS9039090pTTT90rV;
+(*jparams LogUtil__m_put_4__pTOTO_rV String,Object,String,Object*)
 PROCEDURE (VAR this: LogUtilDesc) m90put9049090pTOTO90rV*(l90specialMessage: Object; l90anyType: Object; l90functionName: Object; l90exception: Object);
 BEGIN
 END m90put9049090pTOTO90rV;

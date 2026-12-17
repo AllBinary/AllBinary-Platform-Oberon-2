@@ -50,16 +50,19 @@ BEGIN
         RETURN OpenGLBitmapFactory9090sget90instance();
     RETURN NIL;
 END OpenGLBitmapFactory9090s90getInstance9009090p;
+(*jparams OpenGLBitmapFactory__m_createBitmap_3__pIIO_rO _,_,OpenGLBitmapConfig*)
 PROCEDURE (VAR this: OpenGLBitmapFactoryDesc) m90createBitmap9039090pIIO90rO*(l90width: INTEGER; l90height: INTEGER; l90config: Object): Object;
 BEGIN
         RETURN OpenGLBitmap9090new9019090hO(jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()));
     RETURN NIL;
 END m90createBitmap9039090pIIO90rO;
+(*jparams OpenGLBitmapFactory__m_decodeStream_1__pO_rO InputStream*)
 PROCEDURE (VAR this: OpenGLBitmapFactoryDesc) m90decodeStream9019090pO90rO*(l90inputStream: Object): Object;
 BEGIN
         RETURN OpenGLBitmap9090new9019090hO(jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()));
     RETURN NIL;
 END m90decodeStream9019090pO90rO;
+(*jparams OpenGLBitmapFactory__m_createBitmap_1__pO_rO Image*)
 PROCEDURE (VAR this: OpenGLBitmapFactoryDesc) m90createBitmap9019090pO90rO*(l90image: Object): Object;
 BEGIN
         RETURN OpenGLBitmap9090new9019090hO(jgetf90NULL90OBJECT9090cNullUtil(NullUtil9090s90getInstance9009090h()));

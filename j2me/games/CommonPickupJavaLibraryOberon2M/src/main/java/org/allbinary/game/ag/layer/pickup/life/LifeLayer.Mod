@@ -35,9 +35,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LifeLayer9090new9009090p;
+(*jparams LifeLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LifeLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams LifeLayer__m_visit_1__pO_rV Life*)
 PROCEDURE (VAR this: LifeLayerDesc) m90visit9019090pO90rV*(l90lifeInterface: Object);
 BEGIN
         jm90add9019090hI9090cLife(l90lifeInterface, jr90i16(1));

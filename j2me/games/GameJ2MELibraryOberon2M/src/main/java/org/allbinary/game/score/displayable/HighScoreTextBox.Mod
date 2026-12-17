@@ -61,6 +61,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoreTextBox9090new90999090pOOOOOTOOO;
+(*jparams HighScoreTextBox__m_initCommands_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: HighScoreTextBoxDesc) m90initCommands9019090pO90rV*(l90cmdListener: Object);
 BEGIN
         HighScoreTextBox9090u90removeAllCommands9009090h(this.jself);
@@ -115,6 +116,7 @@ BEGIN
         HighScoreTextBox9090super90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams HighScoreTextBox__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoreTextBoxDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         HighScoreTextBox9090super90paint9019090hO(this.jself, l90graphics);

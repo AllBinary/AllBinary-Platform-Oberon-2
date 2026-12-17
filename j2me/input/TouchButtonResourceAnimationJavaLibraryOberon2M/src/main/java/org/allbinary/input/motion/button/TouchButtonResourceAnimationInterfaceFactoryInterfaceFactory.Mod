@@ -47,6 +47,7 @@ BEGIN
         TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory9090u90initImageCache9029090hOI(this.jself, ImageCacheFactory9090s90getInstance9009090h(), l90level);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pI90rV;
+(*jparams TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI_rV ImageCache,_*)
 PROCEDURE (VAR this: TouchButtonResourceAnimationInterfaceFactoryInterfaceFactoryDesc) m90initImageCache9029090pOI90rV*(l90imageCache: Object; l90level: INTEGER);
   VAR
     l90portion: INTEGER;

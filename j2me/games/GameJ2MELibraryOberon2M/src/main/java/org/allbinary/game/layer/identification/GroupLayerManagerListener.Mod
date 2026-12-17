@@ -76,6 +76,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90clear9009090p90rV;
+(*jparams GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO_rI GroupInterfaceCompositeInterface*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90getGroupSizeFromInterface9019090pO90rI*(l90groupInterfaceCompositeInterface: Object): INTEGER;
   VAR
     l90groupInterfaceArray: JObjArray;
@@ -85,6 +86,7 @@ BEGIN
         RETURN GroupLayerManagerListener9090u90getGroupSize9019090hO(this.jself, l90groupInterfaceArray.a[0]);
     RETURN 0;
 END m90getGroupSizeFromInterface9019090pO90rI;
+(*jparams GroupLayerManagerListener__m_getGroupSize_1__pO_rI Group*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90getGroupSize9019090pO90rI*(l90groupInterface: Object): INTEGER;
   VAR
     l90id: INTEGER;
@@ -94,6 +96,7 @@ BEGIN
         RETURN GroupLayerManagerListener9090u90getGroupSizeById9019090hI(this.jself, l90id);
     RETURN 0;
 END m90getGroupSize9019090pO90rI;
+(*jparams GroupLayerManagerListener__m_getList_1__pO_rO Group*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90getList9019090pO90rO*(l90groupInterface: Object): Object;
   VAR
     l90id: INTEGER;
@@ -124,6 +127,7 @@ BEGIN
         RETURN l90size;
     RETURN 0;
 END m90getGroupSizeById9019090pI90rI;
+(*jparams GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO_rZ Group*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90areAllOtherGroupsEmpty9019090pO90rZ*(l90groupInterface: Object): BOOLEAN;
   VAR
     l90id: INTEGER;
@@ -156,6 +160,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90areAllOtherGroupsEmpty9019090pO90rZ;
+(*jparams GroupLayerManagerListener__m_isIdInList_2__pIO_rZ _,BasicArrayList*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90isIdInList9029090pIO90rZ*(l90id: INTEGER; l90excludeGroupList: Object): BOOLEAN;
   VAR
     l90size: INTEGER;
@@ -198,6 +203,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isIdInList9029090pIO90rZ;
+(*jparams GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI_rZ BasicArrayList,_*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90areAllOtherGroupsLessThan9029090pOI90rZ*(l90excludeGroupList: Object; l90maxSize: INTEGER): BOOLEAN;
   VAR
     l90size: INTEGER;
@@ -234,11 +240,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pI90rV;
+(*jparams GroupLayerManagerListener__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO_rV LayerManagerEvent*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90onCreateLayerManagerEvent9019090pO90rV*(l90layerManagerEvent: Object);
   VAR
     l90layerInterface: Object;
@@ -259,7 +267,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90id := jm90getGroupId9009090h(l90groupInterfaceArray.a[l90index]);
+            l90id := jm90getGroupId9009090h9090cGroup(l90groupInterfaceArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
             l90groupList := jcast90BasicArrayList(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(this.f90list), l90id));
             IF jr90exc # NIL THEN RETURN END;
@@ -278,6 +286,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onCreateLayerManagerEvent9019090pO90rV;
+(*jparams GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO_rV LayerManagerEvent*)
 PROCEDURE (VAR this: GroupLayerManagerListenerDesc) m90onDeleteLayerManagerEvent9019090pO90rV*(l90layerManagerEvent: Object);
   VAR
     l90layerInterface: Object;
@@ -298,7 +307,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90id := jm90getGroupId9009090h(l90groupInterfaceArray.a[l90index]);
+            l90id := jm90getGroupId9009090h9090cGroup(l90groupInterfaceArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
             l90groupList := jcast90BasicArrayList(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(this.f90list), l90id));
             IF jr90exc # NIL THEN RETURN END;

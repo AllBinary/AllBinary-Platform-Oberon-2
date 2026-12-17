@@ -53,9 +53,11 @@ BEGIN
         RETURN RepaintBehavior9090sget90instance();
     RETURN NIL;
 END RepaintBehavior9090s90getInstance9009090p;
+(*jparams RepaintBehavior__m_repaint_1__pO_rV Canvas*)
 PROCEDURE (VAR this: RepaintBehaviorDesc) m90repaint9019090pO90rV*(l90canvas: Object);
 BEGIN
 END m90repaint9019090pO90rV;
+(*jparams RepaintBehavior__m_onChangeRepaint_1__pO_rV Canvas*)
 PROCEDURE (VAR this: RepaintBehaviorDesc) m90onChangeRepaint9019090pO90rV*(l90canvas: Object);
   VAR
     l90features: Object;

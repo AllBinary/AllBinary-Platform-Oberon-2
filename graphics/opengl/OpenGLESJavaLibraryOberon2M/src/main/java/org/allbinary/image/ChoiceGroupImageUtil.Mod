@@ -80,6 +80,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams ChoiceGroupImageUtil__m_update_1__pO_rV GL*)
 PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m90update9019090pO90rV*(l90gl: Object);
   VAR
     l90features: Object;
@@ -113,7 +114,8 @@ BEGIN
         jm90init9019090hAO9090cChoiceGroupImageFactory(l90choiceGroupFactory, l90imageArray);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
-PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m90update9019090pO90rV*(l90graphics: Object);
+(*jparams ChoiceGroupImageUtil__m_b_update_1__pO_rV Graphics*)
+PROCEDURE (VAR this: ChoiceGroupImageUtilDesc) m90b90update9019090pO90rV*(l90graphics: Object);
   VAR
     l90features: Object;
     l90choiceGroupFactory: Object;
@@ -145,5 +147,5 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90init9019090hAO9090cChoiceGroupImageFactory(l90choiceGroupFactory, l90imageArray);
         IF jr90exc # NIL THEN RETURN END;
-END m90update9019090pO90rV;
+END m90b90update9019090pO90rV;
 

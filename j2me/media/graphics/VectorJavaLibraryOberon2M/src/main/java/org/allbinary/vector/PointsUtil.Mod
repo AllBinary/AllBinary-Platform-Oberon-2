@@ -90,37 +90,37 @@ BEGIN
         RETURN l90newPoints;
     RETURN NIL;
 END m90adjustXY9039090pAI3II90rAI3;
-PROCEDURE (VAR this: PointsUtilDesc) m90adjust9029090pAI2I90rAI2*(l90points: JObjArray; l90both: INTEGER): JObjArray;
+PROCEDURE (VAR this: PointsUtilDesc) m90adjust9029090pAI2I90rAI2*(l90points90j1: JObjArray; l90both: INTEGER): JObjArray;
 BEGIN
-        RETURN PointsUtil9090u90adjust9039090hAI2II(this.jself, l90points, l90both, l90both);
+        RETURN PointsUtil9090u90adjust9039090hAI2II(this.jself, l90points90j1, l90both, l90both);
     RETURN NIL;
 END m90adjust9029090pAI2I90rAI2;
-PROCEDURE (VAR this: PointsUtilDesc) m90adjust9039090pAI2II90rAI2*(l90points: JObjArray; l90x: INTEGER; l90y: INTEGER): JObjArray;
+PROCEDURE (VAR this: PointsUtilDesc) m90adjust9039090pAI2II90rAI2*(l90points90j1: JObjArray; l90x: INTEGER; l90y: INTEGER): JObjArray;
   VAR
-    l90newPoints: JObjArray;
+    l90newPoints90j1: JObjArray;
     l90index2: INTEGER;
 BEGIN
-        l90newPoints := jr90newIntArray2(jr90alen(l90points), 2);
+        l90newPoints90j1 := jr90newIntArray2(jr90alen(l90points90j1), 2);
         IF jr90exc # NIL THEN RETURN NIL END;
         l90index2 := 0;
-        WHILE (l90index2 < jr90alen(l90points)) DO
+        WHILE (l90index2 < jr90alen(l90points90j1)) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF (l90points.a[l90index2](JIntArray).a[0] # 1000) THEN
-                l90newPoints.a[l90index2](JIntArray).a[0] := (l90points.a[l90index2](JIntArray).a[0] + l90x);
+            IF (l90points90j1.a[l90index2](JIntArray).a[0] # 1000) THEN
+                l90newPoints90j1.a[l90index2](JIntArray).a[0] := (l90points90j1.a[l90index2](JIntArray).a[0] + l90x);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                l90newPoints.a[l90index2](JIntArray).a[1] := (l90points.a[l90index2](JIntArray).a[1] + l90y);
+                l90newPoints90j1.a[l90index2](JIntArray).a[1] := (l90points90j1.a[l90index2](JIntArray).a[1] + l90y);
                 IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                l90newPoints.a[l90index2](JIntArray).a[0] := 1000;
+                l90newPoints90j1.a[l90index2](JIntArray).a[0] := 1000;
                 IF jr90exc # NIL THEN RETURN NIL END;
-                l90newPoints.a[l90index2](JIntArray).a[1] := 1000;
+                l90newPoints90j1.a[l90index2](JIntArray).a[1] := 1000;
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index2 := l90index2 + 1;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90newPoints;
+        RETURN l90newPoints90j1;
     RETURN NIL;
 END m90adjust9039090pAI2II90rAI2;
 

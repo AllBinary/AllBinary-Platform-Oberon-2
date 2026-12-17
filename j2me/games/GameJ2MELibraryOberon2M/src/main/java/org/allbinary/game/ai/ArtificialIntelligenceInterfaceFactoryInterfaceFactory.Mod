@@ -55,6 +55,7 @@ BEGIN
         RETURN ArtificialIntelligenceInterfaceFactoryInterfaceFactory9090sget90SINGLETON();
     RETURN NIL;
 END ArtificialIntelligenceInterfaceFactoryInterfaceFactory9090s90getInstance9009090p;
+(*jparams ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO_rO ABHashtable*)
 PROCEDURE (VAR this: ArtificialIntelligenceInterfaceFactoryInterfaceFactoryDesc) m90getInstanceFromCollection9019090pO90rO*(l90hashtable: Object): Object;
   VAR
     l90typeInteger: Object;
@@ -70,6 +71,7 @@ BEGIN
         RETURN l90artificialIntelligenceInterfaceFactoryInterface;
     RETURN NIL;
 END m90getInstanceFromCollection9019090pO90rO;
+(*jparams ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO_rV ArtificialIntelligenceInterfaceFactoryInterface*)
 PROCEDURE (VAR this: ArtificialIntelligenceInterfaceFactoryInterfaceFactoryDesc) m90add9019090pO90rV*(l90artificialIntelligenceInterfaceFactoryInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90list, l90artificialIntelligenceInterfaceFactoryInterface);

@@ -31,6 +31,7 @@ BEGIN
     this.f90factorValue := jgetf90DEFAULT90SCALE90VALUE9090cScaleFactorFactory(ScaleFactorFactory9090s90getInstance9009090h());
     IF jr90exc # NIL THEN RETURN END;
 END BasicDecimal9090initFields;
+(*jparams BasicDecimal__s_createBigDecimal_1__pO BasicDecimal*)
 PROCEDURE BasicDecimal9090s90createBigDecimal9019090pO*(l90bigDecimal: Object): Object;
 BEGIN
     BasicDecimal9090clinit();
@@ -64,12 +65,13 @@ BEGIN
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90setint9019090pI90rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m90setlong9019090pJ90rV*(l90value: LONGINT);
+PROCEDURE (VAR this: BasicDecimalDesc) m90setlong9019090pJ90rV*(l90value90j1: LONGINT);
 BEGIN
-        this.f90units := l90value;
+        this.f90units := l90value90j1;
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90setlong9019090pJ90rV;
+(*jparams BasicDecimal__m_set_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: BasicDecimalDesc) m90set9019090pO90rV*(l90bigDecimal: Object);
 BEGIN
         this.f90units := jm90getUnscaled9009090h9090cBasicDecimal(l90bigDecimal);
@@ -84,13 +86,14 @@ BEGIN
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90addint9019090pI90rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m90addlong9019090pJ90rV*(l90value: LONGINT);
+PROCEDURE (VAR this: BasicDecimalDesc) m90addlong9019090pJ90rV*(l90value90j1: LONGINT);
 BEGIN
-        this.f90units := (this.f90units + l90value);
+        this.f90units := (this.f90units + l90value90j1);
         IF jr90exc # NIL THEN RETURN END;
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90addlong9019090pJ90rV;
+(*jparams BasicDecimal__m_add_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: BasicDecimalDesc) m90add9019090pO90rV*(l90bigDecimal: Object);
 BEGIN
         this.f90units := (this.f90units + jm90getUnscaled9009090h9090cBasicDecimal(l90bigDecimal));
@@ -105,13 +108,14 @@ BEGIN
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90subtractint9019090pI90rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m90subtractlong9019090pJ90rV*(l90value: LONGINT);
+PROCEDURE (VAR this: BasicDecimalDesc) m90subtractlong9019090pJ90rV*(l90value90j1: LONGINT);
 BEGIN
-        this.f90units := (this.f90units - l90value);
+        this.f90units := (this.f90units - l90value90j1);
         IF jr90exc # NIL THEN RETURN END;
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90subtractlong9019090pJ90rV;
+(*jparams BasicDecimal__m_subtract_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: BasicDecimalDesc) m90subtract9019090pO90rV*(l90bigDecimal: Object);
 BEGIN
         this.f90units := (this.f90units - jm90getUnscaled9009090h9090cBasicDecimal(l90bigDecimal));
@@ -126,13 +130,14 @@ BEGIN
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90multiplyint9019090pI90rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m90multiplylong9019090pJ90rV*(l90value: LONGINT);
+PROCEDURE (VAR this: BasicDecimalDesc) m90multiplylong9019090pJ90rV*(l90value90j1: LONGINT);
 BEGIN
-        this.f90units := (this.f90units * l90value);
+        this.f90units := (this.f90units * l90value90j1);
         IF jr90exc # NIL THEN RETURN END;
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90multiplylong9019090pJ90rV;
+(*jparams BasicDecimal__m_multiply_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: BasicDecimalDesc) m90multiply9019090pO90rV*(l90bigDecimal: Object);
 BEGIN
         this.f90units := (this.f90units * jm90getUnscaled9009090h9090cBasicDecimal(l90bigDecimal));
@@ -147,13 +152,14 @@ BEGIN
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90divideint9019090pI90rV;
-PROCEDURE (VAR this: BasicDecimalDesc) m90dividelong9019090pJ90rV*(l90value: LONGINT);
+PROCEDURE (VAR this: BasicDecimalDesc) m90dividelong9019090pJ90rV*(l90value90j1: LONGINT);
 BEGIN
-        this.f90units := jr90ldiv(this.f90units, l90value);
+        this.f90units := jr90ldiv(this.f90units, l90value90j1);
         IF jr90exc # NIL THEN RETURN END;
         BasicDecimal9090u90updateScaled9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90dividelong9019090pJ90rV;
+(*jparams BasicDecimal__m_divide_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: BasicDecimalDesc) m90divide9019090pO90rV*(l90bigDecimal: Object);
 BEGIN
         this.f90units := jr90ldiv(this.f90units, jm90getUnscaled9009090h9090cBasicDecimal(l90bigDecimal));

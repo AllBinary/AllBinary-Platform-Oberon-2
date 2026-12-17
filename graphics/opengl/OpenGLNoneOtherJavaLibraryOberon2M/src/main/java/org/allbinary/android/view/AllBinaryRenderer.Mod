@@ -47,6 +47,7 @@ BEGIN
         RETURN AllBinaryRenderer9090sget90instance();
     RETURN NIL;
 END AllBinaryRenderer9090s90getInstance9009090p;
+(*jparams AllBinaryRenderer__m_setRunnable_1__pO_rV Runnable*)
 PROCEDURE (VAR this: AllBinaryRendererDesc) m90setRunnable9019090pO90rV*(l90runnable: Object);
 BEGIN
 END m90setRunnable9019090pO90rV;

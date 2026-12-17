@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LoadTextures9090new9009090p;
+(*jparams LoadTextures__m_load_1__pO_rV GL10*)
 PROCEDURE (VAR this: LoadTexturesDesc) m90load9019090pO90rV*(l90gl: Object);
 BEGIN
 END m90load9019090pO90rV;

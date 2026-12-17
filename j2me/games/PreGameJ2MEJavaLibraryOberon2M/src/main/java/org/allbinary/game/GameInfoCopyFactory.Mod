@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GameInfoCopyFactory9090new9009090p;
+(*jparams GameInfoCopyFactory__s_getInstanceMaxLevel_2__pOI GameInfo,_*)
 PROCEDURE GameInfoCopyFactory9090s90getInstanceMaxLevel9029090pOI*(l90gameInfo: Object; l90maxLevel: INTEGER): Object;
 BEGIN
     GameInfoCopyFactory9090clinit();
@@ -42,6 +43,7 @@ BEGIN
         RETURN GameInfo9090new9059090hOOOII(jm90getGameType9009090h9090cGameInfo(l90gameInfo), jm90getGameMode9009090h9090cGameInfo(l90gameInfo), jm90getPlayerType9009090h9090cGameInfo(l90gameInfo), l90maxLevel, jm90getCurrentLevel9009090h9090cGameInfo(l90gameInfo));
     RETURN NIL;
 END GameInfoCopyFactory9090s90getInstanceMaxLevel9029090pOI;
+(*jparams GameInfoCopyFactory__s_getInstance_1__pO GameInfo*)
 PROCEDURE GameInfoCopyFactory9090s90getInstance9019090pO*(l90gameInfo: Object): Object;
 BEGIN
     GameInfoCopyFactory9090clinit();

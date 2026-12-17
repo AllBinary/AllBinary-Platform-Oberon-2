@@ -45,14 +45,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Tokenizer9090new9019090pT;
+(*jparams Tokenizer__m_setSep_1__pT_rV String*)
 PROCEDURE (VAR this: TokenizerDesc) m90setSep9019090pT90rV*(l90sep: Object);
 BEGIN
         this.f90sep := l90sep;
 END m90setSep9019090pT90rV;
+(*jparams Tokenizer__m_setEndSep_1__pT_rV String*)
 PROCEDURE (VAR this: TokenizerDesc) m90setEndSep9019090pT90rV*(l90endSep: Object);
 BEGIN
         this.f90endSep := l90endSep;
 END m90setEndSep9019090pT90rV;
+(*jparams Tokenizer__m_getInsideSep_1__pT_rO String*)
 PROCEDURE (VAR this: TokenizerDesc) m90getInsideSep9019090pT90rO*(l90string: Object): Object;
   VAR
     l90tokenList: Object;
@@ -89,6 +92,7 @@ BEGIN
         RETURN l90tokenList;
     RETURN NIL;
 END m90getInsideSep9019090pT90rO;
+(*jparams Tokenizer__m_getTokensFromString_2__pTO_rO String,BasicArrayList*)
 PROCEDURE (VAR this: TokenizerDesc) m90getTokensFromString9029090pTO90rO*(l90string: Object; l90tokenVector: Object): Object;
   VAR
     l90index: INTEGER;
@@ -116,6 +120,7 @@ BEGIN
         RETURN l90tokenVector;
     RETURN NIL;
 END m90getTokensFromString9029090pTO90rO;
+(*jparams Tokenizer__m_getTokens_1__pO_rO BasicArrayList*)
 PROCEDURE (VAR this: TokenizerDesc) m90getTokens9019090pO90rO*(l90stringVector: Object): Object;
   VAR
     l90tokenHashtable: Object;

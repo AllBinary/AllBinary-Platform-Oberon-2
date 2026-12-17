@@ -68,6 +68,7 @@ BEGIN
         HighScoreUtil9090u90saveHighScore9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90setHighScoresArray9019090pAO90rV;
+(*jparams HighScoreUtil__m_update_1__pT_rV String*)
 PROCEDURE (VAR this: HighScoreUtilDesc) m90update9019090pT90rV*(l90name: Object);
 BEGIN
         jm90save9039090hOOT9090cHighScoreNamePersistanceSingleton(HighScoreNamePersistanceSingleton9090s90getInstance9009090h(), this.f90abeClientInformation, this.f90gameInfo, l90name);
@@ -112,6 +113,7 @@ BEGIN
         jm90setHighScoresArray9019090hAO9090cHighScoresHelperBaseInterface(this.f90highScoresHelper, this.f90highScoresArray);
         IF jr90exc # NIL THEN RETURN END;
 END m90saveHighScore9009090p90rV;
+(*jparams HighScoreUtil__m_submit_1__pO_rV MyCanvas*)
 PROCEDURE (VAR this: HighScoreUtilDesc) m90submit9019090pO90rV*(l90myCanvas: Object);
   VAR
     l90commandListener: Object;

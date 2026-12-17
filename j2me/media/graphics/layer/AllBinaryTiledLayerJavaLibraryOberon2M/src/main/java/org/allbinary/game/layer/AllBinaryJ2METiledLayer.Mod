@@ -44,11 +44,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryJ2METiledLayer9090new9049090pOOAI2I;
+(*jparams AllBinaryJ2METiledLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryJ2METiledLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cTiledLayer(this.f90tiledLayerP, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams AllBinaryJ2METiledLayer__m_paintDebug_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AllBinaryJ2METiledLayerDesc) m90paintDebug9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;

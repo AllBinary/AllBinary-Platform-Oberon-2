@@ -112,6 +112,7 @@ BEGIN
         RETURN this.f90intKeyToGameKey.a[l90key];
     RETURN NIL;
 END m90getGameKey9019090pI90rO;
+(*jparams GameKeyMappingFactory__m_setGameKey_1__pO_rV GameKey*)
 PROCEDURE (VAR this: GameKeyMappingFactoryDesc) m90setGameKey9019090pO90rV*(l90gameKey: Object);
 BEGIN
         this.f90intKeyToGameKey.a[jm90getId9009090h9090cGameKey(l90gameKey)] := l90gameKey;

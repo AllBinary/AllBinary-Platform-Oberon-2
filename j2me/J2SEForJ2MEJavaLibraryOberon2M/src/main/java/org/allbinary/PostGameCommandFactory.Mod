@@ -47,6 +47,7 @@ BEGIN
         RETURN PostGameCommandFactory9090sget90instance();
     RETURN NIL;
 END PostGameCommandFactory9090s90getInstance9009090p;
+(*jparams PostGameCommandFactory__m_addCommands_1__pO_rV Canvas*)
 PROCEDURE (VAR this: PostGameCommandFactoryDesc) m90addCommands9019090pO90rV*(l90canvas: Object);
 BEGIN
         jm90addCommands9019090hO9090cMultiPlayerGameFeatureFactory(MultiPlayerGameFeatureFactory9090s90getInstance9009090h(), l90canvas);

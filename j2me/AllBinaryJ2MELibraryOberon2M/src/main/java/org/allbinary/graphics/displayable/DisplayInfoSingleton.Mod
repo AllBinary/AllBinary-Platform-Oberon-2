@@ -184,11 +184,12 @@ BEGIN
         RETURN this.f90scaleLargestTo;
     RETURN 0.0E0;
 END m90getScaleLargestTo9009090p90rF;
-PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90setScaleLargestTo9019090pI90rV*(l90scaleLargestTo: INTEGER);
+PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90setScaleLargestTo9019090pI90rV*(l90scaleLargestTo90j1: INTEGER);
 BEGIN
-        this.f90scaleLargestTo := jr90d2f(l90scaleLargestTo);
+        this.f90scaleLargestTo := jr90d2f(l90scaleLargestTo90j1);
         IF jr90exc # NIL THEN RETURN END;
 END m90setScaleLargestTo9019090pI90rV;
+(*jparams DisplayInfoSingleton__m_setLastSize_3__pIIT_rV _,_,String*)
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90setLastSize9039090pIIT90rV*(l90aLastWidth: INTEGER; l90aLastHeight: INTEGER; l90reason: Object);
 BEGIN
         IF ((this.f90full.a[this.f90WIDTH] # l90aLastWidth) OR (this.f90full.a[this.f90HEIGHT] # l90aLastHeight)) THEN
@@ -197,6 +198,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setLastSize9039090pIIT90rV;
+(*jparams DisplayInfoSingleton__m_setLastSizeForce_3__pIIT_rV _,_,String*)
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90setLastSizeForce9039090pIIT90rV*(l90aLastWidth: INTEGER; l90aLastHeight: INTEGER; l90reason: Object);
   VAR
     l90stringMaker: Object;
@@ -225,18 +227,18 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         IF jm90isScalable9009090h9090cGenericOperatingSystem(l90operatingSystemInterface) THEN
             IF DisplayInfoSingleton9090u90isPortraitWH9029090hII(this.jself, l90aLastWidth, l90aLastHeight) THEN
-                IF (jr90d2f(l90aLastHeight) > this.f90scaleLargestTo) THEN
-                    this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(l90aLastHeight));
+                IF (jr90d2f(jr90d(jr90d2f(l90aLastHeight))) > this.f90scaleLargestTo) THEN
+                    this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(jr90d(jr90d2f(l90aLastHeight))));
                     IF jr90exc # NIL THEN RETURN END;
-                    this.f90ratio := (jr90d2f(l90aLastHeight) / this.f90scaleLargestTo);
+                    this.f90ratio := (jr90d2f(jr90d(jr90d2f(l90aLastHeight))) / this.f90scaleLargestTo);
                     IF jr90exc # NIL THEN RETURN END;
                     jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
                     IF jr90exc # NIL THEN RETURN END;
                     jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendfloat9019090hF9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, this.f90ADJUSTING90FOR90SCALING90IN90PORTRAIT), this.f90displayRatio)), this.jself, this.f90SET90LAST90SIZE90METHOD90NAME);
                     IF jr90exc # NIL THEN RETURN END;
-                    l90aLastWidth := jr90d2i(((jr90d2f(l90aLastWidth) * this.f90displayRatio)));
+                    l90aLastWidth := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastWidth))) * this.f90displayRatio)));
                     IF jr90exc # NIL THEN RETURN END;
-                    l90aLastHeight := jr90d2i(((jr90d2f(l90aLastHeight) * this.f90displayRatio)));
+                    l90aLastHeight := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastHeight))) * this.f90displayRatio)));
                     IF jr90exc # NIL THEN RETURN END;
                     jm90scale9019090hF9090cBaseScalable(this.f90scalableListener, this.f90ratio);
                     IF jr90exc # NIL THEN RETURN END;
@@ -247,18 +249,18 @@ BEGIN
                 END;
                 IF jr90exc # NIL THEN RETURN END;
             ELSE
-                IF (jr90d2f(l90aLastWidth) > this.f90scaleLargestTo) THEN
-                    this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(l90aLastWidth));
+                IF (jr90d2f(jr90d(jr90d2f(l90aLastWidth))) > this.f90scaleLargestTo) THEN
+                    this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(jr90d(jr90d2f(l90aLastWidth))));
                     IF jr90exc # NIL THEN RETURN END;
-                    this.f90ratio := (jr90d2f(l90aLastWidth) / this.f90scaleLargestTo);
+                    this.f90ratio := (jr90d2f(jr90d(jr90d2f(l90aLastWidth))) / this.f90scaleLargestTo);
                     IF jr90exc # NIL THEN RETURN END;
                     jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
                     IF jr90exc # NIL THEN RETURN END;
                     jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendfloat9019090hF9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, this.f90ADJUSTING90FOR90SCALING90IN90LANDSCAPE), this.f90displayRatio)), this.jself, this.f90SET90LAST90SIZE90METHOD90NAME);
                     IF jr90exc # NIL THEN RETURN END;
-                    l90aLastWidth := jr90d2i(((jr90d2f(l90aLastWidth) * this.f90displayRatio)));
+                    l90aLastWidth := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastWidth))) * this.f90displayRatio)));
                     IF jr90exc # NIL THEN RETURN END;
-                    l90aLastHeight := jr90d2i(((jr90d2f(l90aLastHeight) * this.f90displayRatio)));
+                    l90aLastHeight := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastHeight))) * this.f90displayRatio)));
                     IF jr90exc # NIL THEN RETURN END;
                     jm90scale9019090hF9090cBaseScalable(this.f90scalableListener, this.f90ratio);
                     IF jr90exc # NIL THEN RETURN END;
@@ -312,6 +314,7 @@ BEGIN
         RETURN DisplayInfoSingleton9090u90isPortraitWH9029090hII(this.jself, this.f90last.a[this.f90WIDTH], this.f90last.a[this.f90HEIGHT]);
     RETURN FALSE;
 END m90isPortrait9009090p90rZ;
+(*jparams DisplayInfoSingleton__m_add_1__pT_rV String*)
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90add9019090pT90rV*(l90reason: Object);
   VAR
     l90stringMaker: Object;
@@ -330,11 +333,11 @@ END m90add9019090pT90rV;
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90process9009090p90rV*();
   VAR
     l90e: Object;
-    jres90N84500: Object;
-    jexc90N84500: Object;
-    jtbrk90N84500: BOOLEAN;
-    jtcont90N84500: BOOLEAN;
-  PROCEDURE jtry90N84500();
+    jres90N84526: Object;
+    jexc90N84526: Object;
+    jtbrk90N84526: BOOLEAN;
+    jtcont90N84526: BOOLEAN;
+  PROCEDURE jtry90N84526();
   BEGIN
             IF (jm90size9009090h9090cBasicArrayList(this.f90list) > 0) THEN
                 DisplayInfoSingleton9090u90processForced9009090h(this.jself);
@@ -343,19 +346,19 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90process9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90clear9009090h9090cBasicArrayList(this.f90list);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84500;
+  END jtry90N84526;
 BEGIN
-        jtbrk90N84500 := FALSE; jtcont90N84500 := FALSE; jres90N84500 := NIL;
-        jtry90N84500(); jres90N84500 := jr90takeExc();
-        IF jres90N84500 # NIL THEN
-            jexc90N84500 := jr90excObj(jres90N84500);
+        jtbrk90N84526 := FALSE; jtcont90N84526 := FALSE; jres90N84526 := NIL;
+        jtry90N84526(); jres90N84526 := jr90takeExc();
+        IF jres90N84526 # NIL THEN
+            jexc90N84526 := jr90excObj(jres90N84526);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N84500) THEN
-                l90e := jexc90N84500;
+            IF jisa90Exception(jexc90N84526) THEN
+                l90e := jexc90N84526;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90FIRE90METHOD90NAME, l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N84500);
+                jr90throw(jres90N84526);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -365,11 +368,11 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90processForced9009090p90rV*();
   VAR
     l90swtJOGLProcessor: Object;
     l90e: Object;
-    jres90N84708: Object;
-    jexc90N84708: Object;
-    jtbrk90N84708: BOOLEAN;
-    jtcont90N84708: BOOLEAN;
-  PROCEDURE jtry90N84708();
+    jres90N84734: Object;
+    jexc90N84734: Object;
+    jtbrk90N84734: BOOLEAN;
+    jtcont90N84734: BOOLEAN;
+  PROCEDURE jtry90N84734();
   BEGIN
             l90swtJOGLProcessor := SWTJOGLProcessor9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -381,24 +384,25 @@ PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90processForced9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             jm90onSurfaceChanged9009090h9090cSWTJOGLProcessor(l90swtJOGLProcessor);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N84708;
+  END jtry90N84734;
 BEGIN
-        jtbrk90N84708 := FALSE; jtcont90N84708 := FALSE; jres90N84708 := NIL;
-        jtry90N84708(); jres90N84708 := jr90takeExc();
-        IF jres90N84708 # NIL THEN
-            jexc90N84708 := jr90excObj(jres90N84708);
+        jtbrk90N84734 := FALSE; jtcont90N84734 := FALSE; jres90N84734 := NIL;
+        jtry90N84734(); jres90N84734 := jr90takeExc();
+        IF jres90N84734 # NIL THEN
+            jexc90N84734 := jr90excObj(jres90N84734);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N84708) THEN
-                l90e := jexc90N84708;
+            IF jisa90Exception(jexc90N84734) THEN
+                l90e := jexc90N84734;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, this.f90FIRE90METHOD90NAME, l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N84708);
+                jr90throw(jres90N84734);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90processForced9009090p90rV;
+(*jparams DisplayInfoSingleton__m_update_2__pOT_rV Displayable,String*)
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90update9029090pOT90rV*(l90displayable: Object; l90reason: Object);
   VAR
     l90aLastWidth: INTEGER;
@@ -441,18 +445,18 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
                 IF jm90isScalable9009090h9090cGenericOperatingSystem(l90operatingSystemInterface) THEN
                     IF DisplayInfoSingleton9090u90isPortraitWH9029090hII(this.jself, l90aLastWidth, l90aLastHeight) THEN
-                        IF (jr90d2f(l90aLastHeight) > this.f90scaleLargestTo) THEN
-                            this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(l90aLastHeight));
+                        IF (jr90d2f(jr90d(jr90d2f(l90aLastHeight))) > this.f90scaleLargestTo) THEN
+                            this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(jr90d(jr90d2f(l90aLastHeight))));
                             IF jr90exc # NIL THEN RETURN END;
-                            this.f90ratio := (jr90d2f(l90aLastHeight) / this.f90scaleLargestTo);
+                            this.f90ratio := (jr90d2f(jr90d(jr90d2f(l90aLastHeight))) / this.f90scaleLargestTo);
                             IF jr90exc # NIL THEN RETURN END;
                             jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
                             IF jr90exc # NIL THEN RETURN END;
                             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendfloat9019090hF9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, this.f90ADJUSTING90FOR90SCALING90IN90PORTRAIT), this.f90displayRatio)), this.jself, jgetf90UPDATE9090cCommonStrings(this.f90commonStrings));
                             IF jr90exc # NIL THEN RETURN END;
-                            l90aLastWidth := jr90d2i(((jr90d2f(l90aLastWidth) * this.f90displayRatio)));
+                            l90aLastWidth := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastWidth))) * this.f90displayRatio)));
                             IF jr90exc # NIL THEN RETURN END;
-                            l90aLastHeight := jr90d2i(((jr90d2f(l90aLastHeight) * this.f90displayRatio)));
+                            l90aLastHeight := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastHeight))) * this.f90displayRatio)));
                             IF jr90exc # NIL THEN RETURN END;
                             jm90scale9019090hF9090cBaseScalable(this.f90scalableListener, this.f90ratio);
                             IF jr90exc # NIL THEN RETURN END;
@@ -463,18 +467,18 @@ BEGIN
                         END;
                         IF jr90exc # NIL THEN RETURN END;
                     ELSE
-                        IF (jr90d2f(l90aLastWidth) > this.f90scaleLargestTo) THEN
-                            this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(l90aLastWidth));
+                        IF (jr90d2f(jr90d(jr90d2f(l90aLastWidth))) > this.f90scaleLargestTo) THEN
+                            this.f90displayRatio := (this.f90scaleLargestTo / jr90d2f(jr90d(jr90d2f(l90aLastWidth))));
                             IF jr90exc # NIL THEN RETURN END;
-                            this.f90ratio := (jr90d2f(l90aLastWidth) / this.f90scaleLargestTo);
+                            this.f90ratio := (jr90d2f(jr90d(jr90d2f(l90aLastWidth))) / this.f90scaleLargestTo);
                             IF jr90exc # NIL THEN RETURN END;
                             jm90delete9029090hII9090cStringMaker(l90stringMaker, 0, jm90length9009090h9090cStringMaker(l90stringMaker));
                             IF jr90exc # NIL THEN RETURN END;
                             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendfloat9019090hF9090cStringMaker(jm90append9019090hT9090cStringMaker(l90stringMaker, this.f90ADJUSTING90FOR90SCALING90IN90LANDSCAPE), this.f90displayRatio)), this.jself, jgetf90UPDATE9090cCommonStrings(this.f90commonStrings));
                             IF jr90exc # NIL THEN RETURN END;
-                            l90aLastWidth := jr90d2i(((jr90d2f(l90aLastWidth) * this.f90displayRatio)));
+                            l90aLastWidth := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastWidth))) * this.f90displayRatio)));
                             IF jr90exc # NIL THEN RETURN END;
-                            l90aLastHeight := jr90d2i(((jr90d2f(l90aLastHeight) * this.f90displayRatio)));
+                            l90aLastHeight := jr90d2i(((jr90d2f(jr90d(jr90d2f(l90aLastHeight))) * this.f90displayRatio)));
                             IF jr90exc # NIL THEN RETURN END;
                             jm90scale9019090hF9090cBaseScalable(this.f90scalableListener, this.f90ratio);
                             IF jr90exc # NIL THEN RETURN END;
@@ -526,11 +530,12 @@ BEGIN
         RETURN DisplayInfoSingleton9090u90toStringAppend9019090hO(this.jself, l90stringBuffer);
     RETURN NIL;
 END m90toString9009090p90rT;
+(*jparams DisplayInfoSingleton__m_toStringAppend_1__pO_rT StringMaker*)
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90toStringAppend9019090pO90rT*(l90stringBuffer: Object): Object;
-  PROCEDURE jif90N899387(): Object;
+  PROCEDURE jif90N899413(): Object;
   BEGIN
     IF DisplayInfoSingleton9090u90isPortrait9009090h(this.jself) THEN RETURN this.f90PORTRAIT ELSE RETURN this.f90LANDSCAPE END;
-  END jif90N899387;
+  END jif90N899413;
 BEGIN
         jm90append9019090hT9090cStringMaker(l90stringBuffer, this.f90DISPLAY90INFO);
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -582,7 +587,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90SPACE9090cCommonSeps(this.f90commonSeps));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90append9019090hO9090cStringMaker(l90stringBuffer, jif90N899387());
+        jm90append9019090hO9090cStringMaker(l90stringBuffer, jif90N899413());
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN jm90toString9009090h9090cStringMaker(l90stringBuffer);
     RETURN NIL;
@@ -646,6 +651,7 @@ BEGIN
         this.f90lastHalf.a[this.f90CUSTOM90HEIGHT] := (jr90ishr(this.f90last.a[this.f90CUSTOM90HEIGHT], 1));
         IF jr90exc # NIL THEN RETURN END;
 END m90setCustom9029090pII90rV;
+(*jparams DisplayInfoSingleton__m_setScalableListener_1__pO_rV BaseScalable*)
 PROCEDURE (VAR this: DisplayInfoSingletonDesc) m90setScalableListener9019090pO90rV*(l90scalableListener: Object);
 BEGIN
         this.f90scalableListener := l90scalableListener;

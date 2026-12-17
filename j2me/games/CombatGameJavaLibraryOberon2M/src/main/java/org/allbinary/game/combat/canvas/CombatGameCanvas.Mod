@@ -47,6 +47,7 @@ BEGIN
         jm90addNormalPortion9029090hIT9090cProgressCanvas(ProgressCanvasFactory9090s90getInstance9009090h(), 50, jr90str("Destroy Events"));
         IF jr90exc # NIL THEN RETURN END;
 END m90CombatGameCanvas90init9009090p90rV;
+(*jparams CombatGameCanvas__m_initApp_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: CombatGameCanvasDesc) m90initApp9019090pO90rV*(l90abeClientInformation: Object);
 BEGIN
         CombatGameCanvas9090u90CombatGameCanvas90init9009090h(this.jself);
@@ -92,7 +93,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90process9019090hU(jr90elemObjArray(CombatGameCanvas9090sget90basicLayerProcessor(), l90index), this.f90gameLayerManager);
+            jm90process9019090hU9090cBasicLayerProcessor(jr90elemObjArray(CombatGameCanvas9090sget90basicLayerProcessor(), l90index), this.f90gameLayerManager);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
@@ -107,7 +108,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90clear9009090h(jm90getList9009090h(jr90elemObjArray(CombatGameCanvas9090sget90basicLayerProcessor(), l90index)));
+            jm90clear9009090h9090cBasicArrayList(jm90getList9009090h9090cBasicLayerProcessor(jr90elemObjArray(CombatGameCanvas9090sget90basicLayerProcessor(), l90index)));
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;

@@ -21,21 +21,21 @@ BEGIN
 END BasicPlatormGeographicMapCellType9090initFields;
 PROCEDURE BasicPlatormGeographicMapCellType9090s90createType9019090pI*(l90type: INTEGER): Object;
   VAR
-    l90types: Object;
+    l90types90j1: Object;
     l90basicPlatormGeographicMapCellType: Object;
 BEGIN
     BasicPlatormGeographicMapCellType9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        l90types := BasicArrayListS9090new9019090hI(1);
+        l90types90j1 := BasicArrayListS9090new9019090hI(1);
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90add9019090hO9090cBasicArrayList(l90types, jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), l90type));
+        jm90add9019090hO9090cBasicArrayList(l90types90j1, jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), l90type));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90basicPlatormGeographicMapCellType := BasicPlatormGeographicMapCellType9090new9019090hO(l90types);
+        l90basicPlatormGeographicMapCellType := BasicPlatormGeographicMapCellType9090new9019090hO(l90types90j1);
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN l90basicPlatormGeographicMapCellType;
     RETURN NIL;
 END BasicPlatormGeographicMapCellType9090s90createType9019090pI;
-PROCEDURE BasicPlatormGeographicMapCellType9090init9019090pO*(this: BasicPlatormGeographicMapCellType; l90types: Object);
+PROCEDURE BasicPlatormGeographicMapCellType9090init9019090pO*(this: BasicPlatormGeographicMapCellType; l90types90j1: Object);
   VAR
     l90size: INTEGER;
     l90typeArray: JIntArray;
@@ -47,7 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN END;
     BasicPlatormGeographicMapCellType9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        l90size := jm90size9009090h9090cBasicArrayList(l90types);
+        l90size := jm90size9009090h9090cBasicArrayList(l90types90j1);
         IF jr90exc # NIL THEN RETURN END;
         l90typeArray := jr90newIntArray(l90size);
         IF jr90exc # NIL THEN RETURN END;
@@ -56,7 +56,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90typeAsInteger := (jcast90Integer(jm90get9019090hI9090cBasicArrayList(l90types, l90index)));
+            l90typeAsInteger := (jcast90Integer(jm90get9019090hI9090cBasicArrayList(l90types90j1, l90index)));
             IF jr90exc # NIL THEN RETURN END;
             l90type := jm90intValue9009090h9090cInteger(l90typeAsInteger);
             IF jr90exc # NIL THEN RETURN END;
@@ -68,19 +68,20 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90types := l90typeArray;
 END BasicPlatormGeographicMapCellType9090init9019090pO;
-PROCEDURE BasicPlatormGeographicMapCellType9090new9019090pO*(l90types: Object): Object;
+PROCEDURE BasicPlatormGeographicMapCellType9090new9019090pO*(l90types90j1: Object): Object;
   VAR this: BasicPlatormGeographicMapCellType;
 BEGIN
     BasicPlatormGeographicMapCellType9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    BasicPlatormGeographicMapCellType9090init9019090pO(this, l90types);
+    BasicPlatormGeographicMapCellType9090init9019090pO(this, l90types90j1);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicPlatormGeographicMapCellType9090new9019090pO;
-PROCEDURE (VAR this: BasicPlatormGeographicMapCellTypeDesc) m90isType9019090pO90rZ*(l90type: Object): BOOLEAN;
+(*jparams BasicPlatormGeographicMapCellType__m_isType_1__pO_rZ GeographicMapCellType*)
+PROCEDURE (VAR this: BasicPlatormGeographicMapCellTypeDesc) m90isType9019090pO90rZ*(l90type90j1: Object): BOOLEAN;
 BEGIN
-        RETURN BasicPlatormGeographicMapCellType9090u90hasType9019090hI(this.jself, jm90getType9009090h9090cGeographicMapCellType(l90type));
+        RETURN BasicPlatormGeographicMapCellType9090u90hasType9019090hI(this.jself, jm90getType9009090h9090cGeographicMapCellType(l90type90j1));
     RETURN FALSE;
 END m90isType9019090pO90rZ;
 PROCEDURE (VAR this: BasicPlatormGeographicMapCellTypeDesc) m90hasType9019090pI90rZ*(l90type: INTEGER): BOOLEAN;

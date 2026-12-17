@@ -35,7 +35,7 @@ BEGIN
 END Points30kPickedUpLayerInterfaceFactory9090s90init9009090p;
 PROCEDURE Points30kPickedUpLayerInterfaceFactory9090init9009090p*(this: Points30kPickedUpLayerInterfaceFactory);
 BEGIN
-        PickedUpLayerInterfaceFactory9090init9039090hOOU(this, jgetf90POINTS9090cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory9090s90getInstance9009090h()), IconLayerFactory9090s90getInstance9039090hUII(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9039090cPointsResources(PointsResources9090s90getInstance9009090h())), 0), 10, 10), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9039090cPointsResources(PointsResources9090s90getInstance9009090h())), 0));
+        PickedUpLayerInterfaceFactory9090init9039090hOOO(this, jgetf90POINTS9090cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory9090s90getInstance9009090h()), IconLayerFactory9090s90getInstance9039090hOII(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9039090cPointsResources(PointsResources9090s90getInstance9009090h())), 0), 10, 10), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90RESOURCE9039090cPointsResources(PointsResources9090s90getInstance9009090h())), 0));
         IF jr90exc # NIL THEN RETURN END;
         Points30kPickedUpLayerInterfaceFactory9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
@@ -62,6 +62,7 @@ BEGIN
         RETURN Points30kPickedUpLayerInterfaceFactory9090sget90pickedUpLayerInterfaceFactoryInterface();
     RETURN NIL;
 END Points30kPickedUpLayerInterfaceFactory9090s90getInstance9009090p;
+(*jparams Points30kPickedUpLayerInterfaceFactory__m_process_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: Points30kPickedUpLayerInterfaceFactoryDesc) m90process9019090pO90rV*(l90sourceLayerInterface: Object);
 BEGIN
         jm90visit9019090hO9090cPointsLayerCircularStaticPool(this.f90pool, l90sourceLayerInterface);

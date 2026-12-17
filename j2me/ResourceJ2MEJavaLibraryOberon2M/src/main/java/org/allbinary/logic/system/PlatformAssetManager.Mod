@@ -47,6 +47,7 @@ BEGIN
         RETURN PlatformAssetManager9090sget90instance();
     RETURN NIL;
 END PlatformAssetManager9090s90getInstance9009090p;
+(*jparams PlatformAssetManager__m_getResourceAsStream_1__pT_rO String*)
 PROCEDURE (VAR this: PlatformAssetManagerDesc) m90getResourceAsStream9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90resourceUtil: Object;

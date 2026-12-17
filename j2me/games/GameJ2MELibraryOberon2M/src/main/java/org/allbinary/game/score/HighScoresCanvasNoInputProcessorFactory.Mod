@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresCanvasNoInputProcessorFactory9090new9009090p;
+(*jparams HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO_rO HighScoresCanvas*)
 PROCEDURE (VAR this: HighScoresCanvasNoInputProcessorFactoryDesc) m90getInstance9019090pO90rO*(l90highScoresCanvas: Object): Object;
 BEGIN
         RETURN HighScoresCanvasInputProcessor9090new9019090hO(l90highScoresCanvas);

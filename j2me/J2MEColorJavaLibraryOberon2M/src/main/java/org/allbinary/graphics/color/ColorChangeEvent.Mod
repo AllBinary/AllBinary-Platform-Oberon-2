@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ColorChangeEvent9090new9019090pO;
+(*jparams ColorChangeEvent__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ColorChangeEventDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;

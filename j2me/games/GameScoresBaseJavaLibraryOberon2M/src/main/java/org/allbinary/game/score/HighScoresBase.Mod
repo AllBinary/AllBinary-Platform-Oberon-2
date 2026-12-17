@@ -38,11 +38,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresBase9090new9009090p;
+(*jparams HighScoresBase__m_fetchHighScores_2__pOO_rV GameInfo,HighScoresResultsListener*)
 PROCEDURE (VAR this: HighScoresBaseDesc) m90fetchHighScores9029090pOO90rV*(l90gameInfo: Object; l90highScoresResultsListener: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90fetchHighScores9029090pOO90rV;
+(*jparams HighScoresBase__m_fetchHighScoresPreload_3__pOOZ_rV GameInfo,HighScoresResultsListener,_*)
 PROCEDURE (VAR this: HighScoresBaseDesc) m90fetchHighScoresPreload9039090pOOZ90rV*(l90gameInfo: Object; l90highScoresResultsListener: Object; l90preload: BOOLEAN);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

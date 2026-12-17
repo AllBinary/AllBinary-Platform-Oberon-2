@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlatformBitmapBaseFactory9090new9009090p;
+(*jparams PlatformBitmapBaseFactory__m_createBitmap_1__pO_rO Image*)
 PROCEDURE (VAR this: PlatformBitmapBaseFactoryDesc) m90createBitmap9019090pO90rO*(l90image: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

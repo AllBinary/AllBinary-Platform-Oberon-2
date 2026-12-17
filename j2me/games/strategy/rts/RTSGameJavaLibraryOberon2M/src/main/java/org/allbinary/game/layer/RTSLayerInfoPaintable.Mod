@@ -43,19 +43,22 @@ BEGIN
         jm90update9009090h9090cInitUpdatePaintable(this.f90initUpdatePaintable);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
+(*jparams RTSLayerInfoPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cInitUpdatePaintable(this.f90initUpdatePaintable, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO_rV InitUpdatePaintable*)
 PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m90updateRTSLayerInfoInit9019090pO90rV*(l90hudPaintable: Object);
 BEGIN
         this.f90initUpdatePaintable := l90hudPaintable;
 END m90updateRTSLayerInfoInit9019090pO90rV;
-PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m90updateRTSLayerInfoSelection9019090pO90rV*(l90hudPaintable: Object);
+(*jparams RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO_rV SelectionHudPaintable*)
+PROCEDURE (VAR this: RTSLayerInfoPaintableDesc) m90updateRTSLayerInfoSelection9019090pO90rV*(l90hudPaintable90j1: Object);
 BEGIN
-        jm90updateSelectionInfo9009090h9090cSelectionHudPaintable(l90hudPaintable);
+        jm90updateSelectionInfo9009090h9090cSelectionHudPaintable(l90hudPaintable90j1);
         IF jr90exc # NIL THEN RETURN END;
-        this.f90initUpdatePaintable := l90hudPaintable;
+        this.f90initUpdatePaintable := l90hudPaintable90j1;
 END m90updateRTSLayerInfoSelection9019090pO90rV;
 

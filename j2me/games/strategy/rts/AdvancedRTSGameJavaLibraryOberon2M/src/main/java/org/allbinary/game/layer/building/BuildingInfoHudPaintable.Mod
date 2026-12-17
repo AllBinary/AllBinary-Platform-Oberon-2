@@ -58,11 +58,11 @@ PROCEDURE BuildingInfoHudPaintable9090init9009090p*(this: BuildingInfoHudPaintab
     l90y: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N80168: Object;
-    jexc90N80168: Object;
-    jtbrk90N80168: BOOLEAN;
-    jtcont90N80168: BOOLEAN;
-  PROCEDURE jtry90N80168();
+    jres90N801994: Object;
+    jexc90N801994: Object;
+    jtbrk90N801994: BOOLEAN;
+    jtcont90N801994: BOOLEAN;
+  PROCEDURE jtry90N801994();
   BEGIN
             l90basicHudFactory := BasicHudFactory9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -78,7 +78,7 @@ PROCEDURE BuildingInfoHudPaintable9090init9009090p*(this: BuildingInfoHudPaintab
             IF jr90exc # NIL THEN RETURN END;
             l90maxHealthHud := BuildingNumberHud9090new90999090hTIOOIIIIZ(jr90str("/ "), 99999, l90basicHudFactory, l90basicColor, l90textX, l90y, 3, (jm90length9009090h9090cString(this.f90HEALTH) + 1), FALSE);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N80168;
+  END jtry90N801994;
 BEGIN
     SelectionHudPaintable9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
@@ -94,19 +94,19 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90maxHealthHud := jgetf90NULL90NUMBER90STRING90HUD9090cNumberStringHudFactory(l90numberStringHudFactory);
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N80168 := FALSE; jtcont90N80168 := FALSE; jres90N80168 := NIL;
-        jtry90N80168(); jres90N80168 := jr90takeExc();
-        IF jres90N80168 # NIL THEN
-            jexc90N80168 := jr90excObj(jres90N80168);
+        jtbrk90N801994 := FALSE; jtcont90N801994 := FALSE; jres90N801994 := NIL;
+        jtry90N801994(); jres90N801994 := jr90takeExc();
+        IF jres90N801994 # NIL THEN
+            jexc90N801994 := jr90excObj(jres90N801994);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N80168) THEN
-                l90e := jexc90N80168;
+            IF jisa90Exception(jexc90N801994) THEN
+                l90e := jexc90N801994;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N80168);
+                jr90throw(jres90N801994);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -126,6 +126,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BuildingInfoHudPaintable9090new9009090p;
+(*jparams BuildingInfoHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BuildingInfoHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -140,6 +141,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams BuildingInfoHudPaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: BuildingInfoHudPaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         BuildingInfoHudPaintable9090super90setBasicColorP9019090hO(this.jself, l90basicColor);
@@ -153,6 +155,7 @@ BEGIN
         jm90setBasicColorP9019090hO9090cNumberStringHud(this.f90maxHealthHud, l90basicColor);
         IF jr90exc # NIL THEN RETURN END;
 END m90setBasicColorP9019090pO90rV;
+(*jparams BuildingInfoHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BuildingInfoHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         BuildingInfoHudPaintable9090super90paint9019090hO(this.jself, l90graphics);
@@ -192,6 +195,7 @@ BEGIN
         jm90set9019090hI9090cNumberStringHud(this.f90maxHealthHud, jm90getMaxHealth9009090h9090cHealth(jm90getHealthInterface9009090h9090cBuildingLayer(l90buildingLayer)));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateSelectionInfo9009090p90rV;
+(*jparams BuildingInfoHudPaintable__m_setRtsLayer_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: BuildingInfoHudPaintableDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         this.f90rtsLayer := l90rtsLayer;
@@ -242,6 +246,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BuildingNumberHud9090new90999090pTIOOIIIIZ;
+(*jparams BuildingNumberHud__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: BuildingNumberHudDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;

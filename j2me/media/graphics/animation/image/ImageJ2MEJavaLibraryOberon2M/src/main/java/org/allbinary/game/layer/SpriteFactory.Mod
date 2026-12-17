@@ -50,6 +50,7 @@ BEGIN
         RETURN SpriteFactory9090sget90instance();
     RETURN NIL;
 END SpriteFactory9090s90getInstance9009090p;
+(*jparams SpriteFactory__m_createSprite_3__pOII_rO Image,_,_*)
 PROCEDURE (VAR this: SpriteFactoryDesc) m90createSprite9039090pOII90rO*(l90image: Object; l90frameWidth: INTEGER; l90frameHeight: INTEGER): Object;
 BEGIN
         RETURN Sprite9090new9039090hOII(l90image, l90frameWidth, l90frameHeight);

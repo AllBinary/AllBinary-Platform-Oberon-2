@@ -49,6 +49,7 @@ BEGIN
         RETURN jr90newObjArray(0);
     RETURN NIL;
 END m90getValidAdSpots9009090p90rAO;
+(*jparams AdConfiguration__m_process_1__pO_rV GameState*)
 PROCEDURE (VAR this: AdConfigurationDesc) m90process9019090pO90rV*(l90gameState: Object);
 BEGIN
 END m90process9019090pO90rV;

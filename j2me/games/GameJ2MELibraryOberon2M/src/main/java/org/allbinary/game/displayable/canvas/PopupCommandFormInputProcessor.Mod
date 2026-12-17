@@ -40,6 +40,7 @@ BEGIN
         RETURN PopupCommandFormInputProcessor9090super90processInput9019090hI(this.jself, l90key);
     RETURN 0;
 END m90processInput9019090pI90rI;
+(*jparams PopupCommandFormInputProcessor__m_processMotionInput_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: PopupCommandFormInputProcessorDesc) m90processMotionInput9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
         PopupCommandFormInputProcessor9090super90processMotionInput9019090hO(this.jself, l90motionGestureEvent);

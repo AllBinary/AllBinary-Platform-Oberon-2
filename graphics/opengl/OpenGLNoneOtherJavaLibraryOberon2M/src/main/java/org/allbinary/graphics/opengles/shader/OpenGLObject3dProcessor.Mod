@@ -38,9 +38,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLObject3dProcessor9090new9009090p;
+(*jparams OpenGLObject3dProcessor__m_process_2__pOO_rV GL10,Object*)
 PROCEDURE (VAR this: OpenGLObject3dProcessorDesc) m90process9029090pOO90rV*(l90gl: Object; l90object3d: Object);
 BEGIN
 END m90process9029090pOO90rV;
+(*jparams OpenGLObject3dProcessor__m_process_3__pOOI_rV GL10,Object,_*)
 PROCEDURE (VAR this: OpenGLObject3dProcessorDesc) m90process9039090pOOI90rV*(l90gl: Object; l90object3d: Object; l90index: INTEGER);
 BEGIN
 END m90process9039090pOOI90rV;

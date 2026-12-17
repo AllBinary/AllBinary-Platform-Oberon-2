@@ -50,6 +50,7 @@ BEGIN
         RETURN this.f90level;
     RETURN 0;
 END m90getLevel9009090p90rI;
+(*jparams GameInitializedEvent__m_setResourceLoadingLevel_1__pO_rV ResourceLoadingLevel*)
 PROCEDURE (VAR this: GameInitializedEventDesc) m90setResourceLoadingLevel9019090pO90rV*(l90resourceLoadingLevel: Object);
 BEGIN
         this.f90resourceLoadingLevel := l90resourceLoadingLevel;

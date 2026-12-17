@@ -42,6 +42,7 @@ BEGIN
         RETURN LineAnimation9090new9019090hO(this.f90basicColor);
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams LineAnimationFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: LineAnimationFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DiveAndDirectionalTrackingAICompositeVisitorFactory9090new9009090p;
+(*jparams DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO_rO DiveAndDirectionalTrackingAI*)
 PROCEDURE (VAR this: DiveAndDirectionalTrackingAICompositeVisitorFactoryDesc) m90getInstance9019090pO90rO*(l90diveBombAI: Object): Object;
 BEGIN
         RETURN Visitor9090s90getInstance9009090h();

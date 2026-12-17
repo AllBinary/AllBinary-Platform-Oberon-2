@@ -34,6 +34,7 @@ BEGIN
     this.f90logged := FALSE;
     this.f90fontHeight := 0;
 END MultipleScrollSelectionHorizontalForm9090initFields;
+(*jparams MultipleScrollSelectionHorizontalForm__s_createForm_7__pTAOOOIOO String,_,Rectangle,FormType,_,BasicColor,BasicColor*)
 PROCEDURE MultipleScrollSelectionHorizontalForm9090s90createForm9079090pTAOOOIOO*(l90title: Object; l90items: JObjArray; l90rectangle: Object; l90formType: Object; l90border: INTEGER; l90backgroundBasicColor: Object; l90foregroundBasicColor: Object): Object;
   VAR
     l90scrollSelectionForm: Object;
@@ -70,6 +71,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MultipleScrollSelectionHorizontalForm9090new9069090pTAOOIOO;
+(*jparams MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90fillRect9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90setColor9019090hI9090cGraphics(l90graphics, this.f90backgroundColor);
@@ -77,6 +79,7 @@ BEGIN
         jm90fillRect9049090hUUII9090cGraphics(l90graphics, this.f90x, this.f90y, jm90getWidth9009090h9090cRectangle(this.f90rectangle), jm90getHeight9009090h9090cRectangle(this.f90rectangle));
         IF jr90exc # NIL THEN RETURN END;
 END m90fillRect9019090pO90rV;
+(*jparams MultipleScrollSelectionHorizontalForm__m_init_2__pOO_rV Rectangle,FormType*)
 PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90init9029090pOO90rV*(l90rectangle: Object; l90formType: Object);
   VAR
     l90formTypeFactory: Object;
@@ -98,6 +101,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9029090pOO90rV;
+(*jparams MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -109,6 +113,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90paintHorizontal9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
   VAR
     l90dx2: INTEGER;
@@ -121,6 +126,7 @@ BEGIN
         RETURN l90dx;
     RETURN 0;
 END m90paintHorizontal9059090pOIOII90rI;
+(*jparams MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90paintVertical9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         MultipleScrollSelectionHorizontalForm9090u90paintItem9059090hOIOII(this.jself, l90graphics, l90index, l90item, l90dx, l90dy);
@@ -135,6 +141,7 @@ BEGIN
         RETURN MultipleScrollSelectionHorizontalForm9090u90getSelectedIndex9009090h(this.jself);
     RETURN 0;
 END m90getStartIndex9009090p90rI;
+(*jparams MultipleScrollSelectionHorizontalForm__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90start: INTEGER;
@@ -144,11 +151,11 @@ PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90paint9019090p
     l90item: Object;
     l90index: INTEGER;
     l90e: Object;
-    jres90N785699: Object;
-    jexc90N785699: Object;
-    jtbrk90N785699: BOOLEAN;
-    jtcont90N785699: BOOLEAN;
-  PROCEDURE jtry90N785699();
+    jres90N78604: Object;
+    jexc90N78604: Object;
+    jtbrk90N78604: BOOLEAN;
+    jtcont90N78604: BOOLEAN;
+  PROCEDURE jtry90N78604();
   BEGIN
             jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
             IF jr90exc # NIL THEN RETURN END;
@@ -182,19 +189,19 @@ PROCEDURE (VAR this: MultipleScrollSelectionHorizontalFormDesc) m90paint9019090p
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N785699;
+  END jtry90N78604;
 BEGIN
-        jtbrk90N785699 := FALSE; jtcont90N785699 := FALSE; jres90N785699 := NIL;
-        jtry90N785699(); jres90N785699 := jr90takeExc();
-        IF jres90N785699 # NIL THEN
-            jexc90N785699 := jr90excObj(jres90N785699);
+        jtbrk90N78604 := FALSE; jtcont90N78604 := FALSE; jres90N78604 := NIL;
+        jtry90N78604(); jres90N78604 := jr90takeExc();
+        IF jres90N78604 # NIL THEN
+            jexc90N78604 := jr90excObj(jres90N78604);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N785699) THEN
-                l90e := jexc90N785699;
+            IF jisa90Exception(jexc90N78604) THEN
+                l90e := jexc90N78604;
             PreLogUtil9090s90put9039090hTOT(jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90PAINT9090cCanvasStrings(this.f90canvasStrings));
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N785699);
+                jr90throw(jres90N78604);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

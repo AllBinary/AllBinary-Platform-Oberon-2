@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AllBinaryTiledLayerFactory9090new9009090p;
+(*jparams AllBinaryTiledLayerFactory__m_getInstance_2__pOO_rO RaceTrackInfo,RaceTrackData*)
 PROCEDURE (VAR this: AllBinaryTiledLayerFactoryDesc) m90getInstance9029090pOO90rO*(l90raceTrackInfo: Object; l90raceTrackData: Object): Object;
   VAR
     l90allbinaryTiledLayer: Object;
@@ -50,6 +51,7 @@ BEGIN
         RETURN l90allbinaryTiledLayer;
     RETURN NIL;
 END m90getInstance9029090pOO90rO;
+(*jparams AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO_rO RaceTrackData*)
 PROCEDURE (VAR this: AllBinaryTiledLayerFactoryDesc) m90getMiniInstance9019090pO90rO*(l90raceTrackData: Object): Object;
   VAR
     l90smallIntegerSingletonFactory: Object;

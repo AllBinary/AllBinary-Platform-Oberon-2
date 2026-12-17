@@ -87,6 +87,7 @@ BEGIN
         RETURN this.f90backgroundBasicColor;
     RETURN NIL;
 END m90getBackgroundBasicColor9009090p90rO;
+(*jparams AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: AllBinaryGameLayerManagerDesc) m90setBackgroundBasicColor9019090pO90rV*(l90backgroundBasicColor: Object);
 BEGIN
         this.f90backgroundBasicColor := l90backgroundBasicColor;
@@ -98,6 +99,7 @@ BEGIN
         RETURN this.f90foregroundBasicColor;
     RETURN NIL;
 END m90getForegroundBasicColor9009090p90rO;
+(*jparams AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: AllBinaryGameLayerManagerDesc) m90setForegroundBasicColor9019090pO90rV*(l90foregroundBasicColor: Object);
 BEGIN
         this.f90foregroundBasicColor := l90foregroundBasicColor;
@@ -109,10 +111,12 @@ BEGIN
         RETURN this.f90gameInfo;
     RETURN NIL;
 END m90getGameInfo9009090p90rO;
+(*jparams AllBinaryGameLayerManager__m_setGameInfo_1__pO_rV GameInfo*)
 PROCEDURE (VAR this: AllBinaryGameLayerManagerDesc) m90setGameInfo9019090pO90rV*(l90gameInfo: Object);
 BEGIN
         this.f90gameInfo := l90gameInfo;
 END m90setGameInfo9019090pO90rV;
+(*jparams AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: AllBinaryGameLayerManagerDesc) m90setLayerProcessorList9019090pO90rV*(l90list: Object);
   VAR
     l90layerProcessorInterfaceArray: JObjArray;
@@ -134,6 +138,7 @@ BEGIN
         AllBinaryGameLayerManager9090u90setLayerProcessorArray9019090hAO(this.jself, l90layerProcessorInterfaceArray);
         IF jr90exc # NIL THEN RETURN END;
 END m90setLayerProcessorList9019090pO90rV;
+(*jparams AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO_rV PlayerGameInputCompositeInterface*)
 PROCEDURE (VAR this: AllBinaryGameLayerManagerDesc) m90setPlayerGameInputCompositeInterface9019090pO90rV*(l90playerGameInputCompositeInterface: Object);
 BEGIN
         this.f90playerGameInputCompositeInterface := l90playerGameInputCompositeInterface;

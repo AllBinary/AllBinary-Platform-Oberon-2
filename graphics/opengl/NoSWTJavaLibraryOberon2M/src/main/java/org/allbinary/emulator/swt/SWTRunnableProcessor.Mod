@@ -47,6 +47,7 @@ BEGIN
         RETURN SWTRunnableProcessor9090sget90instanceR();
     RETURN NIL;
 END SWTRunnableProcessor9090s90getInstance9009090p;
+(*jparams SWTRunnableProcessor__m_process_1__pO_rV EclipseDisplay*)
 PROCEDURE (VAR this: SWTRunnableProcessorDesc) m90process9019090pO90rV*(l90display: Object);
 BEGIN
 END m90process9019090pO90rV;

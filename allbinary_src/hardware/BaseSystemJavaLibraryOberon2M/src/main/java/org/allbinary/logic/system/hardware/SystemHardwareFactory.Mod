@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SystemHardwareFactory9090new9009090p;
+(*jparams SystemHardwareFactory__m_getInstance_1__pO_rO GenericOperatingSystem*)
 PROCEDURE (VAR this: SystemHardwareFactoryDesc) m90getInstance9019090pO90rO*(l90operatingSystemInterface: Object): Object;
   VAR
     l90e: Object;

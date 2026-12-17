@@ -46,6 +46,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getLayerManager9009090p90rO;
+(*jparams NullAllBinaryGameCanvas__m_addCommand_1__pO_rV Command*)
 PROCEDURE (VAR this: NullAllBinaryGameCanvasDesc) m90addCommand9019090pO90rV*(l90cmd: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -63,11 +64,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m90getWidth9009090p90rI;
+(*jparams NullAllBinaryGameCanvas__m_removeCommand_1__pO_rV Command*)
 PROCEDURE (VAR this: NullAllBinaryGameCanvasDesc) m90removeCommand9019090pO90rV*(l90cmd: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90removeCommand9019090pO90rV;
+(*jparams NullAllBinaryGameCanvas__m_setCommandListener_1__pO_rV CommandListener*)
 PROCEDURE (VAR this: NullAllBinaryGameCanvasDesc) m90setCommandListener9019090pO90rV*(l90l: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

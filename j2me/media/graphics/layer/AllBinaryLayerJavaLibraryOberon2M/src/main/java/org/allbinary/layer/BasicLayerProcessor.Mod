@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicLayerProcessor9090new9009090p;
+(*jparams BasicLayerProcessor__m_add_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: BasicLayerProcessorDesc) m90add9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90layerInterface)) THEN
@@ -54,6 +55,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams BasicLayerProcessor__m_process_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: BasicLayerProcessorDesc) m90process9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         jr90throw(Exception9090new9019090hT(jgetf90NOT90IMPLEMENTED9090cCommonStrings(CommonStrings9090s90getInstance9009090h())));

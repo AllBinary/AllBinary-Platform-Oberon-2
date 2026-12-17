@@ -68,6 +68,7 @@ BEGIN
         this.f90eventListenerInterfaceList := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams RawKeyEventHandler__m_addListeners_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: RawKeyEventHandlerDesc) m90addListeners9019090pO90rV*(l90vector: Object);
   VAR
     l90eventListenerInterface: Object;
@@ -88,6 +89,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addListeners9019090pO90rV;
+(*jparams RawKeyEventHandler__m_addListenerSingleThreaded_1__pO_rV RawKeyEventListener*)
 PROCEDURE (VAR this: RawKeyEventHandlerDesc) m90addListenerSingleThreaded9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface)) THEN
@@ -96,6 +98,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addListenerSingleThreaded9019090pO90rV;
+(*jparams RawKeyEventHandler__m_addListener_1__pO_rV RawKeyEventListener*)
 PROCEDURE (VAR this: RawKeyEventHandlerDesc) m90addListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface)) THEN
@@ -104,11 +107,13 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addListener9019090pO90rV;
+(*jparams RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO_rV RawKeyEventListener*)
 PROCEDURE (VAR this: RawKeyEventHandlerDesc) m90removeListenerSingleThreaded9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListenerSingleThreaded9019090pO90rV;
+(*jparams RawKeyEventHandler__m_removeListener_1__pO_rV RawKeyEventListener*)
 PROCEDURE (VAR this: RawKeyEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90eventListenerInterfaceList, l90eventListenerInterface);
@@ -157,6 +162,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90fireEvent9039090pIIZ90rV;
+(*jparams RawKeyEventHandler__m_process_4__pIIZO_rV _,_,_,RawKeyEventListener*)
 PROCEDURE (VAR this: RawKeyEventHandlerDesc) m90process9049090pIIZO90rV*(l90keyCode: INTEGER; l90deviceId: INTEGER; l90repeated: BOOLEAN; l90eventListenerInterface: Object);
 BEGIN
         jm90onEventRaw9039090hIIZ9090cRawKeyEventListener(l90eventListenerInterface, l90keyCode, l90deviceId, l90repeated);

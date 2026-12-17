@@ -65,6 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StringUtil9090new9009090p;
+(*jparams StringUtil__m_getNonNull_1__pT_rT String*)
 PROCEDURE (VAR this: StringUtilDesc) m90getNonNull9019090pT90rT*(l90string: Object): Object;
 BEGIN
         RETURN l90string;
@@ -75,6 +76,7 @@ BEGIN
         RETURN this.f90stringArray;
     RETURN NIL;
 END m90getArrayInstance9009090p90rAT;
+(*jparams StringUtil__m_count_2__pTC_rI String,_*)
 PROCEDURE (VAR this: StringUtilDesc) m90count9029090pTC90rI*(l90string: Object; l90aChar: INTEGER): INTEGER;
   VAR
     l90count: INTEGER;
@@ -97,6 +99,7 @@ BEGIN
         RETURN l90count;
     RETURN 0;
 END m90count9029090pTC90rI;
+(*jparams StringUtil__m_toString_1__pO_rT Object*)
 PROCEDURE (VAR this: StringUtilDesc) m90toString9019090pO90rT*(l90anyType: Object): Object;
 BEGIN
         IF (l90anyType # NIL) THEN

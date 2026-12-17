@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OptimizedGameInputLayerProcessorForCollidableLayer9090new9009090p;
+(*jparams OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI_rV AllBinaryLayerManager,AllBinaryLayer,_*)
 PROCEDURE (VAR this: OptimizedGameInputLayerProcessorForCollidableLayerDesc) m90processAt9039090pOOI90rV*(l90allBinaryLayerManager: Object; l90layerInterface: Object; l90index: INTEGER);
   VAR
     l90gameInputInterface: Object;
@@ -44,6 +45,7 @@ BEGIN
         jm90processInput9019090hO9090cAllBinaryGameLayer(l90gameInputInterface, l90allBinaryLayerManager);
         IF jr90exc # NIL THEN RETURN END;
 END m90processAt9039090pOOI90rV;
+(*jparams OptimizedGameInputLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO_rZ AllBinaryLayer*)
 PROCEDURE (VAR this: OptimizedGameInputLayerProcessorForCollidableLayerDesc) m90isProcessorLayer9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         IF jm90implmentsGameInputInterface9009090h9090cAllBinaryLayer(l90layerInterface) THEN

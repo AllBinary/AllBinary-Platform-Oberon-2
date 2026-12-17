@@ -47,6 +47,7 @@ BEGIN
         RETURN GameFeatureEventHandler9090sget90gameKeyEventHandler();
     RETURN NIL;
 END GameFeatureEventHandler9090s90getInstance9009090p;
+(*jparams GameFeatureEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: GameFeatureEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90gameFeatureListenerInterface: Object;

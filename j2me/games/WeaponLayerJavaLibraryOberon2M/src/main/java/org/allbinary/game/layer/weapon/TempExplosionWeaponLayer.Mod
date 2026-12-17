@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TempExplosionWeaponLayer9090new9069090pTOOOOI;
+(*jparams TempExplosionWeaponLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: TempExplosionWeaponLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         IF jm90isTime9019090hJ9090cTimeDelayHelper(this.f90timeDelayHelper, jgetf90startTime9090cGameTickTimeDelayHelper(GameTickTimeDelayHelperFactory9090s90getInstance9009090h())) THEN

@@ -50,6 +50,7 @@ BEGIN
         RETURN GameStatisticsFactory9090sget90instance();
     RETURN NIL;
 END GameStatisticsFactory9090s90getInstance9009090p;
+(*jparams GameStatisticsFactory__m_add_1__pT_rV String*)
 PROCEDURE (VAR this: GameStatisticsFactoryDesc) m90add9019090pT90rV*(l90string: Object);
 BEGIN
         IF (jm90length9009090h9090cStringMaker(this.f90stringBuffer) > 12000) THEN

@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SpinnerAI9090new9039090pAIOO;
+(*jparams SpinnerAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: SpinnerAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
 BEGIN
         IF this.f90isEven THEN

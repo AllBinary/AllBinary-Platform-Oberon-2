@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END KeyValueDrawString9090new9029090pTI;
+(*jparams KeyValueDrawString__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: KeyValueDrawStringDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90labelWidth: INTEGER;
@@ -57,6 +58,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams KeyValueDrawString__m_paint_2__pOI_rV Graphics,_*)
 PROCEDURE (VAR this: KeyValueDrawStringDesc) m90paint9029090pOI90rV*(l90graphics: Object; l90y: INTEGER);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -66,6 +68,7 @@ BEGIN
         jm90drawString9049090hTIII9090cGraphics(l90graphics, this.f90value, this.f90valueX, l90y, 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9029090pOI90rV;
+(*jparams KeyValueDrawString__m_update_1__pT_rV String*)
 PROCEDURE (VAR this: KeyValueDrawStringDesc) m90update9019090pT90rV*(l90value: Object);
 BEGIN
         this.f90value := l90value;

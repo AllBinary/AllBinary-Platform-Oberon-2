@@ -60,6 +60,7 @@ BEGIN
         jm90update9009090h9090cPlayerGameInput(PreGameSelectionGameInputProcessor9090u90getPlayerGameInput9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90process9009090p90rV;
+(*jparams PreGameSelectionGameInputProcessor__m_onInput_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: PreGameSelectionGameInputProcessorDesc) m90onInput9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -116,6 +117,7 @@ BEGIN
         RETURN this.f90preGameSelectorPaintable;
     RETURN NIL;
 END m90getPreGameSelectorPaintable9009090p90rO;
+(*jparams PreGameSelectionGameInputProcessor__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: PreGameSelectionGameInputProcessorDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
 BEGIN
 END m90processInput9019090pO90rV;
@@ -177,11 +179,11 @@ PROCEDURE (VAR this: PreGameSelectionRunnableDesc) m90run9009090p90rV*();
     l90logUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N85710: Object;
-    jexc90N85710: Object;
-    jtbrk90N85710: BOOLEAN;
-    jtcont90N85710: BOOLEAN;
-  PROCEDURE jtry90N85710();
+    jres90N858799: Object;
+    jexc90N858799: Object;
+    jtbrk90N858799: BOOLEAN;
+    jtcont90N858799: BOOLEAN;
+  PROCEDURE jtry90N858799();
   BEGIN
                 PreGameSelectionRunnable9090u90setRunning9019090hZ(this.jself, TRUE);
                 IF jr90exc # NIL THEN RETURN END;
@@ -193,15 +195,15 @@ PROCEDURE (VAR this: PreGameSelectionRunnableDesc) m90run9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
                 PreGameSelectionRunnable9090u90setRunning9019090hZ(this.jself, FALSE);
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N85710;
+  END jtry90N858799;
 BEGIN
-            jtbrk90N85710 := FALSE; jtcont90N85710 := FALSE; jres90N85710 := NIL;
-            jtry90N85710(); jres90N85710 := jr90takeExc();
-            IF jres90N85710 # NIL THEN
-                jexc90N85710 := jr90excObj(jres90N85710);
+            jtbrk90N858799 := FALSE; jtcont90N858799 := FALSE; jres90N858799 := NIL;
+            jtry90N858799(); jres90N858799 := jr90takeExc();
+            IF jres90N858799 # NIL THEN
+                jexc90N858799 := jr90excObj(jres90N858799);
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N85710) THEN
-                    l90e := jexc90N85710;
+                IF jisa90Exception(jexc90N858799) THEN
+                    l90e := jexc90N858799;
                 PreGameSelectionRunnable9090u90setRunning9019090hZ(this.jself, FALSE);
                 IF jr90exc # NIL THEN RETURN END;
                 l90logUtil := LogUtil9090s90getInstance9009090h();
@@ -211,7 +213,7 @@ BEGIN
                 jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
                 ELSE
-                    jr90throw(jres90N85710);
+                    jr90throw(jres90N858799);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;

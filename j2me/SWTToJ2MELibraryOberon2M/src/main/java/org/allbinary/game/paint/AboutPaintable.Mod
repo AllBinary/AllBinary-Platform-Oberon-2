@@ -69,6 +69,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AboutPaintable9090new9029090pATAT;
+(*jparams AboutPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AboutPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -110,6 +111,7 @@ BEGIN
         RETURN this.f90paintableArray;
     RETURN NIL;
 END m90getPaintableArrayInstance9009090p90rAO;
+(*jparams AboutPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AboutPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90halfWidth: INTEGER;

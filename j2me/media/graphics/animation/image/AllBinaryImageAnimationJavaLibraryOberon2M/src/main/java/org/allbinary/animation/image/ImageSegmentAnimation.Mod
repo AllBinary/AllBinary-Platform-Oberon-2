@@ -84,6 +84,7 @@ BEGIN
         RETURN this.f90sequenceArray;
     RETURN NIL;
 END m90getSequence9009090p90rAI;
+(*jparams ImageSegmentAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ImageSegmentAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintXY9039090pOII90rV;

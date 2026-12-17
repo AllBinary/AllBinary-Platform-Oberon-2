@@ -41,11 +41,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SingleSensorGameUpdateProcessor9090new9009090p;
+(*jparams SingleSensorGameUpdateProcessor__m_process_1__pO_rV Object*)
 PROCEDURE (VAR this: SingleSensorGameUpdateProcessorDesc) m90process9019090pO90rV*(l90anyType: Object);
 BEGIN
         SingleSensorGameUpdateProcessor9090u90setNoSensors9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90process9019090pO90rV;
+(*jparams SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO_rV Object*)
 PROCEDURE (VAR this: SingleSensorGameUpdateProcessorDesc) m90sendNotifications9019090pO90rV*(l90anyType: Object);
 BEGIN
 END m90sendNotifications9019090pO90rV;

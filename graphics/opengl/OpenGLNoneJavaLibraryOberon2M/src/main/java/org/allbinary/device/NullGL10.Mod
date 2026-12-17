@@ -80,18 +80,21 @@ PROCEDURE (VAR this: NullGL10Desc) m90glColor4f9049090pFFFF90rV*(l90red: REAL; l
 BEGIN
         RETURN;
 END m90glColor4f9049090pFFFF90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glColorMask9049090pZZZZ90rV*(l90red: BOOLEAN; l90green: BOOLEAN; l90blue: BOOLEAN; l90alpha: BOOLEAN);
+PROCEDURE (VAR this: NullGL10Desc) m90glColorMask9049090pZZZZ90rV*(l90red90j1: BOOLEAN; l90green90j1: BOOLEAN; l90blue90j1: BOOLEAN; l90alpha90j1: BOOLEAN);
 BEGIN
         RETURN;
 END m90glColorMask9049090pZZZZ90rV;
+(*jparams NullGL10__m_glColorPointer_4__pIIIO_rV _,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glColorPointer9049090pIIIO90rV*(l90size: INTEGER; l90type: INTEGER; l90stride: INTEGER; l90pointer: Object);
 BEGIN
         RETURN;
 END m90glColorPointer9049090pIIIO90rV;
+(*jparams NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO_rV _,_,_,_,_,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glCompressedTexImage2D9089090pIIIIIIIO90rV*(l90target: INTEGER; l90level: INTEGER; l90internalformat: INTEGER; l90width: INTEGER; l90height: INTEGER; l90border: INTEGER; l90imageSize: INTEGER; l90data: Object);
 BEGIN
         RETURN;
 END m90glCompressedTexImage2D9089090pIIIIIIIO90rV;
+(*jparams NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO_rV _,_,_,_,_,_,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glCompressedTexSubImage2D90999090pIIIIIIIIO90rV*(l90target: INTEGER; l90level: INTEGER; l90xoffset: INTEGER; l90yoffset: INTEGER; l90width: INTEGER; l90height: INTEGER; l90format: INTEGER; l90imageSize: INTEGER; l90data: Object);
 BEGIN
         RETURN;
@@ -112,7 +115,8 @@ PROCEDURE (VAR this: NullGL10Desc) m90glDeleteTextures9039090pIAII90rV*(l90n: IN
 BEGIN
         RETURN;
 END m90glDeleteTextures9039090pIAII90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glDeleteTextures9029090pIO90rV*(l90n: INTEGER; l90textures: Object);
+(*jparams NullGL10__m_glDeleteTextures_2__pIO_rV _,IntBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glDeleteTextures9029090pIO90rV*(l90n: INTEGER; l90textures90j1: Object);
 BEGIN
         RETURN;
 END m90glDeleteTextures9029090pIO90rV;
@@ -140,6 +144,7 @@ PROCEDURE (VAR this: NullGL10Desc) m90glDrawArrays9039090pIII90rV*(l90mode: INTE
 BEGIN
         RETURN;
 END m90glDrawArrays9039090pIII90rV;
+(*jparams NullGL10__m_glDrawElements_4__pIIIO_rV _,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glDrawElements9049090pIIIO90rV*(l90mode: INTEGER; l90count: INTEGER; l90type: INTEGER; l90indices: Object);
 BEGIN
         RETURN;
@@ -168,7 +173,8 @@ PROCEDURE (VAR this: NullGL10Desc) m90glFogfv9039090pIAFI90rV*(l90pname: INTEGER
 BEGIN
         RETURN;
 END m90glFogfv9039090pIAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glFogfv9029090pIO90rV*(l90pname: INTEGER; l90params: Object);
+(*jparams NullGL10__m_glFogfv_2__pIO_rV _,FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glFogfv9029090pIO90rV*(l90pname: INTEGER; l90params90j1: Object);
 BEGIN
         RETURN;
 END m90glFogfv9029090pIO90rV;
@@ -184,7 +190,8 @@ PROCEDURE (VAR this: NullGL10Desc) m90glGenTextures9039090pIAII90rV*(l90n: INTEG
 BEGIN
         RETURN;
 END m90glGenTextures9039090pIAII90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glGenTextures9029090pIO90rV*(l90n: INTEGER; l90textures: Object);
+(*jparams NullGL10__m_glGenTextures_2__pIO_rV _,IntBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glGenTextures9029090pIO90rV*(l90n: INTEGER; l90textures90j1: Object);
 BEGIN
         RETURN;
 END m90glGenTextures9029090pIO90rV;
@@ -193,11 +200,12 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m90glGetError9009090p90rI;
-PROCEDURE (VAR this: NullGL10Desc) m90glGetIntegerv9039090pIAII90rV*(l90pname: INTEGER; l90params: JIntArray; l90offset: INTEGER);
+PROCEDURE (VAR this: NullGL10Desc) m90glGetIntegerv9039090pIAII90rV*(l90pname: INTEGER; l90params90j2: JIntArray; l90offset: INTEGER);
 BEGIN
         RETURN;
 END m90glGetIntegerv9039090pIAII90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glGetIntegerv9029090pIO90rV*(l90pname: INTEGER; l90params: Object);
+(*jparams NullGL10__m_glGetIntegerv_2__pIO_rV _,IntBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glGetIntegerv9029090pIO90rV*(l90pname: INTEGER; l90params90j3: Object);
 BEGIN
         RETURN;
 END m90glGetIntegerv9029090pIO90rV;
@@ -218,7 +226,8 @@ PROCEDURE (VAR this: NullGL10Desc) m90glLightModelfv9039090pIAFI90rV*(l90pname: 
 BEGIN
         RETURN;
 END m90glLightModelfv9039090pIAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glLightModelfv9029090pIO90rV*(l90pname: INTEGER; l90params: Object);
+(*jparams NullGL10__m_glLightModelfv_2__pIO_rV _,FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glLightModelfv9029090pIO90rV*(l90pname: INTEGER; l90params90j1: Object);
 BEGIN
         RETURN;
 END m90glLightModelfv9029090pIO90rV;
@@ -230,11 +239,12 @@ PROCEDURE (VAR this: NullGL10Desc) m90glLightfv9049090pIIAFI90rV*(l90light: INTE
 BEGIN
         RETURN;
 END m90glLightfv9049090pIIAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glLightfv9039090pIIO90rV*(l90light: INTEGER; l90pname: INTEGER; l90params: Object);
+(*jparams NullGL10__m_glLightfv_3__pIIO_rV _,_,FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glLightfv9039090pIIO90rV*(l90light: INTEGER; l90pname: INTEGER; l90params90j1: Object);
 BEGIN
         RETURN;
 END m90glLightfv9039090pIIO90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glLineWidth9019090pF90rV*(l90width: REAL);
+PROCEDURE (VAR this: NullGL10Desc) m90glLineWidth9019090pF90rV*(l90width90j1: REAL);
 BEGIN
         RETURN;
 END m90glLineWidth9019090pF90rV;
@@ -246,7 +256,8 @@ PROCEDURE (VAR this: NullGL10Desc) m90glLoadMatrixf9029090pAFI90rV*(l90m: JFloat
 BEGIN
         RETURN;
 END m90glLoadMatrixf9029090pAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glLoadMatrixf9019090pO90rV*(l90m: Object);
+(*jparams NullGL10__m_glLoadMatrixf_1__pO_rV FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glLoadMatrixf9019090pO90rV*(l90m90j1: Object);
 BEGIN
         RETURN;
 END m90glLoadMatrixf9019090pO90rV;
@@ -262,7 +273,8 @@ PROCEDURE (VAR this: NullGL10Desc) m90glMaterialfv9049090pIIAFI90rV*(l90face: IN
 BEGIN
         RETURN;
 END m90glMaterialfv9049090pIIAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glMaterialfv9039090pIIO90rV*(l90face: INTEGER; l90pname: INTEGER; l90params: Object);
+(*jparams NullGL10__m_glMaterialfv_3__pIIO_rV _,_,FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glMaterialfv9039090pIIO90rV*(l90face: INTEGER; l90pname: INTEGER; l90params90j1: Object);
 BEGIN
         RETURN;
 END m90glMaterialfv9039090pIIO90rV;
@@ -274,11 +286,12 @@ PROCEDURE (VAR this: NullGL10Desc) m90glMultMatrixf9029090pAFI90rV*(l90m: JFloat
 BEGIN
         RETURN;
 END m90glMultMatrixf9029090pAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glMultMatrixf9019090pO90rV*(l90m: Object);
+(*jparams NullGL10__m_glMultMatrixf_1__pO_rV FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glMultMatrixf9019090pO90rV*(l90m90j1: Object);
 BEGIN
         RETURN;
 END m90glMultMatrixf9019090pO90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glMultiTexCoord4f9059090pIFFFF90rV*(l90target: INTEGER; l90s: REAL; l90t: REAL; l90r: REAL; l90q: REAL);
+PROCEDURE (VAR this: NullGL10Desc) m90glMultiTexCoord4f9059090pIFFFF90rV*(l90target: INTEGER; l90s90j1: REAL; l90t: REAL; l90r: REAL; l90q: REAL);
 BEGIN
         RETURN;
 END m90glMultiTexCoord4f9059090pIFFFF90rV;
@@ -286,6 +299,7 @@ PROCEDURE (VAR this: NullGL10Desc) m90glNormal3f9039090pFFF90rV*(l90nx: REAL; l9
 BEGIN
         RETURN;
 END m90glNormal3f9039090pFFF90rV;
+(*jparams NullGL10__m_glNormalPointer_3__pIIO_rV _,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glNormalPointer9039090pIIO90rV*(l90type: INTEGER; l90stride: INTEGER; l90pointer: Object);
 BEGIN
         RETURN;
@@ -294,11 +308,11 @@ PROCEDURE (VAR this: NullGL10Desc) m90glOrthof9069090pFFFFFF90rV*(l90left: REAL;
 BEGIN
         RETURN;
 END m90glOrthof9069090pFFFFFF90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glPixelStorei9029090pII90rV*(l90pname: INTEGER; l90param: INTEGER);
+PROCEDURE (VAR this: NullGL10Desc) m90glPixelStorei9029090pII90rV*(l90pname: INTEGER; l90param90j1: INTEGER);
 BEGIN
         RETURN;
 END m90glPixelStorei9029090pII90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glPointSize9019090pF90rV*(l90size: REAL);
+PROCEDURE (VAR this: NullGL10Desc) m90glPointSize9019090pF90rV*(l90size90j1: REAL);
 BEGIN
         RETURN;
 END m90glPointSize9019090pF90rV;
@@ -314,15 +328,16 @@ PROCEDURE (VAR this: NullGL10Desc) m90glPushMatrix9009090p90rV*();
 BEGIN
         RETURN;
 END m90glPushMatrix9009090p90rV;
+(*jparams NullGL10__m_glReadPixels_7__pIIIIIIO_rV _,_,_,_,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glReadPixels9079090pIIIIIIO90rV*(l90x: INTEGER; l90y: INTEGER; l90width: INTEGER; l90height: INTEGER; l90format: INTEGER; l90type: INTEGER; l90pixels: Object);
 BEGIN
         RETURN;
 END m90glReadPixels9079090pIIIIIIO90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glRotatef9049090pFFFF90rV*(l90angle: REAL; l90x: REAL; l90y: REAL; l90z: REAL);
+PROCEDURE (VAR this: NullGL10Desc) m90glRotatef9049090pFFFF90rV*(l90angle: REAL; l90x90j1: REAL; l90y90j1: REAL; l90z: REAL);
 BEGIN
         RETURN;
 END m90glRotatef9049090pFFFF90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glRotatex9049090pIIII90rV*(l90angle: INTEGER; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+PROCEDURE (VAR this: NullGL10Desc) m90glRotatex9049090pIIII90rV*(l90angle90j1: INTEGER; l90x: INTEGER; l90y: INTEGER; l90z90j1: INTEGER);
 BEGIN
         RETURN;
 END m90glRotatex9049090pIIII90rV;
@@ -330,11 +345,11 @@ PROCEDURE (VAR this: NullGL10Desc) m90glSampleCoverage9029090pFZ90rV*(l90value: 
 BEGIN
         RETURN;
 END m90glSampleCoverage9029090pFZ90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glScalef9039090pFFF90rV*(l90x: REAL; l90y: REAL; l90z: REAL);
+PROCEDURE (VAR this: NullGL10Desc) m90glScalef9039090pFFF90rV*(l90x90j1: REAL; l90y90j1: REAL; l90z: REAL);
 BEGIN
         RETURN;
 END m90glScalef9039090pFFF90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glScalex9039090pIII90rV*(l90x: INTEGER; l90y: INTEGER; l90z: INTEGER);
+PROCEDURE (VAR this: NullGL10Desc) m90glScalex9039090pIII90rV*(l90x: INTEGER; l90y: INTEGER; l90z90j1: INTEGER);
 BEGIN
         RETURN;
 END m90glScalex9039090pIII90rV;
@@ -346,7 +361,7 @@ PROCEDURE (VAR this: NullGL10Desc) m90glShadeModel9019090pI90rV*(l90mode: INTEGE
 BEGIN
         RETURN;
 END m90glShadeModel9019090pI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glStencilFunc9039090pIII90rV*(l90func: INTEGER; l90ref: INTEGER; l90mask: INTEGER);
+PROCEDURE (VAR this: NullGL10Desc) m90glStencilFunc9039090pIII90rV*(l90func: INTEGER; l90ref90j1: INTEGER; l90mask: INTEGER);
 BEGIN
         RETURN;
 END m90glStencilFunc9039090pIII90rV;
@@ -358,6 +373,7 @@ PROCEDURE (VAR this: NullGL10Desc) m90glStencilOp9039090pIII90rV*(l90fail: INTEG
 BEGIN
         RETURN;
 END m90glStencilOp9039090pIII90rV;
+(*jparams NullGL10__m_glTexCoordPointer_4__pIIIO_rV _,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glTexCoordPointer9049090pIIIO90rV*(l90size: INTEGER; l90type: INTEGER; l90stride: INTEGER; l90pointer: Object);
 BEGIN
         RETURN;
@@ -370,10 +386,12 @@ PROCEDURE (VAR this: NullGL10Desc) m90glTexEnvfv9049090pIIAFI90rV*(l90target: IN
 BEGIN
         RETURN;
 END m90glTexEnvfv9049090pIIAFI90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glTexEnvfv9039090pIIO90rV*(l90target: INTEGER; l90pname: INTEGER; l90params: Object);
+(*jparams NullGL10__m_glTexEnvfv_3__pIIO_rV _,_,FloatBuffer*)
+PROCEDURE (VAR this: NullGL10Desc) m90glTexEnvfv9039090pIIO90rV*(l90target: INTEGER; l90pname: INTEGER; l90params90j1: Object);
 BEGIN
         RETURN;
 END m90glTexEnvfv9039090pIIO90rV;
+(*jparams NullGL10__m_glTexImage2D_9__pIIIIIIIIO_rV _,_,_,_,_,_,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glTexImage2D90999090pIIIIIIIIO90rV*(l90target: INTEGER; l90level: INTEGER; l90internalformat: INTEGER; l90width: INTEGER; l90height: INTEGER; l90border: INTEGER; l90format: INTEGER; l90type: INTEGER; l90pixels: Object);
 BEGIN
         RETURN;
@@ -382,18 +400,20 @@ PROCEDURE (VAR this: NullGL10Desc) m90glTexParameterf9039090pIIF90rV*(l90target:
 BEGIN
         RETURN;
 END m90glTexParameterf9039090pIIF90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glTexParameteri9039090pIII90rV*(l90target: INTEGER; l90pname: INTEGER; l90param: INTEGER);
+PROCEDURE (VAR this: NullGL10Desc) m90glTexParameteri9039090pIII90rV*(l90target: INTEGER; l90pname: INTEGER; l90param90j1: INTEGER);
 BEGIN
         RETURN;
 END m90glTexParameteri9039090pIII90rV;
+(*jparams NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO_rV _,_,_,_,_,_,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glTexSubImage2D90999090pIIIIIIIIO90rV*(l90target: INTEGER; l90level: INTEGER; l90xoffset: INTEGER; l90yoffset: INTEGER; l90width: INTEGER; l90height: INTEGER; l90format: INTEGER; l90type: INTEGER; l90pixels: Object);
 BEGIN
         RETURN;
 END m90glTexSubImage2D90999090pIIIIIIIIO90rV;
-PROCEDURE (VAR this: NullGL10Desc) m90glTranslatef9039090pFFF90rV*(l90x: REAL; l90y: REAL; l90z: REAL);
+PROCEDURE (VAR this: NullGL10Desc) m90glTranslatef9039090pFFF90rV*(l90x90j1: REAL; l90y90j1: REAL; l90z: REAL);
 BEGIN
         RETURN;
 END m90glTranslatef9039090pFFF90rV;
+(*jparams NullGL10__m_glVertexPointer_4__pIIIO_rV _,_,_,Buffer*)
 PROCEDURE (VAR this: NullGL10Desc) m90glVertexPointer9049090pIIIO90rV*(l90size: INTEGER; l90type: INTEGER; l90stride: INTEGER; l90pointer: Object);
 BEGIN
         RETURN;

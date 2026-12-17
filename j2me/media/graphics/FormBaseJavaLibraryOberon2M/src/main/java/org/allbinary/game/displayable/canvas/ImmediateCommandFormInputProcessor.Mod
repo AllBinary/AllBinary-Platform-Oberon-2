@@ -40,14 +40,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImmediateCommandFormInputProcessor9090new9049090pOIOO;
+(*jparams ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onPressGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
   VAR
     l90e: Object;
-    jres90N816399: Object;
-    jexc90N816399: Object;
-    jtbrk90N816399: BOOLEAN;
-    jtcont90N816399: BOOLEAN;
-  PROCEDURE jtry90N816399();
+    jres90N81802: Object;
+    jexc90N81802: Object;
+    jtbrk90N81802: BOOLEAN;
+    jtcont90N81802: BOOLEAN;
+  PROCEDURE jtry90N81802();
   BEGIN
             ImmediateCommandFormInputProcessor9090super90onPressGameKeyEvent9019090hO(this.jself, l90gameKeyEvent);
             IF jr90exc # NIL THEN RETURN END;
@@ -58,32 +59,33 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onPressGameKeyEv
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N816399;
+  END jtry90N81802;
 BEGIN
-        jtbrk90N816399 := FALSE; jtcont90N816399 := FALSE; jres90N816399 := NIL;
-        jtry90N816399(); jres90N816399 := jr90takeExc();
-        IF jres90N816399 # NIL THEN
-            jexc90N816399 := jr90excObj(jres90N816399);
+        jtbrk90N81802 := FALSE; jtcont90N81802 := FALSE; jres90N81802 := NIL;
+        jtry90N81802(); jres90N81802 := jr90takeExc();
+        IF jres90N81802 # NIL THEN
+            jexc90N81802 := jr90excObj(jres90N81802);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N816399) THEN
-                l90e := jexc90N816399;
+            IF jisa90Exception(jexc90N81802) THEN
+                l90e := jexc90N81802;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90PRESS90GAME90KEY9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N816399);
+                jr90throw(jres90N81802);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onPressGameKeyEvent9019090pO90rV;
+(*jparams ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onDownGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
   VAR
     l90e: Object;
-    jres90N819936: Object;
-    jexc90N819936: Object;
-    jtbrk90N819936: BOOLEAN;
-    jtcont90N819936: BOOLEAN;
-  PROCEDURE jtry90N819936();
+    jres90N8209999: Object;
+    jexc90N8209999: Object;
+    jtbrk90N8209999: BOOLEAN;
+    jtcont90N8209999: BOOLEAN;
+  PROCEDURE jtry90N8209999();
   BEGIN
             ImmediateCommandFormInputProcessor9090super90onDownGameKeyEvent9019090hO(this.jself, l90gameKeyEvent);
             IF jr90exc # NIL THEN RETURN END;
@@ -94,32 +96,33 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onDownGameKeyEve
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N819936;
+  END jtry90N8209999;
 BEGIN
-        jtbrk90N819936 := FALSE; jtcont90N819936 := FALSE; jres90N819936 := NIL;
-        jtry90N819936(); jres90N819936 := jr90takeExc();
-        IF jres90N819936 # NIL THEN
-            jexc90N819936 := jr90excObj(jres90N819936);
+        jtbrk90N8209999 := FALSE; jtcont90N8209999 := FALSE; jres90N8209999 := NIL;
+        jtry90N8209999(); jres90N8209999 := jr90takeExc();
+        IF jres90N8209999 # NIL THEN
+            jexc90N8209999 := jr90excObj(jres90N8209999);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N819936) THEN
-                l90e := jexc90N819936;
+            IF jisa90Exception(jexc90N8209999) THEN
+                l90e := jexc90N8209999;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90DOWN90GAME90KEY9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N819936);
+                jr90throw(jres90N8209999);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onDownGameKeyEvent9019090pO90rV;
+(*jparams ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onUpGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
   VAR
     l90e: Object;
-    jres90N82233: Object;
-    jexc90N82233: Object;
-    jtbrk90N82233: BOOLEAN;
-    jtcont90N82233: BOOLEAN;
-  PROCEDURE jtry90N82233();
+    jres90N823996: Object;
+    jexc90N823996: Object;
+    jtbrk90N823996: BOOLEAN;
+    jtcont90N823996: BOOLEAN;
+  PROCEDURE jtry90N823996();
   BEGIN
             ImmediateCommandFormInputProcessor9090super90onUpGameKeyEvent9019090hO(this.jself, l90gameKeyEvent);
             IF jr90exc # NIL THEN RETURN END;
@@ -130,32 +133,33 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onUpGameKeyEvent
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N82233;
+  END jtry90N823996;
 BEGIN
-        jtbrk90N82233 := FALSE; jtcont90N82233 := FALSE; jres90N82233 := NIL;
-        jtry90N82233(); jres90N82233 := jr90takeExc();
-        IF jres90N82233 # NIL THEN
-            jexc90N82233 := jr90excObj(jres90N82233);
+        jtbrk90N823996 := FALSE; jtcont90N823996 := FALSE; jres90N823996 := NIL;
+        jtry90N823996(); jres90N823996 := jr90takeExc();
+        IF jres90N823996 # NIL THEN
+            jexc90N823996 := jr90excObj(jres90N823996);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N82233) THEN
-                l90e := jexc90N82233;
+            IF jisa90Exception(jexc90N823996) THEN
+                l90e := jexc90N823996;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90UP90GAME90KEY9090cGameInputStrings(this.f90gameInputStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N82233);
+                jr90throw(jres90N823996);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90onUpGameKeyEvent9019090pO90rV;
+(*jparams ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
   VAR
     l90e: Object;
-    jres90N82530: Object;
-    jexc90N82530: Object;
-    jtbrk90N82530: BOOLEAN;
-    jtcont90N82530: BOOLEAN;
-  PROCEDURE jtry90N82530();
+    jres90N826993: Object;
+    jexc90N826993: Object;
+    jtbrk90N826993: BOOLEAN;
+    jtcont90N826993: BOOLEAN;
+  PROCEDURE jtry90N826993();
   BEGIN
             ImmediateCommandFormInputProcessor9090super90onMotionGestureEvent9019090hO(this.jself, l90motionGestureEvent);
             IF jr90exc # NIL THEN RETURN END;
@@ -166,19 +170,19 @@ PROCEDURE (VAR this: ImmediateCommandFormInputProcessorDesc) m90onMotionGestureE
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N82530;
+  END jtry90N826993;
 BEGIN
-        jtbrk90N82530 := FALSE; jtcont90N82530 := FALSE; jres90N82530 := NIL;
-        jtry90N82530(); jres90N82530 := jr90takeExc();
-        IF jres90N82530 # NIL THEN
-            jexc90N82530 := jr90excObj(jres90N82530);
+        jtbrk90N826993 := FALSE; jtcont90N826993 := FALSE; jres90N826993 := NIL;
+        jtry90N826993(); jres90N826993 := jr90takeExc();
+        IF jres90N826993 # NIL THEN
+            jexc90N826993 := jr90excObj(jres90N826993);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N82530) THEN
-                l90e := jexc90N82530;
+            IF jisa90Exception(jexc90N826993) THEN
+                l90e := jexc90N826993;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("onMotionGestureEvent"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N82530);
+                jr90throw(jres90N826993);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

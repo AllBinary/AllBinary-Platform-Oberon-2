@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BasicGeographicMapFactory9090new9009090p;
+(*jparams BasicGeographicMapFactory__m_getInstance_5__pOOOOO_rO RaceTrackInfo,RaceTrackData,AllBinaryTiledLayerFactoryInterface,GeographicMapCellPositionFactoryInterface,GeographicMapCellTypeFactory*)
 PROCEDURE (VAR this: BasicGeographicMapFactoryDesc) m90getInstance9059090pOOOOO90rO*(l90raceTrackInfo: Object; l90raceTrackData: Object; l90tiledLayerFactoryInterface: Object; l90geographicMapCellPositionFactoryInterface: Object; l90geographicMapCellTypeFactory: Object): Object;
 BEGIN
         RETURN BasicGeographicMap9090new90999090hOTAIOOOOOO(jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), ((jm90intValue9009090h9090cInteger(jm90getId9009090h9090cRaceTrackInfo(l90raceTrackInfo)) + 100) + 1)), jm90getName9009090h9090cRaceTrackInfo(l90raceTrackInfo), jm90getCellTypeIdToGeographicMapCellTypeArray9009090h9090cRaceTrackData(l90raceTrackData), jm90getMiniInstance9019090hO9090cAllBinaryTiledLayerFactoryInterface(l90tiledLayerFactoryInterface, l90raceTrackData), jgetf90CLEAR90COLOR9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h()), jgetf90CLEAR90COLOR9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h()), l90geographicMapCellPositionFactoryInterface, GeographicMapCellPositionBaseFactory9090new9009090h(), l90geographicMapCellTypeFactory);

@@ -79,12 +79,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90removeAllListeners9009090h(jr90elemObjArray(DownGameKeyEventHandler9090sget90instanceArray(), l90index));
+            jm90removeAllListeners9009090h9090cDownGameKeyEventHandlerBase(jr90elemObjArray(DownGameKeyEventHandler9090sget90instanceArray(), l90index));
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams DownGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: DownGameKeyEventHandlerDesc) m90removeListenerSingleThreaded9019090pO90rV*(l90eventListenerInterface: Object);
   VAR
     l90index: INTEGER;
@@ -95,12 +96,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90removeListenerSingleThreaded9019090hO(jr90elemObjArray(DownGameKeyEventHandler9090sget90instanceArray(), l90index), l90eventListenerInterface);
+            jm90removeListenerSingleThreaded9019090hO9090cDownGameKeyEventHandlerBase(jr90elemObjArray(DownGameKeyEventHandler9090sget90instanceArray(), l90index), l90eventListenerInterface);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListenerSingleThreaded9019090pO90rV;
+(*jparams DownGameKeyEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: DownGameKeyEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
   VAR
     l90index: INTEGER;
@@ -111,7 +113,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90removeListener9019090hO(jr90elemObjArray(DownGameKeyEventHandler9090sget90instanceArray(), l90index), l90eventListenerInterface);
+            jm90removeListener9019090hO9090cDownGameKeyEventHandlerBase(jr90elemObjArray(DownGameKeyEventHandler9090sget90instanceArray(), l90index), l90eventListenerInterface);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;

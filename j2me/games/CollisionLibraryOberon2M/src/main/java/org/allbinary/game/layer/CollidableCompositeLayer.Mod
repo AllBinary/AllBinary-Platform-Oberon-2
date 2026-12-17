@@ -72,6 +72,7 @@ BEGIN
         RETURN this.f90collidableInferface;
     RETURN NIL;
 END m90getCollidableInferface9009090p90rO;
+(*jparams CollidableCompositeLayer__m_setCollidableInferface_1__pO_rV CollidableBaseBehavior*)
 PROCEDURE (VAR this: CollidableCompositeLayerDesc) m90setCollidableInferface9019090pO90rV*(l90collidableInferface: Object);
 BEGIN
         this.f90collidableInferface := l90collidableInferface;
@@ -81,6 +82,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90implmentsCollidableInterface9009090p90rZ;
+(*jparams CollidableCompositeLayer__m_toStringAppend_1__pO_rV StringMaker*)
 PROCEDURE (VAR this: CollidableCompositeLayerDesc) m90toStringAppend9019090pO90rV*(l90stringBuffer: Object);
   VAR
     l90commonSeps: Object;

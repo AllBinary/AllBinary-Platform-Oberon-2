@@ -48,6 +48,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PlayerQueue9090new9019090pI;
+(*jparams PlayerQueue__m_add_1__pO_rV Sound*)
 PROCEDURE (VAR this: PlayerQueueDesc) m90add9019090pO90rV*(l90sound: Object);
   VAR
     l90e: Object;

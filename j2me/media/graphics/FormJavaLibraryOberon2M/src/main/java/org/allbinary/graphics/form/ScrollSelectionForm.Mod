@@ -59,18 +59,19 @@ BEGIN
     this.f90paintable := ItemPaintableFactory9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END ScrollSelectionForm9090initFields;
+(*jparams ScrollSelectionForm__s_createForm_6__pTAOOIOO String,_,ItemPaintableFactory,_,BasicColor,BasicColor*)
 PROCEDURE ScrollSelectionForm9090s90createForm9069090pTAOOIOO*(l90title: Object; l90items: JObjArray; l90formPaintableFactory: Object; l90border: INTEGER; l90backgroundBasicColor: Object; l90foregroundBasicColor: Object): Object;
   VAR
     l90commonStrings: Object;
     l90logUtil: Object;
     l90e: Object;
-    jres90N81564: Object;
-    jexc90N81564: Object;
-    jtbrk90N81564: BOOLEAN;
-    jtcont90N81564: BOOLEAN;
+    jres90N81821: Object;
+    jexc90N81821: Object;
+    jtbrk90N81821: BOOLEAN;
+    jtcont90N81821: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N81564();
+  PROCEDURE jtry90N81821();
   BEGIN
             IF (l90formPaintableFactory = ItemPaintableFactory9090s90getInstance9009090h()) THEN
                 jretv := ScrollSelectionForm9090new9079090hTAOOIIOO(l90title, l90items, l90formPaintableFactory, l90border, (-3), l90backgroundBasicColor, l90foregroundBasicColor); jret := TRUE; RETURN;
@@ -84,17 +85,17 @@ PROCEDURE ScrollSelectionForm9090s90createForm9069090pTAOOIOO*(l90title: Object;
                 jretv := PaintableForm9090s90getNullPaintableForm9009090h(); jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N81564;
+  END jtry90N81821;
 BEGIN
     ScrollSelectionForm9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N81564 := FALSE; jtcont90N81564 := FALSE; jres90N81564 := NIL;
-        jtry90N81564(); jres90N81564 := jr90takeExc();
-        IF jres90N81564 # NIL THEN
-            jexc90N81564 := jr90excObj(jres90N81564);
+        jtbrk90N81821 := FALSE; jtcont90N81821 := FALSE; jres90N81821 := NIL;
+        jtry90N81821(); jres90N81821 := jr90takeExc();
+        IF jres90N81821 # NIL THEN
+            jexc90N81821 := jr90excObj(jres90N81821);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N81564) THEN
-                l90e := jexc90N81564;
+            IF jisa90Exception(jexc90N81821) THEN
+                l90e := jexc90N81821;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             l90logUtil := LogUtil9090s90getInstance9009090h();
@@ -103,7 +104,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN PaintableForm9090s90getNullPaintableForm9009090h();
             ELSE
-                jr90throw(jres90N81564);
+                jr90throw(jres90N81821);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -159,6 +160,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ScrollSelectionForm9090new9079090pTAOOIIOO;
+(*jparams ScrollSelectionForm__m_init_2__pOO_rV Rectangle,FormType*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90init9029090pOO90rV*(l90rectangle: Object; l90formType: Object);
   VAR
     l90formTypeFactory: Object;
@@ -189,6 +191,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9029090pOO90rV;
+(*jparams ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90paintItemHorizontal9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
   VAR
     l90width: INTEGER;
@@ -198,6 +201,7 @@ BEGIN
         RETURN ((l90x + l90width) + this.f90border);
     RETURN 0;
 END m90paintItemHorizontal9059090pOIOII90rI;
+(*jparams ScrollSelectionForm__m_paintItemVertical_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90paintItemVertical9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
   VAR
     l90height: INTEGER;
@@ -207,31 +211,37 @@ BEGIN
         RETURN ((l90y + l90height) + this.f90border);
     RETURN 0;
 END m90paintItemVertical9059090pOIOII90rI;
+(*jparams ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90paintItemTempHorizontal9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
 BEGIN
         RETURN 0;
     RETURN 0;
 END m90paintItemTempHorizontal9059090pOIOII90rI;
+(*jparams ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getSelectedIndexForPointHorizontalDx9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN (l90dx - this.f90halfBorder);
     RETURN 0;
 END m90getSelectedIndexForPointHorizontalDx9049090pIOII90rI;
+(*jparams ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getSelectedIndexForPointVerticalDx9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN (l90dx + ScrollSelectionForm9090u90getDiffX9019090hO(this.jself, l90item));
     RETURN 0;
 END m90getSelectedIndexForPointVerticalDx9049090pIOII90rI;
+(*jparams ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getSelectedIndexForPointTempHorizontalDx9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN (l90dx + ScrollSelectionForm9090u90getDiffX9019090hO(this.jself, l90item));
     RETURN 0;
 END m90getSelectedIndexForPointTempHorizontalDx9049090pIOII90rI;
+(*jparams ScrollSelectionForm__m_append_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90append9019090pO90rI*(l90item: Object): INTEGER;
 BEGIN
         RETURN ScrollSelectionForm9090super90append9019090hO(this.jself, l90item);
     RETURN 0;
 END m90append9019090pO90rI;
+(*jparams ScrollSelectionForm__m_getSelectedItem_1__pO_rO GPoint*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getSelectedItem9019090pO90rO*(l90point: Object): Object;
   VAR
     l90index: INTEGER;
@@ -246,6 +256,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getSelectedItem9019090pO90rO;
+(*jparams ScrollSelectionForm__m_getItemIndex_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getItemIndex9019090pO90rI*(l90item: Object): INTEGER;
   VAR
     l90nextItem: Object;
@@ -275,6 +286,7 @@ BEGIN
         RETURN 0;
     RETURN 0;
 END m90getStartIndex9009090p90rI;
+(*jparams ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO_rI GPoint*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getSelectedIndexForPoint9019090pO90rI*(l90point: Object): INTEGER;
   VAR
     l90start: INTEGER;
@@ -425,6 +437,7 @@ BEGIN
         RETURN (-1);
     RETURN 0;
 END m90processInputKey9019090pI90rI;
+(*jparams ScrollSelectionForm__m_isInForm_1__pO_rZ GPoint*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90isInForm9019090pO90rZ*(l90point: Object): BOOLEAN;
 BEGIN
         IF jm90isInside9069090hUUIIII9090cRectangleCollisionUtil(this.f90rectangleCollisionUtil, this.f90x, (this.f90y - this.f90halfBorder), (jm90getMaxX9009090h9090cRectangle(this.f90rectangle) + this.f90border), (jm90getMaxY9009090h9090cRectangle(this.f90rectangle) + this.f90border), jm90getX9009090h9090cGPoint(l90point), jm90getY9009090h9090cGPoint(l90point)) THEN
@@ -436,6 +449,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isInForm9019090pO90rZ;
+(*jparams ScrollSelectionForm__m_paintItem_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90paintItem9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
   VAR
     l90width: INTEGER;
@@ -456,6 +470,7 @@ BEGIN
         RETURN jm90paint9059090hOIOII9090cItemIndexPaintable(this.f90scrollSelectionFormFormTypeItemIndexPaintable, l90graphics, l90index, l90item, l90x, l90y);
     RETURN 0;
 END m90paintItem9059090pOIOII90rI;
+(*jparams ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90paintUnselectedItem9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90x: INTEGER; l90y: INTEGER): INTEGER;
 BEGIN
         jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h9090cBasicColor(ScrollSelectionForm9090u90getButtonBasicColor9009090h(this.jself)));
@@ -465,6 +480,7 @@ BEGIN
         RETURN jm90paint9059090hOIOII9090cItemIndexPaintable(this.f90scrollSelectionFormFormTypeItemIndexPaintable, l90graphics, l90index, l90item, l90x, l90y);
     RETURN 0;
 END m90paintUnselectedItem9059090pOIOII90rI;
+(*jparams ScrollSelectionForm__m_getDiffX_1__pO_rI ABCustomItem*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90getDiffX9019090pO90rI*(l90item: Object): INTEGER;
 BEGIN
         RETURN 0;
@@ -480,6 +496,7 @@ BEGIN
         RETURN this.f90y;
     RETURN 0;
 END m90getDy9009090p90rI;
+(*jparams ScrollSelectionForm__m_setButtonBasicColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ScrollSelectionFormDesc) m90setButtonBasicColor9019090pO90rV*(l90buttonBasicColor: Object);
 BEGIN
         this.f90buttonBasicColor := l90buttonBasicColor;

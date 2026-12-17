@@ -37,12 +37,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GLHolder9090new9009090p;
+(*jparams GLHolder__m_runOnSurfaceCreated_1__pO_rV Object*)
 PROCEDURE (VAR this: GLHolderDesc) m90runOnSurfaceCreated9019090pO90rV*(l90renderer: Object);
 BEGIN
 END m90runOnSurfaceCreated9019090pO90rV;
+(*jparams GLHolder__m_runOnSurfaceChanged_3__pOII_rV Object,_,_*)
 PROCEDURE (VAR this: GLHolderDesc) m90runOnSurfaceChanged9039090pOII90rV*(l90renderer: Object; l90width: INTEGER; l90height: INTEGER);
 BEGIN
 END m90runOnSurfaceChanged9039090pOII90rV;
+(*jparams GLHolder__m_run_1__pO_rV Object*)
 PROCEDURE (VAR this: GLHolderDesc) m90run9019090pO90rV*(l90renderer: Object);
 BEGIN
 END m90run9019090pO90rV;

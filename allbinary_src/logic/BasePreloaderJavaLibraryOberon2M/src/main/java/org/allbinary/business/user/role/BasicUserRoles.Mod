@@ -50,6 +50,7 @@ BEGIN
         RETURN BasicUserRoles9090sget90instance();
     RETURN NIL;
 END BasicUserRoles9090s90getInstance9009090p;
+(*jparams BasicUserRoles__m_getRole_1__pT_rO String*)
 PROCEDURE (VAR this: BasicUserRolesDesc) m90getRole9019090pT90rO*(l90role: Object): Object;
   VAR
     l90roleVector: Object;

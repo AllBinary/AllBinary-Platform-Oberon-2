@@ -72,6 +72,7 @@ BEGIN
         RETURN PrimitiveIntUtil9090s90getArrayInstance9009090h();
     RETURN NIL;
 END m90getSequence9009090p90rAI;
+(*jparams ImageAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: ImageAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90drawImage9049090hOIII9090cGraphics(l90graphics, this.f90image, l90x, l90y, this.f90anchor);

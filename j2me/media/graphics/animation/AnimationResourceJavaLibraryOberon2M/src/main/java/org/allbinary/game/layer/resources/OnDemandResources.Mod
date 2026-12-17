@@ -49,6 +49,7 @@ END m90waitFor9009090p90rV;
 PROCEDURE (VAR this: OnDemandResourcesDesc) m90init9009090p90rV*();
 BEGIN
 END m90init9009090p90rV;
+(*jparams OnDemandResources__m_initAt_5__pOOITI_rI ImageCache,BaseResourceAnimationInterfaceFactoryInterfaceFactory,_,String,_*)
 PROCEDURE (VAR this: OnDemandResourcesDesc) m90initAt9059090pOOITI90rI*(l90imageCache: Object; l90resourceAnimationInterfaceFactoryInterfaceFactory: Object; l90portion: INTEGER; l90loadingString: Object; l90index: INTEGER): INTEGER;
 BEGIN
         RETURN 0;

@@ -43,12 +43,14 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicPathFinderBase9090new9009090p;
+(*jparams GeographicPathFinderBase__m_searchTotalPath_3__pOOI_rO BasicArrayList,BasicArrayList,_*)
 PROCEDURE (VAR this: GeographicPathFinderBaseDesc) m90searchTotalPath9039090pOOI90rO*(l90startPathFindingNodeList: Object; l90endPathFindingNodeList: Object; l90totalPaths: INTEGER): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90searchTotalPath9039090pOOI90rO;
+(*jparams GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO_rO BasicArrayList,BasicArrayList,_,MultipassState*)
 PROCEDURE (VAR this: GeographicPathFinderBaseDesc) m90searchTotalPathN9049090pOOIO90rO*(l90startPathFindingNodeList: Object; l90endPathFindingNodeList: Object; l90totalPaths: INTEGER; l90multipassState: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

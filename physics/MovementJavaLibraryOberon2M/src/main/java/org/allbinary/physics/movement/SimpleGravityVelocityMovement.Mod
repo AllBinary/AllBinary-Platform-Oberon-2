@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SimpleGravityVelocityMovement9090new9019090pO;
+(*jparams SimpleGravityVelocityMovement__m_process_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: SimpleGravityVelocityMovementDesc) m90process9019090pO90rV*(l90layer: Object);
 BEGIN
         jm90process9029090hOI9090cGravityUtil(this.f90gravityUtil, SimpleGravityVelocityMovement9090u90getVelocityProperties9009090h(this.jself), jgetf90GAME90GRAVITY90VELOCITY9090cGravityUtil(this.f90gravityUtil));

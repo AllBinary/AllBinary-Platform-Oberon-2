@@ -92,11 +92,13 @@ BEGIN
         this.f90longWeaponRange := jr90idiv(l90weaponRange, 2);
         IF jr90exc # NIL THEN RETURN END;
 END m90initRange9019090pI90rV;
+(*jparams UnitWaypointBehavior__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams UnitWaypointBehavior__m_onWaypointEvent_1__pO_rV RTSLayerEvent*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90onWaypointEvent9019090pO90rV*(l90event: Object);
   VAR
     l90advancedRTSGameLayer: Object;
@@ -114,9 +116,11 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onWaypointEvent9019090pO90rV;
+(*jparams UnitWaypointBehavior__m_addWaypointFromUser_1__pO_rV AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90addWaypointFromUser9019090pO90rV*(l90advancedRTSGameLayer: Object);
 BEGIN
 END m90addWaypointFromUser9019090pO90rV;
+(*jparams UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO_rV AdvancedRTSGameLayer*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90addWaypointFromBuilding9019090pO90rV*(l90advancedRTSGameLayer: Object);
 BEGIN
         IF ((l90advancedRTSGameLayer = jm90getWaypointLayer9009090h9090cPrimaryWaypointHelper(PrimaryWaypointHelper9090s90getInstance9009090h())) OR (jm90getParentLayer9009090h9090cAdvancedRTSGameLayer(l90advancedRTSGameLayer) = jm90getParentLayer9009090h9090cUnitLayer(this.f90associatedAdvancedRTSGameLayer))) THEN
@@ -142,6 +146,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isWaypointListEmptyOrOnlyTargets9009090p90rZ;
+(*jparams UnitWaypointBehavior__m_insertWaypoint_2__pIO_rZ _,CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90insertWaypoint9029090pIO90rZ*(l90index: INTEGER; l90rtsLayer: Object): BOOLEAN;
 BEGIN
         IF UnitWaypointBehavior9090u90canInsertWaypoint9029090hIO(this.jself, l90index, l90rtsLayer) THEN
@@ -175,6 +180,7 @@ BEGIN
         UnitWaypointBehavior9090u90setMoving9019090hZ(this.jself, FALSE);
         IF jr90exc # NIL THEN RETURN END;
 END m90move9009090p90rV;
+(*jparams UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setRandomGeographicMapCellHistory9019090pO90rV*(l90pathsList: Object);
   VAR
     l90size: INTEGER;
@@ -192,6 +198,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setRandomGeographicMapCellHistory9019090pO90rV;
+(*jparams UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setGeographicMapCellHistoryPath9019090pO90rV*(l90geographicMapCellPositionBasicArrayList: Object);
 BEGIN
         this.f90lastPathGeographicMapCellPosition := SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION();
@@ -210,6 +217,7 @@ BEGIN
         jm90setStartTimeTNT9009090h9090cTimeDelayHelper(UnitWaypointBehavior9090u90getCompleteTimeDelayHelper9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90setGeographicMapCellHistoryPath9019090pO90rV;
+(*jparams UnitWaypointBehavior__m_canInsertWaypoint_2__pIO_rZ _,CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90canInsertWaypoint9029090pIO90rZ*(l90index: INTEGER; l90rtsLayer: Object): BOOLEAN;
 BEGIN
         IF (jm90size9009090h9090cBasicArrayList(this.f90targetList) > 4) THEN
@@ -221,9 +229,11 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90canInsertWaypoint9029090pIO90rZ;
+(*jparams UnitWaypointBehavior__m_addBuildingChase_2__pOO_rV AllBinaryLayer,GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90addBuildingChase9029090pOO90rV*(l90allbinaryLayer: Object; l90cellPosition: Object);
 BEGIN
 END m90addBuildingChase9029090pOO90rV;
+(*jparams UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO_rV BuildingLayer*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90moveAwayFromBuilding9019090pO90rV*(l90buildingLayer: Object);
   VAR
     l90geographicMapCellPosition: Object;
@@ -262,7 +272,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN FALSE END;
         IF jm90isTimeTNT9009090h9090cTimeDelayHelper(this.f90repeatedToLong) THEN
-            l90message := jr90concat(jr90str("Repeating too long: "), jr90strO(UnitWaypointBehavior9090u90getMovementLogicAsString9009090h(this.jself)));
+            l90message := jr90concat(jr90str("Repeating too long: "), UnitWaypointBehavior9090u90getMovementLogicAsString9009090h(this.jself));
             IF jr90exc # NIL THEN RETURN FALSE END;
             ForcedLogUtil9090s90log9029090hTO(l90message, this.f90associatedAdvancedRTSGameLayer);
             IF jr90exc # NIL THEN RETURN FALSE END;
@@ -312,6 +322,7 @@ PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setMovingFromStopped9019090pZ9
 BEGIN
         this.f90movingFromStopped := l90movingFromStopped;
 END m90setMovingFromStopped9019090pZ90rV;
+(*jparams UnitWaypointBehavior__m_setWaypointPathsList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setWaypointPathsList9019090pO90rV*(l90waypointPathsList: Object);
 BEGIN
         this.f90waypointPathsListP := l90waypointPathsList;
@@ -340,6 +351,7 @@ BEGIN
         RETURN this.f90possibleTargetList;
     RETURN NIL;
 END m90getPossibleTargetList9009090p90rO;
+(*jparams UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setLastPathGeographicMapCellPosition9019090pO90rV*(l90lastPathGeographicMapCellPosition: Object);
 BEGIN
         this.f90lastPathGeographicMapCellPosition := l90lastPathGeographicMapCellPosition;
@@ -349,6 +361,7 @@ BEGIN
         RETURN this.f90lastPathGeographicMapCellPosition;
     RETURN NIL;
 END m90getLastPathGeographicMapCellPosition9009090p90rO;
+(*jparams UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO_rV GeographicMapCellPosition*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setCurrentPathGeographicMapCellPosition9019090pO90rV*(l90currentPathGeographicMapCellPosition: Object);
 BEGIN
         this.f90currentPathGeographicMapCellPosition := l90currentPathGeographicMapCellPosition;
@@ -358,6 +371,7 @@ BEGIN
         RETURN this.f90currentPathGeographicMapCellPosition;
     RETURN NIL;
 END m90getCurrentPathGeographicMapCellPosition9009090p90rO;
+(*jparams UnitWaypointBehavior__m_setSensorAction_1__pO_rV SensorAction*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setSensorAction9019090pO90rV*(l90sensorAction: Object);
 BEGIN
         this.f90sensorAction := l90sensorAction;
@@ -367,6 +381,7 @@ BEGIN
         RETURN this.f90sensorAction;
     RETURN NIL;
 END m90getSensorAction9009090p90rO;
+(*jparams UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO_rV CollidableDestroyableDamageableLayer*)
 PROCEDURE (VAR this: UnitWaypointBehaviorDesc) m90setCurrentTargetLayerInterface9019090pO90rV*(l90currentTargetLayerInterface: Object);
 BEGIN
         this.f90currentTargetLayerInterfaceP := l90currentTargetLayerInterface;

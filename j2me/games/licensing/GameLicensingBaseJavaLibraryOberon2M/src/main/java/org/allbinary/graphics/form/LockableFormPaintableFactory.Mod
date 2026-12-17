@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LockableFormPaintableFactory9090new9019090pI;
+(*jparams LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO_rO PaintableForm*)
 PROCEDURE (VAR this: LockableFormPaintableFactoryDesc) m90getInstanceItemPaintable9019090pO90rO*(l90paintableForm: Object): Object;
 BEGIN
         RETURN LockablePaintable9090new9019090hI(this.f90lockedIndex);

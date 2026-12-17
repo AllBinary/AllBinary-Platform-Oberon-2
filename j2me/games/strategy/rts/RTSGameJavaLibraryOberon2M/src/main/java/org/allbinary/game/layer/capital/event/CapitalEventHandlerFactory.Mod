@@ -51,6 +51,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CapitalEventHandlerFactory9090new9009090p;
+(*jparams CapitalEventHandlerFactory__s_getInstance_1__pO Group*)
 PROCEDURE CapitalEventHandlerFactory9090s90getInstance9019090pO*(l90groupInterface: Object): Object;
   VAR
     l90groupId: INTEGER;
@@ -72,7 +73,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90removeAllListeners9009090h(jr90elemObjArray(CapitalEventHandlerFactory9090sget90capitalEventHandlerArray(), l90index));
+            jm90removeAllListeners9009090h9090cCapitalEventHandler(jr90elemObjArray(CapitalEventHandlerFactory9090sget90capitalEventHandlerArray(), l90index));
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;

@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OnDemandLoader9090new9039090pOOO;
+(*jparams OnDemandLoader__m_init_3__pOIT_rV ImageCache,_,String*)
 PROCEDURE (VAR this: OnDemandLoaderDesc) m90init9039090pOIT90rV*(l90imageCache: Object; l90level: INTEGER; l90loadingString: Object);
   VAR
     l90resourceLoadingLevelFactory: Object;
@@ -63,6 +64,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9039090pOIT90rV;
+(*jparams OnDemandLoader__m_initAll_2__pOT_rV ImageCache,String*)
 PROCEDURE (VAR this: OnDemandLoaderDesc) m90initAll9029090pOT90rV*(l90imageCache: Object; l90loadingString: Object);
   VAR
     l90index: INTEGER;
@@ -87,6 +89,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90initAll9029090pOT90rV;
+(*jparams OnDemandLoader__m_initLevel_4__pOOIT_rV LayerPlacementInterfaceBasicArrayListFactoryInterface,ImageCache,_,String*)
 PROCEDURE (VAR this: OnDemandLoaderDesc) m90initLevel9049090pOOIT90rV*(l90layerPlacementInterfaceBasicArrayListFactoryInterface: Object; l90imageCache: Object; l90level: INTEGER; l90loadingString: Object);
   VAR
     l90commonStrings: Object;

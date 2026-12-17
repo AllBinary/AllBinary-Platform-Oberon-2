@@ -53,9 +53,9 @@ BEGIN
 END m90getGradient9009090p90rD;
 PROCEDURE (VAR this: LineDesc) m90update9009090p90rV*();
 BEGIN
-        this.f90deltaX := (jr90d(jm90getX9009090h9090cGPoint(Line9090u90getP19009090h(this.jself))) - jr90d(jm90getX9009090h9090cGPoint(Line9090u90getP29009090h(this.jself))));
+        this.f90deltaX := (jr90d(jm90getX9009090h9090cGPoint(Line9090u90getP19009090h(this.jself))) - jr90d(jr90d(jm90getX9009090h9090cGPoint(Line9090u90getP29009090h(this.jself)))));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90deltaY := (jr90d(jm90getY9009090h9090cGPoint(Line9090u90getP19009090h(this.jself))) - jr90d(jm90getY9009090h9090cGPoint(Line9090u90getP29009090h(this.jself))));
+        this.f90deltaY := (jr90d(jm90getY9009090h9090cGPoint(Line9090u90getP19009090h(this.jself))) - jr90d(jr90d(jm90getY9009090h9090cGPoint(Line9090u90getP29009090h(this.jself)))));
         IF jr90exc # NIL THEN RETURN END;
 END m90update9009090p90rV;
 PROCEDURE (VAR this: LineDesc) m90getDeltaX9009090p90rD*(): LONGREAL;
@@ -78,12 +78,14 @@ BEGIN
         RETURN this.f90p2;
     RETURN NIL;
 END m90getP29009090p90rO;
+(*jparams Line__m_setP1_1__pO_rV GPoint*)
 PROCEDURE (VAR this: LineDesc) m90setP19019090pO90rV*(l90p1: Object);
 BEGIN
         this.f90p1 := l90p1;
         Line9090u90update9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90setP19019090pO90rV;
+(*jparams Line__m_setP2_1__pO_rV GPoint*)
 PROCEDURE (VAR this: LineDesc) m90setP29019090pO90rV*(l90p2: Object);
 BEGIN
         this.f90p2 := l90p2;

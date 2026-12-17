@@ -193,6 +193,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRotationAnimationInterface9009090p90rO;
+(*jparams NullVehicleLayer__m_setRotationAnimationInterface_1__pO_rV RotationAnimation*)
 PROCEDURE (VAR this: NullVehicleLayerDesc) m90setRotationAnimationInterface9019090pO90rV*(l90animationInterface: Object);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
@@ -238,9 +239,11 @@ BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90setGeographicMapCellHistoryArray9019090pAO90rV;
+(*jparams NullVehicleLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NullVehicleLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams NullVehicleLayer__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: NullVehicleLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

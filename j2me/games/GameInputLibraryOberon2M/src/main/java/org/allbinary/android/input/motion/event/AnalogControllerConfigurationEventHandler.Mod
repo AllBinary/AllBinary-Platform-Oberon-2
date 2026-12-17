@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AnalogControllerConfigurationEventHandler9090new9009090p;
+(*jparams AnalogControllerConfigurationEventHandler__m_addListener_1__pO_rV AnalogControllerConfigurationEventListenerInterface*)
 PROCEDURE (VAR this: AnalogControllerConfigurationEventHandlerDesc) m90addListener9019090pO90rV*(l90analogControllerConfigurationEventListenerInterface: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90analogControllerConfigurationEventListenerInterface)) THEN
@@ -65,6 +66,7 @@ BEGIN
         AnalogControllerConfigurationEventHandler9090super90removeAllListeners9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeAllListeners9009090p90rV;
+(*jparams AnalogControllerConfigurationEventHandler__m_removeListener_1__pO_rV EventListenerInterface*)
 PROCEDURE (VAR this: AnalogControllerConfigurationEventHandlerDesc) m90removeListener9019090pO90rV*(l90eventListenerInterface: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90list, l90eventListenerInterface);
@@ -72,6 +74,7 @@ BEGIN
         AnalogControllerConfigurationEventHandler9090super90removeListener9019090hO(this.jself, l90eventListenerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeListener9019090pO90rV;
+(*jparams AnalogControllerConfigurationEventHandler__m_fireEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: AnalogControllerConfigurationEventHandlerDesc) m90fireEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90playerGameInput: Object;
@@ -113,6 +116,7 @@ BEGIN
         AnalogControllerConfigurationEventHandler9090super90fireEvent9019090hO(this.jself, l90eventObject);
         IF jr90exc # NIL THEN RETURN END;
 END m90fireEvent9019090pO90rV;
+(*jparams AnalogControllerConfigurationEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: AnalogControllerConfigurationEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90analogControllerConfigurationEventListenerInterface: Object;

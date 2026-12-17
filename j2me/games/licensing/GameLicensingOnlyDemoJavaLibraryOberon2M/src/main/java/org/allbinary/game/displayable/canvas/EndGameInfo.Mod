@@ -49,6 +49,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END EndGameInfo9090new9009090p;
+(*jparams EndGameInfo__m_update_2__pOO_rV GameInfo,MyCanvas*)
 PROCEDURE (VAR this: EndGameInfoDesc) m90update9029090pOO90rV*(l90gameInfo: Object; l90myCanvas: Object);
 BEGIN
         IF jm90isLastLevel9009090h9090cGameInfo(l90gameInfo) THEN
@@ -69,6 +70,7 @@ BEGIN
         RETURN this.f90gameOverStr;
     RETURN NIL;
 END m90getGameOverStr9009090p90rT;
+(*jparams EndGameInfo__m_setGameOverStr_1__pT_rV String*)
 PROCEDURE (VAR this: EndGameInfoDesc) m90setGameOverStr9019090pT90rV*(l90gameOverStr: Object);
 BEGIN
         this.f90gameOverStr := l90gameOverStr;
@@ -78,6 +80,7 @@ BEGIN
         RETURN this.f90winStr;
     RETURN NIL;
 END m90getWinStr9009090p90rT;
+(*jparams EndGameInfo__m_setWinStr_1__pT_rV String*)
 PROCEDURE (VAR this: EndGameInfoDesc) m90setWinStr9019090pT90rV*(l90winStr: Object);
 BEGIN
         this.f90winStr := l90winStr;

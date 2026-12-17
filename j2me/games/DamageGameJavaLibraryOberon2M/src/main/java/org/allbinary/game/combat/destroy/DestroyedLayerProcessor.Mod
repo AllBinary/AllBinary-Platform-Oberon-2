@@ -54,6 +54,7 @@ BEGIN
         RETURN DestroyedLayerProcessor9090sget90DESTROYED90LAYER90PROCESSOR();
     RETURN NIL;
 END DestroyedLayerProcessor9090s90getInstance9009090p;
+(*jparams DestroyedLayerProcessor__m_process_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: DestroyedLayerProcessorDesc) m90process9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90list: Object;

@@ -44,6 +44,7 @@ END GameAdStateBase9090new9019090pO;
 PROCEDURE (VAR this: GameAdStateBaseDesc) m90initViewArray9019090pAO90rV*(l90viewArray: JObjArray);
 BEGIN
 END m90initViewArray9019090pAO90rV;
+(*jparams GameAdStateBase__m_onStart_1__pO_rV Object*)
 PROCEDURE (VAR this: GameAdStateBaseDesc) m90onStart9019090pO90rV*(l90anyType: Object);
 BEGIN
         GameAdStateBase9090u90init9009090h(this.jself);
@@ -68,11 +69,13 @@ END m90show9009090p90rV;
 PROCEDURE (VAR this: GameAdStateBaseDesc) m90hide9009090p90rV*();
 BEGIN
 END m90hide9009090p90rV;
+(*jparams GameAdStateBase__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: GameAdStateBaseDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams GameAdStateBase__m_processAdState_2__pOO_rV GameState,GameType*)
 PROCEDURE (VAR this: GameAdStateBaseDesc) m90processAdState9029090pOO90rV*(l90gameState: Object; l90gameType: Object);
 BEGIN
 END m90processAdState9029090pOO90rV;

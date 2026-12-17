@@ -50,6 +50,7 @@ BEGIN
         RETURN PlatformRecordIdUtil9090sget90instance();
     RETURN NIL;
 END PlatformRecordIdUtil9090s90getInstance9009090p;
+(*jparams PlatformRecordIdUtil__m_getRecordId_2__pOT_rT AbeClientInformationInterface,String*)
 PROCEDURE (VAR this: PlatformRecordIdUtilDesc) m90getRecordId9029090pOT90rT*(l90abeClientInformation: Object; l90baseRecordId: Object): Object;
 BEGIN
         RETURN jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jm90toShortString9009090h9090cAbeClientInformationInterface(l90abeClientInformation)), jgetf90UNDERSCORE9090cCommonSeps(CommonSeps9090s90getInstance9009090h())), this.f90PLATFORM90SHORT90NAME), l90baseRecordId));

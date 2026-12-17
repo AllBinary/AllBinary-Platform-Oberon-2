@@ -58,11 +58,11 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m90getOperatingSystemInstance90
     l90commonStrings: Object;
     l90osString: Object;
     l90e: Object;
-    jres90N68255: Object;
-    jexc90N68255: Object;
-    jtbrk90N68255: BOOLEAN;
-    jtcont90N68255: BOOLEAN;
-  PROCEDURE jtry90N68255();
+    jres90N68835: Object;
+    jexc90N68835: Object;
+    jtbrk90N68835: BOOLEAN;
+    jtcont90N68835: BOOLEAN;
+  PROCEDURE jtry90N68835();
   BEGIN
             l90osString := jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("OperatingSystem Info: ")), jm90toString9009090h9090cGenericOperatingSystem(this.f90genericOperatingSystem)));
             IF jr90exc # NIL THEN RETURN END;
@@ -70,21 +70,21 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m90getOperatingSystemInstance90
             IF jr90exc # NIL THEN RETURN END;
             jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, l90osString, this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N68255;
+  END jtry90N68835;
 BEGIN
         l90commonStrings := CommonStrings9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
-        jtbrk90N68255 := FALSE; jtcont90N68255 := FALSE; jres90N68255 := NIL;
-        jtry90N68255(); jres90N68255 := jr90takeExc();
-        IF jres90N68255 # NIL THEN
-            jexc90N68255 := jr90excObj(jres90N68255);
+        jtbrk90N68835 := FALSE; jtcont90N68835 := FALSE; jres90N68835 := NIL;
+        jtry90N68835(); jres90N68835 := jr90takeExc();
+        IF jres90N68835 # NIL THEN
+            jexc90N68835 := jr90excObj(jres90N68835);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N68255) THEN
-                l90e := jexc90N68255;
+            IF jisa90Exception(jexc90N68835) THEN
+                l90e := jexc90N68835;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N68255);
+                jr90throw(jres90N68835);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

@@ -47,11 +47,11 @@ PROCEDURE DirectionalAnalogLocationInputProcessor9090init9019090pAO*(this: Direc
   VAR
     l90commonStrings: Object;
     l90e: Object;
-    jres90N716899: Object;
-    jexc90N716899: Object;
-    jtbrk90N716899: BOOLEAN;
-    jtcont90N716899: BOOLEAN;
-  PROCEDURE jtry90N716899();
+    jres90N71701: Object;
+    jexc90N71701: Object;
+    jtbrk90N71701: BOOLEAN;
+    jtcont90N71701: BOOLEAN;
+  PROCEDURE jtry90N71701();
   BEGIN
             this.f90leftGameKeyEvent := jm90getInstanceForInput9029090hOO9090cGameKeyEventFactory(GameKeyEventFactory9090s90getInstance9009090h(), this, jgetf90LEFT9090cGameKeyFactory(this.f90gameKeyFactory));
             IF jr90exc # NIL THEN RETURN END;
@@ -65,26 +65,26 @@ PROCEDURE DirectionalAnalogLocationInputProcessor9090init9019090pAO*(this: Direc
             IF jr90exc # NIL THEN RETURN END;
             this.f90rightTriggerGameKeyEvent := jm90getInstanceForInput9029090hOO9090cGameKeyEventFactory(GameKeyEventFactory9090s90getInstance9009090h(), this, jgetf90KEY90NUM59090cGameKeyFactory(this.f90gameKeyFactory));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N716899;
+  END jtry90N71701;
 BEGIN
     AnalogLocationInputProcessor9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     DirectionalAnalogLocationInputProcessor9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
         this.f90inputProcessorArray := l90inputProcessorArray;
-        jtbrk90N716899 := FALSE; jtcont90N716899 := FALSE; jres90N716899 := NIL;
-        jtry90N716899(); jres90N716899 := jr90takeExc();
-        IF jres90N716899 # NIL THEN
-            jexc90N716899 := jr90excObj(jres90N716899);
+        jtbrk90N71701 := FALSE; jtcont90N71701 := FALSE; jres90N71701 := NIL;
+        jtry90N71701(); jres90N71701 := jr90takeExc();
+        IF jres90N71701 # NIL THEN
+            jexc90N71701 := jr90excObj(jres90N71701);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N716899) THEN
-                l90e := jexc90N716899;
+            IF jisa90Exception(jexc90N71701) THEN
+                l90e := jexc90N71701;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this, jgetf90CONSTRUCTOR9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N716899);
+                jr90throw(jres90N71701);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -100,6 +100,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DirectionalAnalogLocationInputProcessor9090new9019090pAO;
+(*jparams DirectionalAnalogLocationInputProcessor__m_process_2__pOO_rV AllBinaryLayerManager,AnalogLocationInput*)
 PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m90process9029090pOO90rV*(l90allbinaryLayerManager: Object; l90analogLocationInput: Object);
   VAR
     l90customGPoint: Object;
@@ -109,11 +110,11 @@ PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m90process9029
     l90rightTrigger: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N72311: Object;
-    jexc90N72311: Object;
-    jtbrk90N72311: BOOLEAN;
-    jtcont90N72311: BOOLEAN;
-  PROCEDURE jtry90N72311();
+    jres90N72323: Object;
+    jexc90N72323: Object;
+    jtbrk90N72323: BOOLEAN;
+    jtcont90N72323: BOOLEAN;
+  PROCEDURE jtry90N72323();
   BEGIN
             
             l90customGPoint := jm90getCustomGPoint9009090h9090cAnalogLocationInput(l90analogLocationInput);
@@ -127,46 +128,46 @@ PROCEDURE (VAR this: DirectionalAnalogLocationInputProcessorDesc) m90process9029
             l90rightTrigger := jm90getRightTrigger9009090h9090cAnalogLocationInput(l90analogLocationInput);
             IF jr90exc # NIL THEN RETURN END;
             IF (l90x < 0) THEN
-                jm90processAnalog9039090hOOI(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90leftGameKeyEvent)], l90allbinaryLayerManager, this.f90leftGameKeyEvent, l90x);
+                jm90processAnalog9039090hOOI9090cGameInputProcessor(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90leftGameKeyEvent)], l90allbinaryLayerManager, this.f90leftGameKeyEvent, l90x);
                 IF jr90exc # NIL THEN RETURN END;
             ELSIF (l90x > 0) THEN
-                jm90processAnalog9039090hOOI(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90rightGameKeyEvent)], l90allbinaryLayerManager, this.f90rightGameKeyEvent, l90x);
+                jm90processAnalog9039090hOOI9090cGameInputProcessor(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90rightGameKeyEvent)], l90allbinaryLayerManager, this.f90rightGameKeyEvent, l90x);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             IF (l90y < 0) THEN
-                jm90processAnalog9039090hOOI(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90downGameKeyEvent)], l90allbinaryLayerManager, this.f90downGameKeyEvent, l90y);
+                jm90processAnalog9039090hOOI9090cGameInputProcessor(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90downGameKeyEvent)], l90allbinaryLayerManager, this.f90downGameKeyEvent, l90y);
                 IF jr90exc # NIL THEN RETURN END;
             ELSIF (l90y > 0) THEN
-                jm90processAnalog9039090hOOI(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90upGameKeyEvent)], l90allbinaryLayerManager, this.f90upGameKeyEvent, l90y);
+                jm90processAnalog9039090hOOI9090cGameInputProcessor(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90upGameKeyEvent)], l90allbinaryLayerManager, this.f90upGameKeyEvent, l90y);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             IF (l90leftTrigger > 0) THEN
-                jm90processAnalog9039090hOOI(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90leftTriggerGameKeyEvent)], l90allbinaryLayerManager, this.f90leftTriggerGameKeyEvent, l90leftTrigger);
+                jm90processAnalog9039090hOOI9090cGameInputProcessor(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90leftTriggerGameKeyEvent)], l90allbinaryLayerManager, this.f90leftTriggerGameKeyEvent, l90leftTrigger);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
             IF (l90rightTrigger > 0) THEN
-                jm90processAnalog9039090hOOI(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90rightTriggerGameKeyEvent)], l90allbinaryLayerManager, this.f90rightTriggerGameKeyEvent, l90rightTrigger);
+                jm90processAnalog9039090hOOI9090cGameInputProcessor(this.f90inputProcessorArray.a[jm90getKey9009090h9090cGameKeyEvent(this.f90rightTriggerGameKeyEvent)], l90allbinaryLayerManager, this.f90rightTriggerGameKeyEvent, l90rightTrigger);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72311;
+  END jtry90N72323;
 BEGIN
-        jtbrk90N72311 := FALSE; jtcont90N72311 := FALSE; jres90N72311 := NIL;
-        jtry90N72311(); jres90N72311 := jr90takeExc();
-        IF jres90N72311 # NIL THEN
-            jexc90N72311 := jr90excObj(jres90N72311);
+        jtbrk90N72323 := FALSE; jtcont90N72323 := FALSE; jres90N72323 := NIL;
+        jtry90N72323(); jres90N72323 := jr90takeExc();
+        IF jres90N72323 # NIL THEN
+            jexc90N72323 := jr90excObj(jres90N72323);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N72311) THEN
-                l90e := jexc90N72311;
+            IF jisa90Exception(jexc90N72323) THEN
+                l90e := jexc90N72323;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jr90str("Unable to process analog input"), this.jself, jgetf90PROCESS9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N72311);
+                jr90throw(jres90N72323);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

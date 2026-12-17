@@ -92,6 +92,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90update9009090p90rV;
+(*jparams GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: GameKeyCompleteMotionGestureInputEventDesc) m90setGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
         this.f90gameKeyEvent := l90gameKeyEvent;
@@ -101,6 +102,7 @@ BEGIN
         RETURN this.f90gameKeyEvent;
     RETURN NIL;
 END m90getGameKeyEvent9009090p90rO;
+(*jparams GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO_rV GameKey*)
 PROCEDURE (VAR this: GameKeyCompleteMotionGestureInputEventDesc) m90setGameKey9019090pO90rV*(l90gameKey: Object);
 BEGIN
         this.f90gameKey := l90gameKey;

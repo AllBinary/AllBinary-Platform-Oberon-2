@@ -47,6 +47,7 @@ BEGIN
         RETURN this.f90angle;
     RETURN NIL;
 END m90getAngle9009090p90rO;
+(*jparams BasicTerrainInfo__m_setAngle_1__pO_rV Angle*)
 PROCEDURE (VAR this: BasicTerrainInfoDesc) m90setAngle9019090pO90rV*(l90angle: Object);
 BEGIN
         this.f90angle := l90angle;

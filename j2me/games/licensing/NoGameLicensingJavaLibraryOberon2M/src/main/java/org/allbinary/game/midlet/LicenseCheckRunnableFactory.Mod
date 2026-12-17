@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LicenseCheckRunnableFactory9090new9009090p;
+(*jparams LicenseCheckRunnableFactory__m_getInstance_1__pO_rO SpecialDemoGameMidlet*)
 PROCEDURE (VAR this: LicenseCheckRunnableFactoryDesc) m90getInstance9019090pO90rO*(l90specialDemoGameMidlet: Object): Object;
 BEGIN
         RETURN NullABRunnable9090s90getInstance9009090h();

@@ -90,6 +90,7 @@ BEGIN
         jm90next9009090h9090cCircularIndexUtil(this.f90circularIndexUtil);
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pI90rV;
+(*jparams PtsDamageFloaters__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PtsDamageFloatersDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90viewPosition: Object;
@@ -111,7 +112,7 @@ BEGIN
             IF (this.f90lastDamage.a[l90index] # 0) THEN
                 l90delta := (10 * ((l90index + 2)));
                 IF jr90exc # NIL THEN RETURN END;
-                jm90setBasicColorP9029090hOU9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, jm90get9009090h9090cBasicColorArrayIndexer(PtsDamageFloaters9090sget90basicColorArrayIndexer()));
+                jm90setBasicColorP9029090hOO9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, jm90get9009090h9090cBasicColorArrayIndexer(PtsDamageFloaters9090sget90basicColorArrayIndexer()));
                 IF jr90exc # NIL THEN RETURN END;
                 jm90drawChars9069090hACIIIII9090cGraphics(l90graphics, jr90toIntArray(this.f90lastDamageString.a[l90index]), 0, this.f90lastDamageStringSizeArray.a[l90index], (l90x - jm90getNextInt9019090hI9090cMyRandomFactory(this.f90myRandomFactory, l90delta)), (l90y - l90delta), 0);
                 IF jr90exc # NIL THEN RETURN END;

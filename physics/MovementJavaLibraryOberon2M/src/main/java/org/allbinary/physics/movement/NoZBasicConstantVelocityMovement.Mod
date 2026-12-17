@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoZBasicConstantVelocityMovement9090new9029090pOO;
+(*jparams NoZBasicConstantVelocityMovement__m_init_3__pOII_rV BasicDecimal,_,_*)
 PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90init9039090pOII90rV*(l90speedBasicDecimal: Object; l90angle: INTEGER; l90otherAngle: INTEGER);
   VAR
     l90angleFactory: Object;
@@ -55,6 +56,7 @@ BEGIN
         jm90setVelocityWithBigDecimal9039090hOOO9090cBasicVelocityProperties(this.f90velocityProperties, l90speedBasicDecimal, jm90getAt9019090hI9090cAngleFactory(l90angleFactory, l90angle), jm90getAt9019090hI9090cAngleFactory(l90angleFactory, l90otherAngle));
         IF jr90exc # NIL THEN RETURN END;
 END m90init9039090pOII90rV;
+(*jparams NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOJII_rV AllBinaryLayer,_,_,_*)
 PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90moveOutsideRadius9049090pOJII90rV*(l90layer: Object; l90radius: LONGINT; l90angle: INTEGER; l90otherAngle: INTEGER);
   VAR
     l90scaleFactorValue: INTEGER;
@@ -70,9 +72,10 @@ BEGIN
         jm90moveDXYZ9039090hIII9090cAllBinaryLayer(l90layer, l90xVector, l90yVector, 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90moveOutsideRadius9049090pOJII90rV;
-PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90process9019090pO90rV*(l90layer: Object);
+(*jparams NoZBasicConstantVelocityMovement__m_process_1__pO_rV AllBinaryGameLayer*)
+PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90process9019090pO90rV*(l90layer90j1: Object);
 BEGIN
-        jm90moveDXYZ9039090hIII9090cAllBinaryGameLayer(l90layer, jm90getScaled9009090h9090cBasicDecimal(jm90getVelocityXBasicDecimalP9009090h9090cBasicVelocityProperties(this.f90velocityProperties)), jm90getScaled9009090h9090cBasicDecimal(jm90getVelocityYBasicDecimalP9009090h9090cBasicVelocityProperties(this.f90velocityProperties)), 0);
+        jm90moveDXYZ9039090hIII9090cAllBinaryGameLayer(l90layer90j1, jm90getScaled9009090h9090cBasicDecimal(jm90getVelocityXBasicDecimalP9009090h9090cBasicVelocityProperties(this.f90velocityProperties)), jm90getScaled9009090h9090cBasicDecimal(jm90getVelocityYBasicDecimalP9009090h9090cBasicVelocityProperties(this.f90velocityProperties)), 0);
         IF jr90exc # NIL THEN RETURN END;
 END m90process9019090pO90rV;
 PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90toString9009090p90rT*(): Object;
@@ -90,10 +93,12 @@ BEGIN
         RETURN this.f90velocityProperties;
     RETURN NIL;
 END m90getVelocityProperties9009090p90rO;
+(*jparams NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO_rV BasicVelocityProperties*)
 PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90setVelocityProperties9019090pO90rV*(l90velocityProperties: Object);
 BEGIN
         this.f90velocityProperties := l90velocityProperties;
 END m90setVelocityProperties9019090pO90rV;
+(*jparams NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO_rV BasicDecimal*)
 PROCEDURE (VAR this: NoZBasicConstantVelocityMovementDesc) m90setSpeedBasicDecimal9019090pO90rV*(l90speedBasicDecimal: Object);
 BEGIN
         this.f90speedBasicDecimal := l90speedBasicDecimal;

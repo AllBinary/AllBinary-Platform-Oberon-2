@@ -47,6 +47,7 @@ BEGIN
         RETURN AboutCommandProcessor9090sget90instance();
     RETURN NIL;
 END AboutCommandProcessor9090s90getInstance9009090p;
+(*jparams AboutCommandProcessor__m_process_3__pOOO_rV CommandListener,Command,Canvas*)
 PROCEDURE (VAR this: AboutCommandProcessorDesc) m90process9039090pOOO90rV*(l90midletCommandListener: Object; l90command: Object; l90canvas: Object);
 BEGIN
         jm90commandAction9029090hOO9090cCommandListener(l90midletCommandListener, l90command, l90canvas);

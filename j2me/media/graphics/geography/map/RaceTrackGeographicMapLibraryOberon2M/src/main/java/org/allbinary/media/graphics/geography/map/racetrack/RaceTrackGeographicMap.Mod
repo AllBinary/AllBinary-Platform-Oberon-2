@@ -43,6 +43,7 @@ BEGIN
         RETURN this.f90customMapGenerator;
     RETURN NIL;
 END m90getCustomMapGenerator9009090p90rO;
+(*jparams RaceTrackGeographicMap__m_isValid_1__pO_rZ GeographicMapCellPosition*)
 PROCEDURE (VAR this: RaceTrackGeographicMapDesc) m90isValid9019090pO90rZ*(l90geographicMapCellPosition: Object): BOOLEAN;
   VAR
     l90customMapArray: JObjArray;

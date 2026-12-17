@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END KeyPressesAIFactory9090new9009090p;
+(*jparams KeyPressesAIFactory__m_getInstance_3__pOOO_rO ABHashtable,AllBinaryLayer,GameInput*)
 PROCEDURE (VAR this: KeyPressesAIFactoryDesc) m90getInstance9039090pOOO90rO*(l90hashtable: Object; l90ownerLayerInterface: Object; l90gameInput: Object): Object;
   VAR
     l90isSingleKeyProcessing: BOOLEAN;

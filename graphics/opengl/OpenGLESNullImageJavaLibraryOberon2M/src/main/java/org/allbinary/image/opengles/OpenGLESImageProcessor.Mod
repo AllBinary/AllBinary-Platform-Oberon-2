@@ -47,15 +47,19 @@ BEGIN
         RETURN OpenGLESImageProcessor9090sget90instance();
     RETURN NIL;
 END OpenGLESImageProcessor9090s90getInstance9009090p;
+(*jparams OpenGLESImageProcessor__m_translate_3__pOFF_rV GL10,_,_*)
 PROCEDURE (VAR this: OpenGLESImageProcessorDesc) m90translate9039090pOFF90rV*(l90gl: Object; l90translateX: REAL; l90translateY: REAL);
 BEGIN
 END m90translate9039090pOFF90rV;
+(*jparams OpenGLESImageProcessor__m_rotate_2__pOF_rV GL10,_*)
 PROCEDURE (VAR this: OpenGLESImageProcessorDesc) m90rotate9029090pOF90rV*(l90gl: Object; l90angle: REAL);
 BEGIN
 END m90rotate9029090pOF90rV;
+(*jparams OpenGLESImageProcessor__m_scale_3__pOFF_rV GL10,_,_*)
 PROCEDURE (VAR this: OpenGLESImageProcessorDesc) m90scale9039090pOFF90rV*(l90gl: Object; l90scaleX: REAL; l90scaleY: REAL);
 BEGIN
 END m90scale9039090pOFF90rV;
+(*jparams OpenGLESImageProcessor__m_colorMask_5__pOFFFF_rV GL10,_,_,_,_*)
 PROCEDURE (VAR this: OpenGLESImageProcessorDesc) m90colorMask9059090pOFFFF90rV*(l90gl: Object; l90red: REAL; l90green: REAL; l90blue: REAL; l90alpha: REAL);
 BEGIN
 END m90colorMask9059090pOFFFF90rV;

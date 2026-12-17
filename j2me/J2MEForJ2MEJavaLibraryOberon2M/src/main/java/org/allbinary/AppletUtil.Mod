@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AppletUtil9090new9009090p;
+(*jparams AppletUtil__s_isAppletLoader_1__pO Object*)
 PROCEDURE AppletUtil9090s90isAppletLoader9019090pO*(l90anyType: Object): BOOLEAN;
 BEGIN
     AppletUtil9090clinit();

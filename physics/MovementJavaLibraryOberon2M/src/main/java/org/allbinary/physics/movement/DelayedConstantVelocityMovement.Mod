@@ -38,9 +38,11 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DelayedConstantVelocityMovement9090new9029090pOO;
+(*jparams DelayedConstantVelocityMovement__m_init_3__pOII_rV BasicDecimal,_,_*)
 PROCEDURE (VAR this: DelayedConstantVelocityMovementDesc) m90init9039090pOII90rV*(l90speedBasicDecimal: Object; l90angle: INTEGER; l90otherAngle: INTEGER);
 BEGIN
 END m90init9039090pOII90rV;
+(*jparams DelayedConstantVelocityMovement__m_process_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: DelayedConstantVelocityMovementDesc) m90process9019090pO90rV*(l90layer: Object);
 BEGIN
         IF jm90isTime9019090hJ9090cTimeDelayHelper(this.f90timeDelayHelper, jgetf90startTime9090cGameTickTimeDelayHelper(GameTickTimeDelayHelperFactory9090s90getInstance9009090h())) THEN

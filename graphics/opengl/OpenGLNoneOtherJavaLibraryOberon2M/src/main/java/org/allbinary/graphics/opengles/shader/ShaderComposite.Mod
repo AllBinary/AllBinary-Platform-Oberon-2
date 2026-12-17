@@ -94,6 +94,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ShaderComposite9090new9089090pTAOOOOOOO;
+(*jparams ShaderComposite__m_init_1__pO_rV GL10*)
 PROCEDURE (VAR this: ShaderCompositeDesc) m90init9019090pO90rV*(l90gl: Object);
 BEGIN
         this.f90programHandle := jm90init9039090hOAOAT9090cShaderInitializer(this.f90shaderInitializer, l90gl, this.f90shaderArray, jm90getArrayInstance9009090h9090cStringUtil(StringUtil9090s90getInstance9009090h()));

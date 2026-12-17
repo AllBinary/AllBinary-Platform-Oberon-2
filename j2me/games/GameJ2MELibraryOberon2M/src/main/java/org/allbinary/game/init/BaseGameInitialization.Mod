@@ -58,6 +58,7 @@ END BaseGameInitialization9090new9029090pAOI;
 PROCEDURE (VAR this: BaseGameInitializationDesc) m90initKey9019090pI90rV*(l90portion: INTEGER);
 BEGIN
 END m90initKey9019090pI90rV;
+(*jparams BaseGameInitialization__m_initKeyMapping_2__pOI_rV AbeClientInformationInterface,_*)
 PROCEDURE (VAR this: BaseGameInitializationDesc) m90initKeyMapping9029090pOI90rV*(l90abeClientInformation: Object; l90portion: INTEGER);
 BEGIN
         IF jm90isChangedFeature9019090hO9090cChangedGameFeatureListener(ChangedGameFeatureListener9090s90getInstance9009090h(), jgetf90INPUT90MAPPING9090cInputFeatureFactory(InputFeatureFactory9090s90getInstance9009090h())) THEN
@@ -70,6 +71,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90initKeyMapping9029090pOI90rV;
+(*jparams BaseGameInitialization__m_init_3__pOOI_rV AbeClientInformationInterface,CommandListener,_*)
 PROCEDURE (VAR this: BaseGameInitializationDesc) m90init9039090pOOI90rV*(l90abeClientInformation: Object; l90commandListener: Object; l90level: INTEGER);
   VAR
     l90resourceLoadingLevelFactory: Object;
@@ -96,7 +98,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90addNormalPortion9029090hIT9090cProgressCanvas(l90progressCanvas, l90localPortion, jr90str("Game Key Events"));
             IF jr90exc # NIL THEN RETURN END;
-            jm90init9019090hU9090cBasicTouchInputFactory(BasicTouchInputFactory9090s90getInstance9009090h(), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
+            jm90init9019090hO9090cBasicTouchInputFactory(BasicTouchInputFactory9090s90getInstance9009090h(), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
             IF jr90exc # NIL THEN RETURN END;
             CancelTouchButtonInputFactory9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -110,7 +112,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90addNormalPortion9029090hIT9090cProgressCanvas(l90progressCanvas, l90localPortion, jr90str("Image Cache"));
             IF jr90exc # NIL THEN RETURN END;
-            jm90init9009090h(this.f90resourceInitializationArray.a[this.f90EARLY90RESOURCES]);
+            jm90init9009090h9090cResourceInitialization(this.f90resourceInitializationArray.a[this.f90EARLY90RESOURCES]);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
@@ -124,7 +126,7 @@ BEGIN
         IF (BaseGameInitialization9090u90resourceAnimationChange9009090h(this.jself) & (l90level = jm90getLevel9009090h9090cResourceLoadingLevel(jgetf90LOAD90EARLY9090cResourceLoadingLevelFactory(l90resourceLoadingLevelFactory)))) THEN
             BaseGameInitialization9090u90clearResources9009090h(this.jself);
             IF jr90exc # NIL THEN RETURN END;
-            jm90init9009090h(this.f90resourceInitializationArray.a[this.f90EARLY90CHANGABLE90RESOURCES]);
+            jm90init9009090h9090cResourceInitialization(this.f90resourceInitializationArray.a[this.f90EARLY90CHANGABLE90RESOURCES]);
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
@@ -134,11 +136,11 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF (jm90size9009090h9090cBasicArrayList(jm90getList9009090h9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h())) = 0) THEN
-                jm90init9009090h(this.f90resourceInitializationArray.a[this.f90EARLY90CHANGABLE90RESOURCES]);
+                jm90init9009090h9090cResourceInitialization(this.f90resourceInitializationArray.a[this.f90EARLY90CHANGABLE90RESOURCES]);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            jm90init9009090h(this.f90resourceInitializationArray.a[this.f90GAME90CHANGABLE90RESOURCES]);
+            jm90init9009090h9090cResourceInitialization(this.f90resourceInitializationArray.a[this.f90GAME90CHANGABLE90RESOURCES]);
             IF jr90exc # NIL THEN RETURN END;
             this.f90allLoaded := TRUE;
         END;

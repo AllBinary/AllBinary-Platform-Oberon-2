@@ -47,6 +47,7 @@ BEGIN
         RETURN ItemIndexDx9090sget90instance();
     RETURN NIL;
 END ItemIndexDx9090s90getInstance9009090p;
+(*jparams ItemIndexDx__m_getDx_4__pIOII_rI _,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ItemIndexDxDesc) m90getDx9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN 0;

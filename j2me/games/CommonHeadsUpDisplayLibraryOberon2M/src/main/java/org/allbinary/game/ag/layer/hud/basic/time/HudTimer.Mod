@@ -36,23 +36,23 @@ BEGIN
     this.f90gameTickTimeDelayHelper := GameTickTimeDelayHelperFactory9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END HudTimer9090initFields;
-PROCEDURE HudTimer9090init9019090pI*(this: HudTimer; l90maxTime: INTEGER);
+PROCEDURE HudTimer9090init9019090pI*(this: HudTimer; l90maxTime90j1: INTEGER);
 BEGIN
     Object9090init9009090h(this);
     IF jr90exc # NIL THEN RETURN END;
     HudTimer9090initFields(this);
     IF jr90exc # NIL THEN RETURN END;
-        this.f90primitiveLongUtil := PrimitiveLongUtil9090s90createPowerOfTen9019090hI(l90maxTime);
+        this.f90primitiveLongUtil := PrimitiveLongUtil9090s90createPowerOfTen9019090hI(l90maxTime90j1);
         IF jr90exc # NIL THEN RETURN END;
-        this.f90maxTime := l90maxTime;
+        this.f90maxTime := l90maxTime90j1;
 END HudTimer9090init9019090pI;
-PROCEDURE HudTimer9090new9019090pI*(l90maxTime: INTEGER): Object;
+PROCEDURE HudTimer9090new9019090pI*(l90maxTime90j1: INTEGER): Object;
   VAR this: HudTimer;
 BEGIN
     HudTimer9090clinit();
     IF jr90exc # NIL THEN RETURN NIL END;
     NEW(this); this.jself := this;
-    HudTimer9090init9019090pI(this, l90maxTime);
+    HudTimer9090init9019090pI(this, l90maxTime90j1);
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HudTimer9090new9019090pI;

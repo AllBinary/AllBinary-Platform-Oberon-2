@@ -53,6 +53,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoHighScoresFactory9090new9009090p;
+(*jparams NoHighScoresFactory__m_fetchHighScores_2__pOO_rV GameInfo,HighScoresResultsListener*)
 PROCEDURE (VAR this: NoHighScoresFactoryDesc) m90fetchHighScores9029090pOO90rV*(l90gameInfo: Object; l90highScoresResultsListener: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90str("Getting No HighScores"), this.jself, jr90str("fetchHighScores"));

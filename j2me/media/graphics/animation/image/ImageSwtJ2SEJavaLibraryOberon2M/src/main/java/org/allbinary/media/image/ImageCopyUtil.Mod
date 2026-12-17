@@ -80,6 +80,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageCopyUtil9090new9009090p;
+(*jparams ImageCopyUtil__m_createImageForRotation_1__pO_rO Image*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImageForRotation9019090pO90rO*(l90originalImage: Object): Object;
   VAR
     l90image: Object;
@@ -95,6 +96,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90createImageForRotation9019090pO90rO;
+(*jparams ImageCopyUtil__m_createImage_1__pO_rO Image*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImage9019090pO90rO*(l90originalImage: Object): Object;
   VAR
     l90originalImage2: Object;
@@ -138,6 +140,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90createImage9019090pO90rO;
+(*jparams ImageCopyUtil__m_createImageWH_4__pOIIZ_rO Image,_,_,_*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImageWH9049090pOIIZ90rO*(l90originalImage: Object; l90width: INTEGER; l90height: INTEGER; l90mutable: BOOLEAN): Object;
   VAR
     l90originalImage2: Object;
@@ -215,6 +218,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90createImageWH9049090pOIIZ90rO;
+(*jparams ImageCopyUtil__m_createImage2_4__pOIIZ_rO Image,_,_,_*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImage29049090pOIIZ90rO*(l90originalImage: Object; l90width: INTEGER; l90height: INTEGER; l90mutable: BOOLEAN): Object;
   VAR
     l90originalImage2: Object;
@@ -250,11 +254,11 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90openGLHeight := jm90getHeight9009090h9090cPlatformBitmapBase(jgetf90openGLBitmap9090cOpenGLESImage(l90openGLESImage));
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jr90setget(jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90width)) / jr90d2f(l90openGLWidth))));
+                jr90setget(jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90width)) / jr90d2f(jr90d(jr90d2f(l90openGLWidth))))));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jr90setget(jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties), jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties));
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jr90setget(jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90height)) / jr90d2f(l90openGLHeight))));
+                jr90setget(jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90height)) / jr90d2f(jr90d(jr90d2f(l90openGLHeight))))));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jr90setget(jgetf90scaleY9090cOpenGLESImageProperties(l90openGLESImageProperties), jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties));
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -263,9 +267,9 @@ BEGIN
                 jr90setget(jgetf90scaleY9090cOpenGLESImageProperties(l90openGLESImageProperties), (jgetf90scaleY9090cOpenGLESImageProperties(l90openGLESImageProperties) * 0.75E0));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 IF (jr90irem(jm90getHeight9009090h9090cImage(l90originalImage), 2) # 0) THEN
-                    jr90setget(jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties), (jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties) + (1.0E0 / jr90d2f(l90openGLWidth))));
+                    jr90setget(jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties), (jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties) + (1.0E0 / jr90d2f(jr90d(jr90d2f(l90openGLWidth))))));
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    jr90setget(jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties), (jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties) + (1.0E0 / jr90d2f(l90openGLHeight))));
+                    jr90setget(jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties), (jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties) + (1.0E0 / jr90d2f(jr90d(jr90d2f(l90openGLHeight))))));
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -277,11 +281,11 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
                 l90openGLESImageProperties := jgetf90openGLESImageProperties9090cOpenGLESImage(l90openGLESImage);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jr90setget(jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90width)) / jr90d2f(jm90getWidth9009090h9090cOpenGLESImage(l90openGLESImage)))));
+                jr90setget(jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90width)) / jr90d2f(jr90d(jr90d2f(jm90getWidth9009090h9090cOpenGLESImage(l90openGLESImage)))))));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jr90setget(jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties), jgetf90scaleX29090cOpenGLESImageProperties(l90openGLESImageProperties));
                 IF jr90exc # NIL THEN RETURN NIL END;
-                jr90setget(jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90height)) / jr90d2f(jm90getHeight9009090h9090cOpenGLESImage(l90openGLESImage)))));
+                jr90setget(jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties), (((jr90d2f(l90height)) / jr90d2f(jr90d(jr90d2f(jm90getHeight9009090h9090cOpenGLESImage(l90openGLESImage)))))));
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jr90setget(jgetf90scaleY9090cOpenGLESImageProperties(l90openGLESImageProperties), jgetf90scaleY29090cOpenGLESImageProperties(l90openGLESImageProperties));
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -290,9 +294,9 @@ BEGIN
                     IF jr90exc # NIL THEN RETURN NIL END;
                     l90openGLESDeviceImageTranslate := jcast90OpenGLESDeviceImageTranslate(jgetf90openGLESImageTranslate9090cOpenGLESImage(l90openGLESImage));
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    jr90setget(jgetf90translateX9090cOpenGLESDeviceImageTranslate(l90openGLESDeviceImageTranslate), ((jr90d2f(jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfoSingleton)) / 1.4E0) / jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties)));
+                    jr90setget(jgetf90translateX9090cOpenGLESDeviceImageTranslate(l90openGLESDeviceImageTranslate), ((jr90d2f(jr90d(jr90d2f(jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfoSingleton)))) / 1.4E0) / jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties)));
                     IF jr90exc # NIL THEN RETURN NIL END;
-                    jr90setget(jgetf90translateY9090cOpenGLESDeviceImageTranslate(l90openGLESDeviceImageTranslate), (jr90d2f(jr90idiv(jm90getLastHeight9009090h9090cDisplayInfoSingleton(l90displayInfoSingleton), 4)) / jgetf90scaleY9090cOpenGLESImageProperties(l90openGLESImageProperties)));
+                    jr90setget(jgetf90translateY9090cOpenGLESDeviceImageTranslate(l90openGLESDeviceImageTranslate), (jr90d2f(jr90d(jr90d2f(jr90idiv(jm90getLastHeight9009090h9090cDisplayInfoSingleton(l90displayInfoSingleton), 4)))) / jgetf90scaleY9090cOpenGLESImageProperties(l90openGLESImageProperties)));
                     IF jr90exc # NIL THEN RETURN NIL END;
                     jr90setget(jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties), (jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties) * 0.25E0));
                     IF jr90exc # NIL THEN RETURN NIL END;
@@ -308,7 +312,7 @@ BEGIN
                         IF jr90exc # NIL THEN RETURN NIL END;
                         l90openGLESDeviceImageTranslate := jcast90OpenGLESDeviceImageTranslate(jgetf90openGLESImageTranslate9090cOpenGLESImage(l90openGLESImage));
                         IF jr90exc # NIL THEN RETURN NIL END;
-                        jr90setget(jgetf90translateX9090cOpenGLESDeviceImageTranslate(l90openGLESDeviceImageTranslate), (jr90d2f(jr90idiv((-jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfoSingleton)), 40)) / jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties)));
+                        jr90setget(jgetf90translateX9090cOpenGLESDeviceImageTranslate(l90openGLESDeviceImageTranslate), (jr90d2f(jr90d(jr90d2f(jr90idiv((-jm90getLastWidth9009090h9090cDisplayInfoSingleton(l90displayInfoSingleton)), 40)))) / jgetf90scaleX9090cOpenGLESImageProperties(l90openGLESImageProperties)));
                         IF jr90exc # NIL THEN RETURN NIL END;
                     END;
                     IF jr90exc # NIL THEN RETURN NIL END;
@@ -366,6 +370,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90createImage29049090pOIIZ90rO;
+(*jparams ImageCopyUtil__m_createImageScale_3__pOFZ_rO Image,_,_*)
 PROCEDURE (VAR this: ImageCopyUtilDesc) m90createImageScale9039090pOFZ90rO*(l90originalImage: Object; l90canvasScale: REAL; l90resize: BOOLEAN): Object;
   VAR
     l90newWidth: INTEGER;
@@ -390,9 +395,9 @@ BEGIN
             RETURN l90originalImage;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90newWidth := jr90d2i(((jr90d2f(jm90getWidth9009090h9090cImage(l90originalImage)) * l90canvasScale)));
+        l90newWidth := jr90d2i(((jr90d2f(jr90d(jr90d2f(jm90getWidth9009090h9090cImage(l90originalImage)))) * l90canvasScale)));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90newHeight := jr90d2i(((jr90d2f(jm90getHeight9009090h9090cImage(l90originalImage)) * l90canvasScale)));
+        l90newHeight := jr90d2i(((jr90d2f(jr90d(jr90d2f(jm90getHeight9009090h9090cImage(l90originalImage)))) * l90canvasScale)));
         IF jr90exc # NIL THEN RETURN NIL END;
         IF l90resize THEN
             IF (l90newWidth < l90newHeight) THEN
@@ -407,7 +412,7 @@ BEGIN
         l90image := ImageCopyUtil9090u90createImageWH9049090hOIIZ(this.jself, l90originalImage, l90newWidth, l90newHeight, TRUE);
         IF jr90exc # NIL THEN RETURN NIL END;
         IF jm90isMutable9009090h9090cImage(l90image) THEN
-            l90originalImageData := jm90getImageData9009090h9090cImage((jcast90Image(jm90getImage9009090h9090cImage(l90originalImage))));
+            l90originalImageData := jm90getImageData9009090h9090cSwtGraphicsImage((jcast90SwtGraphicsImage(jm90getImage9009090h9090cImage(l90originalImage))));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90mutableImage2 := jcast90SwtMutableImage(l90image);
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -445,13 +450,13 @@ BEGIN
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90setPixels9059090hIIIAII(jm90getImageData9009090h9090cImage((jcast90Image(jm90getImage9009090h9090cSwtMutableImage(l90mutableImage2)))), 0, 0, jm90getWidth9009090h9090cImage(l90image), l90newPixelArray, 0);
+            jm90setPixels9059090hIIIAII9090cImageData(jm90getImageData9009090h9090cSwtGraphicsImage((jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtMutableImage(l90mutableImage2)))), 0, 0, jm90getWidth9009090h9090cImage(l90image), l90newPixelArray, 0);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90image;
         ELSE
             l90originalImmutableImage := jcast90SwtImmutableImage(l90image);
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90originalImageData := jm90getImageData9009090h9090cImage((jcast90Image(jm90getImage9009090h9090cImage(l90originalImage))));
+            l90originalImageData := jm90getImageData9009090h9090cSwtGraphicsImage((jcast90SwtGraphicsImage(jm90getImage9009090h9090cImage(l90originalImage))));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90halfWidthDelta := jr90idiv(((l90newWidth - jm90getWidth9009090h9090cImage(l90originalImage))), 2);
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -487,7 +492,7 @@ BEGIN
                 l90index := l90index + 1;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90setPixels9059090hIIIAII(jm90getImageData9009090h9090cImage((jcast90Image(jm90getImage9009090h9090cSwtImmutableImage(l90originalImmutableImage)))), 0, 0, jm90getWidth9009090h9090cImage(l90image), l90newPixelArray, 0);
+            jm90setPixels9059090hIIIAII9090cImageData(jm90getImageData9009090h9090cSwtGraphicsImage((jcast90SwtGraphicsImage(jm90getImage9009090h9090cSwtImmutableImage(l90originalImmutableImage)))), 0, 0, jm90getWidth9009090h9090cImage(l90image), l90newPixelArray, 0);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN l90image;
         END;

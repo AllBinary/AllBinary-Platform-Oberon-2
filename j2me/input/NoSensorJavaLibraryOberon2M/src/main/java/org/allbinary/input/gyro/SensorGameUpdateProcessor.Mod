@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SensorGameUpdateProcessor9090new9009090p;
+(*jparams SensorGameUpdateProcessor__m_setInputSensor_1__pO_rV AllBinarySensor*)
 PROCEDURE (VAR this: SensorGameUpdateProcessorDesc) m90setInputSensor9019090pO90rV*(l90inputSensor: Object);
 BEGIN
         this.f90inputSensor := l90inputSensor;
@@ -47,9 +48,11 @@ BEGIN
         RETURN this.f90inputSensor;
     RETURN NIL;
 END m90getInputSensor9009090p90rO;
+(*jparams SensorGameUpdateProcessor__m_process_1__pO_rV Object*)
 PROCEDURE (VAR this: SensorGameUpdateProcessorDesc) m90process9019090pO90rV*(l90anyType: Object);
 BEGIN
 END m90process9019090pO90rV;
+(*jparams SensorGameUpdateProcessor__m_sendNotifications_1__pO_rV Object*)
 PROCEDURE (VAR this: SensorGameUpdateProcessorDesc) m90sendNotifications9019090pO90rV*(l90anyType: Object);
 BEGIN
 END m90sendNotifications9019090pO90rV;

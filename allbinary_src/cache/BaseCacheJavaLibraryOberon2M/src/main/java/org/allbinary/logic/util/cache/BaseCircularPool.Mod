@@ -52,6 +52,7 @@ BEGIN
         RETURN l90anyType;
     RETURN NIL;
 END m90getNextInstance9009090p90rO;
+(*jparams BaseCircularPool__m_init_1__pO_rV AllBinaryObjectFactoryInterface*)
 PROCEDURE (VAR this: BaseCircularPoolDesc) m90init9019090pO90rV*(l90allBinaryObjectFactoryInterface: Object);
   VAR
     l90size: INTEGER;

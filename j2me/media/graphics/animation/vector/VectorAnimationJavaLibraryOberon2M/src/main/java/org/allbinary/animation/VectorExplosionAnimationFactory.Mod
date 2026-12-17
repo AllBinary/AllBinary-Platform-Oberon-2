@@ -45,6 +45,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VectorExplosionAnimationFactory9090new9029090pOO;
+(*jparams VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO_rO Animation*)
 PROCEDURE (VAR this: VectorExplosionAnimationFactoryDesc) m90getInstanceAnimation9019090pO90rO*(l90animationInterface: Object): Object;
   VAR
     l90vectorRotationAnimationInterface: Object;
@@ -63,6 +64,7 @@ BEGIN
         RETURN VectorRotationAnimation9090new9039090hAI3OO(l90points, VectorExplosionAnimationFactory9090u90getBasicColorP9009090h(this.jself), jm90getOrCreateInstance9009090h9090cAnimationBehaviorFactory(this.f90animationBehaviorFactory));
     RETURN NIL;
 END m90getInstanceAnimation9019090pO90rO;
+(*jparams VectorExplosionAnimationFactory__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: VectorExplosionAnimationFactoryDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;

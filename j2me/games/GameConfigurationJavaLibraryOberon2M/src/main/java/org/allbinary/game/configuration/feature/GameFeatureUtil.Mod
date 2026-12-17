@@ -62,6 +62,7 @@ BEGIN
         RETURN GameFeatureUtil9090sget90instance();
     RETURN NIL;
 END GameFeatureUtil9090s90getInstance9009090p;
+(*jparams GameFeatureUtil__m_setDefault_1__pO_rV ChoiceGroup*)
 PROCEDURE (VAR this: GameFeatureUtilDesc) m90setDefault9019090pO90rV*(l90choiceGroup: Object);
   VAR
     l90stringBuffer: Object;
@@ -132,6 +133,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90setDefault9019090pO90rV;
+(*jparams GameFeatureUtil__m_updateMultiple_1__pO_rV ChoiceGroup*)
 PROCEDURE (VAR this: GameFeatureUtilDesc) m90updateMultiple9019090pO90rV*(l90choiceGroup: Object);
   VAR
     l90stringBuffer: Object;
@@ -198,6 +200,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMultiple9019090pO90rV;
+(*jparams GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO_rV ChoiceGroup*)
 PROCEDURE (VAR this: GameFeatureUtilDesc) m90updateExclusiveForChoiceGroup9019090pO90rV*(l90choiceGroup: Object);
   VAR
     l90stringBuffer: Object;
@@ -254,6 +257,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateExclusiveForChoiceGroup9019090pO90rV;
+(*jparams GameFeatureUtil__m_isExclusive_1__pT_rZ String*)
 PROCEDURE (VAR this: GameFeatureUtilDesc) m90isExclusive9019090pT90rZ*(l90itemLabel: Object): BOOLEAN;
   VAR
     l90enumeration: Object;
@@ -275,6 +279,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isExclusive9019090pT90rZ;
+(*jparams GameFeatureUtil__m_updateExclusive_1__pT_rV String*)
 PROCEDURE (VAR this: GameFeatureUtilDesc) m90updateExclusive9019090pT90rV*(l90selectedChoiceLabel: Object);
   VAR
     l90gameFeature: Object;
@@ -309,6 +314,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90updateExclusive9019090pT90rV;
+(*jparams GameFeatureUtil__m_updateExclusiveList_2__pOO_rV Feature,BasicArrayList*)
 PROCEDURE (VAR this: GameFeatureUtilDesc) m90updateExclusiveList9029090pOO90rV*(l90gameFeature: Object; l90list: Object);
   VAR
     l90features: Object;

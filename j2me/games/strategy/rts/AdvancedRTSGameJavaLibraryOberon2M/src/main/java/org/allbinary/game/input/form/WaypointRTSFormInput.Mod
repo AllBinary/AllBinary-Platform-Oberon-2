@@ -68,6 +68,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WaypointRTSFormInput9090new9029090pAOZ;
+(*jparams WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -92,6 +93,7 @@ BEGIN
         jm90setBasicColorP9019090hO9090cGameNotificationEvent(this.f90noMoneyGameNotificationEvent, jm90getForegroundBasicColor9009090h9090cBasicGeographicMap(l90geographicMapInterface));
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams WaypointRTSFormInput__m_processAtPoint_4__pOOOO_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,GPoint*)
 PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90processAtPoint9049090pOOOO90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90point: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -136,6 +138,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90processAtPoint9049090pOOOO90rV;
+(*jparams WaypointRTSFormInput__m_processCellPosition_3__pOOO_rV RTSPlayerLayerInterface,AllBinaryLayerManager,GeographicMapCellPosition*)
 PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90processCellPosition9039090pOOO90rV*(l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90geographicMapCellPosition: Object);
   VAR
     l90itemIndex: INTEGER;
@@ -167,6 +170,7 @@ BEGIN
         WaypointRTSFormInput9090u90attemptBuild9049090hOOOI(this.jself, l90rtsPlayerLayerInterface, l90layerManager, jcast90RTSLayer(this.f90newUnconstructedRTSLayerInterfaceArray.a[l90itemIndex]), l90itemIndex);
         IF jr90exc # NIL THEN RETURN END;
 END m90processCellPosition9039090pOOO90rV;
+(*jparams WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90processStickyGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90index: INTEGER);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jr90concat(jr90str("Set Sticking Item: "), jr90strO(l90item)), this.jself, jr90str("processSticky"));
@@ -182,6 +186,7 @@ BEGIN
         jm90put9029090hOO9090cABHashtable(WaypointRTSFormInput9090u90getHashtable9009090h(this.jself), Layer9090sget90ID(), l90associatedRtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90processStickyGameSpecific9059090pOOOOI90rV;
+(*jparams WaypointRTSFormInput__m_attemptBuild_4__pOOOI_rZ RTSPlayerLayerInterface,AllBinaryLayerManager,RTSLayer,_*)
 PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90attemptBuild9049090pOOOI90rZ*(l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90layerInterface: Object; l90itemIndex: INTEGER): BOOLEAN;
   VAR
     l90geographicMapCellPositionArea: Object;
@@ -317,7 +322,8 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90attemptBuild9049090pOOOI90rZ;
-PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90addWayPoint9019090pO90rV*(l90layerInterface: Object);
+(*jparams WaypointRTSFormInput__m_addWayPoint_1__pO_rV WaypointLayer*)
+PROCEDURE (VAR this: WaypointRTSFormInputDesc) m90addWayPoint9019090pO90rV*(l90layerInterface90j1: Object);
   VAR
     l90stickyAssociatedAdvandedRtsLayer: Object;
     l90list: Object;
@@ -328,15 +334,15 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         jm90destroyAndClear9019090hO9090cRTSLayerUtil(RTSLayerUtil9090s90getInstance9009090h(), l90list);
         IF jr90exc # NIL THEN RETURN END;
-        jm90add9019090hO9090cBasicArrayList(l90list, l90layerInterface);
+        jm90add9019090hO9090cBasicArrayList(l90list, l90layerInterface90j1);
         IF jr90exc # NIL THEN RETURN END;
         IF this.f90isPrimaryWaypointCreator THEN
-            jm90setWaypointLayer9019090hO9090cPrimaryWaypointHelper(PrimaryWaypointHelper9090s90getInstance9009090h(), l90layerInterface);
+            jm90setWaypointLayer9019090hO9090cPrimaryWaypointHelper(PrimaryWaypointHelper9090s90getInstance9009090h(), l90layerInterface90j1);
             IF jr90exc # NIL THEN RETURN END;
         END;
-        jm90setRtsLayer9019090hO9090cRTSLayerEvent(this.f90WAYPOINT90EVENT, l90layerInterface);
+        jm90setRtsLayer9019090hO9090cRTSLayerEvent(this.f90WAYPOINT90EVENT, l90layerInterface90j1);
         IF jr90exc # NIL THEN RETURN END;
-        jm90fireEvent9019090hO9090cWaypointEventHandler(WaypointEventHandlerFactory9090s90getInstance9019090hU(jr90elemObjArray(jm90getGroupInterface9009090h9090cWaypointLayer(l90layerInterface), 0)), this.f90WAYPOINT90EVENT);
+        jm90fireEvent9019090hO9090cWaypointEventHandler(WaypointEventHandlerFactory9090s90getInstance9019090hO(jr90elemObjArray(jm90getGroupInterface9009090h9090cWaypointLayer(l90layerInterface90j1), 0)), this.f90WAYPOINT90EVENT);
         IF jr90exc # NIL THEN RETURN END;
 END m90addWayPoint9019090pO90rV;
 

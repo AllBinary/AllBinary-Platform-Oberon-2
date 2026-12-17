@@ -56,6 +56,7 @@ BEGIN
         RETURN jm90size9009090h9090cBasicArrayList(this.f90serverList);
     RETURN 0;
 END m90getNumberOfServers9009090p90rI;
+(*jparams LicenseInitInfo__m_setLicenseId_1__pT_rV String*)
 PROCEDURE (VAR this: LicenseInitInfoDesc) m90setLicenseId9019090pT90rV*(l90value: Object);
 BEGIN
         this.f90id := l90value;
@@ -65,11 +66,13 @@ BEGIN
         jm90clear9009090h9090cBasicArrayList(this.f90serverList);
         IF jr90exc # NIL THEN RETURN END;
 END m90clearServers9009090p90rV;
+(*jparams LicenseInitInfo__m_setServer_2__pTI_rV String,_*)
 PROCEDURE (VAR this: LicenseInitInfoDesc) m90setServer9029090pTI90rV*(l90value: Object; l90index: INTEGER);
 BEGIN
         jm90addAt9029090hIT9090cBasicArrayList(this.f90serverList, l90index, l90value);
         IF jr90exc # NIL THEN RETURN END;
 END m90setServer9029090pTI90rV;
+(*jparams LicenseInitInfo__m_addServer_1__pT_rV String*)
 PROCEDURE (VAR this: LicenseInitInfoDesc) m90addServer9019090pT90rV*(l90value: Object);
 BEGIN
         jm90add9019090hT9090cBasicArrayList(this.f90serverList, l90value);
@@ -80,6 +83,7 @@ BEGIN
         RETURN this.f90serverList;
     RETURN NIL;
 END m90getServerList9009090p90rO;
+(*jparams LicenseInitInfo__m_setServerList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: LicenseInitInfoDesc) m90setServerList9019090pO90rV*(l90servers: Object);
 BEGIN
         IF (DebugFactory9090s90getInstance9009090h() = NoDebug9090s90getInstance9009090h()) THEN

@@ -60,6 +60,7 @@ BEGIN
         jm90update9009090h9090cPlayerGameInput(MapSelectionGameInputProcessor9090u90getPlayerGameInput9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90process9009090p90rV;
+(*jparams MapSelectionGameInputProcessor__m_onInput_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: MapSelectionGameInputProcessorDesc) m90onInput9019090pO90rV*(l90list: Object);
   VAR
     l90size: INTEGER;
@@ -111,6 +112,7 @@ BEGIN
             l90index := l90index + 1;
         END;
 END m90onInput9019090pO90rV;
+(*jparams MapSelectionGameInputProcessor__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: MapSelectionGameInputProcessorDesc) m90processInput9019090pO90rV*(l90layerManager: Object);
 BEGIN
 END m90processInput9019090pO90rV;
@@ -174,11 +176,11 @@ PROCEDURE (VAR this: MapSelectionRunnableDesc) m90run9009090p90rV*();
     l90logUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N8629999: Object;
-    jexc90N8629999: Object;
-    jtbrk90N8629999: BOOLEAN;
-    jtcont90N8629999: BOOLEAN;
-  PROCEDURE jtry90N8629999();
+    jres90N86468: Object;
+    jexc90N86468: Object;
+    jtbrk90N86468: BOOLEAN;
+    jtcont90N86468: BOOLEAN;
+  PROCEDURE jtry90N86468();
   BEGIN
                 MapSelectionRunnable9090u90setRunning9019090hZ(this.jself, TRUE);
                 IF jr90exc # NIL THEN RETURN END;
@@ -196,15 +198,15 @@ PROCEDURE (VAR this: MapSelectionRunnableDesc) m90run9009090p90rV*();
                 IF jr90exc # NIL THEN RETURN END;
                 MapSelectionRunnable9090u90setRunning9019090hZ(this.jself, FALSE);
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N8629999;
+  END jtry90N86468;
 BEGIN
-            jtbrk90N8629999 := FALSE; jtcont90N8629999 := FALSE; jres90N8629999 := NIL;
-            jtry90N8629999(); jres90N8629999 := jr90takeExc();
-            IF jres90N8629999 # NIL THEN
-                jexc90N8629999 := jr90excObj(jres90N8629999);
+            jtbrk90N86468 := FALSE; jtcont90N86468 := FALSE; jres90N86468 := NIL;
+            jtry90N86468(); jres90N86468 := jr90takeExc();
+            IF jres90N86468 # NIL THEN
+                jexc90N86468 := jr90excObj(jres90N86468);
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N8629999) THEN
-                    l90e := jexc90N8629999;
+                IF jisa90Exception(jexc90N86468) THEN
+                    l90e := jexc90N86468;
                 MapSelectionRunnable9090u90setRunning9019090hZ(this.jself, FALSE);
                 IF jr90exc # NIL THEN RETURN END;
                 l90logUtil := LogUtil9090s90getInstance9009090h();
@@ -214,7 +216,7 @@ BEGIN
                 jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
                 ELSE
-                    jr90throw(jres90N8629999);
+                    jr90throw(jres90N86468);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;

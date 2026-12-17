@@ -53,10 +53,12 @@ BEGIN
         RETURN this.f90allBinaryLayerInterface;
     RETURN NIL;
 END m90getLayerInterface9009090p90rO;
+(*jparams DestroyedEvent__m_setAllBinaryGameCanvas_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DestroyedEventDesc) m90setAllBinaryGameCanvas9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         this.f90allBinaryGameCanvas := l90allBinaryGameCanvas;
 END m90setAllBinaryGameCanvas9019090pO90rV;
+(*jparams DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO_rV AllBinaryLayer*)
 PROCEDURE (VAR this: DestroyedEventDesc) m90setLayerInterfaceForCircularStaticPool9019090pO90rV*(l90allBinaryLayerInterface: Object);
 BEGIN
         this.f90allBinaryLayerInterface := l90allBinaryLayerInterface;

@@ -39,6 +39,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AdjustedSpriteIndexedAnimation9090new9069090pOOAOIIO;
+(*jparams AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: AdjustedSpriteIndexedAnimationDesc) m90paintFrame9049090pOIII90rV*(l90graphics: Object; l90frame: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         AdjustedSpriteIndexedAnimation9090u90setFrame9019090hI(this.jself, l90frame);
@@ -48,6 +49,7 @@ BEGIN
         AdjustedSpriteIndexedAnimation9090super90paint9019090hO(this.jself, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintFrame9049090pOIII90rV;
+(*jparams AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: AdjustedSpriteIndexedAnimationDesc) m90paintXY9039090pOII90rV*(l90g: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setPosition9029090hII9090cSprite(this.f90sprite, (l90x + this.f90dx), (l90y + this.f90dy));
@@ -55,6 +57,7 @@ BEGIN
         AdjustedSpriteIndexedAnimation9090super90paint9019090hO(this.jself, l90g);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams AdjustedSpriteIndexedAnimation__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: AdjustedSpriteIndexedAnimationDesc) m90paint9019090pO90rV*(l90g: Object);
 BEGIN
         jm90setPosition9029090hII9090cSprite(this.f90sprite, this.f90dx, this.f90dy);

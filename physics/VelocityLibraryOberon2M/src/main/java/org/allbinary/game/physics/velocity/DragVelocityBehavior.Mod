@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DragVelocityBehavior9090new9009090p;
+(*jparams DragVelocityBehavior__m_reduce_3__pOII_rV BasicVelocityProperties,_,_*)
 PROCEDURE (VAR this: DragVelocityBehaviorDesc) m90reduce9039090pOII90rV*(l90velocityProperties: Object; l90nominator: INTEGER; l90denominator: INTEGER);
   VAR
     l90basicDecimal: Object;
@@ -63,6 +64,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90reduce9039090pOII90rV;
+(*jparams DragVelocityBehavior__m_reduceX_3__pOII_rV BasicVelocityProperties,_,_*)
 PROCEDURE (VAR this: DragVelocityBehaviorDesc) m90reduceX9039090pOII90rV*(l90velocityProperties: Object; l90nominator: INTEGER; l90denominator: INTEGER);
   VAR
     l90basicDecimal: Object;
@@ -77,6 +79,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90reduceX9039090pOII90rV;
+(*jparams DragVelocityBehavior__m_reduceY_3__pOII_rV BasicVelocityProperties,_,_*)
 PROCEDURE (VAR this: DragVelocityBehaviorDesc) m90reduceY9039090pOII90rV*(l90velocityProperties: Object; l90nominator: INTEGER; l90denominator: INTEGER);
   VAR
     l90basicDecimal: Object;

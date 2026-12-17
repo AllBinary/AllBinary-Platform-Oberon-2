@@ -51,6 +51,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HighScoresPaintable9090new9009090p;
+(*jparams HighScoresPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoresPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -62,6 +63,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams HighScoresPaintable__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: HighScoresPaintableDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
   VAR
     l90colorChangeEvent: Object;
@@ -71,6 +73,7 @@ BEGIN
         this.f90basicColor := jm90getBasicColorP9009090h9090cColorChangeEvent(l90colorChangeEvent);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams HighScoresPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: HighScoresPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90width: INTEGER;
@@ -146,6 +149,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams HighScoresPaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: HighScoresPaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -155,6 +159,7 @@ BEGIN
         RETURN this.f90basicColor;
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams HighScoresPaintable__m_setHighScores_1__pO_rV HighScores*)
 PROCEDURE (VAR this: HighScoresPaintableDesc) m90setHighScores9019090pO90rV*(l90highScores: Object);
 BEGIN
         this.f90highScores := l90highScores;

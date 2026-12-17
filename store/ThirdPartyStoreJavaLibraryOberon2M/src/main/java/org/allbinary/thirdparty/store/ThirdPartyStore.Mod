@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ThirdPartyStore9090new9019090pT;
+(*jparams ThirdPartyStore__m_authorize_1__pO_rV AbeClientInformationInterface*)
 PROCEDURE (VAR this: ThirdPartyStoreDesc) m90authorize9019090pO90rV*(l90clientInformationInterface: Object);
 BEGIN
 END m90authorize9019090pO90rV;

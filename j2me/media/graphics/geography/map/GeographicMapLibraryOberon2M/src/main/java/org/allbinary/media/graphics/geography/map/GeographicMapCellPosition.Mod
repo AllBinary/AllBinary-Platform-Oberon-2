@@ -61,6 +61,7 @@ BEGIN
         RETURN this.f90midPoint;
     RETURN NIL;
 END m90getMidPoint9009090p90rO;
+(*jparams GeographicMapCellPosition__m_setMidPoint_1__pO_rV GPoint*)
 PROCEDURE (VAR this: GeographicMapCellPositionDesc) m90setMidPoint9019090pO90rV*(l90midPoint: Object);
 BEGIN
         this.f90midPoint := l90midPoint;

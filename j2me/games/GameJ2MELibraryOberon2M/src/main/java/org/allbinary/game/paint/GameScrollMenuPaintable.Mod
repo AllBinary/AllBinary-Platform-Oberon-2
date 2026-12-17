@@ -44,9 +44,11 @@ BEGIN
         GameScrollMenuPaintable9090u90setCurrentStatePaintable9019090hO(this.jself, GameScrollMenuPaintable9090u90getMainDemoStatePaintable9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90setState9019090pI90rV;
+(*jparams GameScrollMenuPaintable__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: GameScrollMenuPaintableDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
 END m90onEvent9019090pO90rV;
+(*jparams GameScrollMenuPaintable__m_setColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: GameScrollMenuPaintableDesc) m90setColor9019090pO90rV*(l90basicColor: Object);
   VAR
     l90mainGameDemoStatePaintable: Object;

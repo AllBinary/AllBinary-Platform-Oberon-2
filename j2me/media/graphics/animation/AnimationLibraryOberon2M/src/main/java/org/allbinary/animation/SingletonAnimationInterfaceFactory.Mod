@@ -42,11 +42,13 @@ BEGIN
         RETURN this.f90animationInterface;
     RETURN NIL;
 END m90getInstance9019090pI90rO;
+(*jparams SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO_rO Animation*)
 PROCEDURE (VAR this: SingletonAnimationInterfaceFactoryDesc) m90getInstanceAnimation9019090pO90rO*(l90animationInterface: Object): Object;
 BEGIN
         RETURN this.f90animationInterface;
     RETURN NIL;
 END m90getInstanceAnimation9019090pO90rO;
+(*jparams SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO_rV ScaleProperties*)
 PROCEDURE (VAR this: SingletonAnimationInterfaceFactoryDesc) m90setInitialScale9019090pO90rV*(l90scaleProperties: Object);
 BEGIN
 END m90setInitialScale9019090pO90rV;

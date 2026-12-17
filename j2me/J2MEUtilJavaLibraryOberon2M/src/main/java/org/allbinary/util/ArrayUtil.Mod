@@ -55,6 +55,7 @@ BEGIN
         RETURN ArrayUtil9090u90copyOfType9039090hAOIU(this.jself, l90original, l90newLength, jr90classOf(l90original));
     RETURN NIL;
 END m90copyOf9029090pAOI90rAO;
+(*jparams ArrayUtil__m_copyOfType_3__pAOIO_rAO _,_,Class*)
 PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfType9039090pAOIO90rAO*(l90original: JObjArray; l90newLength: INTEGER; l90newType: Object): JObjArray;
   VAR
     l90copy: JObjArray;
@@ -66,92 +67,92 @@ BEGIN
         RETURN l90copy;
     RETURN NIL;
 END m90copyOfType9039090pAOIO90rAO;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfbyte9029090pABI90rAB*(l90original: JIntArray; l90newLength: INTEGER): JIntArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfbyte9029090pABI90rAB*(l90original90j1: JIntArray; l90newLength: INTEGER): JIntArray;
   VAR
-    l90copy: JIntArray;
+    l90copy90j1: JIntArray;
 BEGIN
-        l90copy := jr90newIntArray(l90newLength);
+        l90copy90j1 := jr90newIntArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hABIABII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hABIABII(l90original90j1, 0, l90copy90j1, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j1), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j1;
     RETURN NIL;
 END m90copyOfbyte9029090pABI90rAB;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfshort9029090pASI90rAS*(l90original: JIntArray; l90newLength: INTEGER): JIntArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfshort9029090pASI90rAS*(l90original90j2: JIntArray; l90newLength: INTEGER): JIntArray;
   VAR
-    l90copy: JIntArray;
+    l90copy90j2: JIntArray;
 BEGIN
-        l90copy := jr90newIntArray(l90newLength);
+        l90copy90j2 := jr90newIntArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hASIASII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hASIASII(l90original90j2, 0, l90copy90j2, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j2), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j2;
     RETURN NIL;
 END m90copyOfshort9029090pASI90rAS;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfint9029090pAII90rAI*(l90original: JIntArray; l90newLength: INTEGER): JIntArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfint9029090pAII90rAI*(l90original90j3: JIntArray; l90newLength: INTEGER): JIntArray;
   VAR
-    l90copy: JIntArray;
+    l90copy90j3: JIntArray;
 BEGIN
-        l90copy := jr90newIntArray(l90newLength);
+        l90copy90j3 := jr90newIntArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hAIIAIII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hAIIAIII(l90original90j3, 0, l90copy90j3, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j3), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j3;
     RETURN NIL;
 END m90copyOfint9029090pAII90rAI;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOflong9029090pAJI90rAJ*(l90original: JLongArray; l90newLength: INTEGER): JLongArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOflong9029090pAJI90rAJ*(l90original90j4: JLongArray; l90newLength: INTEGER): JLongArray;
   VAR
-    l90copy: JLongArray;
+    l90copy90j4: JLongArray;
 BEGIN
-        l90copy := jr90newLongArray(l90newLength);
+        l90copy90j4 := jr90newLongArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hAJIAJII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hAJIAJII(l90original90j4, 0, l90copy90j4, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j4), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j4;
     RETURN NIL;
 END m90copyOflong9029090pAJI90rAJ;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfchar9029090pACI90rAC*(l90original: JIntArray; l90newLength: INTEGER): JIntArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfchar9029090pACI90rAC*(l90original90j5: JIntArray; l90newLength: INTEGER): JIntArray;
   VAR
-    l90copy: JIntArray;
+    l90copy90j5: JIntArray;
 BEGIN
-        l90copy := jr90newIntArray(l90newLength);
+        l90copy90j5 := jr90newIntArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hACIACII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hACIACII(l90original90j5, 0, l90copy90j5, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j5), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j5;
     RETURN NIL;
 END m90copyOfchar9029090pACI90rAC;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOffloat9029090pAFI90rAF*(l90original: JFloatArray; l90newLength: INTEGER): JFloatArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOffloat9029090pAFI90rAF*(l90original90j6: JFloatArray; l90newLength: INTEGER): JFloatArray;
   VAR
-    l90copy: JFloatArray;
+    l90copy90j6: JFloatArray;
 BEGIN
-        l90copy := jr90newFloatArray(l90newLength);
+        l90copy90j6 := jr90newFloatArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hAFIAFII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hAFIAFII(l90original90j6, 0, l90copy90j6, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j6), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j6;
     RETURN NIL;
 END m90copyOffloat9029090pAFI90rAF;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfdouble9029090pADI90rAD*(l90original: JDoubleArray; l90newLength: INTEGER): JDoubleArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfdouble9029090pADI90rAD*(l90original90j7: JDoubleArray; l90newLength: INTEGER): JDoubleArray;
   VAR
-    l90copy: JDoubleArray;
+    l90copy90j7: JDoubleArray;
 BEGIN
-        l90copy := jr90newDoubleArray(l90newLength);
+        l90copy90j7 := jr90newDoubleArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hADIADII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hADIADII(l90original90j7, 0, l90copy90j7, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j7), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j7;
     RETURN NIL;
 END m90copyOfdouble9029090pADI90rAD;
-PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfboolean9029090pAZI90rAZ*(l90original: JBoolArray; l90newLength: INTEGER): JBoolArray;
+PROCEDURE (VAR this: ArrayUtilDesc) m90copyOfboolean9029090pAZI90rAZ*(l90original90j8: JBoolArray; l90newLength: INTEGER): JBoolArray;
   VAR
-    l90copy: JBoolArray;
+    l90copy90j8: JBoolArray;
 BEGIN
-        l90copy := jr90newBoolArray(l90newLength);
+        l90copy90j8 := jr90newBoolArray(l90newLength);
         IF jr90exc # NIL THEN RETURN NIL END;
-        System9090s90arraycopy9059090hAZIAZII(l90original, 0, l90copy, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original), l90newLength));
+        System9090s90arraycopy9059090hAZIAZII(l90original90j8, 0, l90copy90j8, 0, jm90min9029090hII9090cMathUtil(this.f90mathUtil, jr90alen(l90original90j8), l90newLength));
         IF jr90exc # NIL THEN RETURN NIL END;
-        RETURN l90copy;
+        RETURN l90copy90j8;
     RETURN NIL;
 END m90copyOfboolean9029090pAZI90rAZ;
 PROCEDURE (VAR this: ArrayUtilDesc) m90reverse9019090pAI90rV*(l90intArray: JIntArray);
@@ -239,7 +240,7 @@ BEGIN
             l90index2 := 0;
         WHILE (l90index2 < l90endIndex2) DO
             IF jr90exc # NIL THEN RETURN NIL END;
-                jm90appendint9019090hU9090cStringMaker(l90stringBuffer, jr90l2i(l90twoDimensionalIntArray.a[l90index](JIntArray).a[l90index2]));
+                jm90appendint9019090hI9090cStringMaker(l90stringBuffer, l90twoDimensionalIntArray.a[l90index](JIntArray).a[l90index2]);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 jm90append9019090hT9090cStringMaker(l90stringBuffer, jgetf90COMMA90SEP9090cCommonSeps(l90commonSeps));
                 IF jr90exc # NIL THEN RETURN NIL END;

@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ColorFillBasePaintable9090new9019090pO;
+(*jparams ColorFillBasePaintable__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ColorFillBasePaintableDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
         this.f90basicColor := l90basicColor;
@@ -61,6 +62,7 @@ PROCEDURE (VAR this: ColorFillBasePaintableDesc) m90setColor9019090pI90rV*(l90co
 BEGIN
         this.f90colorP := l90color;
 END m90setColor9019090pI90rV;
+(*jparams ColorFillBasePaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: ColorFillBasePaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

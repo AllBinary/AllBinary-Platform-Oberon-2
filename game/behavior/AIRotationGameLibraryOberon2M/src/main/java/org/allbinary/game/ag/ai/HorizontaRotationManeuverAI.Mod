@@ -30,7 +30,7 @@ PROCEDURE HorizontaRotationManeuverAI9090init9029090pOO*(this: HorizontaRotation
   VAR
     l90rotationAnimationInterfaceCompositeInterface: Object;
     l90velocityInterfaceCompositeInterface: Object;
-    l90rotationAnimationInterface: Object;
+    l90rotationAnimationInterface90j1: Object;
     l90angleIncrementInfo: Object;
 BEGIN
         BasicAI9090init9029090hOO(this, l90ownerLayerInterface, l90gameInput);
@@ -47,9 +47,9 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90velocityInterface := jcast90VelocityInterface(this.f90baseVelocityInterface);
         IF jr90exc # NIL THEN RETURN END;
-        l90rotationAnimationInterface := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
+        l90rotationAnimationInterface90j1 := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
         IF jr90exc # NIL THEN RETURN END;
-        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface));
+        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface90j1));
         IF jr90exc # NIL THEN RETURN END;
         jm90setFrame9019090hI9090cRotationAnimationInterfaceCompositeInterface(l90rotationAnimationInterfaceCompositeInterface, jm90intValue9009090h9090cInteger(jgetf90RIGHT90FRAME9090cAngleIncrementInfo(l90angleIncrementInfo)));
         IF jr90exc # NIL THEN RETURN END;
@@ -66,14 +66,14 @@ BEGIN
 END HorizontaRotationManeuverAI9090new9029090pOO;
 PROCEDURE (VAR this: HorizontaRotationManeuverAIDesc) m90transition9009090p90rV*();
   VAR
-    l90rotationAnimationInterface: Object;
+    l90rotationAnimationInterface90j1: Object;
     l90angleIncrementInfo: Object;
     l90rotationAnimationInterfaceCompositeInterface: Object;
     l90allbinaryLayer: Object;
 BEGIN
-        l90rotationAnimationInterface := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
+        l90rotationAnimationInterface90j1 := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
         IF jr90exc # NIL THEN RETURN END;
-        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface));
+        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface90j1));
         IF jr90exc # NIL THEN RETURN END;
         l90rotationAnimationInterfaceCompositeInterface := jcast90RotationAnimationInterfaceCompositeInterface(HorizontaRotationManeuverAI9090u90getOwnerLayerInterface9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
@@ -84,18 +84,19 @@ BEGIN
         jm90setPosition9039090hIII9090cAllBinaryLayer(l90allbinaryLayer, jm90getXP9009090h9090cAllBinaryLayer(l90allbinaryLayer), 1, jm90getZP9009090h9090cAllBinaryLayer(l90allbinaryLayer));
         IF jr90exc # NIL THEN RETURN END;
 END m90transition9009090p90rV;
+(*jparams HorizontaRotationManeuverAI__m_processAI_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: HorizontaRotationManeuverAIDesc) m90processAI9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
-    l90rotationAnimationInterface: Object;
+    l90rotationAnimationInterface90j1: Object;
     l90angleIncrementInfo: Object;
     l90frame: INTEGER;
     l90ownerLayerInterface: Object;
     l90displayInfo: Object;
     l90index: INTEGER;
 BEGIN
-        l90rotationAnimationInterface := (jcast90RotationAnimationInterface(this.f90rotationAnimationInterface));
+        l90rotationAnimationInterface90j1 := (jcast90RotationAnimationInterface(this.f90rotationAnimationInterface));
         IF jr90exc # NIL THEN RETURN END;
-        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface));
+        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface90j1));
         IF jr90exc # NIL THEN RETURN END;
         l90frame := jm90getFrame9009090h9090cIndexedAnimation(this.f90rotationAnimationInterface);
         IF jr90exc # NIL THEN RETURN END;
@@ -141,14 +142,14 @@ BEGIN
 END m90processAI9019090pO90rV;
 PROCEDURE (VAR this: HorizontaRotationManeuverAIDesc) m90reverse9009090p90rV*();
   VAR
-    l90rotationAnimationInterface: Object;
+    l90rotationAnimationInterface90j1: Object;
     l90angleIncrementInfo: Object;
     l90frame: INTEGER;
     l90rotationAnimationInterfaceCompositeInterface: Object;
 BEGIN
-        l90rotationAnimationInterface := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
+        l90rotationAnimationInterface90j1 := jcast90RotationAnimationInterface(this.f90rotationAnimationInterface);
         IF jr90exc # NIL THEN RETURN END;
-        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface));
+        l90angleIncrementInfo := jm90getAngleIncrementInfo9009090h9090cAngleInfo(jm90getAngleInfoP9009090h9090cRotationAnimationInterface(l90rotationAnimationInterface90j1));
         IF jr90exc # NIL THEN RETURN END;
         l90frame := jm90getFrame9009090h9090cIndexedAnimation(this.f90rotationAnimationInterface);
         IF jr90exc # NIL THEN RETURN END;

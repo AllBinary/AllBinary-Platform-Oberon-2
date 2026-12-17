@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MotionEventCircularPool9090new9019090pI;
+(*jparams MotionEventCircularPool__m_getInstance_1__pO_rO MotionGestureInput*)
 PROCEDURE (VAR this: MotionEventCircularPoolDesc) m90getInstance9019090pO90rO*(l90motionGestureInput: Object): Object;
 BEGIN
         RETURN jcast90MotionGestureEvent(jm90getInstance9019090hI9090cAllBinaryEventCircularPool(this.f90eventPool, (jm90getId9009090h9090cMotionGestureInput(l90motionGestureInput) - this.f90MIN)));

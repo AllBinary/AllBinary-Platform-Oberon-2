@@ -70,6 +70,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PressStartMenuPaintable9090new9009090p;
+(*jparams PressStartMenuPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PressStartMenuPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -83,6 +84,7 @@ BEGIN
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
 END m90updateMeasurement9019090pO90rV;
+(*jparams PressStartMenuPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PressStartMenuPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         IF jm90isTimeTNT9009090h9090cTimeDelayHelper(this.f90timeDelayHelper) THEN

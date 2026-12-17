@@ -53,26 +53,31 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathUtil9090new9009090p;
+(*jparams PathUtil__m_getExtensionWithAbFilePath_1__pO_rT AbFilePath*)
 PROCEDURE (VAR this: PathUtilDesc) m90getExtensionWithAbFilePath9019090pO90rT*(l90abFilePath: Object): Object;
 BEGIN
         RETURN jm90getExtension9019090hT9090cAbPathData(this.f90abPathData, jm90toString9009090h9090cAbFilePath(l90abFilePath));
     RETURN NIL;
 END m90getExtensionWithAbFilePath9019090pO90rT;
+(*jparams PathUtil__m_getExtensionWithAbPath_1__pO_rT AbPath*)
 PROCEDURE (VAR this: PathUtilDesc) m90getExtensionWithAbPath9019090pO90rT*(l90abPath: Object): Object;
 BEGIN
         RETURN jm90getExtension9019090hT9090cAbPathData(this.f90abPathData, jm90toString9009090h9090cAbPath(l90abPath));
     RETURN NIL;
 END m90getExtensionWithAbPath9019090pO90rT;
+(*jparams PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO_rT AbFilePath*)
 PROCEDURE (VAR this: PathUtilDesc) m90getWithoutExtensionWithAbFilePath9019090pO90rT*(l90abFilePath: Object): Object;
 BEGIN
         RETURN PathUtil9090u90getWithoutExtension9019090hT(this.jself, jm90toString9009090h9090cAbFilePath(l90abFilePath));
     RETURN NIL;
 END m90getWithoutExtensionWithAbFilePath9019090pO90rT;
+(*jparams PathUtil__m_getWithoutExtensionWithAbPath_1__pO_rT AbPath*)
 PROCEDURE (VAR this: PathUtilDesc) m90getWithoutExtensionWithAbPath9019090pO90rT*(l90abPath: Object): Object;
 BEGIN
         RETURN PathUtil9090u90getWithoutExtension9019090hT(this.jself, jm90toString9009090h9090cAbPath(l90abPath));
     RETURN NIL;
 END m90getWithoutExtensionWithAbPath9019090pO90rT;
+(*jparams PathUtil__m_getWithoutExtension_1__pT_rT String*)
 PROCEDURE (VAR this: PathUtilDesc) m90getWithoutExtension9019090pT90rT*(l90filePath: Object): Object;
   VAR
     l90indexOfFileExtensionDelmiter: INTEGER;
@@ -89,6 +94,7 @@ BEGIN
         RETURN l90pathWithoutExtension;
     RETURN NIL;
 END m90getWithoutExtension9019090pT90rT;
+(*jparams PathUtil__m_isValid_1__pT_rZ String*)
 PROCEDURE (VAR this: PathUtilDesc) m90isValid9019090pT90rZ*(l90path: Object): BOOLEAN;
 BEGIN
         IF PathUtil9090u90isValidStart9019090hT(this.jself, l90path) THEN
@@ -101,6 +107,7 @@ BEGIN
         RETURN FALSE;
     RETURN FALSE;
 END m90isValid9019090pT90rZ;
+(*jparams PathUtil__m_isValidStart_1__pT_rZ String*)
 PROCEDURE (VAR this: PathUtilDesc) m90isValidStart9019090pT90rZ*(l90path: Object): BOOLEAN;
 BEGIN
         IF ((jm90charAt9019090hI9090cString(l90path, 0) = jgetf90SEPARATORCHAR9090cAbPathData(this.f90abPathData)) OR (jm90charAt9019090hI9090cString(l90path, 0) = 46)) THEN
@@ -111,6 +118,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isValidStart9019090pT90rZ;
+(*jparams PathUtil__m_isValidEnd_1__pT_rZ String*)
 PROCEDURE (VAR this: PathUtilDesc) m90isValidEnd9019090pT90rZ*(l90path: Object): BOOLEAN;
   VAR
     l90stringValidationUtil: Object;
@@ -129,6 +137,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isValidEnd9019090pT90rZ;
+(*jparams PathUtil__m_adjustStart_1__pT_rT String*)
 PROCEDURE (VAR this: PathUtilDesc) m90adjustStart9019090pT90rT*(l90path: Object): Object;
 BEGIN
         IF (~PathUtil9090u90isValidStart9019090hT(this.jself, l90path)) THEN
@@ -139,6 +148,7 @@ BEGIN
         RETURN l90path;
     RETURN NIL;
 END m90adjustStart9019090pT90rT;
+(*jparams PathUtil__m_adjustEnd_1__pT_rT String*)
 PROCEDURE (VAR this: PathUtilDesc) m90adjustEnd9019090pT90rT*(l90path: Object): Object;
 BEGIN
         IF (~PathUtil9090u90isValidEnd9019090hT(this.jself, l90path)) THEN
@@ -149,6 +159,7 @@ BEGIN
         RETURN l90path;
     RETURN NIL;
 END m90adjustEnd9019090pT90rT;
+(*jparams PathUtil__m_adjust_1__pT_rT String*)
 PROCEDURE (VAR this: PathUtilDesc) m90adjust9019090pT90rT*(l90path: Object): Object;
   VAR
     l90stringValidationUtil: Object;
@@ -167,6 +178,7 @@ BEGIN
         RETURN l90path;
     RETURN NIL;
 END m90adjust9019090pT90rT;
+(*jparams PathUtil__m_removeNameFromPath_1__pT_rO String*)
 PROCEDURE (VAR this: PathUtilDesc) m90removeNameFromPath9019090pT90rO*(l90path: Object): Object;
   VAR
     l90endIndex: INTEGER;

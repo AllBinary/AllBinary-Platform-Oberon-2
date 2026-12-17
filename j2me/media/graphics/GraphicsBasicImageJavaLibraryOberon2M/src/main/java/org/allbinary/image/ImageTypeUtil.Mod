@@ -58,6 +58,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageTypeUtil9090new9009090p;
+(*jparams ImageTypeUtil__m_isSupported_1__pT_rZ String*)
 PROCEDURE (VAR this: ImageTypeUtilDesc) m90isSupported9019090pT90rZ*(l90mediaFileType: Object): BOOLEAN;
   VAR
     l90name: Object;

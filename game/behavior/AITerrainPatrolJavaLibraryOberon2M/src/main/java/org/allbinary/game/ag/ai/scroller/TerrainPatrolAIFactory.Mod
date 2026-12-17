@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TerrainPatrolAIFactory9090new9009090p;
+(*jparams TerrainPatrolAIFactory__m_getInstance_3__pOOO_rO ABHashtable,AllBinaryLayer,GameInput*)
 PROCEDURE (VAR this: TerrainPatrolAIFactoryDesc) m90getInstance9039090pOOO90rO*(l90hashtable: Object; l90ownerLayerInterface: Object; l90gameInput: Object): Object;
 BEGIN
         jm90put9029090hOO9090cABHashtable(l90hashtable, BasePatrolAI9090sget90MAX90DISTANCE(), jm90getAt9019090hI9090cSmallIntegerSingletonFactory(SmallIntegerSingletonFactory9090s90getInstance9009090h(), 220));

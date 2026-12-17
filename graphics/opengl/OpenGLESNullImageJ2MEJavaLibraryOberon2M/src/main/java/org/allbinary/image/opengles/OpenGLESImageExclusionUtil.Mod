@@ -50,6 +50,7 @@ BEGIN
         RETURN OpenGLESImageExclusionUtil9090sget90instance();
     RETURN NIL;
 END OpenGLESImageExclusionUtil9090s90getInstance9009090p;
+(*jparams OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO_rZ Image*)
 PROCEDURE (VAR this: OpenGLESImageExclusionUtilDesc) m90isCustomScaling9019090pO90rZ*(l90image: Object): BOOLEAN;
 BEGIN
         RETURN FALSE;

@@ -55,22 +55,23 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TextAnimation9090new9029090pTO;
+(*jparams TextAnimation__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TextAnimationDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
     l90adjustedFontHeight: INTEGER;
-  PROCEDURE jif90N7709999(): INTEGER;
+  PROCEDURE jif90N77121(): INTEGER;
   BEGIN
     IF jm90isJOGL9009090h9090cSWTJOGLProcessor(SWTJOGLProcessor9090s90getInstance9009090h()) THEN RETURN l90adjustedFontHeight ELSE RETURN 0 END;
-  END jif90N7709999;
+  END jif90N77121;
 BEGIN
         l90font := jm90getFont9009090h9090cGraphics(l90graphics);
         IF jr90exc # NIL THEN RETURN END;
         this.f90fontHeight := jm90getHeight9009090h9090cFont(l90font);
         IF jr90exc # NIL THEN RETURN END;
-        l90adjustedFontHeight := jr90d2i((-((jr90d(this.f90fontHeight) * 2.00D0))));
+        l90adjustedFontHeight := jr90d2i((-((jr90d(jr90d(this.f90fontHeight)) * 2.00D0))));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90offsetY := jif90N7709999();
+        this.f90offsetY := jif90N77121();
         IF jr90exc # NIL THEN RETURN END;
         jm90onMeasure9009090h9090cTextChangeListener(this.f90textChangeListener);
         IF jr90exc # NIL THEN RETURN END;
@@ -82,6 +83,7 @@ END m90updateMeasurement9019090pO90rV;
 PROCEDURE (VAR this: TextAnimationDesc) m90nextFrame9009090p90rV*();
 BEGIN
 END m90nextFrame9009090p90rV;
+(*jparams TextAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TextAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
@@ -89,6 +91,7 @@ BEGIN
         TextAnimation9090u90paintXYNoUpdate9039090hOII(this.jself, l90graphics, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams TextAnimation__m_paintXYNoUpdate_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TextAnimationDesc) m90paintXYNoUpdate9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
   VAR
     l90size: INTEGER;
@@ -107,12 +110,14 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXYNoUpdate9039090pOII90rV;
+(*jparams TextAnimation__m_setTextWithOnMeasure_2__pTO_rV String,TextChangeListener*)
 PROCEDURE (VAR this: TextAnimationDesc) m90setTextWithOnMeasure9029090pTO90rV*(l90text: Object; l90textChangeListener: Object);
 BEGIN
         TextAnimation9090u90setText9019090hT(this.jself, l90text);
         IF jr90exc # NIL THEN RETURN END;
         this.f90textChangeListener := l90textChangeListener;
 END m90setTextWithOnMeasure9029090pTO90rV;
+(*jparams TextAnimation__m_setText_1__pT_rV String*)
 PROCEDURE (VAR this: TextAnimationDesc) m90setText9019090pT90rV*(l90text: Object);
   VAR
     l90list: Object;

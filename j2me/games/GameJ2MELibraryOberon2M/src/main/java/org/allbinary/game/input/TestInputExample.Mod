@@ -56,9 +56,11 @@ END m90strafeLeft9009090p90rV;
 PROCEDURE (VAR this: TestInputExampleDesc) m90strafeRight9009090p90rV*();
 BEGIN
 END m90strafeRight9009090p90rV;
+(*jparams TestInputExample__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TestInputExampleDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;
+(*jparams TestInputExample__m_paintThreed_1__pO_rV Graphics*)
 PROCEDURE (VAR this: TestInputExampleDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;

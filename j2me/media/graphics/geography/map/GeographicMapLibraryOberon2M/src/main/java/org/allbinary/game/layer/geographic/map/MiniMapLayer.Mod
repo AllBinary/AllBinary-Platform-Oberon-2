@@ -62,11 +62,13 @@ BEGIN
         jm90setPosition9039090hUUU9090cAllBinaryTiledLayer(this.f90allBinaryTiledLayer, this.f90x, this.f90y, this.f90z);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams MiniMapLayer__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO_rV GeographicMapCellPositionEvent*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90onRemoveGeographicMapCellPositionEvent9019090pO90rV*(l90geographicMapCellPositionEvent: Object);
   VAR
     l90colorCompositeInterface: Object;
@@ -86,6 +88,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onRemoveGeographicMapCellPositionEvent9019090pO90rV;
+(*jparams MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_rV GeographicMapCellPositionEvent*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90onGeographicMapCellPositionEvent9019090pO90rV*(l90geographicMapCellPositionEvent: Object);
   VAR
     l90colorCompositeInterface: Object;
@@ -138,6 +141,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onGeographicMapCellPositionEvent9019090pO90rV;
+(*jparams MiniMapLayer__m_paintDots_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90paintDots9019090pO90rV*(l90graphics: Object);
   VAR
     l90localPositionList: Object;
@@ -169,6 +173,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paintDots9019090pO90rV;
+(*jparams MiniMapLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cAllBinaryTiledLayer(this.f90allBinaryTiledLayer, l90graphics);

@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomCustomItem9090new9039090pTOO;
+(*jparams CustomCustomItem__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: CustomCustomItemDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90updateMeasurement9019090pO90rV;

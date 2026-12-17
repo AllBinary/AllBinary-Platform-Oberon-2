@@ -65,6 +65,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UpgradableRTSLayerHudPaintable9090new9009090p;
+(*jparams UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -106,24 +107,24 @@ BEGIN
 END m90update9009090p90rV;
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90updateSelectionInfo9009090p90rV*();
   VAR
-    l90rtsLayer: Object;
+    l90rtsLayer90j1: Object;
 BEGIN
-        l90rtsLayer := jcast90RTSLayer(UpgradableRTSLayerHudPaintable9090u90getRtsLayer9009090h(this.jself));
+        l90rtsLayer90j1 := jcast90RTSLayer(UpgradableRTSLayerHudPaintable9090u90getRtsLayer9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
-        jm90update9019090hO9090cRTSLayerCompositePaintable(this.f90rtsLayerCompositePaintableLateInit, l90rtsLayer);
+        jm90update9019090hO9090cRTSLayerCompositePaintable(this.f90rtsLayerCompositePaintableLateInit, l90rtsLayer90j1);
         IF jr90exc # NIL THEN RETURN END;
-        UpgradableRTSLayerHudPaintable9090u90setAnimationInterface9019090hO(this.jself, jm90getVerticleBuildAnimationInterface9009090h9090cRTSLayer(l90rtsLayer));
+        UpgradableRTSLayerHudPaintable9090u90setAnimationInterface9019090hO(this.jself, jm90getVerticleBuildAnimationInterface9009090h9090cRTSLayer(l90rtsLayer90j1));
         IF jr90exc # NIL THEN RETURN END;
-        UpgradableRTSLayerHudPaintable9090u90setName9019090hT(this.jself, jm90getName9009090h9090cRTSLayer(l90rtsLayer));
+        UpgradableRTSLayerHudPaintable9090u90setName9019090hT(this.jself, jm90getName9009090h9090cRTSLayer(l90rtsLayer90j1));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateSelectionInfo9009090p90rV;
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90updateInfo9009090p90rV*();
   VAR
-    l90rtsLayer: Object;
+    l90rtsLayer90j1: Object;
 BEGIN
-        l90rtsLayer := jcast90RTSLayer(UpgradableRTSLayerHudPaintable9090u90getRtsLayer9009090h(this.jself));
+        l90rtsLayer90j1 := jcast90RTSLayer(UpgradableRTSLayerHudPaintable9090u90getRtsLayer9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90percentComplete := jm90getPercentComplete9009090h9090cRTSLayer(l90rtsLayer);
+        this.f90percentComplete := jm90getPercentComplete9009090h9090cRTSLayer(l90rtsLayer90j1);
         IF jr90exc # NIL THEN RETURN END;
         IF (this.f90percentComplete < 10) THEN
             this.f90percentCompleteX := 32;
@@ -138,6 +139,7 @@ BEGIN
         this.f90currentTotalDigits := jm90getCurrentTotalDigits9009090h9090cPrimitiveLongUtil(UpgradableRTSLayerHudPaintable9090u90getPrimitiveLongUtil9009090h(this.jself));
         IF jr90exc # NIL THEN RETURN END;
 END m90updateInfo9009090p90rV;
+(*jparams UpgradableRTSLayerHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         UpgradableRTSLayerHudPaintable9090super90paint9019090hO(this.jself, l90graphics);
@@ -151,9 +153,10 @@ BEGIN
         jm90paintXY9039090hOUU9090cAnimation(UpgradableRTSLayerHudPaintable9090u90getAnimationInterface9009090h(this.jself), l90graphics, this.f90imageX, this.f90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
-PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer: Object);
+(*jparams UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO_rV RTSLayer*)
+PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer90j1: Object);
 BEGIN
-        this.f90rtsLayer := l90rtsLayer;
+        this.f90rtsLayer := l90rtsLayer90j1;
 END m90setRtsLayer9019090pO90rV;
 PROCEDURE (VAR this: UpgradableRTSLayerHudPaintableDesc) m90getRtsLayer9009090p90rO*(): Object;
 BEGIN

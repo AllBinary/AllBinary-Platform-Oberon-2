@@ -40,6 +40,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END IntPermutationVisitor9090new9019090pAI;
+(*jparams IntPermutationVisitor__m_visit_1__pO_rO Object*)
 PROCEDURE (VAR this: IntPermutationVisitorDesc) m90visit9019090pO90rO*(l90anyType: Object): Object;
 BEGIN
         jm90delete9029090hII9090cStringMaker(this.f90stringBuilder, 0, jm90length9009090h9090cStringMaker(IntPermutationVisitor9090uget90stringBuilder(this.jself)));
@@ -58,6 +59,7 @@ BEGIN
         IntPermutationVisitor9090u90print9029090hAIO(this.jself, l90data, l90stringBuilder);
         IF jr90exc # NIL THEN RETURN END;
 END m90print9019090pAI90rV;
+(*jparams IntPermutationVisitor__m_print_2__pAIO_rV _,StringMaker*)
 PROCEDURE (VAR this: IntPermutationVisitorDesc) m90print9029090pAIO90rV*(l90data: JIntArray; l90stringBuilder: Object);
   VAR
     l90commonSeps: Object;

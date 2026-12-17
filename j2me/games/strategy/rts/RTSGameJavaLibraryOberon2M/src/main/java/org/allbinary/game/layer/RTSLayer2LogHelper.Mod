@@ -47,27 +47,35 @@ BEGIN
         RETURN RTSLayer2LogHelper9090sget90instance();
     RETURN NIL;
 END RTSLayer2LogHelper9090s90getInstance9009090p;
+(*jparams RTSLayer2LogHelper__m_steeringUp_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90steeringUp9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
 END m90steeringUp9019090pO90rV;
+(*jparams RTSLayer2LogHelper__m_steeringFireOrStop_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90steeringFireOrStop9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
 END m90steeringFireOrStop9019090pO90rV;
+(*jparams RTSLayer2LogHelper__m_buildingAbove_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90buildingAbove9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
 END m90buildingAbove9019090pO90rV;
+(*jparams RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90buildingChaseLeft9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
 END m90buildingChaseLeft9029090pOI90rV;
+(*jparams RTSLayer2LogHelper__m_buildingChaseRight_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90buildingChaseRight9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
 END m90buildingChaseRight9029090pOI90rV;
+(*jparams RTSLayer2LogHelper__m_buildingDown_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90buildingDown9019090pO90rV*(l90pathFindingLayerInterface: Object);
 BEGIN
 END m90buildingDown9019090pO90rV;
+(*jparams RTSLayer2LogHelper__m_buildingChaseDown_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90buildingChaseDown9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
 END m90buildingChaseDown9029090pOI90rV;
+(*jparams RTSLayer2LogHelper__m_buildingChaseUp_2__pOI_rV PathFindingLayerInterface,_*)
 PROCEDURE (VAR this: RTSLayer2LogHelperDesc) m90buildingChaseUp9029090pOI90rV*(l90pathFindingLayerInterface: Object; l90angle: INTEGER);
 BEGIN
 END m90buildingChaseUp9029090pOI90rV;

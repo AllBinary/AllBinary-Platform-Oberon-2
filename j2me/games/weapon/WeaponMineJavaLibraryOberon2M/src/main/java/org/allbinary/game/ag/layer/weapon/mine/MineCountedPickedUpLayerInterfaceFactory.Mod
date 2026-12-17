@@ -41,7 +41,7 @@ BEGIN
 END MineCountedPickedUpLayerInterfaceFactory9090s90init9009090p;
 PROCEDURE MineCountedPickedUpLayerInterfaceFactory9090init9009090p*(this: MineCountedPickedUpLayerInterfaceFactory);
 BEGIN
-        CountedPickedUpLayerInterfaceFactory9090init9039090hOOU(this, jgetf90MINE9090cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory9090s90getInstance9009090h()), IconLayerFactory9090s90getInstance9039090hUII(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90DROP90ICON90RESOURCE9090cMineWeaponResources(MineWeaponResources9090s90getInstance9009090h())), 0), 10, 10), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90DROP90RESOURCE9090cMineWeaponResources(MineWeaponResources9090s90getInstance9009090h())), 0));
+        CountedPickedUpLayerInterfaceFactory9090init9039090hOOO(this, jgetf90MINE9090cPickedUpLayerTypeFactory(PickedUpLayerTypeFactory9090s90getInstance9009090h()), IconLayerFactory9090s90getInstance9039090hOII(jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90DROP90ICON90RESOURCE9090cMineWeaponResources(MineWeaponResources9090s90getInstance9009090h())), 0), 10, 10), jm90getInstance9019090hI9090cAnimationInterfaceFactoryInterface(jm90get9019090hT9090cFeaturedAnimationInterfaceFactoryInterfaceFactory(FeaturedAnimationInterfaceFactoryInterfaceFactory9090s90getInstance9009090h(), jgetf90DROP90RESOURCE9090cMineWeaponResources(MineWeaponResources9090s90getInstance9009090h())), 0));
         IF jr90exc # NIL THEN RETURN END;
         MineCountedPickedUpLayerInterfaceFactory9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;
@@ -68,6 +68,7 @@ BEGIN
         RETURN 3;
     RETURN 0;
 END m90getTotal9009090p90rI;
+(*jparams MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII_rO ABHashtable,_,_,_*)
 PROCEDURE (VAR this: MineCountedPickedUpLayerInterfaceFactoryDesc) m90getNextInstance9049090pOIII90rO*(l90hashtable: Object; l90x: INTEGER; l90y: INTEGER; l90z: INTEGER): Object;
   VAR
     l90sourceLayerInterface: Object;

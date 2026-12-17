@@ -41,12 +41,14 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END WaypointLayer9090new90109090pOOAOTTOOOII;
+(*jparams WaypointLayer__m_construct_1__pO_rV RTSPlayerLayerInterface*)
 PROCEDURE (VAR this: WaypointLayerDesc) m90construct9019090pO90rV*(l90rtsPlayerLayerInterface: Object);
 BEGIN
         this.f90percentCompleteP := 100;
         WaypointLayer9090u90initVisibility9019090hO(this.jself, l90rtsPlayerLayerInterface);
         IF jr90exc # NIL THEN RETURN END;
 END m90construct9019090pO90rV;
+(*jparams WaypointLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: WaypointLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         IF WaypointLayer9090u90isVisible9009090h(this.jself) THEN
@@ -55,30 +57,31 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams WaypointLayer__m_processTick_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: WaypointLayerDesc) m90processTick9019090pO90rV*(l90allBinaryLayerManager: Object);
   VAR
     l90e: Object;
-    jres90N81652: Object;
-    jexc90N81652: Object;
-    jtbrk90N81652: BOOLEAN;
-    jtcont90N81652: BOOLEAN;
-  PROCEDURE jtry90N81652();
+    jres90N81728: Object;
+    jexc90N81728: Object;
+    jtbrk90N81728: BOOLEAN;
+    jtcont90N81728: BOOLEAN;
+  PROCEDURE jtry90N81728();
   BEGIN
             jm90nextFrame9009090h9090cIndexedAnimation(this.f90indexedButShouldBeRotationAnimationInterface);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N81652;
+  END jtry90N81728;
 BEGIN
-        jtbrk90N81652 := FALSE; jtcont90N81652 := FALSE; jres90N81652 := NIL;
-        jtry90N81652(); jres90N81652 := jr90takeExc();
-        IF jres90N81652 # NIL THEN
-            jexc90N81652 := jr90excObj(jres90N81652);
+        jtbrk90N81728 := FALSE; jtcont90N81728 := FALSE; jres90N81728 := NIL;
+        jtry90N81728(); jres90N81728 := jr90takeExc();
+        IF jres90N81728 # NIL THEN
+            jexc90N81728 := jr90excObj(jres90N81728);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N81652) THEN
-                l90e := jexc90N81652;
+            IF jisa90Exception(jexc90N81728) THEN
+                l90e := jexc90N81728;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jr90str("processTick"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N81652);
+                jr90throw(jres90N81728);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

@@ -47,12 +47,15 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NoMenuInputProcessor9090new9009090p;
+(*jparams NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: NoMenuInputProcessorDesc) m90onDownGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
 END m90onDownGameKeyEvent9019090pO90rV;
+(*jparams NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO_rV GameKeyEvent*)
 PROCEDURE (VAR this: NoMenuInputProcessorDesc) m90onUpGameKeyEvent9019090pO90rV*(l90gameKeyEvent: Object);
 BEGIN
 END m90onUpGameKeyEvent9019090pO90rV;
+(*jparams NoMenuInputProcessor__m_onMotionGestureEvent_1__pO_rV MotionGestureEvent*)
 PROCEDURE (VAR this: NoMenuInputProcessorDesc) m90onMotionGestureEvent9019090pO90rV*(l90motionGestureEvent: Object);
 BEGIN
 END m90onMotionGestureEvent9019090pO90rV;

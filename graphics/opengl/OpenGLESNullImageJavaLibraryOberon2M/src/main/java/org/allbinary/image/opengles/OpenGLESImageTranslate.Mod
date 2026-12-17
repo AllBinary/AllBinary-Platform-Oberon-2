@@ -47,11 +47,13 @@ BEGIN
         RETURN OpenGLESImageTranslate9090sget90instance();
     RETURN NIL;
 END OpenGLESImageTranslate9090s90getInstance9009090p;
+(*jparams OpenGLESImageTranslate__m_translate_4__pOOFF_rV GL10,OpenGLESImage,_,_*)
 PROCEDURE (VAR this: OpenGLESImageTranslateDesc) m90translate9049090pOOFF90rV*(l90gl: Object; l90openGLESImage: Object; l90x: REAL; l90y: REAL);
 BEGIN
         jm90translate9039090hOFF9090cOpenGLESImageProcessor(jgetf90imageProcessor9090cOpenGLESImage(l90openGLESImage), l90gl, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90translate9049090pOOFF90rV;
+(*jparams OpenGLESImageTranslate__m_translate2_2__pOO_rV GL10,OpenGLESImage*)
 PROCEDURE (VAR this: OpenGLESImageTranslateDesc) m90translate29029090pOO90rV*(l90gl: Object; l90openGLESImage: Object);
 BEGIN
 END m90translate29029090pOO90rV;

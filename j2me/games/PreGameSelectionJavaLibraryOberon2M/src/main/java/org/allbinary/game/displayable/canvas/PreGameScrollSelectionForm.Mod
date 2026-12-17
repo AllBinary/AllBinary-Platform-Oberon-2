@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PreGameScrollSelectionForm9090new9059090pTAOOOO;
+(*jparams PreGameScrollSelectionForm__m_init_1__pO_rV Rectangle*)
 PROCEDURE (VAR this: PreGameScrollSelectionFormDesc) m90init9019090pO90rV*(l90rectangle: Object);
 BEGIN
         PreGameScrollSelectionForm9090super90init9029090hOO(this.jself, l90rectangle, jgetf90TEMP90HORIZONTAL90FORM9090cFormTypeFactory(FormTypeFactory9090s90getInstance9009090h()));

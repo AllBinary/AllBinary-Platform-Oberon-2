@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END InputMappingEvent9090new9019090pO;
+(*jparams InputMappingEvent__m_setInputToGameKeyMapping_1__pO_rV InputToGameKeyMapping*)
 PROCEDURE (VAR this: InputMappingEventDesc) m90setInputToGameKeyMapping9019090pO90rV*(l90inputToGameKeyMapping: Object);
 BEGIN
         this.f90inputToGameKeyMapping := l90inputToGameKeyMapping;

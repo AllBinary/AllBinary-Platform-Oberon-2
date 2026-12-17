@@ -47,6 +47,7 @@ BEGIN
         RETURN ItemIndexPaintable9090sget90instance();
     RETURN NIL;
 END ItemIndexPaintable9090s90getInstance9009090p;
+(*jparams ItemIndexPaintable__m_paint_5__pOIOII_rI Graphics,_,ABCustomItem,_,_*)
 PROCEDURE (VAR this: ItemIndexPaintableDesc) m90paint9059090pOIOII90rI*(l90graphics: Object; l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
 BEGIN
         RETURN 0;

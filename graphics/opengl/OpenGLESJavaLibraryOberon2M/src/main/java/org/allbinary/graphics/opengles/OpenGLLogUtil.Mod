@@ -56,6 +56,7 @@ BEGIN
         RETURN OpenGLLogUtil9090sget90instance();
     RETURN NIL;
 END OpenGLLogUtil9090s90getInstance9009090p;
+(*jparams OpenGLLogUtil__m_logError_1__pO_rV GL10*)
 PROCEDURE (VAR this: OpenGLLogUtilDesc) m90logError9019090pO90rV*(l90gl: Object);
   VAR
     l90error: INTEGER;
@@ -93,6 +94,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90logError9019090pO90rV;
+(*jparams OpenGLLogUtil__m_logError_2__pOO_rV GL10,Image*)
 PROCEDURE (VAR this: OpenGLLogUtilDesc) m90logError9029090pOO90rV*(l90gl: Object; l90image: Object);
   VAR
     l90error: INTEGER;

@@ -59,6 +59,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END AdvancedPlayerOwnedRTSLayers9090new9009090p;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addUnit9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90unitsList, l90rtsLayer);
@@ -66,6 +67,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addUnit9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addWaypoint9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90waypointsList, l90rtsLayer);
@@ -73,6 +75,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addWaypoint9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addBase9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90baseList, l90rtsLayer);
@@ -82,6 +85,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addBase9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addGarrison9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90garrisonList, l90rtsLayer);
@@ -91,6 +95,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addGarrison9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addHouse9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90houseList, l90rtsLayer);
@@ -100,6 +105,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addHouse9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addLab9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90labList, l90rtsLayer);
@@ -109,6 +115,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addLab9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO_rV RTSLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90addFactory9019090pO90rV*(l90rtsLayer: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90factoryList, l90rtsLayer);
@@ -118,6 +125,7 @@ BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90rtsLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90addFactory9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90removeUnit9019090pO90rV*(l90gameLayer: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90unitsList, l90gameLayer);
@@ -125,6 +133,7 @@ BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90rtsLayerList, l90gameLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeUnit9019090pO90rV;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90removeWaypoint9019090pO90rV*(l90gameLayer: Object);
 BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90waypointsList, l90gameLayer);
@@ -172,6 +181,7 @@ BEGIN
         RETURN ((((jm90size9009090h9090cBasicArrayList(this.f90baseList) + jm90size9009090h9090cBasicArrayList(this.f90garrisonList)) + jm90size9009090h9090cBasicArrayList(this.f90houseList)) + jm90size9009090h9090cBasicArrayList(this.f90labList)) + jm90size9009090h9090cBasicArrayList(this.f90factoryList));
     RETURN 0;
 END m90getTotalBuildings9009090p90rI;
+(*jparams AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO_rV AllBinaryGameLayer*)
 PROCEDURE (VAR this: AdvancedPlayerOwnedRTSLayersDesc) m90removeBuilding9019090pO90rV*(l90layerInterface: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90buildingList, l90layerInterface);

@@ -57,6 +57,7 @@ BEGIN
         RETURN l90value;
     RETURN 0;
 END m90processY9019090pI90rI;
+(*jparams DisplayPointScalar__m_process_1__pO_rO GPoint*)
 PROCEDURE (VAR this: DisplayPointScalarDesc) m90process9019090pO90rO*(l90point: Object): Object;
 BEGIN
         RETURN l90point;

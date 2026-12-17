@@ -56,6 +56,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END RTSLayerHudPaintable9090new9009090p;
+(*jparams RTSLayerHudPaintable__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -88,6 +89,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90updateSelectionInfo9009090p90rV;
+(*jparams RTSLayerHudPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
   VAR
     l90size: INTEGER;
@@ -106,9 +108,10 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
-PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer: Object);
+(*jparams RTSLayerHudPaintable__m_setRtsLayer_1__pO_rV RTSLayer*)
+PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m90setRtsLayer9019090pO90rV*(l90rtsLayer90j1: Object);
 BEGIN
-        this.f90rtsLayer := l90rtsLayer;
+        this.f90rtsLayer := l90rtsLayer90j1;
 END m90setRtsLayer9019090pO90rV;
 PROCEDURE (VAR this: RTSLayerHudPaintableDesc) m90getRtsLayer9009090p90rO*(): Object;
 BEGIN

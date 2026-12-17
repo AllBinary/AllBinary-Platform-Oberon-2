@@ -57,41 +57,49 @@ BEGIN
         RETURN PCGameKey9090s90getString9019090hI(l90keyCode);
     RETURN NIL;
 END m90getString9019090pI90rT;
+(*jparams PlatformKeyFactory__m_isSubmission_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isSubmission9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isSubmission9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isSubmission9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isDelete_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isDelete9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isDelete9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isDelete9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isBackSpace_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isBackSpace9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isBackSpace9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isBackSpace9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isUp_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isUp9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isUp9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isUp9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isDown_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isDown9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isDown9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isDown9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isEnter_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isEnter9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isEnter9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isEnter9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isLeft_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isLeft9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isLeft9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);
     RETURN FALSE;
 END m90isLeft9019090pO90rZ;
+(*jparams PlatformKeyFactory__m_isRight_1__pO_rZ Input*)
 PROCEDURE (VAR this: PlatformKeyFactoryDesc) m90isRight9019090pO90rZ*(l90input: Object): BOOLEAN;
 BEGIN
         RETURN jm90isRight9019090hO9090cPCKeyFactory(PCKeyFactory9090s90getInstance9009090h(), l90input);

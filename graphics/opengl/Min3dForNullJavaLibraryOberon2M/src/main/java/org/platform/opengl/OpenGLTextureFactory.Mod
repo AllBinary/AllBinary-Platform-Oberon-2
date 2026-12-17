@@ -50,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OpenGLTextureFactory9090new9009090p;
+(*jparams OpenGLTextureFactory__m_load_6__pOIIOIZ_rV GL10,_,_,Image,_,_*)
 PROCEDURE (VAR this: OpenGLTextureFactoryDesc) m90load9069090pOIIOIZ90rV*(l90gl: Object; l90target: INTEGER; l90level: INTEGER; l90image: Object; l90border: INTEGER; l90flip: BOOLEAN);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

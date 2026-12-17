@@ -57,9 +57,11 @@ PROCEDURE (VAR this: WaypointPathRunnableBaseDesc) m90setRunning9019090pZ90rV*(l
 BEGIN
         this.f90runningP := l90isRunning;
 END m90setRunning9019090pZ90rV;
+(*jparams WaypointPathRunnableBase__m_setThread_1__pO_rV Thread*)
 PROCEDURE (VAR this: WaypointPathRunnableBaseDesc) m90setThread9019090pO90rV*(l90thread: Object);
 BEGIN
 END m90setThread9019090pO90rV;
+(*jparams WaypointPathRunnableBase__m_setTargetLayer_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointPathRunnableBaseDesc) m90setTargetLayer9019090pO90rV*(l90waypointLayer: Object);
 BEGIN
         this.f90targetPathFindingLayer := l90waypointLayer;
@@ -68,17 +70,17 @@ BEGIN
 END m90setTargetLayer9019090pO90rV;
 PROCEDURE (VAR this: WaypointPathRunnableBaseDesc) m90setPriority9009090p90rV*();
   VAR
-    l90pathFindingLayer: Object;
+    l90pathFindingLayer90j1: Object;
     l90targetLayer: Object;
     l90distance: INTEGER;
     l90distanceCategory: INTEGER;
 BEGIN
-        l90pathFindingLayer := jcast90AllBinaryLayer(this.f90pathFindingLayer);
+        l90pathFindingLayer90j1 := jcast90AllBinaryLayer(this.f90pathFindingLayer);
         IF jr90exc # NIL THEN RETURN END;
         l90targetLayer := jcast90AllBinaryLayer(this.f90targetPathFindingLayer);
         IF jr90exc # NIL THEN RETURN END;
         IF (l90targetLayer # NIL) THEN
-            l90distance := jm90getDistance9029090hOO9090cLayerDistanceUtil(this.f90layerDistanceUtil, l90targetLayer, l90pathFindingLayer);
+            l90distance := jm90getDistance9029090hOO9090cLayerDistanceUtil(this.f90layerDistanceUtil, l90targetLayer, l90pathFindingLayer90j1);
             IF jr90exc # NIL THEN RETURN END;
             l90distanceCategory := jr90idiv(l90distance, 70);
             IF jr90exc # NIL THEN RETURN END;
@@ -91,6 +93,7 @@ BEGIN
         RETURN this.f90targetPathFindingLayer;
     RETURN NIL;
 END m90getTargetLayer9009090p90rO;
+(*jparams WaypointPathRunnableBase__m_setUnitLayer_1__pO_rV PathFindingLayerInterface*)
 PROCEDURE (VAR this: WaypointPathRunnableBaseDesc) m90setUnitLayer9019090pO90rV*(l90unitLayer: Object);
 BEGIN
         this.f90pathFindingLayer := l90unitLayer;

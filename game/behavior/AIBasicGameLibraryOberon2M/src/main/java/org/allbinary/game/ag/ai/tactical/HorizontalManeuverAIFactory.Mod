@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END HorizontalManeuverAIFactory9090new9009090p;
+(*jparams HorizontalManeuverAIFactory__m_getInstance_3__pOOO_rO ABHashtable,AllBinaryLayer,GameInput*)
 PROCEDURE (VAR this: HorizontalManeuverAIFactoryDesc) m90getInstance9039090pOOO90rO*(l90hashtable: Object; l90ownerLayerInterface: Object; l90gameInput: Object): Object;
 BEGIN
         RETURN HorizontalManeuverAI9090new9029090hOO(l90ownerLayerInterface, l90gameInput);

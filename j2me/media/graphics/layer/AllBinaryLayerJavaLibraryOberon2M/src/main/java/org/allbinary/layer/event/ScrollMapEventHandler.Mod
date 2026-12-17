@@ -47,6 +47,7 @@ BEGIN
         RETURN ScrollMapEventHandler9090sget90SINGLETON();
     RETURN NIL;
 END ScrollMapEventHandler9090s90getInstance9009090p;
+(*jparams ScrollMapEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: ScrollMapEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);
   VAR
     l90scrollMapEventListenerInterface: Object;

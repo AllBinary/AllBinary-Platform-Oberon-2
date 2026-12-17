@@ -81,6 +81,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN 0 END;
     RETURN 0;
 END m90getEmptyType9009090p90rI;
+(*jparams GeographicMapCellTypeFactory__m_isPath_1__pO_rZ GeographicMapCellType*)
 PROCEDURE (VAR this: GeographicMapCellTypeFactoryDesc) m90isPath9019090pO90rZ*(l90cellType: Object): BOOLEAN;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());

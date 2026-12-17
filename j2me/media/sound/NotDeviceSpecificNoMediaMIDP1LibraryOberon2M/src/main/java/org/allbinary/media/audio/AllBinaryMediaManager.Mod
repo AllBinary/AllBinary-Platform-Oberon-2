@@ -59,6 +59,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END AllBinaryMediaManager9090s90update9009090p;
+(*jparams AllBinaryMediaManager__s_init_1__pO SoundsFactoryInterface*)
 PROCEDURE AllBinaryMediaManager9090s90init9019090pO*(l90soundsFactoryInterface: Object);
   VAR
     l90logUtil: Object;
@@ -77,6 +78,7 @@ BEGIN
         jm90init9009090h9090cSounds(Sounds9090new9019090hO(l90soundsFactoryInterface));
         IF jr90exc # NIL THEN RETURN END;
 END AllBinaryMediaManager9090s90init9019090pO;
+(*jparams AllBinaryMediaManager__s_shutdown_1__pO SoundsFactoryInterface*)
 PROCEDURE AllBinaryMediaManager9090s90shutdown9019090pO*(l90soundsFactoryInterface: Object);
 BEGIN
     AllBinaryMediaManager9090clinit();
@@ -88,6 +90,7 @@ BEGIN
         jm90gc9009090h9090cTsUtil(TsUtil9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END AllBinaryMediaManager9090s90shutdown9019090pO;
+(*jparams AllBinaryMediaManager__s_createPlayerFromInputStream_2__pOT InputStream,String*)
 PROCEDURE AllBinaryMediaManager9090s90createPlayerFromInputStream9029090pOT*(l90stream: Object; l90type: Object): Object;
   VAR
     l90logUtil: Object;
@@ -104,6 +107,7 @@ BEGIN
         RETURN jcast90Player(NoPlayer9090sget90NO90PLAYER());
     RETURN NIL;
 END AllBinaryMediaManager9090s90createPlayerFromInputStream9029090pOT;
+(*jparams AllBinaryMediaManager__s_createPlayer_1__pT String*)
 PROCEDURE AllBinaryMediaManager9090s90createPlayer9019090pT*(l90locator: Object): Object;
   VAR
     l90logUtil: Object;
@@ -125,6 +129,7 @@ BEGIN
     AllBinaryMediaManager9090clinit();
     IF jr90exc # NIL THEN RETURN END;
 END AllBinaryMediaManager9090s90playTone9039090pIII;
+(*jparams AllBinaryMediaManager__s_getSupportedContentTypes_1__pT String*)
 PROCEDURE AllBinaryMediaManager9090s90getSupportedContentTypes9019090pT*(l90protocol: Object): JObjArray;
 BEGIN
     AllBinaryMediaManager9090clinit();
@@ -132,6 +137,7 @@ BEGIN
         RETURN jm90getArrayInstance9009090h9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END AllBinaryMediaManager9090s90getSupportedContentTypes9019090pT;
+(*jparams AllBinaryMediaManager__s_getSupportedProtocols_1__pT String*)
 PROCEDURE AllBinaryMediaManager9090s90getSupportedProtocols9019090pT*(l90content90type: Object): JObjArray;
 BEGIN
     AllBinaryMediaManager9090clinit();

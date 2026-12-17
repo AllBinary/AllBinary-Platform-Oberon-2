@@ -75,6 +75,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CompleteMotionGestureInputEvent9090new9029090pTO;
+(*jparams CompleteMotionGestureInputEvent__m_setName_1__pT_rV String*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventDesc) m90setName9019090pT90rV*(l90name: Object);
 BEGIN
         this.f90name := l90name;
@@ -84,6 +85,7 @@ BEGIN
         RETURN this.f90name;
     RETURN NIL;
 END m90getName9009090p90rT;
+(*jparams CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO_rV MotionGestureInput*)
 PROCEDURE (VAR this: CompleteMotionGestureInputEventDesc) m90setMotionGestureInput9019090pO90rV*(l90motionGestureInput: Object);
 BEGIN
         this.f90motionGestureInput := l90motionGestureInput;

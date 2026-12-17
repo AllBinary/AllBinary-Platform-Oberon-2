@@ -76,11 +76,13 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END DirectionUtil9090new9009090p;
+(*jparams DirectionUtil__m_getAngle_1__pO_rO Direction*)
 PROCEDURE (VAR this: DirectionUtilDesc) m90getAngle9019090pO90rO*(l90direction: Object): Object;
 BEGIN
         RETURN this.f90directionArray2.a[jm90getValue9009090h9090cDirection(l90direction)];
     RETURN NIL;
 END m90getAngle9019090pO90rO;
+(*jparams DirectionUtil__m_getFrameAngle_1__pO_rO Direction*)
 PROCEDURE (VAR this: DirectionUtilDesc) m90getFrameAngle9019090pO90rO*(l90direction: Object): Object;
 BEGIN
         RETURN this.f90directionArray.a[jm90getValue9009090h9090cDirection(l90direction)];

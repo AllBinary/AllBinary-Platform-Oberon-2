@@ -50,6 +50,7 @@ BEGIN
         RETURN FeaturedResourceRelativeRelationshipFactory9090sget90INSTANCE();
     RETURN NIL;
 END FeaturedResourceRelativeRelationshipFactory9090s90getInstance9009090p;
+(*jparams FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pTO_rO String,AllBinaryLayer*)
 PROCEDURE (VAR this: FeaturedResourceRelativeRelationshipFactoryDesc) m90getRelativeRelationshipList9029090pTO90rO*(l90resource: Object; l90layer: Object): Object;
   VAR
     l90featureReleaseList: Object;
@@ -83,6 +84,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getRelativeRelationshipList9029090pTO90rO;
+(*jparams FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO_rO BasicArrayList,AllBinaryLayer*)
 PROCEDURE (VAR this: FeaturedResourceRelativeRelationshipFactoryDesc) m90duplicate9029090pOO90rO*(l90list: Object; l90layer: Object): Object;
   VAR
     l90pointFactory: Object;

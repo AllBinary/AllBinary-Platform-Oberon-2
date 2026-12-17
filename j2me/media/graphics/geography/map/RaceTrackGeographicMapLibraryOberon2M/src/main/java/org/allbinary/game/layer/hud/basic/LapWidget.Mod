@@ -46,6 +46,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END LapWidget9090new9039090pIIO;
+(*jparams LapWidget__m_update_1__pO_rV LapInfo*)
 PROCEDURE (VAR this: LapWidgetDesc) m90update9019090pO90rV*(l90lapInfo: Object);
   VAR
     l90stringBuffer: Object;
@@ -65,6 +66,7 @@ BEGIN
         this.f90string := jm90toString9009090h9090cStringMaker(l90stringBuffer);
         IF jr90exc # NIL THEN RETURN END;
 END m90update9019090pO90rV;
+(*jparams LapWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: LapWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         LapWidget9090super90paintString9029090hOT(this.jself, l90graphics, this.f90string);

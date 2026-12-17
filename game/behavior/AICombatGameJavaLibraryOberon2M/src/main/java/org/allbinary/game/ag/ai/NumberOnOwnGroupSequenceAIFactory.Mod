@@ -38,6 +38,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END NumberOnOwnGroupSequenceAIFactory9090new9009090p;
+(*jparams NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOOO_rO ABHashtable,_,AllBinaryLayer,GameInput*)
 PROCEDURE (VAR this: NumberOnOwnGroupSequenceAIFactoryDesc) m90getInstance9049090pOAOOO90rO*(l90hashtable: Object; l90artificialIntelligenceInterface: JObjArray; l90ownerLayerInterface: Object; l90gameInput: Object): Object;
   VAR
     l90integerArray: JObjArray;

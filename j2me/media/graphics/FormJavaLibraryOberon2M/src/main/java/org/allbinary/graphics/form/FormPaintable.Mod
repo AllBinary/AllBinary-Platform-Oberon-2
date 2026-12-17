@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END FormPaintable9090new9019090pO;
+(*jparams FormPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: FormPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cPaintableForm(this.f90form, l90graphics);

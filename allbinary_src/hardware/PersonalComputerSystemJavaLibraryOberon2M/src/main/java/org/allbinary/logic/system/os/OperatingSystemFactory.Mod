@@ -67,13 +67,13 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m90getOperatingSystemInstance90
     l90osVersion: Object;
     l90log: Object;
     l90e: Object;
-    jres90N70280: Object;
-    jexc90N70280: Object;
-    jtbrk90N70280: BOOLEAN;
-    jtcont90N70280: BOOLEAN;
+    jres90N70452: Object;
+    jexc90N70452: Object;
+    jtbrk90N70452: BOOLEAN;
+    jtcont90N70452: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N70280();
+  PROCEDURE jtry90N70452();
   BEGIN
             l90operatingSystems := OperatingSystems9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -127,15 +127,15 @@ PROCEDURE (VAR this: OperatingSystemFactoryDesc) m90getOperatingSystemInstance90
             END;
             IF jr90exc # NIL THEN RETURN END;
             jretv := this.f90genericOperatingSystem; jret := TRUE; RETURN;
-  END jtry90N70280;
+  END jtry90N70452;
 BEGIN
-        jtbrk90N70280 := FALSE; jtcont90N70280 := FALSE; jres90N70280 := NIL;
-        jtry90N70280(); jres90N70280 := jr90takeExc();
-        IF jres90N70280 # NIL THEN
-            jexc90N70280 := jr90excObj(jres90N70280);
+        jtbrk90N70452 := FALSE; jtcont90N70452 := FALSE; jres90N70452 := NIL;
+        jtry90N70452(); jres90N70452 := jr90takeExc();
+        IF jres90N70452 # NIL THEN
+            jexc90N70452 := jr90excObj(jres90N70452);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N70280) THEN
-                l90e := jexc90N70280;
+            IF jisa90Exception(jexc90N70452) THEN
+                l90e := jexc90N70452;
             IF jm90contains9019090hO9090cBasicArrayList(LogConfigTypes9090sget90LOGGING(), jgetf90FACTORYERROR9090cLogConfigTypeFactory(LogConfigTypeFactory9090s90getInstance9009090h())) THEN
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(this.f90commonStrings), l90e);
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -143,7 +143,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN NoOperatingSystem9090sget90NO90OPERATING90SYSTEM();
             ELSE
-                jr90throw(jres90N70280);
+                jr90throw(jres90N70452);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;

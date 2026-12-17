@@ -68,6 +68,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VisibleCellPositionsSingleton9090new9009090p;
+(*jparams VisibleCellPositionsSingleton__m_init_1__pO_rV SimpleTiledLayer*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90init9019090pO90rV*(l90simpleTiledLayer: Object);
   VAR
     l90rows: INTEGER;
@@ -88,20 +89,24 @@ BEGIN
         VisibleCellPositionsSingleton9090u90setSimpleTiledLayer9019090hO(this.jself, l90simpleTiledLayer);
         IF jr90exc # NIL THEN RETURN END;
 END m90init9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_onEvent_1__pO_rV AllBinaryEventObject*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90onEvent9019090pO90rV*(l90eventObject: Object);
 BEGIN
         ForcedLogUtil9090s90log9029090hTO(jgetf90PERFORMANCE90MESSAGE9090cEventStrings(EventStrings9090s90getInstance9009090h()), this.jself);
         IF jr90exc # NIL THEN RETURN END;
 END m90onEvent9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO_rV RTSLayerEvent*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90onBuildingEvent9019090pO90rV*(l90event: Object);
 BEGIN
         this.f90paintSimpleTiledLayer := this.f90simpleTiledLayer;
 END m90onBuildingEvent9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_onMoveEvent_1__pO_rV ScrollMapEvent*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90onMoveEvent9019090pO90rV*(l90scrollMapEvent: Object);
 BEGIN
         VisibleCellPositionsSingleton9090u90move9029090hII(this.jself, jm90getDx9009090h9090cScrollMapEvent(l90scrollMapEvent), jm90getDy9009090h9090cScrollMapEvent(l90scrollMapEvent));
         IF jr90exc # NIL THEN RETURN END;
 END m90onMoveEvent9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90addStationaryCellPositions9019090pO90rV*(l90list: Object);
   VAR
     l90cellPosition: Object;
@@ -119,6 +124,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addStationaryCellPositions9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90removeStationaryCellPositions9019090pO90rV*(l90list: Object);
   VAR
     l90cellPosition: Object;
@@ -180,6 +186,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90shouldProcess9009090p90rZ;
+(*jparams VisibleCellPositionsSingleton__m_addCellPositions_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90addCellPositions9019090pO90rV*(l90list: Object);
   VAR
     l90cellPosition: Object;
@@ -197,6 +204,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addCellPositions9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_isVisible_1__pO_rZ CellPosition*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90isVisible9019090pO90rZ*(l90cellPosition: Object): BOOLEAN;
 BEGIN
         IF (this.f90visibleCellPositions.a[jm90getRow9009090h9090cCellPosition(l90cellPosition)](JIntArray).a[jm90getColumn9009090h9090cCellPosition(l90cellPosition)] > 0) THEN
@@ -212,11 +220,13 @@ BEGIN
         jm90moveDXY9029090hII9090cSimpleTiledLayer(VisibleCellPositionsSingleton9090u90getSimpleTiledLayer9009090h(this.jself), l90dx, l90dy);
         IF jr90exc # NIL THEN RETURN END;
 END m90move9029090pII90rV;
+(*jparams VisibleCellPositionsSingleton__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9029090hOAS29090cSimpleTiledLayer(this.f90paintSimpleTiledLayer, l90graphics, this.f90currentlyVisibleCellPositions);
         IF jr90exc # NIL THEN RETURN END;
 END m90paint9019090pO90rV;
+(*jparams VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO_rV SimpleTiledLayer*)
 PROCEDURE (VAR this: VisibleCellPositionsSingletonDesc) m90setSimpleTiledLayer9019090pO90rV*(l90simpleTiledLayer: Object);
 BEGIN
         this.f90simpleTiledLayer := l90simpleTiledLayer;

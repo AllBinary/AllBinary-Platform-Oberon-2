@@ -60,6 +60,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END VelocityWidget9090new9049090pIIIO;
+(*jparams VelocityWidget__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: VelocityWidgetDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -115,6 +116,7 @@ BEGIN
         VelocityWidget9090u90set9019090hI(this.jself, (this.f90velocity - l90value));
         IF jr90exc # NIL THEN RETURN END;
 END m90reduce9019090pI90rV;
+(*jparams VelocityWidget__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: VelocityWidgetDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         VelocityWidget9090super90paintDXY90999090hOACIIACIIII(this.jself, l90graphics, this.f90string, 0, this.f90totalDigits, this.f90KILOMETERS90PER90HOUR90STR, 0, this.f90totalChars, this.f90offset2, this.f90offset);

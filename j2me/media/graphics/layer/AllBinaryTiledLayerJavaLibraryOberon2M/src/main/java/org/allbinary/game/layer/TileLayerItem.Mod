@@ -37,6 +37,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TileLayerItem9090new9069090pTOITOO;
+(*jparams TileLayerItem__m_setOwner_1__pO_rV Screen*)
 PROCEDURE (VAR this: TileLayerItemDesc) m90setOwner9019090pO90rV*(l90owner: Object);
 BEGIN
 END m90setOwner9019090pO90rV;
@@ -70,6 +71,7 @@ BEGIN
         RETURN jm90getWidth9009090h9090cAllBinaryTiledLayer(this.f90tiledLayer);
     RETURN 0;
 END m90getPrefContentWidth9019090pI90rI;
+(*jparams TileLayerItem__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TileLayerItemDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setPosition9039090hIII9090cAllBinaryTiledLayer(this.f90tiledLayer, l90x, l90y, jm90getZP9009090h9090cAllBinaryTiledLayer(this.f90tiledLayer));
@@ -77,6 +79,7 @@ BEGIN
         jm90paint9019090hO9090cAllBinaryTiledLayer(this.f90tiledLayer, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams TileLayerItem__m_paintUnselected_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TileLayerItemDesc) m90paintUnselected9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
 END m90paintUnselected9039090pOII90rV;

@@ -41,6 +41,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END SWTBlackPaintable9090new9009090p;
+(*jparams SWTBlackPaintable__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SWTBlackPaintableDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90setBasicColorP9029090hOO9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, this.f90BLACK);

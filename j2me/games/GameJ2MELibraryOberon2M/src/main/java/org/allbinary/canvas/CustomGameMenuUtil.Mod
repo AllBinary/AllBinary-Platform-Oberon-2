@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END CustomGameMenuUtil9090new9009090p;
+(*jparams CustomGameMenuUtil__s_add_1__pO MyCanvas*)
 PROCEDURE CustomGameMenuUtil9090s90add9019090pO*(l90canvas: Object);
   VAR
     l90gameCommandsFactory: Object;

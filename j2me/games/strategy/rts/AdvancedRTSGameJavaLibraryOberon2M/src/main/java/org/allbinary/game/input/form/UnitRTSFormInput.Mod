@@ -55,6 +55,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END UnitRTSFormInput9090new9019090pAO;
+(*jparams UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: UnitRTSFormInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -71,6 +72,7 @@ BEGIN
         jm90setBasicColorP9019090hO9090cGameNotificationEvent(this.f90newUnitGameNotificationEvent, jm90getForegroundBasicColor9009090h9090cBasicGeographicMap(l90geographicMapInterface));
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams UnitRTSFormInput__m_processGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: UnitRTSFormInputDesc) m90processGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90itemIndex: INTEGER);
   VAR
     l90associatedRtsLayer2: Object;
@@ -122,7 +124,8 @@ BEGIN
         UnitRTSFormInput9090u90attemptBuild9059090hOOOOI(this.jself, l90associatedRtsLayer2, l90rtsPlayerLayerInterface, l90layerManager, jcast90RTSLayer(l90rtsLayer), l90itemIndex);
         IF jr90exc # NIL THEN RETURN END;
 END m90processGameSpecific9059090pOOOOI90rV;
-PROCEDURE (VAR this: UnitRTSFormInputDesc) m90attemptBuild9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90layerInterface: Object; l90itemIndex: INTEGER);
+(*jparams UnitRTSFormInput__m_attemptBuild_5__pOOOOI_rV RTSLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,RTSLayer,_*)
+PROCEDURE (VAR this: UnitRTSFormInputDesc) m90attemptBuild9059090pOOOOI90rV*(l90associatedRtsLayer90j1: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90layerInterface: Object; l90itemIndex: INTEGER);
   VAR
     l90cost: INTEGER;
     l90capital: Object;
@@ -159,7 +162,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90removeMoney9019090hI9090cCapital(l90capital, l90cost);
             IF jr90exc # NIL THEN RETURN END;
-            jm90set9029090hOO9090cAssignWaypointsUtil(AssignWaypointsUtil9090s90getInstance9009090h(), jcast90UnitLayer(l90layerInterface), jcast90AdvancedRTSGameLayer(l90associatedRtsLayer));
+            jm90set9029090hOO9090cAssignWaypointsUtil(AssignWaypointsUtil9090s90getInstance9009090h(), jcast90UnitLayer(l90layerInterface), jcast90AdvancedRTSGameLayer(l90associatedRtsLayer90j1));
             IF jr90exc # NIL THEN RETURN END;
             jm90appendAt9029090hOI9090cAllBinaryLayerManager(l90layerManager, l90layerInterface, PlayersSingletonFactory9090sget90total());
             IF jr90exc # NIL THEN RETURN END;

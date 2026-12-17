@@ -35,32 +35,33 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ForcedLogUtil9090new9009090p;
+(*jparams ForcedLogUtil__s_log_2__pTO String,Object*)
 PROCEDURE ForcedLogUtil9090s90log9029090pTO*(l90message: Object; l90anyType: Object);
   VAR
     l90e: Object;
-    jres90N665995: Object;
-    jexc90N665995: Object;
-    jtbrk90N665995: BOOLEAN;
-    jtcont90N665995: BOOLEAN;
-  PROCEDURE jtry90N665995();
+    jres90N66715: Object;
+    jexc90N66715: Object;
+    jtbrk90N66715: BOOLEAN;
+    jtcont90N66715: BOOLEAN;
+  PROCEDURE jtry90N66715();
   BEGIN
             jr90throw(Exception9090new9019090hT(l90message));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N665995;
+  END jtry90N66715;
 BEGIN
     ForcedLogUtil9090clinit();
     IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N665995 := FALSE; jtcont90N665995 := FALSE; jres90N665995 := NIL;
-        jtry90N665995(); jres90N665995 := jr90takeExc();
-        IF jres90N665995 # NIL THEN
-            jexc90N665995 := jr90excObj(jres90N665995);
+        jtbrk90N66715 := FALSE; jtcont90N66715 := FALSE; jres90N66715 := NIL;
+        jtry90N66715(); jres90N66715 := jr90takeExc();
+        IF jres90N66715 # NIL THEN
+            jexc90N66715 := jr90excObj(jres90N66715);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N665995) THEN
-                l90e := jexc90N665995;
+            IF jisa90Exception(jexc90N66715) THEN
+                l90e := jexc90N66715;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(CommonStrings9090s90getInstance9009090h()), l90anyType, jr90str("log"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N665995);
+                jr90throw(jres90N66715);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

@@ -71,6 +71,7 @@ BEGIN
         RETURN this.f90typesAllowedList;
     RETURN NIL;
 END m90getTypesAllowedList9009090p90rO;
+(*jparams RelativeRelationship__m_setTypesAllowedList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: RelativeRelationshipDesc) m90setTypesAllowedList9019090pO90rV*(l90typesAllowedList: Object);
 BEGIN
         this.f90typesAllowedList := l90typesAllowedList;

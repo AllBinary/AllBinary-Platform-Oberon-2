@@ -55,18 +55,21 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ResourceUtil9090new9009090p;
+(*jparams ResourceUtil__m_setLoadingPaths_2__pTT_rV String,String*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90setLoadingPaths9029090pTT90rV*(l90path: Object; l90ext: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90NOT90IMPLEMENTED9090cCommonStrings(CommonStrings9090s90getInstance9009090h()), this.jself, jr90str("setLoadingPaths"));
         IF jr90exc # NIL THEN RETURN END;
 END m90setLoadingPaths9029090pTT90rV;
-PROCEDURE (VAR this: ResourceUtilDesc) m90setClassLoader9019090pO90rV*(l90classLoader: Object);
+(*jparams ResourceUtil__m_setClassLoader_1__pO_rV ClassLoader*)
+PROCEDURE (VAR this: ResourceUtilDesc) m90setClassLoader9019090pO90rV*(l90classLoader90j1: Object);
 BEGIN
-        jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Resource Loader: ")), jm90getName9009090h(jr90classOf(l90classLoader)))), this.jself, jr90str("setClassLoader"));
+        jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Resource Loader: ")), jm90getName9009090h(jr90classOf(l90classLoader90j1)))), this.jself, jr90str("setClassLoader"));
         IF jr90exc # NIL THEN RETURN END;
-        jr90setget(ResourceUtil9090sget90classLoader(), l90classLoader);
+        jr90setget(ResourceUtil9090sget90classLoader(), l90classLoader90j1);
         IF jr90exc # NIL THEN RETURN END;
 END m90setClassLoader9019090pO90rV;
+(*jparams ResourceUtil__m_getResourceAsStream_1__pT_rO String*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90getResourceAsStream9019090pT90rO*(l90resource: Object): Object;
   VAR
     l90inputStream: Object;
@@ -86,13 +89,14 @@ BEGIN
         RETURN l90inputStream;
     RETURN NIL;
 END m90getResourceAsStream9019090pT90rO;
+(*jparams ResourceUtil__m_getResourceAsStreamAtStart_2__pTI_rO String,_*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90getResourceAsStreamAtStart9029090pTI90rO*(l90resource: Object; l90startIndex: INTEGER): Object;
   VAR
     l90commonSeps: Object;
     l90index: INTEGER;
     l90resourcePath: Object;
     l90inputStream: Object;
-    l90classLoader: Object;
+    l90classLoader90j1: Object;
 BEGIN
         l90commonSeps := CommonSeps9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN NIL END;
@@ -106,9 +110,9 @@ BEGIN
             RETURN l90inputStream;
         END;
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90classLoader := jcast90ClassLoader(ResourceUtil9090sget90classLoader());
+        l90classLoader90j1 := jcast90ClassLoader(ResourceUtil9090sget90classLoader());
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90inputStream := jm90getResourceAsStream9019090hT9090cClassLoader(l90classLoader, l90resourcePath);
+        l90inputStream := jm90getResourceAsStream9019090hT9090cClassLoader(l90classLoader90j1, l90resourcePath);
         IF jr90exc # NIL THEN RETURN NIL END;
         IF (l90inputStream # NIL) THEN
             RETURN l90inputStream;
@@ -123,6 +127,7 @@ BEGIN
         RETURN l90inputStream;
     RETURN NIL;
 END m90getResourceAsStreamAtStart9029090pTI90rO;
+(*jparams ResourceUtil__m_addResource_2__pTO_rV String,Integer*)
 PROCEDURE (VAR this: ResourceUtilDesc) m90addResource9029090pTO90rV*(l90resource: Object; l90value: Object);
 BEGIN
 END m90addResource9029090pTO90rV;

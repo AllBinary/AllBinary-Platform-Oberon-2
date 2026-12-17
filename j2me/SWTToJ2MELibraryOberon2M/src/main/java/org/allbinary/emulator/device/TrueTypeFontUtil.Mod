@@ -39,10 +39,10 @@ BEGIN
     RETURN NIL;
 END TrueTypeFontUtil9090s90getInstance9009090p;
 PROCEDURE TrueTypeFontUtil9090init9009090p*(this: TrueTypeFontUtil);
-  PROCEDURE jif90N8169999(): REAL;
+  PROCEDURE jif90N81866(): REAL;
   BEGIN
     IF ((this.f90scale = 2)) THEN RETURN 1.2E0 ELSE RETURN 1.0E0 END;
-  END jif90N8169999;
+  END jif90N81866;
 BEGIN
         TrueTypeFontUtilBase9090init9019090hI(this, 2);
         IF jr90exc # NIL THEN RETURN END;
@@ -56,7 +56,7 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        this.f90widthScale := jif90N8169999();
+        this.f90widthScale := jif90N81866();
         IF jr90exc # NIL THEN RETURN END;
 END TrueTypeFontUtil9090init9009090p;
 PROCEDURE TrueTypeFontUtil9090new9009090p*(): Object;
@@ -69,7 +69,8 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END TrueTypeFontUtil9090new9009090p;
-PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmapGL9049090pOTIO90rO*(l90gl: Object; l90filename: Object; l90cellSize: INTEGER; l90basicColor: Object): Object;
+(*jparams TrueTypeFontUtil__m_getFontBitmapGL_4__pOTIO_rO GL10,String,_,BasicColor*)
+PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmapGL9049090pOTIO90rO*(l90gl: Object; l90filename: Object; l90cellSize90j1: INTEGER; l90basicColor: Object): Object;
   VAR
     l90canvasStrings: Object;
     l90openGLCapabilities: Object;
@@ -78,13 +79,13 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmapGL9049090pOTIO90rO*(l
     l90FONT90ATLAS901024: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N817599: Object;
-    jexc90N817599: Object;
-    jtbrk90N817599: BOOLEAN;
-    jtcont90N817599: BOOLEAN;
+    jres90N819926: Object;
+    jexc90N819926: Object;
+    jtbrk90N819926: BOOLEAN;
+    jtcont90N819926: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N817599();
+  PROCEDURE jtry90N819926();
   BEGIN
             IF (this.f90fontImage = OpenGLESImage9090sget90NULL90OPENGL90IMAGE()) THEN
                 l90canvasStrings := CanvasStrings9090s90getInstance9009090h();
@@ -125,15 +126,15 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmapGL9049090pOTIO90rO*(l
                 jretv := this.f90fontImage; jret := TRUE; RETURN;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N817599;
+  END jtry90N819926;
 BEGIN
-        jtbrk90N817599 := FALSE; jtcont90N817599 := FALSE; jres90N817599 := NIL;
-        jtry90N817599(); jres90N817599 := jr90takeExc();
-        IF jres90N817599 # NIL THEN
-            jexc90N817599 := jr90excObj(jres90N817599);
+        jtbrk90N819926 := FALSE; jtcont90N819926 := FALSE; jres90N819926 := NIL;
+        jtry90N819926(); jres90N819926 := jr90takeExc();
+        IF jres90N819926 # NIL THEN
+            jexc90N819926 := jr90excObj(jres90N819926);
             IF jr90exc # NIL THEN RETURN NIL END;
-            IF jisa90Exception(jexc90N817599) THEN
-                l90e := jexc90N817599;
+            IF jisa90Exception(jexc90N819926) THEN
+                l90e := jexc90N819926;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN NIL END;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), l90e);
@@ -141,7 +142,7 @@ BEGIN
             jr90throw(RuntimeException9090new9009090h());
             IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                jr90throw(jres90N817599);
+                jr90throw(jres90N819926);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -160,7 +161,7 @@ PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90saveFontAtlasAsFile9009090p90rV*()
     l90index: INTEGER;
     l90row: INTEGER;
 BEGIN
-        l90image := TrueTypeFontUtil9090u90getFontBitmap9039090hNUO(this.jself, NIL, TrueTypeFontUtil9090uget90cellSize(this.jself), jgetf90WHITE9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h()));
+        l90image := TrueTypeFontUtil9090u90getFontBitmap9039090hNIO(this.jself, NIL, TrueTypeFontUtil9090uget90cellSize(this.jself), jgetf90WHITE9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h()));
         IF jr90exc # NIL THEN RETURN END;
         l90imageLoader := ImageLoader9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
@@ -197,7 +198,8 @@ BEGIN
         jm90save9029090hTI9090cImageLoader(l90imageLoader, jr90concat(jgetf90PERIOD9090cCommonSeps(CommonSeps9090s90getInstance9009090h()), jgetf90FONT90ATLAS9090cCanvasStrings(CanvasStrings9090s90getInstance9009090h())), SWT9090sget90IMAGE90PNG());
         IF jr90exc # NIL THEN RETURN END;
 END m90saveFontAtlasAsFile9009090p90rV;
-PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmap9039090pTIO90rO*(l90filename: Object; l90cellSize: INTEGER; l90basicColor: Object): Object;
+(*jparams TrueTypeFontUtil__m_getFontBitmap_3__pTIO_rO String,_,BasicColor*)
+PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontBitmap9039090pTIO90rO*(l90filename: Object; l90cellSize90j1: INTEGER; l90basicColor: Object): Object;
   VAR
     l90cellsPerRow2: INTEGER;
     l90cellsPerRow3: INTEGER;
@@ -225,14 +227,14 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90cellsPerRow7 := (this.f90CELLS90PER90ROW * 7);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90image := Image9090s90createImageWH9029090hUU(TrueTypeFontUtil9090uget90textureSize(this.jself), TrueTypeFontUtil9090uget90textureSize(this.jself));
+        l90image := Image9090s90createImageWH9029090hII(TrueTypeFontUtil9090uget90textureSize(this.jself), TrueTypeFontUtil9090uget90textureSize(this.jself));
         IF jr90exc # NIL THEN RETURN NIL END;
         l90graphics := jm90getGraphics9009090h9090cImage(l90image);
         IF jr90exc # NIL THEN RETURN NIL END;
         jm90setColor9019090hI9090cGraphics(l90graphics, jm90intValue9009090h9090cBasicColor(l90basicColor));
         IF jr90exc # NIL THEN RETURN NIL END;
         l90biggestHeight := 0;
-        l90bounds := Rectangle9090new9039090hOII(jm90createXY9029090hII9090cPointFactory(PointFactory9090s90getInstance9009090h(), 0, 0), l90cellSize, l90cellSize);
+        l90bounds := Rectangle9090new9039090hOII(jm90createXY9029090hII9090cPointFactory(PointFactory9090s90getInstance9009090h(), 0, 0), l90cellSize90j1, l90cellSize90j1);
         IF jr90exc # NIL THEN RETURN NIL END;
         
         
@@ -248,54 +250,54 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90x := ((jr90irem(l90index, this.f90CELLS90PER90ROW)) * l90cellSize);
+            l90x := ((jr90irem(l90index, this.f90CELLS90PER90ROW)) * l90cellSize90j1);
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90x := (l90x + (jr90ishr(l90cellSize, 1)));
+            l90x := (l90x + (jr90ishr(l90cellSize90j1, 1)));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90x := (l90x - (jr90ishr(TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index], 1)));
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90y := (-(jr90ishr(l90cellSize, 1)));
+            l90y := (-(jr90ishr(l90cellSize90j1, 1)));
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= this.f90CELLS90PER90ROW) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= l90cellsPerRow2) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= l90cellsPerRow3) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= l90cellsPerRow4) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= l90cellsPerRow5) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= l90cellsPerRow6) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
             IF (l90index >= l90cellsPerRow7) THEN
-                l90y := (l90y + l90cellSize);
+                l90y := (l90y + l90cellSize90j1);
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90y := (l90y + l90cellSize);
+            l90y := (l90y + l90cellSize90j1);
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90y := (l90y - (jr90ishr(l90cellSize, 2)));
+            l90y := (l90y - (jr90ishr(l90cellSize90j1, 2)));
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90drawChar9049090hUIII9090cGraphics(l90graphics, this.f90characterArray.a[0], l90x, l90y, 0);
+            jm90drawChar9049090hCIII9090cGraphics(l90graphics, this.f90characterArray.a[0], l90x, l90y, 0);
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;
         END;
@@ -303,6 +305,7 @@ BEGIN
         RETURN l90image;
     RETURN NIL;
 END m90getFontBitmap9039090pTIO90rO;
+(*jparams TrueTypeFontUtil__m_getFontWidths_2__pTI_rAI String,_*)
 PROCEDURE (VAR this: TrueTypeFontUtilDesc) m90getFontWidths9029090pTI90rAI*(l90filename: Object; l90fontSize: INTEGER): JIntArray;
   VAR
     l90commonStrings: Object;
@@ -321,9 +324,9 @@ BEGIN
                 TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index] := (jr90idiv(l90fontSize, 4));
                 IF jr90exc # NIL THEN RETURN NIL END;
             ELSE
-                l90shortPatternIndex := jm90indexOf9019090hU9090cString(this.f90shortPattern, this.f90characterArray.a[0]);
+                l90shortPatternIndex := jm90indexOf9019090hC9090cString(this.f90shortPattern, this.f90characterArray.a[0]);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                l90w := (jr90d2i(((this.f90widthFloatArray.a[l90shortPatternIndex] / 75.0E0))) + 19);
+                l90w := (jr90d2i(((this.f90widthFloatArray.a[l90shortPatternIndex] / jr90d2f(jr90d(75.0E0))))) + 19);
                 IF jr90exc # NIL THEN RETURN NIL END;
                 TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index] := l90w;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -359,7 +362,7 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index] := jr90l2i(((TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index] * this.f90widthScale)));
+            TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index] := jr90d2i(((jr90d2f(jr90d(TrueTypeFontUtil9090uget9090characterWidth(this.jself).a[l90index])) * this.f90widthScale)));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90index := l90index + 1;
         END;

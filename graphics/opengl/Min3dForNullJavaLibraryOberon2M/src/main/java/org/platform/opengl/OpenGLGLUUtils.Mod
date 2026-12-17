@@ -47,20 +47,23 @@ BEGIN
         RETURN OpenGLGLUUtils9090sget90instance();
     RETURN NIL;
 END OpenGLGLUUtils9090s90getInstance9009090p;
+(*jparams OpenGLGLUUtils__m_makeByteBuffer_2__pOZ_rO OpenGLBitmap,_*)
 PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m90makeByteBuffer9029090pOZ90rO*(l90bmp: Object; l90flip: BOOLEAN): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90makeByteBuffer9029090pOZ90rO;
+(*jparams OpenGLGLUUtils__m_texImage2D_8__pOTIIZOIZ_rV GL10,String,_,_,_,OpenGLESImage,_,_*)
 PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m90texImage2D9089090pOTIIZOIZ90rV*(l90gl: Object; l90glVersion: Object; l90target: INTEGER; l90level: INTEGER; l90generateMipMap: BOOLEAN; l90openGLESImage: Object; l90border: INTEGER; l90flip: BOOLEAN);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90texImage2D9089090pOTIIZOIZ90rV;
-PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m90texImage2D9089090pOTIIZOIZ90rV*(l90gl: Object; l90glVersion: Object; l90target: INTEGER; l90level: INTEGER; l90generateMipMap: BOOLEAN; l90bitmap: Object; l90border: INTEGER; l90flip: BOOLEAN);
+(*jparams OpenGLGLUUtils__m_b_texImage2D_8__pOTIIZOIZ_rV GL10,String,_,_,_,OpenGLBitmap,_,_*)
+PROCEDURE (VAR this: OpenGLGLUUtilsDesc) m90b90texImage2D9089090pOTIIZOIZ90rV*(l90gl: Object; l90glVersion: Object; l90target: INTEGER; l90level: INTEGER; l90generateMipMap: BOOLEAN; l90bitmap: Object; l90border: INTEGER; l90flip: BOOLEAN);
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
-END m90texImage2D9089090pOTIIZOIZ90rV;
+END m90b90texImage2D9089090pOTIIZOIZ90rV;
 

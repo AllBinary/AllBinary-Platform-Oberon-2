@@ -77,6 +77,7 @@ BEGIN
         this.f90totalRefreshes := 0;
         this.f90totalFrames := 0;
 END m90init9009090p90rV;
+(*jparams BaseGameStatistics__m_add_1__pT_rV String*)
 PROCEDURE (VAR this: BaseGameStatisticsDesc) m90add9019090pT90rV*(l90string: Object);
 BEGIN
 END m90add9019090pT90rV;

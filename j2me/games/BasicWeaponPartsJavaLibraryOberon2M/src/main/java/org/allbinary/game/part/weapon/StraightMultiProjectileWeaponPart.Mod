@@ -23,6 +23,7 @@ BEGIN
     this.f90noDecimalTrigTable := NoDecimalTrigTable9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END StraightMultiProjectileWeaponPart9090initFields;
+(*jparams StraightMultiProjectileWeaponPart__s_createStraightMultiProjectileWeaponPart_2__pOO Animation,WeaponLayerCircularPool*)
 PROCEDURE StraightMultiProjectileWeaponPart9090s90createStraightMultiProjectileWeaponPart9029090pOO*(l90animationInterface: Object; l90weaponLayerCircularStaticPool: Object): Object;
 BEGIN
     StraightMultiProjectileWeaponPart9090clinit();
@@ -49,6 +50,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END StraightMultiProjectileWeaponPart9090new9079090pOOOIOOO;
+(*jparams StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO_rV AllBinaryLayerManager,_,_,WeaponProperties,ScoreableInterface*)
 PROCEDURE (VAR this: StraightMultiProjectileWeaponPartDesc) m90processScore9059090pOIIOO90rV*(l90allbinaryLayerManager: Object; l90angle: INTEGER; l90otherAngle: INTEGER; l90weaponProperties: Object; l90scoreableInterface: Object);
   VAR
     l90sourceLayerInterface: Object;

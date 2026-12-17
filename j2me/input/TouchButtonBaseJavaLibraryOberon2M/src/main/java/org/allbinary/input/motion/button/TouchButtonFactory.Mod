@@ -62,6 +62,7 @@ BEGIN
         TouchButtonFactory9090u90toggle9029090hZO(this.jself, FALSE, this.f90LIST);
         IF jr90exc # NIL THEN RETURN END;
 END m90defaultList9009090p90rV;
+(*jparams TouchButtonFactory__m_toggle_2__pZO_rV _,BasicArrayList*)
 PROCEDURE (VAR this: TouchButtonFactoryDesc) m90toggle9029090pZO90rV*(l90save: BOOLEAN; l90list: Object);
 BEGIN
         IF (l90list # jm90getImmutableInstance9009090h9090cBasicArrayListUtil(BasicArrayListUtil9090s90getInstance9009090h())) THEN
@@ -86,6 +87,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90toggle9029090pZO90rV;
+(*jparams TouchButtonFactory__m_setList_1__pO_rV BasicArrayList*)
 PROCEDURE (VAR this: TouchButtonFactoryDesc) m90setList9019090pO90rV*(l90list: Object);
 BEGIN
         IF (l90list = NIL) THEN

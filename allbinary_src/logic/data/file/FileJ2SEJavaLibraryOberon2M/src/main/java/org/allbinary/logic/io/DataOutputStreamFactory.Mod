@@ -47,6 +47,7 @@ BEGIN
         RETURN DataOutputStreamFactory9090sget90instance();
     RETURN NIL;
 END DataOutputStreamFactory9090s90getInstance9009090p;
+(*jparams DataOutputStreamFactory__m_getInstanceForAbFile_1__pO_rO AbFile*)
 PROCEDURE (VAR this: DataOutputStreamFactoryDesc) m90getInstanceForAbFile9019090pO90rO*(l90file: Object): Object;
   VAR
     l90idFileOutputStream: Object;
@@ -59,6 +60,7 @@ BEGIN
         RETURN l90idOutData;
     RETURN NIL;
 END m90getInstanceForAbFile9019090pO90rO;
+(*jparams DataOutputStreamFactory__m_getInstance_2__pTT_rO String,String*)
 PROCEDURE (VAR this: DataOutputStreamFactoryDesc) m90getInstance9029090pTT90rO*(l90filePath: Object; l90fileName: Object): Object;
   VAR
     l90fileStreamFactory: Object;

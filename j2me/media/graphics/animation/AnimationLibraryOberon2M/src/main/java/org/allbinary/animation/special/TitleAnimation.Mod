@@ -92,7 +92,7 @@ BEGIN
             this.f90lastFrameStartTime := l90currentTime;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        IF (jm90getFrame9009090h(this.f90animationInterfaceArray.a[0]) = 0) THEN
+        IF (jm90getFrame9009090h9090cIndexedAnimation(this.f90animationInterfaceArray.a[0]) = 0) THEN
             jr90setget(jgetf90loopIndex9090cIndexedAnimationBehavior(l90indexedAnimationBehavior), jgetf90loopIndex9090cIndexedAnimationBehavior(l90indexedAnimationBehavior) + 1);
             IF jr90exc # NIL THEN RETURN END;
         END;
@@ -122,12 +122,12 @@ BEGIN
 END m90getSequence9009090p90rAI;
 PROCEDURE (VAR this: TitleAnimationDesc) m90getSize9009090p90rI*(): INTEGER;
 BEGIN
-        RETURN jm90getSize9009090h(this.f90animationInterfaceArray.a[0]);
+        RETURN jm90getSize9009090h9090cIndexedAnimation(this.f90animationInterfaceArray.a[0]);
     RETURN 0;
 END m90getSize9009090p90rI;
 PROCEDURE (VAR this: TitleAnimationDesc) m90getFrame9009090p90rI*(): INTEGER;
 BEGIN
-        RETURN jm90getFrame9009090h(this.f90animationInterfaceArray.a[0]);
+        RETURN jm90getFrame9009090h9090cIndexedAnimation(this.f90animationInterfaceArray.a[0]);
     RETURN 0;
 END m90getFrame9009090p90rI;
 PROCEDURE (VAR this: TitleAnimationDesc) m90setFrame9019090pI90rV*(l90frame: INTEGER);
@@ -137,7 +137,7 @@ BEGIN
         l90index := 0;
         WHILE (l90index < this.f90sizeP) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90setFrame9019090hI(this.f90animationInterfaceArray.a[l90index], l90frame);
+            jm90setFrame9019090hI9090cIndexedAnimation(this.f90animationInterfaceArray.a[l90index], l90frame);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;
@@ -166,12 +166,13 @@ BEGIN
         l90index := 0;
         WHILE (l90index < this.f90sizeP) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90previousFrame9009090h(this.f90animationInterfaceArray.a[l90index]);
+            jm90previousFrame9009090h9090cIndexedAnimation(this.f90animationInterfaceArray.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90previousFrame9009090p90rV;
+(*jparams TitleAnimation__m_paintFrameXY_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: TitleAnimationDesc) m90paintFrameXY9049090pOIII90rV*(l90graphics: Object; l90frame: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         TitleAnimation9090u90setFrame9019090hI(this.jself, l90frame);
@@ -179,11 +180,12 @@ BEGIN
         TitleAnimation9090u90paintXY9039090hOII(this.jself, l90graphics, l90x, l90y);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintFrameXY9049090pOIII90rV;
+(*jparams TitleAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: TitleAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90ax: INTEGER; l90ay: INTEGER);
   VAR
     l90x: INTEGER;
-    l90deltaX: INTEGER;
-    l90deltaY: INTEGER;
+    l90deltaX90j1: INTEGER;
+    l90deltaY90j1: INTEGER;
     l90index: INTEGER;
 BEGIN
         l90x := 0;
@@ -197,16 +199,16 @@ BEGIN
         l90index := 0;
         WHILE (l90index < this.f90sizeP) DO
             IF jr90exc # NIL THEN RETURN END;
-            l90deltaX := (this.f90dxArray.a[l90index] + l90x);
+            l90deltaX90j1 := (this.f90dxArray.a[l90index] + l90x);
             IF jr90exc # NIL THEN RETURN END;
-            l90deltaY := (this.f90dyArray.a[l90index] + this.f90y);
+            l90deltaY90j1 := (this.f90dyArray.a[l90index] + this.f90y);
             IF jr90exc # NIL THEN RETURN END;
             IF (this.f90basicColorArray.a[l90index] # this.f90CLEAR90COLOR) THEN
                 jm90setBasicColorP9029090hOO9090cBasicColorSetUtil(this.f90basicSetColorUtil, l90graphics, this.f90basicColorArray.a[l90index]);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            jm90paintXY9039090hOII(this.f90animationInterfaceArray.a[l90index], l90graphics, l90deltaX, l90deltaY);
+            jm90paintXY9039090hOII9090cIndexedAnimation(this.f90animationInterfaceArray.a[l90index], l90graphics, l90deltaX90j1, l90deltaY90j1);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index + 1;
         END;

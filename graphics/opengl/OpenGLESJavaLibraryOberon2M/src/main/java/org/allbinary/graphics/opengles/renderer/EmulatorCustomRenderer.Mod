@@ -44,16 +44,17 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END EmulatorCustomRenderer9090new9009090p;
+(*jparams EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO_rV GL10,EGLConfig*)
 PROCEDURE (VAR this: EmulatorCustomRendererDesc) m90onSurfaceCreated9029090pOO90rV*(l90gl: Object; l90eglConfig: Object);
   VAR
     l90initEmulatorFactory: Object;
     l90WAIT90FOR90EMULATOR: Object;
     l90e: Object;
-    jres90N72060: Object;
-    jexc90N72060: Object;
-    jtbrk90N72060: BOOLEAN;
-    jtcont90N72060: BOOLEAN;
-  PROCEDURE jtry90N72060();
+    jres90N72121: Object;
+    jexc90N72121: Object;
+    jtbrk90N72121: BOOLEAN;
+    jtcont90N72121: BOOLEAN;
+  PROCEDURE jtry90N72121();
   BEGIN
                 l90WAIT90FOR90EMULATOR := jr90str("Waiting on Emulator Initialization");
                 IF jr90exc # NIL THEN RETURN END;
@@ -65,24 +66,24 @@ PROCEDURE (VAR this: EmulatorCustomRendererDesc) m90onSurfaceCreated9029090pOO90
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N72060;
+  END jtry90N72121;
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jgetf90START9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90SURFACE90CREATED9090cRendererStrings(this.f90renderStrings));
         IF jr90exc # NIL THEN RETURN END;
         l90initEmulatorFactory := InitEmulatorFactory9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;
         IF (~jm90isInitEmulator9009090h9090cInitEmulatorFactory(l90initEmulatorFactory)) THEN
-            jtbrk90N72060 := FALSE; jtcont90N72060 := FALSE; jres90N72060 := NIL;
-            jtry90N72060(); jres90N72060 := jr90takeExc();
-            IF jres90N72060 # NIL THEN
-                jexc90N72060 := jr90excObj(jres90N72060);
+            jtbrk90N72121 := FALSE; jtcont90N72121 := FALSE; jres90N72121 := NIL;
+            jtry90N72121(); jres90N72121 := jr90takeExc();
+            IF jres90N72121 # NIL THEN
+                jexc90N72121 := jr90excObj(jres90N72121);
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N72060) THEN
-                    l90e := jexc90N72060;
+                IF jisa90Exception(jexc90N72121) THEN
+                    l90e := jexc90N72121;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90ON90SURFACE90CREATED9090cRendererStrings(this.f90renderStrings), l90e);
                 IF jr90exc # NIL THEN RETURN END;
                 ELSE
-                    jr90throw(jres90N72060);
+                    jr90throw(jres90N72121);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;

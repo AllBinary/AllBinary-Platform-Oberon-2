@@ -54,6 +54,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END MotionGestureConfiguration9090new9009090p;
+(*jparams MotionGestureConfiguration__m_addMotionGestureAction_2__pOO_rV BasicArrayList,CompleteMotionGestureInputEvent*)
 PROCEDURE (VAR this: MotionGestureConfigurationDesc) m90addMotionGestureAction9029090pOO90rV*(l90list: Object; l90commandAction: Object);
 BEGIN
         jm90add9019090hO9090cBasicArrayList(this.f90activeCommands, MotionGestureToMotionGestureActionAssociation9090new9029090hOO(l90list, l90commandAction));
@@ -110,6 +111,7 @@ BEGIN
         RETURN this.f90button;
     RETURN NIL;
 END m90getButton9009090p90rT;
+(*jparams MotionGestureConfiguration__m_setButton_1__pT_rV String*)
 PROCEDURE (VAR this: MotionGestureConfigurationDesc) m90setButton9019090pT90rV*(l90button: Object);
 BEGIN
         this.f90button := l90button;
@@ -119,6 +121,7 @@ BEGIN
         RETURN this.f90color;
     RETURN NIL;
 END m90getColor9009090p90rO;
+(*jparams MotionGestureConfiguration__m_setColor_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: MotionGestureConfigurationDesc) m90setColor9019090pO90rV*(l90color: Object);
 BEGIN
         this.f90color := l90color;

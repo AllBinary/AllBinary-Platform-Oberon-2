@@ -75,9 +75,10 @@ BEGIN
         RETURN jr90l2i(((ViewPosition9090u90getZ9009090h(this.jself) + jm90getDepth9009090h9090cAllBinaryLayer(this.f90allbinaryLayer))));
     RETURN 0;
 END m90getZ29009090p90rI;
-PROCEDURE (VAR this: ViewPositionDesc) m90setAllbinaryLayer9019090pO90rV*(l90allbinaryLayer: Object);
+(*jparams ViewPosition__m_setAllbinaryLayer_1__pO_rV Object*)
+PROCEDURE (VAR this: ViewPositionDesc) m90setAllbinaryLayer9019090pO90rV*(l90allbinaryLayer90j1: Object);
 BEGIN
-        this.f90allbinaryLayer := jcast90AllBinaryLayer(l90allbinaryLayer);
+        this.f90allbinaryLayer := jcast90AllBinaryLayer(l90allbinaryLayer90j1);
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllbinaryLayer9019090pO90rV;
 

@@ -55,6 +55,7 @@ BEGIN
         jm90initAllBinaryEventCircularPool9019090hO9090cAllBinaryEventCircularPool(this.f90EVENT90POOL, TerrainEventFactory9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams TerrainEventCircularStaticPool__m_getNext_1__pO_rO BasicTerrainInfo*)
 PROCEDURE (VAR this: TerrainEventCircularStaticPoolDesc) m90getNext9019090pO90rO*(l90basicTerrainInfo: Object): Object;
   VAR
     l90trackingEvent: Object;

@@ -56,6 +56,7 @@ BEGIN
         RETURN MyFormUtil9090sget90instance();
     RETURN NIL;
 END MyFormUtil9090s90getInstance9009090p;
+(*jparams MyFormUtil__m_updateMeasurement_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MyFormUtilDesc) m90updateMeasurement9019090pO90rV*(l90graphics: Object);
   VAR
     l90font: Object;
@@ -65,10 +66,10 @@ PROCEDURE (VAR this: MyFormUtilDesc) m90updateMeasurement9019090pO90rV*(l90graph
     l90TOTAL90CHAR90WIDTH: INTEGER;
     l90width: INTEGER;
     l90pointFactory: Object;
-  PROCEDURE jif90N77435(): INTEGER;
+  PROCEDURE jif90N77461(): INTEGER;
   BEGIN
     IF (jm90isJOGL9009090h9090cSWTJOGLProcessor(SWTJOGLProcessor9090s90getInstance9009090h()) & l90isOpenGL) THEN RETURN 2 ELSE RETURN 3 END;
-  END jif90N77435;
+  END jif90N77461;
 BEGIN
         l90font := jm90getFont9009090h9090cGraphics(l90graphics);
         IF jr90exc # NIL THEN RETURN END;
@@ -78,7 +79,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90isOpenGL := jm90isDefault9019090hO9090cFeatures(l90features, jgetf90OPENGL9090cOpenGLFeatureFactory(OpenGLFeatureFactory9090s90getInstance9009090h()));
         IF jr90exc # NIL THEN RETURN END;
-        l90TOTAL90CHAR90WIDTH := jif90N77435();
+        l90TOTAL90CHAR90WIDTH := jif90N77461();
         IF jr90exc # NIL THEN RETURN END;
         l90width := MyFontProcessor9090s90defaultStringWidth9029090hOI(l90font, l90TOTAL90CHAR90WIDTH);
         IF jr90exc # NIL THEN RETURN END;

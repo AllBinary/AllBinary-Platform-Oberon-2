@@ -51,6 +51,7 @@ BEGIN
         RETURN SpriteIndexedAnimation9090u90getSize9009090h(this.jself);
     RETURN 0;
 END m90getAnimationSize9009090p90rI;
+(*jparams SpriteIndexedAnimation__m_setBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: SpriteIndexedAnimationDesc) m90setBasicColorP9019090pO90rV*(l90basicColor: Object);
   VAR
     l90index: INTEGER;
@@ -78,6 +79,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getBasicColorP9009090p90rO;
+(*jparams SpriteIndexedAnimation__m_paintFrame_4__pOIII_rV Graphics,_,_,_*)
 PROCEDURE (VAR this: SpriteIndexedAnimationDesc) m90paintFrame9049090pOIII90rV*(l90graphics: Object; l90frame: INTEGER; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         SpriteIndexedAnimation9090u90setFrame9019090hI(this.jself, l90frame);
@@ -87,6 +89,7 @@ BEGIN
         jm90paint9019090hO9090cSprite(this.f90sprite, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintFrame9049090pOIII90rV;
+(*jparams SpriteIndexedAnimation__m_paintXY_3__pOII_rV Graphics,_,_*)
 PROCEDURE (VAR this: SpriteIndexedAnimationDesc) m90paintXY9039090pOII90rV*(l90graphics: Object; l90x: INTEGER; l90y: INTEGER);
 BEGIN
         jm90setPosition9029090hII9090cSprite(this.f90sprite, l90x, l90y);
@@ -94,6 +97,7 @@ BEGIN
         jm90paint9019090hO9090cSprite(this.f90sprite, l90graphics);
         IF jr90exc # NIL THEN RETURN END;
 END m90paintXY9039090pOII90rV;
+(*jparams SpriteIndexedAnimation__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: SpriteIndexedAnimationDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
         jm90paint9019090hO9090cSprite(this.f90sprite, l90graphics);

@@ -88,6 +88,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90init9009090p90rV;
+(*jparams GameKeyEventFactory__m_getInstanceForKey_2__pOI_rO GameKeyEventSourceInterface,_*)
 PROCEDURE (VAR this: GameKeyEventFactoryDesc) m90getInstanceForKey9029090pOI90rO*(l90anyType: Object; l90key: INTEGER): Object;
   VAR
     l90gameKeyEvent: Object;
@@ -97,6 +98,7 @@ BEGIN
         RETURN l90gameKeyEvent;
     RETURN NIL;
 END m90getInstanceForKey9029090pOI90rO;
+(*jparams GameKeyEventFactory__m_getInstanceForInput_2__pOO_rO GameKeyEventSourceInterface,Input*)
 PROCEDURE (VAR this: GameKeyEventFactoryDesc) m90getInstanceForInput9029090pOO90rO*(l90anyType: Object; l90input: Object): Object;
   VAR
     l90gameKeyEvent: Object;

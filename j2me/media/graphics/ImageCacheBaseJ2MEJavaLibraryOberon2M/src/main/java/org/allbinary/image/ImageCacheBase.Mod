@@ -82,6 +82,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END ImageCacheBase9090new9009090p;
+(*jparams ImageCacheBase__m_getImage_1__pO_rO Object*)
 PROCEDURE (VAR this: ImageCacheBaseDesc) m90getImage9019090pO90rO*(l90resourceId: Object): Object;
   VAR
     l90imageCanBeNull: Object;
@@ -103,9 +104,9 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         WHILE (l90index >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jm90clear9009090h(this.f90availableListOfList.a[l90index]);
+            jm90clear9009090h9090cBasicArrayList(this.f90availableListOfList.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
-            jm90addAllList9019090hO(this.f90availableListOfList.a[l90index], this.f90listOfList.a[l90index]);
+            jm90addAllList9019090hO9090cBasicArrayList(this.f90availableListOfList.a[l90index], this.f90listOfList.a[l90index]);
             IF jr90exc # NIL THEN RETURN END;
             l90index := l90index - 1;
         END;
@@ -142,7 +143,7 @@ PROCEDURE (VAR this: ImageCacheBaseDesc) m90getFromAvailable9039090pIII90rO*(l90
     l90list: Object;
 BEGIN
         IF (l90foundIndex # (-1)) THEN
-            IF (jm90size9009090h(this.f90availableListOfList.a[l90foundIndex]) > 0) THEN
+            IF (jm90size9009090h9090cBasicArrayList(this.f90availableListOfList.a[l90foundIndex]) > 0) THEN
                 l90list := this.f90availableListOfList.a[l90foundIndex];
                 RETURN jcast90Image(jm90removeAt9019090hI9090cBasicArrayList(l90list, (jm90size9009090h9090cBasicArrayList(l90list) - 1)));
             END;
@@ -152,23 +153,27 @@ BEGIN
         RETURN NullImage9090sget90NULL90IMAGE();
     RETURN NIL;
 END m90getFromAvailable9039090pIII90rO;
+(*jparams ImageCacheBase__m_get_3__pTII_rO String,_,_*)
 PROCEDURE (VAR this: ImageCacheBaseDesc) m90get9039090pTII90rO*(l90caller: Object; l90width: INTEGER; l90height: INTEGER): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90get9039090pTII90rO;
+(*jparams ImageCacheBase__m_getWithKey_1__pO_rO Object*)
 PROCEDURE (VAR this: ImageCacheBaseDesc) m90getWithKey9019090pO90rO*(l90key: Object): Object;
 BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
     RETURN NIL;
 END m90getWithKey9019090pO90rO;
+(*jparams ImageCacheBase__m_createImage_3__pTII_rO String,_,_*)
 PROCEDURE (VAR this: ImageCacheBaseDesc) m90createImage9039090pTII90rO*(l90caller: Object; l90width: INTEGER; l90height: INTEGER): Object;
 BEGIN
         RETURN jm90createImage9039090hTII9090cImageFactory(this.f90imageFactory, l90caller, l90width, l90height);
     RETURN NIL;
 END m90createImage9039090pTII90rO;
+(*jparams ImageCacheBase__m_createImageFromInputStream_2__pOO_rO Object,InputStream*)
 PROCEDURE (VAR this: ImageCacheBaseDesc) m90createImageFromInputStream9029090pOO90rO*(l90key: Object; l90inputStream: Object): Object;
 BEGIN
         RETURN jm90createImageFromInputStream9029090hOO9090cImageFactory(this.f90imageFactory, l90key, l90inputStream);
@@ -191,9 +196,9 @@ BEGIN
             IF jr90exc # NIL THEN RETURN NIL END;
             l90width := this.f90widths.a[l90index];
             l90height := this.f90heights.a[l90index];
-            l90total := jm90size9009090h(this.f90listOfList.a[l90index]);
+            l90total := jm90size9009090h9090cBasicArrayList(this.f90listOfList.a[l90index]);
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90totalAvailable := jm90size9009090h(this.f90availableListOfList.a[l90index]);
+            l90totalAvailable := jm90size9009090h9090cBasicArrayList(this.f90availableListOfList.a[l90index]);
             IF jr90exc # NIL THEN RETURN NIL END;
             jm90append9019090hT9090cStringMaker(l90stringBuffer, jr90str(" w: "));
             IF jr90exc # NIL THEN RETURN NIL END;
@@ -224,6 +229,7 @@ BEGIN
         RETURN this.f90hashtable;
     RETURN NIL;
 END m90getHashtableP9009090p90rO;
+(*jparams ImageCacheBase__m_init_1__pO_rV Image*)
 PROCEDURE (VAR this: ImageCacheBaseDesc) m90init9019090pO90rV*(l90image: Object);
 BEGIN
 END m90init9019090pO90rV;

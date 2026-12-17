@@ -53,32 +53,41 @@ END DemoGameBehavior9090s90getInstance9009090p;
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90init9009090p90rV*();
 BEGIN
 END m90init9009090p90rV;
+(*jparams DemoGameBehavior__m_pause_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90pause9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90pause9019090pO90rV;
+(*jparams DemoGameBehavior__m_unPause_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90unPause9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90unPause9019090pO90rV;
+(*jparams DemoGameBehavior__m_updateTouch_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90updateTouch9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90updateTouch9019090pO90rV;
+(*jparams DemoGameBehavior__m_updateScreenButtonPaintable_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90updateScreenButtonPaintable9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
         jm90setTouchPaintableP9019090hO9090cAllBinaryGameCanvas(l90allBinaryGameCanvas, NullPaintable9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90updateScreenButtonPaintable9019090pO90rV;
+(*jparams DemoGameBehavior__m_setGameState_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90setGameState9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90setGameState9019090pO90rV;
+(*jparams DemoGameBehavior__m_removeAllGameKeyInputListeners_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90removeAllGameKeyInputListeners9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90removeAllGameKeyInputListeners9019090pO90rV;
+(*jparams DemoGameBehavior__m_updateEndGameProcessor_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90updateEndGameProcessor9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90updateEndGameProcessor9019090pO90rV;
+(*jparams DemoGameBehavior__m_buildGame_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90buildGame9019090pO90rV*(l90allBinaryGameCanvas: Object);
 BEGIN
 END m90buildGame9019090pO90rV;
+(*jparams DemoGameBehavior__m_run_1__pO_rV AllBinaryGameCanvas*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90run9019090pO90rV*(l90allBinaryGameCanvas: Object);
   VAR
     l90commonStrings: Object;
@@ -88,6 +97,7 @@ BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cGameType(jgetf90BOT9090cGameTypeFactory(GameTypeFactory9090s90getInstance9009090h())), this.jself, jgetf90RUN9090cCommonStrings(l90commonStrings));
         IF jr90exc # NIL THEN RETURN END;
 END m90run9019090pO90rV;
+(*jparams DemoGameBehavior__m_setHighScore_6__pOOTJZZ_rV AbeClientInformationInterface,AllBinaryGameCanvas,String,_,_,_*)
 PROCEDURE (VAR this: DemoGameBehaviorDesc) m90setHighScore9069090pOOTJZZ90rV*(l90abeClientInformation: Object; l90allBinaryGameCanvas: Object; l90name: Object; l90score: LONGINT; l90autoSubmit: BOOLEAN; l90isLast: BOOLEAN);
 BEGIN
 END m90setHighScore9069090pOOTJZZ90rV;

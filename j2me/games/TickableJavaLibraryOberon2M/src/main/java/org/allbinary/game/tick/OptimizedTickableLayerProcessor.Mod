@@ -35,6 +35,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END OptimizedTickableLayerProcessor9090new9009090p;
+(*jparams OptimizedTickableLayerProcessor__m_processAt_3__pOOI_rV AllBinaryLayerManager,AllBinaryLayer,_*)
 PROCEDURE (VAR this: OptimizedTickableLayerProcessorDesc) m90processAt9039090pOOI90rV*(l90allBinaryLayerManager: Object; l90layerInterface: Object; l90index: INTEGER);
   VAR
     l90tickableInterface: Object;
@@ -44,6 +45,7 @@ BEGIN
         jm90processTick9019090hO9090cAllBinaryGameLayer(l90tickableInterface, l90allBinaryLayerManager);
         IF jr90exc # NIL THEN RETURN END;
 END m90processAt9039090pOOI90rV;
+(*jparams OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO_rZ AllBinaryLayer*)
 PROCEDURE (VAR this: OptimizedTickableLayerProcessorDesc) m90isProcessorLayer9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
 BEGIN
         IF jm90implmentsTickableInterface9009090h9090cAllBinaryLayer(l90layerInterface) THEN

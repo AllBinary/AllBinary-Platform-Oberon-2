@@ -52,9 +52,11 @@ END m90getPlayerGameInput9009090p90rO;
 PROCEDURE (VAR this: PlayerGameInputGameLayerDesc) m90initInputProcessors9009090p90rV*();
 BEGIN
 END m90initInputProcessors9009090p90rV;
+(*jparams PlayerGameInputGameLayer__m_processInput_1__pO_rV AllBinaryLayerManager*)
 PROCEDURE (VAR this: PlayerGameInputGameLayerDesc) m90processInput9019090pO90rV*(l90myManager: Object);
 BEGIN
 END m90processInput9019090pO90rV;
+(*jparams PlayerGameInputGameLayer__m_paint_1__pO_rV Graphics*)
 PROCEDURE (VAR this: PlayerGameInputGameLayerDesc) m90paint9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paint9019090pO90rV;

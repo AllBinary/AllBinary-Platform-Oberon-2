@@ -47,6 +47,7 @@ BEGIN
         RETURN OpenGLUtil9090sget90instance();
     RETURN NIL;
 END OpenGLUtil9090s90getInstance9009090p;
+(*jparams OpenGLUtil__m_addImage_1__pO_rO Image*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90addImage9019090pO90rO*(l90image: Object): Object;
 BEGIN
         RETURN l90image;
@@ -55,6 +56,7 @@ END m90addImage9019090pO90rO;
 PROCEDURE (VAR this: OpenGLUtilDesc) m90clear9009090p90rV*();
 BEGIN
 END m90clear9009090p90rV;
+(*jparams OpenGLUtil__m_addRunnable_1__pO_rV Runnable*)
 PROCEDURE (VAR this: OpenGLUtilDesc) m90addRunnable9019090pO90rV*(l90runnable: Object);
 BEGIN
 END m90addRunnable9019090pO90rV;

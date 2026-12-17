@@ -103,6 +103,7 @@ BEGIN
         jr90throw(RuntimeException9090new9009090h());
         IF jr90exc # NIL THEN RETURN END;
 END m90runAPriorityTask9009090p90rV;
+(*jparams ThreadPool__m_runTaskWithPriority_1__pO_rV PriorityRunnable*)
 PROCEDURE (VAR this: ThreadPoolDesc) m90runTaskWithPriority9019090pO90rV*(l90task: Object);
   VAR
     l90size: INTEGER;
@@ -151,7 +152,8 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90runTaskWithPriority9019090pO90rV;
-PROCEDURE (VAR this: ThreadPoolDesc) m90runTask9019090pO90rV*(l90task: Object);
+(*jparams ThreadPool__m_runTask_1__pO_rV Runnable*)
+PROCEDURE (VAR this: ThreadPoolDesc) m90runTask9019090pO90rV*(l90task90j1: Object);
 BEGIN
         IF TRUE THEN
             IF (~this.f90isAlive) THEN
@@ -159,8 +161,8 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            IF (l90task # NIL) THEN
-                jm90add9019090hO9090cBasicArrayList(this.f90taskQueue, l90task);
+            IF (l90task90j1 # NIL) THEN
+                jm90add9019090hO9090cBasicArrayList(this.f90taskQueue, l90task90j1);
                 IF jr90exc # NIL THEN RETURN END;
                 ThreadPool9090u90notify9009090h(this.jself);
                 IF jr90exc # NIL THEN RETURN END;
@@ -170,7 +172,7 @@ BEGIN
 END m90runTask9019090pO90rV;
 PROCEDURE (VAR this: ThreadPoolDesc) m90getTask9009090p90rO*(): Object;
   VAR
-    l90runnable: Object;
+    l90runnable90j1: Object;
 BEGIN
         IF TRUE THEN
             WHILE (jm90size9009090h9090cBasicArrayList(this.f90taskQueue) = 0) DO
@@ -183,9 +185,9 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN NIL END;
             END;
             IF jr90exc # NIL THEN RETURN NIL END;
-            l90runnable := jcast90Runnable(jm90removeAt9019090hI9090cBasicArrayList(this.f90taskQueue, 0));
+            l90runnable90j1 := jcast90Runnable(jm90removeAt9019090hI9090cBasicArrayList(this.f90taskQueue, 0));
             IF jr90exc # NIL THEN RETURN NIL END;
-            RETURN l90runnable;
+            RETURN l90runnable90j1;
         END;
     RETURN NIL;
 END m90getTask9009090p90rO;
@@ -246,10 +248,12 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90threadStopped9009090p90rV;
-PROCEDURE (VAR this: ThreadPoolDesc) m90startTask9019090pO90rV*(l90task: Object);
+(*jparams ThreadPool__m_startTask_1__pO_rV Runnable*)
+PROCEDURE (VAR this: ThreadPoolDesc) m90startTask9019090pO90rV*(l90task90j1: Object);
 BEGIN
 END m90startTask9019090pO90rV;
-PROCEDURE (VAR this: ThreadPoolDesc) m90completedTask9019090pO90rV*(l90task: Object);
+(*jparams ThreadPool__m_completedTask_1__pO_rV Runnable*)
+PROCEDURE (VAR this: ThreadPoolDesc) m90completedTask9019090pO90rV*(l90task90j1: Object);
 BEGIN
 END m90completedTask9019090pO90rV;
 PROCEDURE (VAR this: ThreadPoolDesc) m90createName9009090p90rT*(): Object;

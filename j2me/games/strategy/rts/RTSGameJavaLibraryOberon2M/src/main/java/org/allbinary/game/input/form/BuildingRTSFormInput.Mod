@@ -74,6 +74,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END BuildingRTSFormInput9090new9029090pAOZ;
+(*jparams BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO_rV AllBinaryGameLayerManager*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90setAllBinaryGameLayerManager9019090pO90rV*(l90allBinaryGameLayerManager: Object);
   VAR
     l90geographicMapCompositeInterface: Object;
@@ -104,6 +105,7 @@ BEGIN
         jm90setBasicColorP9019090hO9090cGameNotificationEvent(this.f90mapEdgeGameNotificationEvent, jm90getForegroundBasicColor9009090h9090cBasicGeographicMap(l90geographicMapInterface));
         IF jr90exc # NIL THEN RETURN END;
 END m90setAllBinaryGameLayerManager9019090pO90rV;
+(*jparams BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI_rV CollidableDestroyableDamageableLayer,RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90processGameSpecific9059090pOOOOI90rV*(l90associatedRtsLayer: Object; l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90itemIndex: INTEGER);
 BEGIN
         BuildingRTSFormInput9090super90process9019090hO(this.jself, l90layerManager);
@@ -116,6 +118,7 @@ BEGIN
         RETURN jm90isCellPositionWithDrop9019090hO9090cDropCellPositionHistory(this.f90dropCellPositionHistory, BuildingRTSFormInput9090u90getSelectedGeographicCellPosition9009090h(this.jself));
     RETURN FALSE;
 END m90isPositionBlocked9009090p90rZ;
+(*jparams BuildingRTSFormInput__m_isDemoLocked_1__pO_rZ ABCustomItem*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90isDemoLocked9019090pO90rZ*(l90item: Object): BOOLEAN;
   VAR
     l90factoryItem: Object;
@@ -133,6 +136,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90isDemoLocked9019090pO90rZ;
+(*jparams BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI_rV RTSPlayerLayerInterface,AllBinaryLayerManager,ABCustomItem,_*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90buildFromMotionInput9049090pOOOI90rV*(l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90item: Object; l90itemIndex: INTEGER);
   VAR
     l90commonStrings: Object;
@@ -224,6 +228,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90buildFromMotionInput9049090pOOOI90rV;
+(*jparams BuildingRTSFormInput__m_attemptBuild_4__pOOOI_rZ RTSPlayerLayerInterface,AllBinaryLayerManager,RTSLayer,_*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90attemptBuild9049090pOOOI90rZ*(l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90layerInterface: Object; l90itemIndex: INTEGER): BOOLEAN;
   VAR
     l90geographicMapCellPositionArea: Object;
@@ -317,6 +322,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN FALSE END;
     RETURN FALSE;
 END m90attemptBuild9049090pOOOI90rZ;
+(*jparams BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO_rZ RTSPlayerLayerInterface,RTSLayer*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90isBuildAttemptValid9029090pOO90rZ*(l90rtsPlayerLayerInterface: Object; l90layerInterface: Object): BOOLEAN;
   VAR
     l90geographicMapCellPositionArea: Object;
@@ -363,6 +369,7 @@ BEGIN
         RETURN TRUE;
     RETURN FALSE;
 END m90isBuildAttemptValid9029090pOO90rZ;
+(*jparams BuildingRTSFormInput__m_add_3__pOOO_rV RTSPlayerLayerInterface,AllBinaryLayerManager,RTSLayer*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90add9039090pOOO90rV*(l90rtsPlayerLayerInterface: Object; l90layerManager: Object; l90layerInterface: Object);
   VAR
     l90geographicMapCellPositionArea: Object;
@@ -389,6 +396,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90add9039090pOOO90rV;
+(*jparams BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO_rZ RTSLayer*)
 PROCEDURE (VAR this: BuildingRTSFormInputDesc) m90isSurroundingCellsOffMap9019090pO90rZ*(l90layerInterface: Object): BOOLEAN;
   VAR
     l90geographicMapCellPositionArea: Object;

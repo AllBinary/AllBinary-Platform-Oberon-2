@@ -42,6 +42,7 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getLabel9009090p90rT;
+(*jparams ABTextFieldItem__m_setLabel_1__pT_rV String*)
 PROCEDURE (VAR this: ABTextFieldItemDesc) m90setLabel9019090pT90rV*(l90label: Object);
 BEGIN
 END m90setLabel9019090pT90rV;
@@ -50,6 +51,7 @@ BEGIN
         RETURN jgetf90EMPTY90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getString9009090p90rT;
+(*jparams ABTextFieldItem__m_setString_1__pT_rV String*)
 PROCEDURE (VAR this: ABTextFieldItemDesc) m90setString9019090pT90rV*(l90string: Object);
 BEGIN
 END m90setString9019090pT90rV;
@@ -61,9 +63,11 @@ BEGIN
         RETURN jm90getHeight9009090h9090cFont(this.f90font);
     RETURN 0;
 END m90getFontHeight9009090p90rI;
+(*jparams ABTextFieldItem__m_setBackgroundBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ABTextFieldItemDesc) m90setBackgroundBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
 END m90setBackgroundBasicColorP9019090pO90rV;
+(*jparams ABTextFieldItem__m_setForegroundBasicColorP_1__pO_rV BasicColor*)
 PROCEDURE (VAR this: ABTextFieldItemDesc) m90setForegroundBasicColorP9019090pO90rV*(l90basicColor: Object);
 BEGIN
 END m90setForegroundBasicColorP9019090pO90rV;

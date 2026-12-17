@@ -66,6 +66,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END Features9090new9009090p;
+(*jparams Features__m_addDefault_1__pO_rV Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90addDefault9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         Features9090u90add9019090hO(this.jself, l90gameFeature);
@@ -76,6 +77,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90addDefault9019090pO90rV;
+(*jparams Features__m_add_1__pO_rV Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90add9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         IF (~jm90contains9019090hO9090cBasicArrayList(this.f90list, l90gameFeature)) THEN
@@ -88,6 +90,7 @@ BEGIN
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90add9019090pO90rV;
+(*jparams Features__m_removeDefault_1__pO_rV Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90removeDefault9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jgetf90START90LABEL9090cCommonLabels(CommonLabels9090s90getInstance9009090h())), jm90toString9009090h9090cFeature(l90gameFeature))), this.jself, jr90str("removeDefault"));
@@ -97,6 +100,7 @@ BEGIN
         jm90remove9019090hO9090cBasicArrayList(this.f90defaultList, l90gameFeature);
         IF jr90exc # NIL THEN RETURN END;
 END m90removeDefault9019090pO90rV;
+(*jparams Features__m_remove_1__pO_rV Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90remove9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         IF jm90contains9019090hO9090cBasicArrayList(this.f90list, l90gameFeature) THEN
@@ -117,11 +121,11 @@ PROCEDURE (VAR this: FeaturesDesc) m90init9009090p90rV*();
     l90touchFeatureFactory: Object;
     l90operatingSystemInterface: Object;
     l90e: Object;
-    jres90N712995: Object;
-    jexc90N712995: Object;
-    jtbrk90N712995: BOOLEAN;
-    jtcont90N712995: BOOLEAN;
-  PROCEDURE jtry90N712995();
+    jres90N71415: Object;
+    jexc90N71415: Object;
+    jtbrk90N71415: BOOLEAN;
+    jtcont90N71415: BOOLEAN;
+  PROCEDURE jtry90N71415();
   BEGIN
             l90gameFeatureFactory := GameFeatureFactory9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
@@ -167,34 +171,37 @@ PROCEDURE (VAR this: FeaturesDesc) m90init9009090p90rV*();
             IF jr90exc # NIL THEN RETURN END;
             Features9090u90addDefault9019090hO(this.jself, jgetf90LOAD90ONDEMAND9090cMainFeatureFactory(MainFeatureFactory9090s90getInstance9009090h()));
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N712995;
+  END jtry90N71415;
 BEGIN
-        jtbrk90N712995 := FALSE; jtcont90N712995 := FALSE; jres90N712995 := NIL;
-        jtry90N712995(); jres90N712995 := jr90takeExc();
-        IF jres90N712995 # NIL THEN
-            jexc90N712995 := jr90excObj(jres90N712995);
+        jtbrk90N71415 := FALSE; jtcont90N71415 := FALSE; jres90N71415 := NIL;
+        jtry90N71415(); jres90N71415 := jr90takeExc();
+        IF jres90N71415 # NIL THEN
+            jexc90N71415 := jr90excObj(jres90N71415);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N712995) THEN
-                l90e := jexc90N712995;
+            IF jisa90Exception(jexc90N71415) THEN
+                l90e := jexc90N71415;
             PreLogUtil9090s90putOE9049090hTOTU(jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90INIT9090cCommonStrings(this.f90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N712995);
+                jr90throw(jres90N71415);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
         END;
 END m90init9009090p90rV;
+(*jparams Features__m_isDefault_1__pO_rZ Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90isDefault9019090pO90rZ*(l90gameFeature: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90defaultList, l90gameFeature);
     RETURN FALSE;
 END m90isDefault9019090pO90rZ;
+(*jparams Features__m_isFeature_1__pO_rZ Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90isFeature9019090pO90rZ*(l90gameFeature: Object): BOOLEAN;
 BEGIN
         RETURN jm90contains9019090hO9090cBasicArrayList(this.f90list, l90gameFeature);
     RETURN FALSE;
 END m90isFeature9019090pO90rZ;
+(*jparams Features__m_toggle_1__pO_rV Feature*)
 PROCEDURE (VAR this: FeaturesDesc) m90toggle9019090pO90rV*(l90gameFeature: Object);
 BEGIN
         IF Features9090u90isFeature9019090hO(this.jself, l90gameFeature) THEN

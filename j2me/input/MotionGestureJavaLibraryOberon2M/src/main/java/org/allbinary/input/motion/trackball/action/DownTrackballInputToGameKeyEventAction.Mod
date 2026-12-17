@@ -37,7 +37,7 @@ BEGIN
 END DownTrackballInputToGameKeyEventAction9090s90getInstance9009090p;
 PROCEDURE DownTrackballInputToGameKeyEventAction9090init9009090p*(this: DownTrackballInputToGameKeyEventAction);
 BEGIN
-        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOU(this, jr90str("Down Action"), jgetf90DOWN9090cTrackballMotionGestureFactory(TrackballMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
+        GameKeyCompleteMotionGestureInputEvent9090init9039090hTOO(this, jr90str("Down Action"), jgetf90DOWN9090cTrackballMotionGestureFactory(TrackballMotionGestureFactory9090s90getInstance9009090h()), jm90getInputMapping9009090h9090cPersistentInputMapping(jm90getPersistentInputMappingInstance9009090h9090cPlatformInputMappingFactory(PlatformInputMappingFactory9090s90getInstance9009090h())));
         IF jr90exc # NIL THEN RETURN END;
         DownTrackballInputToGameKeyEventAction9090initFields(this);
         IF jr90exc # NIL THEN RETURN END;

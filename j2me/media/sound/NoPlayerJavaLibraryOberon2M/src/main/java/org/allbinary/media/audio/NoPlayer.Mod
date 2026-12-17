@@ -48,6 +48,7 @@ BEGIN
         RETURN jgetf90NULL90STRING9090cStringUtil(StringUtil9090s90getInstance9009090h());
     RETURN NIL;
 END m90getContentType9009090p90rT;
+(*jparams NoPlayer__m_getControl_1__pT_rO String*)
 PROCEDURE (VAR this: NoPlayerDesc) m90getControl9019090pT90rO*(l90controlType: Object): Object;
 BEGIN
         RETURN NullControl9090new9009090h();
