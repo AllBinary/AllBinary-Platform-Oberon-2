@@ -26,3 +26,10 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/HanspeterMossenbock_Oberon2.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/HanspeterMossenbock_Oberon2.png" width="310" alt="Hanspeter Mössenböck — Oberon-2"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/NiklausWirth_Oberon2.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/NiklausWirth_Oberon2.png" width="310" alt="Niklaus Wirth — Oberon-2"></a>
+<!-- /polyglot-cards -->
