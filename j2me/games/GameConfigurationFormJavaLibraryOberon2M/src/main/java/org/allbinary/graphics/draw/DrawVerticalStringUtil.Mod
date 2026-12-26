@@ -63,6 +63,7 @@ PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m90updateMeasurement9029090pOT9
   VAR
     l90openGLFeatureUtil: Object;
     l90font: Object;
+    l90isExact: BOOLEAN;
     l90size: INTEGER;
     l90aChar: INTEGER;
     l90offsetXArray: JIntArray;
@@ -75,7 +76,10 @@ BEGIN
         this.f90charHeight := jm90getHeight9009090h9090cFont(l90font);
         IF jr90exc # NIL THEN RETURN END;
         this.f90offsetY := 0;
-        IF J2MEUtil9090s90isHTML9009090h() THEN
+        l90isExact := (~TextAnimation9090s90isFontTextureOffset9009090h());
+        IF jr90exc # NIL THEN RETURN END;
+        IF l90isExact THEN
+        ELSIF J2MEUtil9090s90isHTML9009090h() THEN
             this.f90charHeight := (this.f90charHeight + 1);
             IF jr90exc # NIL THEN RETURN END;
         ELSIF jm90isAnyThreed9009090h9090cOpenGLFeatureUtil(l90openGLFeatureUtil) THEN
@@ -100,7 +104,10 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             l90aChar := jm90charAt9019090hI9090cString(l90string, l90index);
             IF jr90exc # NIL THEN RETURN END;
-            IF jm90isAnyThreed9009090h9090cOpenGLFeatureUtil(l90openGLFeatureUtil) THEN
+            IF l90isExact THEN
+                l90offsetXArray.a[l90index] := (-(jr90ishr(jm90charWidth9019090hC9090cFont(l90font, l90aChar), 1)));
+                IF jr90exc # NIL THEN RETURN END;
+            ELSIF jm90isAnyThreed9009090h9090cOpenGLFeatureUtil(l90openGLFeatureUtil) THEN
                 l90offsetXArray.a[l90index] := jr90idiv(jm90charWidth9019090hC9090cFont(l90font, l90aChar), 2);
                 IF jr90exc # NIL THEN RETURN END;
             END;
@@ -137,29 +144,29 @@ PROCEDURE (VAR this: DrawVerticalStringUtilDesc) m90drawCenterString9069090pOTII
   VAR
     l90width: INTEGER;
     l90e: Object;
-    jres90N70456: Object;
-    jexc90N70456: Object;
-    jtbrk90N70456: BOOLEAN;
-    jtcont90N70456: BOOLEAN;
-  PROCEDURE jtry90N70456();
+    jres90N71075: Object;
+    jexc90N71075: Object;
+    jtbrk90N71075: BOOLEAN;
+    jtcont90N71075: BOOLEAN;
+  PROCEDURE jtry90N71075();
   BEGIN
             jm90drawSubstring9069090hTIIIII9090cGraphics(l90graphics, l90string, l90offset, l90length, (l90x - l90width), l90y, this.f90anchor);
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70456;
+  END jtry90N71075;
 BEGIN
         l90width := (jr90ishr(jm90substringWidth9039090hTII9090cFont(jm90getFont9009090h9090cGraphics(l90graphics), l90string, l90offset, l90length), 1));
         IF jr90exc # NIL THEN RETURN END;
-        jtbrk90N70456 := FALSE; jtcont90N70456 := FALSE; jres90N70456 := NIL;
-        jtry90N70456(); jres90N70456 := jr90takeExc();
-        IF jres90N70456 # NIL THEN
-            jexc90N70456 := jr90excObj(jres90N70456);
+        jtbrk90N71075 := FALSE; jtcont90N71075 := FALSE; jres90N71075 := NIL;
+        jtry90N71075(); jres90N71075 := jr90takeExc();
+        IF jres90N71075 # NIL THEN
+            jexc90N71075 := jr90excObj(jres90N71075);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N70456) THEN
-                l90e := jexc90N70456;
+            IF jisa90Exception(jexc90N71075) THEN
+                l90e := jexc90N71075;
             PreLogUtil9090s90put9039090hTOT(jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Exception: stringLength: ")), jm90length9009090h9090cString(l90string)), jr90str(" offset: ")), l90offset), jr90str(" currentLength: ")), l90length)), this.jself, jr90str("drawCenterString"));
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N70456);
+                jr90throw(jres90N71075);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

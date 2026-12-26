@@ -92,11 +92,11 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90updateMeasurement9019090p
     l90logUtil: Object;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N745899: Object;
-    jexc90N745899: Object;
-    jtbrk90N745899: BOOLEAN;
-    jtcont90N745899: BOOLEAN;
-  PROCEDURE jtry90N745899();
+    jres90N729925: Object;
+    jexc90N729925: Object;
+    jtbrk90N729925: BOOLEAN;
+    jtcont90N729925: BOOLEAN;
+  PROCEDURE jtry90N729925();
   BEGIN
             PlayerGameNotificationHud9090super90updateMeasurement9019090hO(this.jself, l90graphics);
             IF jr90exc # NIL THEN RETURN END;
@@ -108,15 +108,15 @@ PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90updateMeasurement9019090p
             IF jr90exc # NIL THEN RETURN END;
             this.f90processor := Processor9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N745899;
+  END jtry90N729925;
 BEGIN
-        jtbrk90N745899 := FALSE; jtcont90N745899 := FALSE; jres90N745899 := NIL;
-        jtry90N745899(); jres90N745899 := jr90takeExc();
-        IF jres90N745899 # NIL THEN
-            jexc90N745899 := jr90excObj(jres90N745899);
+        jtbrk90N729925 := FALSE; jtcont90N729925 := FALSE; jres90N729925 := NIL;
+        jtry90N729925(); jres90N729925 := jr90takeExc();
+        IF jres90N729925 # NIL THEN
+            jexc90N729925 := jr90excObj(jres90N729925);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N745899) THEN
-                l90e := jexc90N745899;
+            IF jisa90Exception(jexc90N729925) THEN
+                l90e := jexc90N729925;
             l90logUtil := LogUtil9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
@@ -124,7 +124,7 @@ BEGIN
             jm90put9049090hTOTU9090cLogUtil(l90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jgetf90UPDATE9090cCommonStrings(l90commonStrings), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N745899);
+                jr90throw(jres90N729925);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
@@ -193,6 +193,7 @@ BEGIN
         this.f90string := jcast90String(jm90removeAt9019090hI9090cBasicArrayList(jgetf90stringList9090cGameNotification(this.f90gameNotification), 0));
         IF jr90exc # NIL THEN RETURN END;
         this.f90processor := this.f90setAndRemoveProcessor;
+        this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90setAndRemove9009090p90rV;
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90setAndRemoveProcess9009090p90rV*();
   VAR
@@ -227,6 +228,7 @@ BEGIN
         this.f90string := jcast90String(jr90elemObjArray(jgetf90objectArray9090cBasicArrayList(jgetf90stringList9090cGameNotification(this.f90permanentGameNotification)), l90index));
         IF jr90exc # NIL THEN RETURN END;
         this.f90processor := this.f90nextUnremoveableProcessor;
+        this.f90myFontProcessor := this.f90updateMyFontProcessor;
 END m90setNextUnremoveable9009090p90rV;
 PROCEDURE (VAR this: PlayerGameNotificationHudDesc) m90setNextUnremoveableProcess9009090p90rV*();
   VAR

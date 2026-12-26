@@ -77,10 +77,10 @@ PROCEDURE (VAR this: BasicPopupMenuPaintableDesc) m90updateMeasurement9019090pO9
     l90features: Object;
     l90isOpenGL: BOOLEAN;
     l90BORDER: INTEGER;
-  PROCEDURE jif90N789985(): INTEGER;
+  PROCEDURE jif90N721991(): INTEGER;
   BEGIN
     IF jm90isJOGL9009090h9090cSWTJOGLProcessor(SWTJOGLProcessor9090s90getInstance9009090h()) THEN RETURN 4 ELSE RETURN 0 END;
-  END jif90N789985;
+  END jif90N721991;
 BEGIN
         l90font := jm90getFont9009090h9090cGraphics(l90graphics);
         IF jr90exc # NIL THEN RETURN END;
@@ -118,7 +118,14 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
-        this.f90offset := ((jr90ishr(this.f90heightOffset, 1)) + (jif90N789985()));
+        this.f90offset := ((jr90ishr(this.f90heightOffset, 1)) + (jif90N721991()));
+        IF jr90exc # NIL THEN RETURN END;
+        IF (~TextAnimation9090s90isFontTextureOffset9009090h()) THEN
+            this.f90BORDER := jr90ishr(jm90getWidth9009090h9090cRectangle(this.f90rectangle), 1);
+            IF jr90exc # NIL THEN RETURN END;
+            this.f90offset := jr90ishr(((jm90getHeight9009090h9090cRectangle(this.f90rectangle) - ((jm90getHeight9009090h9090cFont(l90font) * jm90length9009090h9090cString(this.f90label))))), 1);
+            IF jr90exc # NIL THEN RETURN END;
+        END;
         IF jr90exc # NIL THEN RETURN END;
         this.f90myFontProcessor := MyFontProcessor9090s90getInstance9009090h();
         IF jr90exc # NIL THEN RETURN END;

@@ -15,12 +15,16 @@ TYPE
   END;
 VAR
   TextAnimation9090sinit: BOOLEAN;
+  TextAnimation9090sv90fontTextureOffset*: BOOLEAN;
+PROCEDURE TextAnimation9090sget90fontTextureOffset*(): BOOLEAN; BEGIN TextAnimation9090clinit(); RETURN TextAnimation9090sv90fontTextureOffset END TextAnimation9090sget90fontTextureOffset;
+PROCEDURE TextAnimation9090sset90fontTextureOffset*(v: BOOLEAN): BOOLEAN; BEGIN TextAnimation9090clinit(); TextAnimation9090sv90fontTextureOffset := v; RETURN v END TextAnimation9090sset90fontTextureOffset;
 PROCEDURE TextAnimation9090clinit*();
 BEGIN
     IF TextAnimation9090sinit THEN RETURN END;
     TextAnimation9090sinit := TRUE;
     IndexedAnimation9090clinit();
     IF jr90exc # NIL THEN RETURN END;
+    TextAnimation9090sv90fontTextureOffset := TRUE;
 END TextAnimation9090clinit;
 PROCEDURE TextAnimation9090initFields*(this: TextAnimation);
 BEGIN
@@ -36,6 +40,20 @@ BEGIN
     this.f90textChangeListener := TextChangeListener9090s90getInstance9009090h();
     IF jr90exc # NIL THEN RETURN END;
 END TextAnimation9090initFields;
+PROCEDURE TextAnimation9090s90isFontTextureOffset9009090p*(): BOOLEAN;
+BEGIN
+    TextAnimation9090clinit();
+    IF jr90exc # NIL THEN RETURN FALSE END;
+        RETURN TextAnimation9090sget90fontTextureOffset();
+    RETURN FALSE;
+END TextAnimation9090s90isFontTextureOffset9009090p;
+PROCEDURE TextAnimation9090s90setFontTextureOffset9019090pZ*(l90fontTextureOffset: BOOLEAN);
+BEGIN
+    TextAnimation9090clinit();
+    IF jr90exc # NIL THEN RETURN END;
+        jr90setget(TextAnimation9090sget90fontTextureOffset(), l90fontTextureOffset);
+        IF jr90exc # NIL THEN RETURN END;
+END TextAnimation9090s90setFontTextureOffset9019090pZ;
 PROCEDURE TextAnimation9090init9029090pTO*(this: TextAnimation; l90text: Object; l90animationBehavior: Object);
 BEGIN
         IndexedAnimation9090init9019090hO(this, l90animationBehavior);
@@ -60,10 +78,10 @@ PROCEDURE (VAR this: TextAnimationDesc) m90updateMeasurement9019090pO90rV*(l90gr
   VAR
     l90font: Object;
     l90adjustedFontHeight: INTEGER;
-  PROCEDURE jif90N77121(): INTEGER;
+  PROCEDURE jif90N700998(): INTEGER;
   BEGIN
-    IF jm90isJOGL9009090h9090cSWTJOGLProcessor(SWTJOGLProcessor9090s90getInstance9009090h()) THEN RETURN l90adjustedFontHeight ELSE RETURN 0 END;
-  END jif90N77121;
+    IF (TextAnimation9090sget90fontTextureOffset() & jm90isJOGL9009090h9090cSWTJOGLProcessor(SWTJOGLProcessor9090s90getInstance9009090h())) THEN RETURN l90adjustedFontHeight ELSE RETURN 0 END;
+  END jif90N700998;
 BEGIN
         l90font := jm90getFont9009090h9090cGraphics(l90graphics);
         IF jr90exc # NIL THEN RETURN END;
@@ -71,7 +89,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90adjustedFontHeight := jr90d2i((-((jr90d(jr90d(this.f90fontHeight)) * 2.00D0))));
         IF jr90exc # NIL THEN RETURN END;
-        this.f90offsetY := jif90N77121();
+        this.f90offsetY := jif90N700998();
         IF jr90exc # NIL THEN RETURN END;
         jm90onMeasure9009090h9090cTextChangeListener(this.f90textChangeListener);
         IF jr90exc # NIL THEN RETURN END;

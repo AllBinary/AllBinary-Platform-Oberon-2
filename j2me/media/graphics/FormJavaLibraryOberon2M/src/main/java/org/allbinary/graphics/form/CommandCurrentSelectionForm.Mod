@@ -10,12 +10,16 @@ TYPE
   END;
 VAR
   CommandCurrentSelectionForm9090sinit: BOOLEAN;
+  CommandCurrentSelectionForm9090sv90BUTTON90GAP*: INTEGER;
+PROCEDURE CommandCurrentSelectionForm9090sget90BUTTON90GAP*(): INTEGER; BEGIN CommandCurrentSelectionForm9090clinit(); RETURN CommandCurrentSelectionForm9090sv90BUTTON90GAP END CommandCurrentSelectionForm9090sget90BUTTON90GAP;
+PROCEDURE CommandCurrentSelectionForm9090sset90BUTTON90GAP*(v: INTEGER): INTEGER; BEGIN CommandCurrentSelectionForm9090clinit(); CommandCurrentSelectionForm9090sv90BUTTON90GAP := v; RETURN v END CommandCurrentSelectionForm9090sset90BUTTON90GAP;
 PROCEDURE CommandCurrentSelectionForm9090clinit*();
 BEGIN
     IF CommandCurrentSelectionForm9090sinit THEN RETURN END;
     CommandCurrentSelectionForm9090sinit := TRUE;
     ScrollCurrentSelectionForm9090clinit();
     IF jr90exc # NIL THEN RETURN END;
+    CommandCurrentSelectionForm9090sv90BUTTON90GAP := 3;
 END CommandCurrentSelectionForm9090clinit;
 PROCEDURE CommandCurrentSelectionForm9090initFields*(this: CommandCurrentSelectionForm);
 BEGIN
@@ -24,6 +28,27 @@ BEGIN
     this.f90unSelectedAnimationArray := jr90newObjArray(16);
     IF jr90exc # NIL THEN RETURN END;
 END CommandCurrentSelectionForm9090initFields;
+PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90centeredLeft9019090pI90rI*(l90width: INTEGER): INTEGER;
+BEGIN
+        RETURN jr90idiv(((jm90getMaxX9009090h9090cRectangle(this.f90rectangle) - l90width)), 2);
+    RETURN 0;
+END m90centeredLeft9019090pI90rI;
+(*jparams CommandCurrentSelectionForm__m_getXVerticalForm_4__pIOII_rI _,ABCustomItem,_,_*)
+PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90getXVerticalForm9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
+  VAR
+    l90buttonWidth: INTEGER;
+BEGIN
+        l90buttonWidth := ((jm90getMinimumWidth9009090h9090cABCustomItem(l90item) + this.f90border) - CommandCurrentSelectionForm9090sget90BUTTON90GAP());
+        IF jr90exc # NIL THEN RETURN 0 END;
+        RETURN (((CommandCurrentSelectionForm9090u90centeredLeft9019090hI(this.jself, l90buttonWidth) - l90dx) + this.f90halfBorder) + CommandCurrentSelectionForm9090sget90BUTTON90GAP());
+    RETURN 0;
+END m90getXVerticalForm9049090pIOII90rI;
+(*jparams CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII_rI _,ABCustomItem,_,_*)
+PROCEDURE (VAR this: CommandCurrentSelectionFormDesc) m90getSelectedIndexForPointVerticalDx9049090pIOII90rI*(l90index: INTEGER; l90item: Object; l90dx: INTEGER; l90dy: INTEGER): INTEGER;
+BEGIN
+        RETURN CommandCurrentSelectionForm9090u90centeredLeft9019090hU(this.jself, (jm90getMinimumWidth9009090h9090cABCustomItem(l90item) + this.f90border));
+    RETURN 0;
+END m90getSelectedIndexForPointVerticalDx9049090pIOII90rI;
 PROCEDURE CommandCurrentSelectionForm9090init9069090pTAOIZOO*(this: CommandCurrentSelectionForm; l90title: Object; l90items: JObjArray; l90border: INTEGER; l90moveForSmallScreen: BOOLEAN; l90backgroundBasicColor: Object; l90foregroundBasicColor: Object);
 BEGIN
         ScrollCurrentSelectionForm9090init9089090hTAOOIIZOO(this, l90title, l90items, ItemPaintableFactory9090s90getInstance9009090h(), l90border, (-3), l90moveForSmallScreen, l90backgroundBasicColor, l90foregroundBasicColor);
@@ -111,7 +136,8 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90height := jm90getMinimumHeight9009090h9090cABCustomItem(l90item);
         IF jr90exc # NIL THEN RETURN END;
-        l90adjustedBorder := 3;
+        l90adjustedBorder := CommandCurrentSelectionForm9090sget90BUTTON90GAP();
+        IF jr90exc # NIL THEN RETURN END;
         l90offset := (-((this.f90halfBorder + l90adjustedBorder)));
         IF jr90exc # NIL THEN RETURN END;
         l90rectWidth := ((l90width + this.f90border) - l90adjustedBorder);
@@ -177,7 +203,8 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         l90height := jm90getMinimumHeight9009090h9090cABCustomItem(l90item);
         IF jr90exc # NIL THEN RETURN END;
-        l90adjustedBorder := 3;
+        l90adjustedBorder := CommandCurrentSelectionForm9090sget90BUTTON90GAP();
+        IF jr90exc # NIL THEN RETURN END;
         l90offset := (-((this.f90halfBorder + l90adjustedBorder)));
         IF jr90exc # NIL THEN RETURN END;
         l90rectWidth := ((l90width + this.f90border) - l90adjustedBorder);

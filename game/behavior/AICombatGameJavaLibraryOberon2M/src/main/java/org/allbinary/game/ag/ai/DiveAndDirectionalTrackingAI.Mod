@@ -365,6 +365,8 @@ BEGIN
             IF jr90exc # NIL THEN RETURN END;
             jm90removeListener9019090hO9090cDestroyedEventHandler(DestroyedEventHandler9090s90getInstance9009090h(), this.jself);
             IF jr90exc # NIL THEN RETURN END;
+            jm90clear9009090h9090cBasicArrayList(this.f90list);
+            IF jr90exc # NIL THEN RETURN END;
         END;
         IF jr90exc # NIL THEN RETURN END;
 END m90onDestroyed9019090pO90rV;

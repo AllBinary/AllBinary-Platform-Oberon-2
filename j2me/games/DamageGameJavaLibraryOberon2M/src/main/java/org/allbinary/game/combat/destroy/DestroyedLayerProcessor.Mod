@@ -91,6 +91,8 @@ BEGIN
                 IF jr90exc # NIL THEN RETURN END;
                 jm90fireEvent9019090hO9090cDestroyedEventHandler(l90destroyedEventHandler, l90destroyedEvent);
                 IF jr90exc # NIL THEN RETURN END;
+                jm90release9009090h9090cAllBinaryLayer(l90layerInterface);
+                IF jr90exc # NIL THEN RETURN END;
             ELSE
                 l90commonStrings := CommonStrings9090s90getInstance9009090h();
                 IF jr90exc # NIL THEN RETURN END;

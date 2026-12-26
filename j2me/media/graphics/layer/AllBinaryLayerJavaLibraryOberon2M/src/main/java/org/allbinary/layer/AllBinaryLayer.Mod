@@ -131,6 +131,9 @@ END m90onChangeEvent9019090pO90rV;
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90paintThreed9019090pO90rV*(l90graphics: Object);
 BEGIN
 END m90paintThreed9019090pO90rV;
+PROCEDURE (VAR this: AllBinaryLayerDesc) m90release9009090p90rV*();
+BEGIN
+END m90release9009090p90rV;
 PROCEDURE (VAR this: AllBinaryLayerDesc) m90getX29009090p90rI*(): INTEGER;
 BEGIN
         RETURN (AllBinaryLayer9090u90getXP9009090h(this.jself) + AllBinaryLayer9090u90getWidth9009090h(this.jself));
