@@ -80,33 +80,33 @@ PROCEDURE (VAR this: GeographicMapCellPositionEventHandlerDesc) m90fireEvent9019
     l90miniMapLayer: Object;
     l90e: Object;
     l90index: INTEGER;
-    jres90N70757: Object;
-    jexc90N70757: Object;
-    jtbrk90N70757: BOOLEAN;
-    jtcont90N70757: BOOLEAN;
-  PROCEDURE jtry90N70757();
+    jres90N729913: Object;
+    jexc90N729913: Object;
+    jtbrk90N729913: BOOLEAN;
+    jtcont90N729913: BOOLEAN;
+  PROCEDURE jtry90N729913();
   BEGIN
                 l90miniMapLayer := jcast90MiniMapLayer(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index));
                 IF jr90exc # NIL THEN RETURN END;
                 jm90onGeographicMapCellPositionEvent9019090hO9090cMiniMapLayer(l90miniMapLayer, jcast90GeographicMapCellPositionEvent(l90eventObject));
                 IF jr90exc # NIL THEN RETURN END;
-  END jtry90N70757;
+  END jtry90N729913;
 BEGIN
         l90index := jm90size9009090h9090cBasicArrayList(this.f90list);
         IF jr90exc # NIL THEN RETURN END;
         WHILE (jr90predecI(l90index) >= 0) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N70757 := FALSE; jtcont90N70757 := FALSE; jres90N70757 := NIL;
-            jtry90N70757(); jres90N70757 := jr90takeExc();
-            IF jres90N70757 # NIL THEN
-                jexc90N70757 := jr90excObj(jres90N70757);
+            jtbrk90N729913 := FALSE; jtcont90N729913 := FALSE; jres90N729913 := NIL;
+            jtry90N729913(); jres90N729913 := jr90takeExc();
+            IF jres90N729913 # NIL THEN
+                jexc90N729913 := jr90excObj(jres90N729913);
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N70757) THEN
-                    l90e := jexc90N70757;
+                IF jisa90Exception(jexc90N729913) THEN
+                    l90e := jexc90N729913;
                 jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90FIRE90EVENT9090cEventStrings(EventStrings9090s90getInstance9009090h()), l90e);
                 IF jr90exc # NIL THEN RETURN END;
                 ELSE
-                    jr90throw(jres90N70757);
+                    jr90throw(jres90N729913);
                     IF jr90exc # NIL THEN RETURN END;
                 END;
                 IF jr90exc # NIL THEN RETURN END;
@@ -126,80 +126,82 @@ PROCEDURE (VAR this: GeographicMapCellPositionEventHandlerDesc) m90fireRemoveEve
     l90eventListenerInterface: Object;
     l90geographicMapCellPositionEventListenerInterface: Object;
     l90size: INTEGER;
-    jres90N711996: Object;
-    jexc90N711996: Object;
-    jtbrk90N711996: BOOLEAN;
-    jtcont90N711996: BOOLEAN;
-    jres90N71604: Object;
-    jexc90N71604: Object;
-    jtbrk90N71604: BOOLEAN;
-    jtcont90N71604: BOOLEAN;
-  PROCEDURE ^ jtry90N711996();
-  PROCEDURE ^ jtry90N71604();
-  PROCEDURE jtry90N711996();
+    jres90N73360: Object;
+    jexc90N73360: Object;
+    jtbrk90N73360: BOOLEAN;
+    jtcont90N73360: BOOLEAN;
+    jres90N73768: Object;
+    jexc90N73768: Object;
+    jtbrk90N73768: BOOLEAN;
+    jtcont90N73768: BOOLEAN;
+  PROCEDURE ^ jtry90N73360();
+  PROCEDURE ^ jtry90N73768();
+  PROCEDURE jtry90N73360();
   BEGIN
-                l90miniMapLayer := jcast90MiniMapLayer(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index));
-                IF jr90exc # NIL THEN RETURN END;
-                jm90onRemoveGeographicMapCellPositionEvent9019090hO9090cMiniMapLayer(l90miniMapLayer, jcast90GeographicMapCellPositionEvent(l90eventObject));
-                IF jr90exc # NIL THEN RETURN END;
-  END jtry90N711996;
-  PROCEDURE jtry90N71604();
+                    l90miniMapLayer := jcast90MiniMapLayer(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index));
+                    IF jr90exc # NIL THEN RETURN END;
+                    jm90onRemoveGeographicMapCellPositionEvent9019090hO9090cMiniMapLayer(l90miniMapLayer, jcast90GeographicMapCellPositionEvent(l90eventObject));
+                    IF jr90exc # NIL THEN RETURN END;
+  END jtry90N73360;
+  PROCEDURE jtry90N73768();
   BEGIN
-                l90eventListenerInterface := jcast90EventListenerInterface(jm90get9019090hI9090cBasicArrayList(l90list, l90index));
-                IF jr90exc # NIL THEN RETURN END;
-                l90geographicMapCellPositionEventListenerInterface := (jcast90GeographicMapCellPositionEventListenerInterface(l90eventListenerInterface));
-                IF jr90exc # NIL THEN RETURN END;
-                jm90onRemoveGeographicMapCellPositionEvent9019090hO9090cGeographicMapCellPositionEventListenerInterface(l90geographicMapCellPositionEventListenerInterface, jcast90GeographicMapCellPositionEvent(l90eventObject));
-                IF jr90exc # NIL THEN RETURN END;
-  END jtry90N71604;
+                    l90eventListenerInterface := jcast90EventListenerInterface(jm90get9019090hI9090cBasicArrayList(l90list, l90index));
+                    IF jr90exc # NIL THEN RETURN END;
+                    l90geographicMapCellPositionEventListenerInterface := (jcast90GeographicMapCellPositionEventListenerInterface(l90eventListenerInterface));
+                    IF jr90exc # NIL THEN RETURN END;
+                    jm90onRemoveGeographicMapCellPositionEvent9019090hO9090cGeographicMapCellPositionEventListenerInterface(l90geographicMapCellPositionEventListenerInterface, jcast90GeographicMapCellPositionEvent(l90eventObject));
+                    IF jr90exc # NIL THEN RETURN END;
+  END jtry90N73768;
 BEGIN
-        l90list := this.f90eventListenerInterfaceList;
-        l90index := jm90size9009090h9090cBasicArrayList(this.f90list);
-        IF jr90exc # NIL THEN RETURN END;
-        WHILE (jr90predecI(l90index) >= 0) DO
+        IF TRUE THEN
+            l90list := this.f90eventListenerInterfaceList;
+            l90index := jm90size9009090h9090cBasicArrayList(this.f90list);
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N711996 := FALSE; jtcont90N711996 := FALSE; jres90N711996 := NIL;
-            jtry90N711996(); jres90N711996 := jr90takeExc();
-            IF jres90N711996 # NIL THEN
-                jexc90N711996 := jr90excObj(jres90N711996);
+            WHILE (jr90predecI(l90index) >= 0) DO
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N711996) THEN
-                    l90e := jexc90N711996;
-                jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90FIRE90EVENT9090cEventStrings(EventStrings9090s90getInstance9009090h()), l90e);
-                IF jr90exc # NIL THEN RETURN END;
-                ELSE
-                    jr90throw(jres90N711996);
+                jtbrk90N73360 := FALSE; jtcont90N73360 := FALSE; jres90N73360 := NIL;
+                jtry90N73360(); jres90N73360 := jr90takeExc();
+                IF jres90N73360 # NIL THEN
+                    jexc90N73360 := jr90excObj(jres90N73360);
+                    IF jr90exc # NIL THEN RETURN END;
+                    IF jisa90Exception(jexc90N73360) THEN
+                        l90e := jexc90N73360;
+                    jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90FIRE90EVENT9090cEventStrings(EventStrings9090s90getInstance9009090h()), l90e);
+                    IF jr90exc # NIL THEN RETURN END;
+                    ELSE
+                        jr90throw(jres90N73360);
+                        IF jr90exc # NIL THEN RETURN END;
+                    END;
                     IF jr90exc # NIL THEN RETURN END;
                 END;
-                IF jr90exc # NIL THEN RETURN END;
             END;
-        END;
-        IF jr90exc # NIL THEN RETURN END;
-        
-        
-        l90size := jm90size9009090h9090cBasicArrayList(l90list);
-        IF jr90exc # NIL THEN RETURN END;
-        l90index := 0;
-        WHILE (l90index < l90size) DO
             IF jr90exc # NIL THEN RETURN END;
-            jtbrk90N71604 := FALSE; jtcont90N71604 := FALSE; jres90N71604 := NIL;
-            jtry90N71604(); jres90N71604 := jr90takeExc();
-            IF jres90N71604 # NIL THEN
-                jexc90N71604 := jr90excObj(jres90N71604);
+            
+            
+            l90size := jm90size9009090h9090cBasicArrayList(l90list);
+            IF jr90exc # NIL THEN RETURN END;
+            l90index := 0;
+            WHILE (l90index < l90size) DO
                 IF jr90exc # NIL THEN RETURN END;
-                IF jisa90Exception(jexc90N71604) THEN
-                    l90e := jexc90N71604;
-                jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90FIRE90EVENT9090cEventStrings(EventStrings9090s90getInstance9009090h()), l90e);
-                IF jr90exc # NIL THEN RETURN END;
-                ELSE
-                    jr90throw(jres90N71604);
+                jtbrk90N73768 := FALSE; jtcont90N73768 := FALSE; jres90N73768 := NIL;
+                jtry90N73768(); jres90N73768 := jr90takeExc();
+                IF jres90N73768 # NIL THEN
+                    jexc90N73768 := jr90excObj(jres90N73768);
+                    IF jr90exc # NIL THEN RETURN END;
+                    IF jisa90Exception(jexc90N73768) THEN
+                        l90e := jexc90N73768;
+                    jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(this.f90commonStrings), this.jself, jgetf90FIRE90EVENT9090cEventStrings(EventStrings9090s90getInstance9009090h()), l90e);
+                    IF jr90exc # NIL THEN RETURN END;
+                    ELSE
+                        jr90throw(jres90N73768);
+                        IF jr90exc # NIL THEN RETURN END;
+                    END;
                     IF jr90exc # NIL THEN RETURN END;
                 END;
-                IF jr90exc # NIL THEN RETURN END;
+                l90index := l90index + 1;
             END;
-            l90index := l90index + 1;
+            IF jr90exc # NIL THEN RETURN END;
         END;
-        IF jr90exc # NIL THEN RETURN END;
 END m90fireRemoveEvent9019090pO90rV;
 (*jparams GeographicMapCellPositionEventHandler__m_process_2__pOO_rV AllBinaryEventObject,EventListenerInterface*)
 PROCEDURE (VAR this: GeographicMapCellPositionEventHandlerDesc) m90process9029090pOO90rV*(l90eventObject: Object; l90eventListenerInterface: Object);

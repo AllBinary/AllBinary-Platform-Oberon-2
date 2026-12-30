@@ -43,6 +43,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END GeographicMapCellPositionFactory9090new9009090p;
+(*jparams GeographicMapCellPositionFactory__m_getInstance_1__pO_rO BasicGeographicMap*)
 PROCEDURE (VAR this: GeographicMapCellPositionFactoryDesc) m90getInstance9019090pO90rO*(l90geographicMapInterface: Object): Object;
   VAR
     l90commonStrings: Object;
@@ -53,18 +54,18 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90allBinaryTiledLayer := jm90getAllBinaryTiledLayer9009090h9090cBasicGeographicMap(l90geographicMapInterface);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90geographicMapCellPositionFactoryCanBeNull := jm90get9019090hO9090cABHashtable(GeographicMapCellPositionFactory9090sget90hashtable(), jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer));
+        l90geographicMapCellPositionFactoryCanBeNull := jm90get9019090hU9090cABHashtable(GeographicMapCellPositionFactory9090sget90hashtable(), jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer));
         IF jr90exc # NIL THEN RETURN NIL END;
         IF (l90geographicMapCellPositionFactoryCanBeNull = NIL) THEN
-            jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Creating GeographicMapCellPositionFactory for TileLayer: ")), jm90intValue9009090h9090cInteger(jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)))), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings));
+            jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Creating GeographicMapCellPositionFactory for TileLayer: ")), jm90intValue9009090h(jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)))), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings));
             IF jr90exc # NIL THEN RETURN NIL END;
             l90geographicMapCellPositionFactoryCanBeNull := BasicGeographicMapCellPositionFactory9090new9019090hO(l90geographicMapInterface);
             IF jr90exc # NIL THEN RETURN NIL END;
-            jm90put9029090hOO9090cABHashtable(GeographicMapCellPositionFactory9090sget90hashtable(), jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer), l90geographicMapCellPositionFactoryCanBeNull);
+            jm90put9029090hUO9090cABHashtable(GeographicMapCellPositionFactory9090sget90hashtable(), jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer), l90geographicMapCellPositionFactoryCanBeNull);
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jcast90BasicGeographicMapCellPositionFactory(l90geographicMapCellPositionFactoryCanBeNull);
         ELSE
-            jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Reusing GeographicMapCellPositionFactory for TileLayer: ")), jm90intValue9009090h9090cInteger(jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)))), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings));
+            jm90putF9039090hTOT9090cLogUtil(this.f90logUtil, jm90toString9009090h9090cStringMaker(jm90appendint9019090hI9090cStringMaker(jm90append9019090hT9090cStringMaker(StringMaker9090new9009090h(), jr90str("Reusing GeographicMapCellPositionFactory for TileLayer: ")), jm90intValue9009090h(jm90getDataId9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)))), this.jself, jgetf90GET90INSTANCE9090cCommonStrings(l90commonStrings));
             IF jr90exc # NIL THEN RETURN NIL END;
             RETURN jcast90BasicGeographicMapCellPositionFactory(l90geographicMapCellPositionFactoryCanBeNull);
         END;

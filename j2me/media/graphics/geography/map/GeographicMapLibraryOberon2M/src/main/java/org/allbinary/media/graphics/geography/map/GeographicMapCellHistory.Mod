@@ -389,11 +389,11 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisited9029090pOO9
     l90index: INTEGER;
     l90commonStrings: Object;
     l90e: Object;
-    jres90N78486: Object;
-    jexc90N78486: Object;
-    jtbrk90N78486: BOOLEAN;
-    jtcont90N78486: BOOLEAN;
-  PROCEDURE jtry90N78486();
+    jres90N76066: Object;
+    jexc90N76066: Object;
+    jtbrk90N76066: BOOLEAN;
+    jtcont90N76066: BOOLEAN;
+  PROCEDURE jtry90N76066();
   BEGIN
             jm90process9019090hO9090cMyFontProcessor(this.f90myFontProcessor, l90graphics);
             IF jr90exc # NIL THEN RETURN END;
@@ -418,21 +418,21 @@ PROCEDURE (VAR this: GeographicMapCellHistoryDesc) m90paintNotVisited9029090pOO9
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-  END jtry90N78486;
+  END jtry90N76066;
 BEGIN
-        jtbrk90N78486 := FALSE; jtcont90N78486 := FALSE; jres90N78486 := NIL;
-        jtry90N78486(); jres90N78486 := jr90takeExc();
-        IF jres90N78486 # NIL THEN
-            jexc90N78486 := jr90excObj(jres90N78486);
+        jtbrk90N76066 := FALSE; jtcont90N76066 := FALSE; jres90N76066 := NIL;
+        jtry90N76066(); jres90N76066 := jr90takeExc();
+        IF jres90N76066 # NIL THEN
+            jexc90N76066 := jr90excObj(jres90N76066);
             IF jr90exc # NIL THEN RETURN END;
-            IF jisa90Exception(jexc90N78486) THEN
-                l90e := jexc90N78486;
+            IF jisa90Exception(jexc90N76066) THEN
+                l90e := jexc90N76066;
             l90commonStrings := CommonStrings9090s90getInstance9009090h();
             IF jr90exc # NIL THEN RETURN END;
             jm90put9049090hTOTU9090cLogUtil(this.f90logUtil, jgetf90EXCEPTION9090cCommonStrings(l90commonStrings), this.jself, jr90str("paintNotVisited"), l90e);
             IF jr90exc # NIL THEN RETURN END;
             ELSE
-                jr90throw(jres90N78486);
+                jr90throw(jres90N76066);
                 IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;

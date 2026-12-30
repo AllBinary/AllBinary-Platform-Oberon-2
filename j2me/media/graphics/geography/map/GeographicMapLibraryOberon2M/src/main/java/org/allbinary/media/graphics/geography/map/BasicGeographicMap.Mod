@@ -53,20 +53,20 @@ END BasicGeographicMap9090new90999090pOTAIOOOOOO;
 (*jparams BasicGeographicMap__m_getCellPosition_2__pIO_rO _,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasicGeographicMapDesc) m90getCellPosition9029090pIO90rO*(l90direction: INTEGER; l90oldGeographicMapCellPosition: Object): Object;
   VAR
-    jsw90N70050: INTEGER;
-    jswcont90N70050: BOOLEAN;
+    jsw90N68766: INTEGER;
+    jswcont90N68766: BOOLEAN;
 BEGIN
-        jswcont90N70050 := FALSE;
-        jsw90N70050 := l90direction;
+        jswcont90N68766 := FALSE;
+        jsw90N68766 := l90direction;
         LOOP
             IF FALSE THEN
-            ELSIF (jsw90N70050 = 0) THEN
+            ELSIF (jsw90N68766 = 0) THEN
                 RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, (jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - 1), jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition));
-            ELSIF (jsw90N70050 = 1) THEN
+            ELSIF (jsw90N68766 = 1) THEN
                 RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, (jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + 1), jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition));
-            ELSIF (jsw90N70050 = 2) THEN
+            ELSIF (jsw90N68766 = 2) THEN
                 RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - 1));
-            ELSIF (jsw90N70050 = 3) THEN
+            ELSIF (jsw90N68766 = 3) THEN
                 RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + 1));
             ELSE
                 jr90throw(Exception9090new9019090hT(jr90str("Only Four Directions")));
@@ -80,35 +80,35 @@ END m90getCellPosition9029090pIO90rO;
 (*jparams BasicGeographicMap__m_getCellPositionNoThrow_2__pIO_rO _,GeographicMapCellPosition*)
 PROCEDURE (VAR this: BasicGeographicMapDesc) m90getCellPositionNoThrow9029090pIO90rO*(l90direction: INTEGER; l90oldGeographicMapCellPosition: Object): Object;
   VAR
-    jsw90N70521: INTEGER;
-    jswcont90N70521: BOOLEAN;
+    jsw90N699237: INTEGER;
+    jswcont90N699237: BOOLEAN;
 BEGIN
-        jswcont90N70521 := FALSE;
-        jsw90N70521 := l90direction;
+        jswcont90N699237 := FALSE;
+        jsw90N699237 := l90direction;
         LOOP
             IF FALSE THEN
-            ELSIF (jsw90N70521 = 0) THEN
+            ELSIF (jsw90N699237 = 0) THEN
                 IF ((jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - 1) >= 0) THEN
                     RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, (jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - 1), jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition));
                 ELSE
                     RETURN SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION();
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
-            ELSIF (jsw90N70521 = 1) THEN
+            ELSIF (jsw90N699237 = 1) THEN
                 IF ((jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + 1) < jm90getColumns9009090h9090cAllBinaryTiledLayer(BasicGeographicMap9090u90getAllBinaryTiledLayer9009090h(this.jself))) THEN
                     RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, (jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + 1), jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition));
                 ELSE
                     RETURN SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION();
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
-            ELSIF (jsw90N70521 = 2) THEN
+            ELSIF (jsw90N699237 = 2) THEN
                 IF ((jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - 1) >= 0) THEN
                     RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) - 1));
                 ELSE
                     RETURN SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION();
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
-            ELSIF (jsw90N70521 = 3) THEN
+            ELSIF (jsw90N699237 = 3) THEN
                 IF ((jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + 1) < jm90getRows9009090h9090cAllBinaryTiledLayer(BasicGeographicMap9090u90getAllBinaryTiledLayer9009090h(this.jself))) THEN
                     RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, jm90getColumn9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition), (jm90getRow9009090h9090cGeographicMapCellPosition(l90oldGeographicMapCellPosition) + 1));
                 ELSE
@@ -149,9 +149,9 @@ PROCEDURE (VAR this: BasicGeographicMapDesc) m90getCellPositionAtXY9029090pII90r
 BEGIN
         l90allBinaryTiledLayer := BasicGeographicMap9090u90getAllBinaryTiledLayer9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90column := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90x, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
+        l90i90column := jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90x, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90row := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
+        l90i90row := jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
         RETURN jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, l90i90column, l90i90row);
     RETURN NIL;
@@ -162,34 +162,34 @@ PROCEDURE (VAR this: BasicGeographicMapDesc) m90getCellPositionAtXYNoThrow902909
     l90i90column: INTEGER;
     l90i90row: INTEGER;
     l90e: Object;
-    jres90N72180: Object;
-    jexc90N72180: Object;
-    jtbrk90N72180: BOOLEAN;
-    jtcont90N72180: BOOLEAN;
+    jres90N708996: Object;
+    jexc90N708996: Object;
+    jtbrk90N708996: BOOLEAN;
+    jtcont90N708996: BOOLEAN;
     jret: BOOLEAN;
     jretv: Object;
-  PROCEDURE jtry90N72180();
+  PROCEDURE jtry90N708996();
   BEGIN
                 jretv := jm90getAt9029090hII9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, l90i90column, l90i90row); jret := TRUE; RETURN;
-  END jtry90N72180;
+  END jtry90N708996;
 BEGIN
         l90allBinaryTiledLayer := BasicGeographicMap9090u90getAllBinaryTiledLayer9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90column := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90x, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
+        l90i90column := jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90x, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90row := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
+        l90i90row := jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
         IF ((jm90getColumns9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer) > l90i90column) & (jm90getRows9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer) > l90i90row)) THEN
-            jtbrk90N72180 := FALSE; jtcont90N72180 := FALSE; jres90N72180 := NIL;
-            jtry90N72180(); jres90N72180 := jr90takeExc();
-            IF jres90N72180 # NIL THEN
-                jexc90N72180 := jr90excObj(jres90N72180);
+            jtbrk90N708996 := FALSE; jtcont90N708996 := FALSE; jres90N708996 := NIL;
+            jtry90N708996(); jres90N708996 := jr90takeExc();
+            IF jres90N708996 # NIL THEN
+                jexc90N708996 := jr90excObj(jres90N708996);
                 IF jr90exc # NIL THEN RETURN NIL END;
-                IF jisa90Exception(jexc90N72180) THEN
-                    l90e := jexc90N72180;
+                IF jisa90Exception(jexc90N708996) THEN
+                    l90e := jexc90N708996;
                 RETURN SimpleGeographicMapCellPositionFactory9090sget90NULL90GEOGRAPHIC90MAP90CELL90POSITION();
                 ELSE
-                    jr90throw(jres90N72180);
+                    jr90throw(jres90N708996);
                     IF jr90exc # NIL THEN RETURN NIL END;
                 END;
                 IF jr90exc # NIL THEN RETURN NIL END;
@@ -237,13 +237,13 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90allBinaryTiledLayer := BasicGeographicMap9090u90getAllBinaryTiledLayer9009090h(this.jself);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90columnMin := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90x, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
+        l90i90columnMin := jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90x, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90rowMin := jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
+        l90i90rowMin := jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90y, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer)));
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90columnMax := (jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90x2, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer))) + 1);
+        l90i90columnMax := (jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90x2, jm90getCellHeight9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer))) + 1);
         IF jr90exc # NIL THEN RETURN NIL END;
-        l90i90rowMax := (jm90abs9019090hI9090cMathUtil(this.f90mathUtil, jr90idiv(l90y2, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer))) + 1);
+        l90i90rowMax := (jm90abs9019090hU9090cMathUtil(this.f90mathUtil, jr90idiv(l90y2, jm90getCellWidth9009090h9090cAllBinaryTiledLayer(l90allBinaryTiledLayer))) + 1);
         IF jr90exc # NIL THEN RETURN NIL END;
         l90columnIndex := l90i90columnMin;
         WHILE (l90columnIndex < l90i90columnMax) DO

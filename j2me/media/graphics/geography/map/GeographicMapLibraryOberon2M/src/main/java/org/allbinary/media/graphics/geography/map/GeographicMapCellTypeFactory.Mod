@@ -53,6 +53,43 @@ BEGIN
         RETURN GeographicMapCellTypeFactory9090sget90instance();
     RETURN NIL;
 END GeographicMapCellTypeFactory9090s90getInstance9009090p;
+PROCEDURE GeographicMapCellTypeFactory9090s90getOrCreate9019090pI*(l90type: INTEGER): Object;
+  VAR
+    l90registry: Object;
+BEGIN
+    GeographicMapCellTypeFactory9090clinit();
+    IF jr90exc # NIL THEN RETURN NIL END;
+        l90registry := GeographicMapCellTypeFactory9090s90getInstance9009090h();
+        IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN jm90resolveType9019090hI9090cGeographicMapCellTypeFactory(l90registry, l90type);
+    RETURN NIL;
+END GeographicMapCellTypeFactory9090s90getOrCreate9019090pI;
+PROCEDURE (VAR this: GeographicMapCellTypeFactoryDesc) m90resolveType9019090pI90rO*(l90type: INTEGER): Object;
+  VAR
+    l90previous: JObjArray;
+    l90expanded: JObjArray;
+BEGIN
+        IF (l90type < 0) THEN
+            jr90throw(IllegalArgumentException9090new9019090hT(jr90str("Negative geographic cell type")));
+            IF jr90exc # NIL THEN RETURN NIL END;
+        END;
+        IF jr90exc # NIL THEN RETURN NIL END;
+        l90previous := this.f90geographicMapCellTypeArray;
+        IF (l90type >= jr90alen(l90previous)) THEN
+            l90expanded := jr90newObjArray(Math9090s90max9029090hII((l90type + 1), (jr90alen(l90previous) * 2)));
+            IF jr90exc # NIL THEN RETURN NIL END;
+            System9090s90arraycopy9059090hAOIAOII(l90previous, 0, l90expanded, 0, jr90alen(l90previous));
+            IF jr90exc # NIL THEN RETURN NIL END;
+            this.f90geographicMapCellTypeArray := l90expanded;
+        END;
+        IF jr90exc # NIL THEN RETURN NIL END;
+        IF (this.f90geographicMapCellTypeArray.a[l90type] = NIL) THEN
+            RETURN GeographicMapCellType9090new9029090hII(l90type, 0);
+        END;
+        IF jr90exc # NIL THEN RETURN NIL END;
+        RETURN this.f90geographicMapCellTypeArray.a[l90type];
+    RETURN NIL;
+END m90resolveType9019090pI90rO;
 PROCEDURE (VAR this: GeographicMapCellTypeFactoryDesc) m90get9019090pI90rO*(l90type: INTEGER): Object;
 BEGIN
         RETURN this.f90geographicMapCellTypeArray.a[l90type];

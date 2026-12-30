@@ -5,6 +5,7 @@
 TYPE
   MiniMapLayer* = POINTER TO MiniMapLayerDesc;
   MiniMapLayerDesc* = RECORD (AllBinaryLayerDesc)
+    f90lockObject*: Object;
     f90allBinaryTiledLayer*: Object;
     f90geographicMapCellPositionFactory*: Object;
     f90list*: Object;
@@ -23,6 +24,8 @@ BEGIN
 END MiniMapLayer9090clinit;
 PROCEDURE MiniMapLayer9090initFields*(this: MiniMapLayer);
 BEGIN
+    this.f90lockObject := SynchObject9090new9009090h();
+    IF jr90exc # NIL THEN RETURN END;
 END MiniMapLayer9090initFields;
 PROCEDURE MiniMapLayer9090init9029090pOO*(this: MiniMapLayer; l90geographicMapInterface: Object; l90viewPosition: Object);
 BEGIN
@@ -34,7 +37,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN END;
         this.f90geographicMapCellPositionFactory := jm90getGeographicMapCellPositionFactory9009090h9090cBasicGeographicMap(l90geographicMapInterface);
         IF jr90exc # NIL THEN RETURN END;
-        this.f90animationInterface := CircleFilledAnimation9090new9039090hIIO(jm90getCellWidth9009090h9090cAllBinaryTiledLayer(this.f90allBinaryTiledLayer), jm90getCellHeight9009090h9090cAllBinaryTiledLayer(this.f90allBinaryTiledLayer), jgetf90WHITE9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h()));
+        this.f90animationInterface := CircleFilledAnimation9090new9039090hUUO(jm90getCellWidth9009090h9090cAllBinaryTiledLayer(this.f90allBinaryTiledLayer), jm90getCellHeight9009090h9090cAllBinaryTiledLayer(this.f90allBinaryTiledLayer), jgetf90WHITE9090cBasicColorFactory(BasicColorFactory9090s90getInstance9009090h()));
         IF jr90exc # NIL THEN RETURN END;
         this.f90list := BasicArrayListD9090new9009090h();
         IF jr90exc # NIL THEN RETURN END;
@@ -74,19 +77,21 @@ PROCEDURE (VAR this: MiniMapLayerDesc) m90onRemoveGeographicMapCellPositionEvent
     l90colorCompositeInterface: Object;
     l90index: INTEGER;
 BEGIN
-        l90colorCompositeInterface := jcast90ColorCompositeInterface(jm90getSource9009090h9090cGeographicMapCellPositionEvent(l90geographicMapCellPositionEvent));
-        IF jr90exc # NIL THEN RETURN END;
-        l90index := jm90indexOf9019090hO9090cBasicArrayList(this.f90list, l90colorCompositeInterface);
-        IF jr90exc # NIL THEN RETURN END;
-        IF (l90index >= 0) THEN
-            jm90removeAt9019090hI9090cBasicArrayList(this.f90list, l90index);
+        IF TRUE THEN
+            l90colorCompositeInterface := jcast90ColorCompositeInterface(jm90getSource9009090h9090cGeographicMapCellPositionEvent(l90geographicMapCellPositionEvent));
             IF jr90exc # NIL THEN RETURN END;
-            jm90removeAt9019090hI9090cBasicArrayList(this.f90basicColorList, l90index);
+            l90index := jm90indexOf9019090hO9090cBasicArrayList(this.f90list, l90colorCompositeInterface);
             IF jr90exc # NIL THEN RETURN END;
-            jm90removeAt9019090hI9090cBasicArrayList(this.f90positionList, l90index);
+            IF (l90index >= 0) THEN
+                jm90removeAt9019090hI9090cBasicArrayList(this.f90list, l90index);
+                IF jr90exc # NIL THEN RETURN END;
+                jm90removeAt9019090hI9090cBasicArrayList(this.f90basicColorList, l90index);
+                IF jr90exc # NIL THEN RETURN END;
+                jm90removeAt9019090hI9090cBasicArrayList(this.f90positionList, l90index);
+                IF jr90exc # NIL THEN RETURN END;
+            END;
             IF jr90exc # NIL THEN RETURN END;
         END;
-        IF jr90exc # NIL THEN RETURN END;
 END m90onRemoveGeographicMapCellPositionEvent9019090pO90rV;
 (*jparams MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO_rV GeographicMapCellPositionEvent*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90onGeographicMapCellPositionEvent9019090pO90rV*(l90geographicMapCellPositionEvent: Object);
@@ -100,46 +105,48 @@ PROCEDURE (VAR this: MiniMapLayerDesc) m90onGeographicMapCellPositionEvent901909
     l90point: Object;
     l90basicColor: Object;
 BEGIN
-        l90colorCompositeInterface := jcast90ColorCompositeInterface(jm90getSource9009090h9090cGeographicMapCellPositionEvent(l90geographicMapCellPositionEvent));
-        IF jr90exc # NIL THEN RETURN END;
-        l90layerIndex := (-1);
-        IF jr90exc # NIL THEN RETURN END;
-        l90size := jm90size9009090h9090cBasicArrayList(this.f90list);
-        IF jr90exc # NIL THEN RETURN END;
-        
-        l90index := 0;
-        LOOP
-            IF ~((l90index < l90size)) THEN EXIT END;
+        IF TRUE THEN
+            l90colorCompositeInterface := jcast90ColorCompositeInterface(jm90getSource9009090h9090cGeographicMapCellPositionEvent(l90geographicMapCellPositionEvent));
             IF jr90exc # NIL THEN RETURN END;
-            l90nextColorCompositeInterface := jcast90ColorCompositeInterface(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index));
+            l90layerIndex := (-1);
             IF jr90exc # NIL THEN RETURN END;
-            IF (l90nextColorCompositeInterface = l90colorCompositeInterface) THEN
-                l90layerIndex := l90index;
-                EXIT;
+            l90size := jm90size9009090h9090cBasicArrayList(this.f90list);
+            IF jr90exc # NIL THEN RETURN END;
+            
+            l90index := 0;
+            LOOP
+                IF ~((l90index < l90size)) THEN EXIT END;
+                IF jr90exc # NIL THEN RETURN END;
+                l90nextColorCompositeInterface := jcast90ColorCompositeInterface(jm90get9019090hI9090cBasicArrayList(this.f90list, l90index));
+                IF jr90exc # NIL THEN RETURN END;
+                IF (l90nextColorCompositeInterface = l90colorCompositeInterface) THEN
+                    l90layerIndex := l90index;
+                    EXIT;
+                END;
+                IF jr90exc # NIL THEN RETURN END;
+                l90index := l90index + 1;
+            END;
+            l90geographicMapCellPosition := jm90getInstance9019090hO9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, jm90getGeographicMapCellPosition9009090h9090cGeographicMapCellPositionEvent(l90geographicMapCellPositionEvent));
+            IF jr90exc # NIL THEN RETURN END;
+            l90point := jm90getPoint9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition);
+            IF jr90exc # NIL THEN RETURN END;
+            IF (l90layerIndex = (-1)) THEN
+                jm90add9019090hO9090cBasicArrayList(this.f90list, l90colorCompositeInterface);
+                IF jr90exc # NIL THEN RETURN END;
+                l90basicColor := jm90getBasicColorP9009090h9090cColorCompositeInterface(l90colorCompositeInterface);
+                IF jr90exc # NIL THEN RETURN END;
+                jm90add9019090hO9090cBasicArrayList(this.f90basicColorList, l90basicColor);
+                IF jr90exc # NIL THEN RETURN END;
+                jm90add9019090hO9090cBasicArrayList(this.f90positionList, l90point);
+                IF jr90exc # NIL THEN RETURN END;
+                l90layerIndex := (jm90size9009090h9090cBasicArrayList(this.f90basicColorList) - 1);
+                IF jr90exc # NIL THEN RETURN END;
+            ELSE
+                jm90set9029090hIO9090cBasicArrayList(this.f90positionList, l90layerIndex, l90point);
+                IF jr90exc # NIL THEN RETURN END;
             END;
             IF jr90exc # NIL THEN RETURN END;
-            l90index := l90index + 1;
         END;
-        l90geographicMapCellPosition := jm90getInstance9019090hO9090cBasicGeographicMapCellPositionFactory(this.f90geographicMapCellPositionFactory, jm90getGeographicMapCellPosition9009090h9090cGeographicMapCellPositionEvent(l90geographicMapCellPositionEvent));
-        IF jr90exc # NIL THEN RETURN END;
-        l90point := jm90getPoint9009090h9090cGeographicMapCellPosition(l90geographicMapCellPosition);
-        IF jr90exc # NIL THEN RETURN END;
-        IF (l90layerIndex = (-1)) THEN
-            jm90add9019090hO9090cBasicArrayList(this.f90list, l90colorCompositeInterface);
-            IF jr90exc # NIL THEN RETURN END;
-            l90basicColor := jm90getBasicColorP9009090h9090cColorCompositeInterface(l90colorCompositeInterface);
-            IF jr90exc # NIL THEN RETURN END;
-            jm90add9019090hO9090cBasicArrayList(this.f90basicColorList, l90basicColor);
-            IF jr90exc # NIL THEN RETURN END;
-            jm90add9019090hO9090cBasicArrayList(this.f90positionList, l90point);
-            IF jr90exc # NIL THEN RETURN END;
-            l90layerIndex := (jm90size9009090h9090cBasicArrayList(this.f90basicColorList) - 1);
-            IF jr90exc # NIL THEN RETURN END;
-        ELSE
-            jm90set9029090hIO9090cBasicArrayList(this.f90positionList, l90layerIndex, l90point);
-            IF jr90exc # NIL THEN RETURN END;
-        END;
-        IF jr90exc # NIL THEN RETURN END;
 END m90onGeographicMapCellPositionEvent9019090pO90rV;
 (*jparams MiniMapLayer__m_paintDots_1__pO_rV Graphics*)
 PROCEDURE (VAR this: MiniMapLayerDesc) m90paintDots9019090pO90rV*(l90graphics: Object);

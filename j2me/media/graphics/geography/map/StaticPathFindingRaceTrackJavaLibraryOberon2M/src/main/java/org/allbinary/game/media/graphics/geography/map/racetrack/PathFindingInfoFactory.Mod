@@ -47,6 +47,7 @@ BEGIN
     IF jr90exc # NIL THEN RETURN NIL END;
     RETURN this;
 END PathFindingInfoFactory9090new9009090p;
+(*jparams PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOAI2_rO BasicGeographicMap,_*)
 PROCEDURE (VAR this: PathFindingInfoFactoryDesc) m90getInstancePathFindingInfo9029090pOAI290rO*(l90geographicMapInterface: Object; l90graphArray: JObjArray): Object;
   VAR
     l90commonStrings: Object;
@@ -58,7 +59,7 @@ BEGIN
         IF jr90exc # NIL THEN RETURN NIL END;
         l90pathFindingInfo := PathFindingInfo9090new9039090hOOO(PathFindingNodeCostInfoFactoryBase9090new9009090h(), BasicArrayListS9090new9019090hI(1), BasicArrayListS9090new9019090hI(1));
         IF jr90exc # NIL THEN RETURN NIL END;
-        jm90init9009090h9090cGeographicMapCellHistory(RaceTrackRoadsGeographicMapCellHistoryFactory9090s90getInstance9009090h());
+        jm90init9009090h9090cRaceTrackRoadsGeographicMapCellHistoryFactory(RaceTrackRoadsGeographicMapCellHistoryFactory9090s90getInstance9009090h());
         IF jr90exc # NIL THEN RETURN NIL END;
         PathFindingInfoFactory9090u90init9039090hOOAI2(this.jself, l90geographicMapInterface, l90pathFindingInfo, l90graphArray);
         IF jr90exc # NIL THEN RETURN NIL END;
